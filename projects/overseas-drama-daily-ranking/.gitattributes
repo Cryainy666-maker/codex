@@ -1,0 +1,2 @@
+# Windows launchers must retain CRLF in source archives and runtime packages.
+*.cmd -text

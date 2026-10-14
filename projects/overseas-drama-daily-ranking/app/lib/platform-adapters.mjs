@@ -24,24 +24,26 @@ function complete(platform,rows,coverage,metric){if(rows.length<20)throw new Err
 const roundedMetric=platform=>({field:'viewCountDisplay',label:'官网展示量（约）',ranking_mode:'counter',precision:'display_rounded',growth_supported:false,semantic_version:platform+'.viewCountDisplay.rounded-v1',meaning:'按官网原始展示量约值排序，并列按作品ID；不将原始字段换算成播放或小时变化。'});
 function primaryRows(books,platform,url,anchors){if(!Array.isArray(books)||books.length<10)throw new Error('官网目录缺页');const rows=books.map((b,i)=>displayedRow(platform,b,url,i+1,anchors));if(rows.some(r=>!r))throw new Error('官网目录作品身份或展示量缺失');return rows;}
 function mergeRows(arrays){const map=new Map();for(const row of arrays.flat()){const previous=map.get(row.id);if(previous){previous.native_positions.push(...row.native_positions);previous.alternate_source_displays=[...(previous.alternate_source_displays||[]),{source_url:row.source_url,raw_display:row.counter.raw_display,priority:'catalogue_before_homepage'}];}else map.set(row.id,row);}return [...map.values()];}
-export function parseGoodshortPages(first,second){
+export function parseGoodshortPages(first,second,third=null){
  const firstUrl=sourceById('goodshort').url,secondUrl=firstUrl+'?page=2',one=initialState(first),two=initialState(second);
  if(one.Browse?.popular!=='POPULAR'||two.Browse?.popular!=='POPULAR'||!hrefs(first).some(h=>new URL(h,firstUrl).href===secondUrl))throw new Error('官网热门分页或排序已改变');
  const a=primaryRows(one.Browse.bookList,'goodshort',firstUrl,hrefs(first)),b=primaryRows(two.Browse.bookList,'goodshort',secondUrl,hrefs(second));
- return complete('goodshort',mergeRows([a,b]),{kind:'popular_catalogue_pages',label:'官网热门目录前2页',pages_read:2,total_pages:safeInteger(one.Browse.totalPage),total_declared:safeInteger(one.Browse.total),rank_scope:'本次公开候选范围'},roundedMetric('goodshort'));
+ let c=[];if(third){if(!hrefs(second).some(h=>new URL(h,secondUrl).href===firstUrl+'?page=3'))throw new Error('官网第二页未公开第三页入口');const data=initialState(third);if(data.Browse?.popular!=='POPULAR')throw new Error('第三页热门排序改变');c=primaryRows(data.Browse.bookList,'goodshort',firstUrl+'?page=3',hrefs(third));if(c.every(r=>[...a,...b].some(old=>old.id===r.id)))throw new Error('第三页没有新的目录身份');}
+ return complete('goodshort',mergeRows([a,b,c]),{kind:'popular_catalogue_pages',label:'官网热门目录前'+(third?3:2)+'页',pages_read:third?3:2,total_pages:safeInteger(one.Browse.totalPage),total_declared:safeInteger(one.Browse.total),stop_reason:'本轮已核实的有界目录范围',rank_scope:'本次公开候选范围'},roundedMetric('goodshort'));
 }
-export function parseDramaboxPages(home,first,second){
+export function parseDramaboxPages(home,first,second,third=null){
  const p1=extractNextData(first).props?.pageProps,p2=extractNextData(second).props?.pageProps,url='https://www.dramabox.com/browse/0',url2=url+'/2';
  if(p1?.pageNo!==1||p2?.pageNo!==2||p1.locale!=='en'||p2.locale!=='en'||p1.typeTwoId!==0||p2.typeTwoId!==0||!hrefs(first).some(h=>new URL(h,url).href===url2))throw new Error('官网分页身份或语种已改变');
  const a=primaryRows(p1.bookList,'dramabox',url,hrefs(first)),b=primaryRows(p2.bookList,'dramabox',url2,hrefs(second)),h=extractNextData(home).props?.pageProps;
  if(!Array.isArray(h?.bigList)||!Array.isArray(h.smallData)||h.smallData.some(x=>!Array.isArray(x.items)))throw new Error('官网书架缺失');
  const homeBooks=[...h.bigList,...h.smallData.flatMap(s=>s.items)],extra=homeBooks.map((book,i)=>displayedRow('dramabox',book,'https://www.dramabox.com/',i+1,hrefs(home))).filter(Boolean);
- return complete('dramabox',mergeRows([a,b,extra]),{kind:'homepage_and_catalogue_pages',label:extra.length?'官网书架及目录前2页':'官网目录前2页',pages_read:2,total_pages:safeInteger(p1.pages),homepage_candidates:extra.length,homepage_discovered:homeBooks.length,homepage_without_verified_language:homeBooks.length-extra.length,rank_scope:'本次公开候选范围'},roundedMetric('dramabox'));
+ let c=[];if(third){const p3=extractNextData(third).props?.pageProps,url3=url+'/3';if(p3?.pageNo!==3||p3.locale!=='en'||p3.typeTwoId!==0||!hrefs(second).some(h=>new URL(h,url2).href===url3))throw new Error('官网第三页身份或实际入口改变');c=primaryRows(p3.bookList,'dramabox',url3,hrefs(third));if(c.every(r=>[...a,...b].some(old=>old.id===r.id)))throw new Error('第三页没有新的目录身份');}
+ return complete('dramabox',mergeRows([a,b,c,extra]),{kind:'homepage_and_catalogue_pages',label:(extra.length?'官网书架及目录前':'官网目录前')+(third?3:2)+'页',pages_read:third?3:2,total_pages:safeInteger(p1.pages),stop_reason:'本轮已核实的有界目录范围',homepage_candidates:extra.length,homepage_discovered:homeBooks.length,homepage_without_verified_language:homeBooks.length-extra.length,rank_scope:'本次公开候选范围'},roundedMetric('dramabox'));
 }
 async function collectDramaboxCatalog(options={}){
  const clock=options.clock||Date.now,start=clock(),budget=options.catalogBudgetMs||100000,read=url=>readOfficialDocument(url,{...options,timeout:8000}),source=sourceById('dramabox');
  let checkpoint=options.catalogCheckpoint;if(checkpoint&&clock()-Date.parse(checkpoint.started_at)>5*60000)checkpoint=null;
- if(!checkpoint){const first=await read(source.url);if(!hrefs(first).some(h=>new URL(h,source.url).href===source.url+'/2'))throw new Error('官网没有提供下一页');const [home,second]=await Promise.all([read('https://www.dramabox.com/'),read(source.url+'/2')]),catalog=parseDramaboxPages(home,first,second),data=extractNextData(home).props.pageProps,anchors=hrefs(home),candidates=new Map();
+ if(!checkpoint){const first=await read(source.url);if(!hrefs(first).some(h=>new URL(h,source.url).href===source.url+'/2'))throw new Error('官网没有提供下一页');const [home,second]=await Promise.all([read('https://www.dramabox.com/'),read(source.url+'/2')]),third=hrefs(second).some(h=>new URL(h,source.url+'/2').href===source.url+'/3')?await read(source.url+'/3'):null,catalog=parseDramaboxPages(home,first,second,third),data=extractNextData(home).props.pageProps,anchors=hrefs(home),candidates=new Map();
   for(const b of [...data.bigList,...data.smallData.flatMap(s=>s.items)]){const id=String(b.bookId||''),url=anchors.map(h=>officialUrl('dramabox',h,'work',id)).find(Boolean);if(!url||!text(b.bookName)||!displayedCounter(b.viewCountDisplay))throw new Error('官网首页作品目录身份或量缺失');if(!candidates.has(id))candidates.set(id,{book:b,url});}
   checkpoint={catalog,candidates:[...candidates.values()],rows:[],cursor:0,started_at:new Date(clock()).toISOString()};
  }
@@ -53,7 +55,7 @@ async function collectDramaboxCatalog(options={}){
   }));checkpoint.rows.push(...result);checkpoint.cursor+=slice.length;
  }
  if(clock()-Date.parse(checkpoint.started_at)>5*60000)throw new Error('首页身份核对跨度超过5分钟，保留成功版');
- const previous=checkpoint.catalog.rows.length,rows=mergeRows([checkpoint.catalog.rows,checkpoint.rows]);return {...checkpoint.catalog,rows,coverage:{...checkpoint.catalog.coverage,label:'官网书架及目录前2页',candidate_count:rows.length,homepage_candidates:checkpoint.rows.length,homepage_new_unique:rows.length-previous,homepage_without_verified_language:0,started_at:checkpoint.started_at,completed_at:new Date(clock()).toISOString(),max_capture_span_seconds:300}};
+ const previous=checkpoint.catalog.rows.length,rows=mergeRows([checkpoint.catalog.rows,checkpoint.rows]);return {...checkpoint.catalog,rows,coverage:{...checkpoint.catalog.coverage,label:'官网书架及目录前'+checkpoint.catalog.coverage.pages_read+'页',candidate_count:rows.length,homepage_candidates:checkpoint.rows.length,homepage_new_unique:rows.length-previous,homepage_without_verified_language:0,started_at:checkpoint.started_at,completed_at:new Date(clock()).toISOString(),max_capture_span_seconds:300}};
 }
 export function parseNetshortHot(html){
  const lists=findObjects(flightData(html),o=>Array.isArray(o.marketingList)&&o.pageNum===1&&o.pageSize===20);if(!lists.length)throw new Error('官网热门主目录缺失，不能用推荐组件替代');
@@ -70,7 +72,7 @@ export async function collectPlatformCatalog(platform,options={}){
  const read=url=>readOfficialDocument(url,{...options,timeout:8000});
  if(platform==='shortmax')return collectShortmaxCatalog(options);
  if(platform==='netshort')return parseNetshortHot(await read(source.url));
- if(platform==='goodshort'){const first=await read(source.url);if(!hrefs(first).some(h=>new URL(h,source.url).href===source.url+'?page=2'))throw new Error('官网没有提供下一页');return parseGoodshortPages(first,await read(source.url+'?page=2'));}
+ if(platform==='goodshort'){const first=await read(source.url);if(initialState(first).Browse?.bookList?.length===0)throw new Error('官网首目录返回0部作品；完整范围未采到，保留最近成功版');if(!hrefs(first).some(h=>new URL(h,source.url).href===source.url+'?page=2'))throw new Error('官网没有提供下一页');const second=await read(source.url+'?page=2'),third=hrefs(second).some(h=>new URL(h,source.url+'?page=2').href===source.url+'?page=3')?await read(source.url+'?page=3'):null;return parseGoodshortPages(first,second,third);}
  if(platform==='dramabox')return collectDramaboxCatalog(options);
  throw new Error('来源适配器尚未通过验收');
 }

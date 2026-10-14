@@ -1,0 +1,42 @@
+[
+  {
+    "platform": "reelshort",
+    "observed_at": "2026-10-14T17:22:11.356Z",
+    "rank_candidates": 200,
+    "discovered": 299,
+    "entry_evidence": 56,
+    "last_attempt_status": "completed"
+  },
+  {
+    "platform": "dramabox",
+    "observed_at": "2026-10-14T17:13:15.952Z",
+    "rank_candidates": 57,
+    "discovered": 57,
+    "entry_evidence": 31,
+    "last_attempt_status": "completed"
+  },
+  {
+    "platform": "goodshort",
+    "observed_at": "2026-10-14T11:55:38.576Z",
+    "rank_candidates": 24,
+    "discovered": 24,
+    "entry_evidence": 20,
+    "last_attempt_status": "failed"
+  },
+  {
+    "platform": "netshort",
+    "observed_at": "2026-10-14T17:13:18.250Z",
+    "rank_candidates": 20,
+    "discovered": 20,
+    "entry_evidence": 20,
+    "last_attempt_status": "completed"
+  },
+  {
+    "platform": "shortmax",
+    "observed_at": "2026-10-14T17:13:49.860Z",
+    "rank_candidates": 87,
+    "discovered": 87,
+    "entry_evidence": 87,
+    "last_attempt_status": "completed"
+  }
+]

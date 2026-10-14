@@ -1,0 +1,80 @@
+{
+  "reviewed_at": "2026-10-14T18:01:26.859Z",
+  "input_manifest": "input-manifest.json",
+  "analysis_version": "official-evidence-rules-v2",
+  "declared_real_input": true,
+  "scope": "5平台Top3共15实采导出样本；冻结代码及输出只读。该结论仅限基于官方英语简介/书架摘要的线索，以及无简介未知处理。",
+  "quality_result": "pass_for_declared_bounded_scope",
+  "counts": {
+    "samples": 15,
+    "with_synopsis": 12,
+    "with_supported_clues": 11,
+    "supported_findings": 13,
+    "exact_quote_source_checks": 13,
+    "no_matching_rule_but_source_kept": 1,
+    "correctly_insufficient": 3,
+    "reference_translation_labels": 15,
+    "producer_unknown_and_platform_roles_separate": 15,
+    "real_non_english_synopsis": 0,
+    "real_positive_hour_daily_growth": 0,
+    "playback_verified": 0
+  },
+  "resolved": [
+    "受辱不再被标成复仇，ReelShort第1名仅出现背叛/受辱线索，待验证问题未称反击已经发生",
+    "六条实际简介新增线索均有可定位的原文，不编完整剧情、隐含复仇或流量因果",
+    "归来/意外/隐藏实力均使用中性线索标签，原文和原证据时间没有改变",
+    "表头、CSV和详情均有中文参考译名标签；15条原名保留，参考译名没有冒称官方",
+    "ShortMax无简介时保持资料不足；没有从中文/英文标题补剧情",
+    "平台主体关系与制作方未知明确分离，约值与未发布计数不产生增长分析"
+  ],
+  "blocking_findings_in_reviewed_real_samples": [],
+  "remaining_boundaries": [
+    "只有实际英文简介，不计未知语种的无简介样本为非英文质量测试",
+    "所有analysis.growth为空，且r2未导出顶级growth_1h/24h对象；没有真实小时/日正增量样本，统计增长分支不能计为已验；7天历史更未由本15样本证明",
+    "GoodShort3条沿用真实旧成功原文和时间，evidence_id仍null且当前源首目录空；不能称本轮采集成功或原URL当前可定位同文",
+    "ReelShort Bound by Honor没有匹配规则，有摘要但不编判断；规则覆盖不等于完整剧情理解",
+    "中文参考意译不是官方中文名认证；隐世等措辞不用于断言故事事实",
+    "原片播放、逐集/全剧分析、完播率/收入与真实爆火原因未测试"
+  ],
+  "checkpoint_opinions": [
+    {
+      "id": 2,
+      "opinion": "agree",
+      "scope": "来源启用门槛及三待接入源诚实状态设计",
+      "implementation_limit": "三待接入源仍无实际20身份/指标/入口完整验收，不能算增长源已完成"
+    },
+    {
+      "id": 3,
+      "opinion": "agree",
+      "scope": "TOP-only200隔离主榜、home-only99发现，正常分页/失败保旧的设计",
+      "implementation_limit": "GoodShort当前首目录空而保留24，不能称当前扩36；主侧全20入口/实际采集E2E由总评核，不用15分析样本替代"
+    },
+    {
+      "id": 5,
+      "opinion": "agree_for_bounded_english_quality",
+      "formal_original_full_scope": "conditional",
+      "scope": "当前15实采样本的有依据英语简介线索与资料不足处理已通过",
+      "unresolved_condition": "原检查点步骤要求不同语言质量实测，当前0个真实非英文简介；若正式方案限缩为当前英语公开目录+其他语种明确未验，可将该限定设计记agree，否则未完成项继续conditional。真实增长质量另验。"
+    }
+  ],
+  "consensus_note": "研究者只复核2/3/5来源与分析部分，未独立复核其余7项实施；不能以本报告给完整10/10或全目标完成。最终共同90%以上计分由主侧与总评逐项登记。",
+  "source_file_hashes": [
+    {
+      "file": "inputs/analysis-quality-samples-r2.json",
+      "sha256": "5ba44a2d7afa8dc266b3ba70fac4fe44b9576b0300843f597048050e499b39ac"
+    },
+    {
+      "file": "inputs/owned-analysis.mjs",
+      "sha256": "89fc42912be02d18661e53cf48576ad9995ee3d9afaf06db8d28be63d562dadf"
+    },
+    {
+      "file": "inputs/source-evidence.mjs",
+      "sha256": "b5e57a000c61fb3c92b22cad80354e42f10e34c560d01bb44615d120181545b7"
+    },
+    {
+      "file": "inputs/OwnedDashboard.tsx",
+      "sha256": "75292725c6c48c9ea6322c72335845ab00e888bb2ec585010fa8376ed2c353d8"
+    }
+  ],
+  "no_network_db_browser_or_source_changes": true
+}

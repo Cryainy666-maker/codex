@@ -60,13 +60,30 @@ export function parseReelshortCatalog(html){
    if(previous&&previous.counter.value!==book.read_count)throw new Error('同一作品官网计数冲突，等待核对');
    const tags=(Array.isArray(book.theme_list)?book.theme_list.map(t=>clean(t.tag_name)):Array.isArray(book.theme)?book.theme:[]).filter(t=>typeof t==='string'&&t).slice(0,8);
    const row=previous||{id,platform:'reelshort',work_id,language,original_title:title,episodes:counter(book.chapter_count),tags,counter:{field:'read_count',value:book.read_count,precision:'public_integer',semantic_version:'reelshort.read_count.public-v1',scope:'source_public_counter'},collection:{field:'collect_count',value:counter(book.collect_count),precision:'public_integer',semantic_version:'reelshort.collect_count.public-v1'},source_url:'https://www.reelshort.com/',candidate_url:observedHref||derivedEpisode(book),candidate_method:observedHref?'official_href':'source_identity_route_to_verify',native_positions:[]};
-   row.book_type=counter(book.book_type);row.content_kind=book.book_type===2&&tags.includes('Interactive')?'interactive':'series';row.work_candidate_url=derivedWork(book);
+   row.book_type=counter(book.book_type);row.content_kind=book.book_type===2&&tags.includes('Interactive')?'interactive':'series';row.work_candidate_url=derivedWork(book);row.synopsis=clean(book.special_desc).slice(0,2200);row.evidence_scope='catalog_excerpt';
    row.native_positions.push({section:name,position:position+1});works.set(id,row);
   }
  }
  const rows=[...works.values()];
  if(!sections.length||rows.length<20||invalid>Math.max(2,rows.length*.05))throw new Error('官网有效候选不足或解析不完整，保留成功版');
  return {platform:'reelshort',language:'en',source_url:'https://www.reelshort.com/',source_kind:'official_catalog',rows,coverage:{kind:'homepage_shelves',label:'官网公开书架',candidate_count:rows.length,section_count:sections.length,sections,invalid_rows:invalid,read_complete:true,platform_catalogue_complete:false},metric:{field:'read_count',label:'公开累计量',semantic_version:'reelshort.read_count.public-v1',precision:'public_integer',meaning:'官网公开字段；不宣称全网播放量或观看人数'}};
+}
+export const REEL_TOP_SHELF='https://www.reelshort.com/shelf/top-short-movies-dramas-51003506';
+export function parseReelshortShelf(html){
+ const p=extractNextData(html).props?.pageProps;
+ if(String(p?.shelfId)!=='51003506'||p.locale!=='en'||p.page!==1||!Array.isArray(p.list)||p.list.length!==p.total||p.list.length<20||p.list.length>2000)throw new Error('TOP公开书架身份或完整JSON集合已改变');
+ const anchors=[...html.matchAll(/<a\b[^>]*\bhref=["']([^"']+)["']/gi)].map(m=>unescapeText(m[1])),dom=[...new Set(anchors.map(h=>{try{return new URL(h,REEL_TOP_SHELF).pathname.match(/^\/movie\/[^/]+-([a-f0-9]{24})\/?$/)?.[1];}catch{return null;}}).filter(Boolean))];
+ if(dom.length!==Math.min(12,p.list.length)||dom.some((id,i)=>id!==String(p.list[i]?.book_id)))throw new Error('TOP书架JSON与当前页可见作品顺序不符');
+ const rows=p.list.map((b,i)=>{const work_id=String(b.book_id||'').toLowerCase(),language=String(b.lang||''),original_title=clean(b.book_title),tags=(Array.isArray(b.theme_list)?b.theme_list.map(t=>clean(t.tag_name)):b.theme||[]).filter(Boolean).slice(0,8);
+  if(!/^[a-f0-9]{24}$/.test(work_id)||language!=='en'||!original_title||counter(b.read_count)===null)throw new Error('TOP书架身份或整数不完整');
+  const row={id:'reelshort:'+language+':'+work_id,platform:'reelshort',work_id,language,original_title,episodes:counter(b.chapter_count),tags,book_type:counter(b.book_type),content_kind:b.book_type===2&&tags.includes('Interactive')?'interactive':'series',counter:{field:'read_count',value:b.read_count,precision:'public_integer',semantic_version:'reelshort.read_count.top-shelf-v2',scope:'official_top_shelf_public_json'},collection:{field:'collect_count',value:counter(b.collect_count),precision:'public_integer',semantic_version:'reelshort.collect_count.public-v1'},synopsis:clean(b.special_desc).slice(0,2200),evidence_scope:'catalog_excerpt',source_url:REEL_TOP_SHELF,candidate_url:derivedEpisode(b),candidate_method:'source_identity_route_to_verify',work_candidate_url:derivedWork(b),native_positions:[{section:'TOP公开JSON书架',position:i+1}]};return row;
+ });if(new Set(rows.map(r=>r.id)).size!==rows.length)throw new Error('TOP书架重复身份');
+ return {rows,coverage:{json_candidates:rows.length,dom_visible_current_page:dom.length,ui_pages_declared:p.totalPage,primary_path:'__NEXT_DATA__.props.pageProps.list',dom_order_checked:true}};
+}
+export function mergeReelshortCatalog(home,top,homeAt,topAt){
+ const map=new Map(top.rows.map(row=>[row.id,{...row,rank_eligible:true,source_read_at:topAt}]));
+ for(const row of home.rows){const preferred=map.get(row.id);if(preferred){preferred.native_positions.push(...row.native_positions);preferred.alternate_source_displays=[{source_url:row.source_url,field:'read_count',value:row.counter.value,source_read_at:homeAt,priority:'top_shelf_before_homepage'}];if(!preferred.candidate_url&&row.candidate_url){preferred.candidate_url=row.candidate_url;preferred.candidate_method=row.candidate_method;}}else map.set(row.id,{...row,rank_eligible:false,source_read_at:homeAt});}
+ return {...home,rows:[...map.values()],coverage:{...home.coverage,...top.coverage,label:'TOP书架公开JSON候选；首页额外作品仅发现',candidate_count:map.size,rankable_candidates:top.rows.length,homepage_only_discovery:map.size-top.rows.length,homepage_candidates:home.rows.length,source_priority:'TOP书架单一计数范围自排，首页仅补发现与备选证据，不混排',pages_read:2,platform_catalogue_complete:false},metric:{...home.metric,semantic_version:'reelshort.top-shelf-ranking-v2',meaning:'仅在TOP书架公开JSON集合内按read_count自排；首页额外作品只进发现池，新TOP口径禁止与旧首页口径算增量。'}};
 }
 function assertOfficialUrl(value){
  const url=new URL(value);
@@ -90,7 +107,7 @@ export async function collectOfficialCatalog(platform,options={}){
   for(let attempt=0;attempt<2;attempt++){try{return await collectPlatformCatalog(platform,{...options,catalogBudgetMs:options.catalogBudgetMs?Math.max(1000,options.catalogBudgetMs-(clock()-start)):undefined});}catch(error){if(attempt===1||error.catalog_checkpoint||!(error.name==='AbortError'||/HTTP (502|503|504)/.test(error.message))||options.catalogBudgetMs&&clock()-start+9000>options.catalogBudgetMs)throw error;}}
  }
  for(let attempt=0;attempt<2;attempt++){
-  try{return parseReelshortCatalog(await readOfficialDocument('https://www.reelshort.com/',{...options,timeout:8000}));}
+  try{const clock=options.clock||Date.now,html=await readOfficialDocument('https://www.reelshort.com/',{...options,timeout:8000}),home=parseReelshortCatalog(html),homeAt=new Date(clock()).toISOString();if(![...html.matchAll(/<a\b[^>]*\bhref=["']([^"']+)["']/gi)].some(m=>{try{return new URL(unescapeText(m[1]),'https://www.reelshort.com/').href===REEL_TOP_SHELF;}catch{return false;}}))throw new Error('首页尚未提供已核实TOP书架入口');const top=parseReelshortShelf(await readOfficialDocument(REEL_TOP_SHELF,{...options,timeout:8000}));return mergeReelshortCatalog(home,top,homeAt,new Date(clock()).toISOString());}
   catch(error){if(attempt===1||!(error.name==='AbortError'||/HTTP (502|503|504)/.test(error.message)))throw error;}
  }
 }

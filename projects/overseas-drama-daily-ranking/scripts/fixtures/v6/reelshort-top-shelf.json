@@ -1,0 +1,7255 @@
+{
+  "kind": "actual official top shelf, not a whole-platform catalogue",
+  "source_url": "https://www.reelshort.com/shelf/top-short-movies-dramas-51003506",
+  "shelf_id": "51003506",
+  "shelf_name": "TOP",
+  "primary_path": "__NEXT_DATA__.props.pageProps.list",
+  "locale": "en",
+  "page1": {
+    "page": 1,
+    "total": 200,
+    "totalPage": 17,
+    "list_count": 200,
+    "dom_work_count": 12,
+    "dom_work_ids": [
+      "6a8752ac7c23cb02b40f062b",
+      "6aac64819e2d618b790f0dd8",
+      "6aac622e968c52e4da007355",
+      "6a278a4469fc2d01e80892a0",
+      "68ee05e5b7748f54600ae29f",
+      "67c24a90717e250f170c4ebc",
+      "6838877ef87c3e88af08a34c",
+      "6a278a4669fc2d01e80892a9",
+      "6858f98983761bd35a005ddd",
+      "6858fbb2ba1325d77905c8c6",
+      "6825b34d0453c1c8c408726f",
+      "6a838595487d2558ff0a648a"
+    ],
+    "dom_work_hrefs": [
+      "https://www.reelshort.com/movie/just-one-kiss-6a8752ac7c23cb02b40f062b",
+      "https://www.reelshort.com/movie/dream-on-6aac64819e2d618b790f0dd8",
+      "https://www.reelshort.com/movie/bound-by-hatred-6aac622e968c52e4da007355",
+      "https://www.reelshort.com/movie/taming-a-fussy-billionaire-my-chef-bride-6a278a4469fc2d01e80892a0",
+      "https://www.reelshort.com/movie/slay-to-fosters-i-took-his-uncle-68ee05e5b7748f54600ae29f",
+      "https://www.reelshort.com/movie/move-aside-i-m-the-final-boss-67c24a90717e250f170c4ebc",
+      "https://www.reelshort.com/movie/is-it-just-me-6838877ef87c3e88af08a34c",
+      "https://www.reelshort.com/movie/the-scent-that-made-him-mine-6a278a4669fc2d01e80892a9",
+      "https://www.reelshort.com/movie/the-reckoning-takes-flight-6858f98983761bd35a005ddd",
+      "https://www.reelshort.com/movie/cooking-my-way-back-to-love-6858fbb2ba1325d77905c8c6",
+      "https://www.reelshort.com/movie/never-reject-a-wolf-princess-6825b34d0453c1c8c408726f",
+      "https://www.reelshort.com/movie/i-don-t-need-no-alpha-brothers-6a838595487d2558ff0a648a"
+    ],
+    "dom_order_matches_slice": true
+  },
+  "page2": {
+    "page": 2,
+    "total": 200,
+    "totalPage": 17,
+    "list_count": 200,
+    "dom_work_count": 12,
+    "dom_work_ids": [
+      "6a2787eb9a16b83b9c05c63a",
+      "6a7619d41dcbbd8e12015bfe",
+      "6752885d3d9eb9334300b6ca",
+      "6ab37198011591995402da38",
+      "6a2789340be4f6029e0b558b",
+      "6916da7c686e13455b00b9b5",
+      "68b929384c72c7c64907f813",
+      "68239ae8c85961939e012759",
+      "6a62971687b70290eb03ff9a",
+      "6916da8f686e13455b00b9d3",
+      "68c8fb62a739599c100ed1bf",
+      "6771c32e13a2b724ec0341ca"
+    ],
+    "dom_work_hrefs": [
+      "https://www.reelshort.com/movie/the-heiress-prevented-from-returning-home-6a2787eb9a16b83b9c05c63a",
+      "https://www.reelshort.com/movie/altarboy-6a7619d41dcbbd8e12015bfe",
+      "https://www.reelshort.com/movie/found-a-homeless-billionaire-husband-for-christmas-6752885d3d9eb9334300b6ca",
+      "https://www.reelshort.com/movie/the-school-for-bad-boys-6ab37198011591995402da38",
+      "https://www.reelshort.com/movie/my-vampire-bodyguard-6a2789340be4f6029e0b558b",
+      "https://www.reelshort.com/movie/damn-the-duke-got-the-wrong-girl-6916da7c686e13455b00b9b5",
+      "https://www.reelshort.com/movie/mistaken-as-his-mate-the-luna-s-regret-68b929384c72c7c64907f813",
+      "https://www.reelshort.com/movie/how-to-dump-a-hockey-star-68239ae8c85961939e012759",
+      "https://www.reelshort.com/movie/marry-me-twice-mr-grant-6a62971687b70290eb03ff9a",
+      "https://www.reelshort.com/movie/pregnant-by-the-luxury-empire-heir-6916da8f686e13455b00b9d3",
+      "https://www.reelshort.com/movie/when-love-walked-away-68c8fb62a739599c100ed1bf",
+      "https://www.reelshort.com/movie/baby-trapped-by-the-billionaire-6771c32e13a2b724ec0341ca"
+    ],
+    "dom_order_matches_slice": true
+  },
+  "candidate_count": 200,
+  "homepage_candidate_count": 120,
+  "overlap_count": 21,
+  "new_vs_home": 179,
+  "counter_conflict_count": 16,
+  "counter_conflicts": [
+    {
+      "id": "6aac622e968c52e4da007355",
+      "language": "en",
+      "homepage_count": 17752465,
+      "shelf_count": 17761482
+    },
+    {
+      "id": "6a278a4469fc2d01e80892a0",
+      "language": "en",
+      "homepage_count": 2909007,
+      "shelf_count": 2909014
+    },
+    {
+      "id": "68ee05e5b7748f54600ae29f",
+      "language": "en",
+      "homepage_count": 23872156,
+      "shelf_count": 23872158
+    },
+    {
+      "id": "67c24a90717e250f170c4ebc",
+      "language": "en",
+      "homepage_count": 476510563,
+      "shelf_count": 476510569
+    },
+    {
+      "id": "6858f98983761bd35a005ddd",
+      "language": "en",
+      "homepage_count": 189340453,
+      "shelf_count": 189340444
+    },
+    {
+      "id": "6858fbb2ba1325d77905c8c6",
+      "language": "en",
+      "homepage_count": 132378483,
+      "shelf_count": 132378511
+    },
+    {
+      "id": "6825b34d0453c1c8c408726f",
+      "language": "en",
+      "homepage_count": 95949483,
+      "shelf_count": 95949510
+    },
+    {
+      "id": "6a838595487d2558ff0a648a",
+      "language": "en",
+      "homepage_count": 21486369,
+      "shelf_count": 21488574
+    },
+    {
+      "id": "6a7619d41dcbbd8e12015bfe",
+      "language": "en",
+      "homepage_count": 16556136,
+      "shelf_count": 16556134
+    },
+    {
+      "id": "6752885d3d9eb9334300b6ca",
+      "language": "en",
+      "homepage_count": 702331752,
+      "shelf_count": 702331851
+    },
+    {
+      "id": "6ab37198011591995402da38",
+      "language": "en",
+      "homepage_count": 5508820,
+      "shelf_count": 5510457
+    },
+    {
+      "id": "68239ae8c85961939e012759",
+      "language": "en",
+      "homepage_count": 213805014,
+      "shelf_count": 213805017
+    },
+    {
+      "id": "6a62971687b70290eb03ff9a",
+      "language": "en",
+      "homepage_count": 35606487,
+      "shelf_count": 35606856
+    },
+    {
+      "id": "6771c32e13a2b724ec0341ca",
+      "language": "en",
+      "homepage_count": 120592716,
+      "shelf_count": 120592827
+    },
+    {
+      "id": "69d91acc42de055eb105ab81",
+      "language": "en",
+      "homepage_count": 155505448,
+      "shelf_count": 155505523
+    },
+    {
+      "id": "6a469b12d3f5c65f7f095b8a",
+      "language": "en",
+      "homepage_count": 198360118,
+      "shelf_count": 198363771
+    }
+  ],
+  "next_page_read": {
+    "url": "https://www.reelshort.com/shelf/top-short-movies-dramas-51003506/2",
+    "discovered_in": "reelshort-top-shelf.html pageProps.nextPageLink and href",
+    "request_started_at": "2026-10-14T16:58:26.593Z",
+    "status": 200,
+    "response_completed_at": "2026-10-14T16:58:27.563Z",
+    "bytes": 495733,
+    "sha256": "dbb59a860301517588520297aa4275ab8c0f55934f3d94da7c701c3736efd39b"
+  },
+  "source_times": {
+    "homepage_request_started": "2026-10-14T16:47:09.265Z",
+    "homepage_file_saved": "2026-10-14T16:47:11.246Z",
+    "shelf_request_started": "2026-10-14T16:51:07.744Z",
+    "shelf_file_saved": "2026-10-14T16:51:09.401Z"
+  },
+  "records": [
+    {
+      "book_id": "6a8752ac7c23cb02b40f062b",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Just One Kiss",
+      "chapter_count": 72,
+      "read_count": 30398281,
+      "collect_count": 218040,
+      "chapter_id": "md4uq8gmvu",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa2",
+          "tag_name": "Student"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ab7",
+          "tag_name": "Strong-Willed"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6aac64819e2d618b790f0dd8",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Dream On",
+      "chapter_count": 61,
+      "read_count": 6820470,
+      "collect_count": 98350,
+      "chapter_id": "ucwrehmvwb",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b82",
+          "tag_name": "Second Chance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6aac622e968c52e4da007355",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Bound by Hatred",
+      "chapter_count": 111,
+      "read_count": 17761482,
+      "collect_count": 133071,
+      "chapter_id": "4dguo31paz",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d210e4582b53a14081a9a",
+          "tag_name": "Crime Lord"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ac8",
+          "tag_name": "Possessive"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aba",
+          "tag_name": "Protective Husband"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081afb",
+          "tag_name": "Enemies to Lovers"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b10",
+          "tag_name": "Hidden Feelings"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a278a4469fc2d01e80892a0",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Taming a Fussy Billionaire: My Chef Bride",
+      "chapter_count": 46,
+      "read_count": 2909014,
+      "collect_count": 29076,
+      "chapter_id": "5ug7v624dk",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68ee05e5b7748f54600ae29f",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Slay to Fosters: I Took His Uncle",
+      "chapter_count": 50,
+      "read_count": 23872158,
+      "collect_count": 100353,
+      "chapter_id": "lwh938b89l",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081666",
+          "tag_name": "All"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a67",
+          "tag_name": "USA"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a7f",
+          "tag_name": "Contemporary"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "67c24a90717e250f170c4ebc",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Move Aside! I'm the Final Boss",
+      "chapter_count": 74,
+      "read_count": 476510569,
+      "collect_count": 3537178,
+      "chapter_id": "oya9x2nfa9",
+      "theme": [
+        "Hidden Identity"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b89",
+          "tag_name": "Comeback Story"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6838877ef87c3e88af08a34c",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Is It Just Me?",
+      "chapter_count": 49,
+      "read_count": 1618077,
+      "collect_count": 21728,
+      "chapter_id": "zphl473jhv",
+      "theme": [
+        "LGBT"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081665",
+          "tag_name": "LGBTQ"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b76",
+          "tag_name": "Gay"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b4",
+          "tag_name": "Film"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b82",
+          "tag_name": "Second Chance"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a278a4669fc2d01e80892a9",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Scent That Made Him Mine",
+      "chapter_count": 58,
+      "read_count": 2287842,
+      "collect_count": 18938,
+      "chapter_id": "ofr4eh16j2",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6858f98983761bd35a005ddd",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Reckoning Takes Flight",
+      "chapter_count": 41,
+      "read_count": 189340444,
+      "collect_count": 2943138,
+      "chapter_id": "hlhi9bu74j",
+      "theme": [
+        "Revenge"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "68270cf1b6c3cf13af0e26c2",
+          "tag_name": "Revenge"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6858fbb2ba1325d77905c8c6",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Cooking My Way Back to Love",
+      "chapter_count": 86,
+      "read_count": 132378511,
+      "collect_count": 1002610,
+      "chapter_id": "wivhwz2lt1",
+      "theme": [
+        "Rags to Riches"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b8a",
+          "tag_name": "Rags to Riches"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6825b34d0453c1c8c408726f",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Never Reject A Wolf Princess",
+      "chapter_count": 58,
+      "read_count": 95949510,
+      "collect_count": 612633,
+      "chapter_id": "ddv3zebv38",
+      "theme": [
+        "Hidden Identity"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b86",
+          "tag_name": "Strong Heroine"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819cb",
+          "tag_name": "Fantasy"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a838595487d2558ff0a648a",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "I Don't Need No Alpha Brothers",
+      "chapter_count": 61,
+      "read_count": 21488574,
+      "collect_count": 170215,
+      "chapter_id": "xm1ynrdffx",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b83",
+          "tag_name": "Toxic Romance"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819cb",
+          "tag_name": "Fantasy"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a2787eb9a16b83b9c05c63a",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Heiress Prevented from Returning Home",
+      "chapter_count": 51,
+      "read_count": 5974447,
+      "collect_count": 36461,
+      "chapter_id": "0cyekbqlem",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a7619d41dcbbd8e12015bfe",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Altarboy",
+      "chapter_count": 63,
+      "read_count": 16556134,
+      "collect_count": 202566,
+      "chapter_id": "w8176edms9",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081665",
+          "tag_name": "LGBTQ"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa2",
+          "tag_name": "Student"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ab7",
+          "tag_name": "Strong-Willed"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6752885d3d9eb9334300b6ca",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Found A Homeless Billionaire Husband for Christmas",
+      "chapter_count": 71,
+      "read_count": 702331851,
+      "collect_count": 6685735,
+      "chapter_id": "94nhq0qcxr",
+      "theme": [
+        "Fated Lovers"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6ab37198011591995402da38",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The School for Bad Boys",
+      "chapter_count": 64,
+      "read_count": 5510457,
+      "collect_count": 74453,
+      "chapter_id": "p3h4jfaj6d",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081665",
+          "tag_name": "LGBTQ"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa2",
+          "tag_name": "Student"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ad6",
+          "tag_name": "Secret Lover"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a2789340be4f6029e0b558b",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "My Vampire Bodyguard",
+      "chapter_count": 59,
+      "read_count": 3059146,
+      "collect_count": 30999,
+      "chapter_id": "syrdoq9aor",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6916da7c686e13455b00b9b5",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Damn! The Duke Got The Wrong Girl",
+      "chapter_count": 64,
+      "read_count": 20417577,
+      "collect_count": 86086,
+      "chapter_id": "nq3oti2tvb",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081666",
+          "tag_name": "All"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68b929384c72c7c64907f813",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Mistaken as His Mate: The Luna’s Regret",
+      "chapter_count": 59,
+      "read_count": 103079491,
+      "collect_count": 869936,
+      "chapter_id": "llrp42s1bn",
+      "theme": [
+        "Family Drama"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b87",
+          "tag_name": "Family Drama"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68239ae8c85961939e012759",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "How to Dump a Hockey Star",
+      "chapter_count": 61,
+      "read_count": 213805017,
+      "collect_count": 1883620,
+      "chapter_id": "qddt6iov8q",
+      "theme": [
+        "Hidden Identity"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b86",
+          "tag_name": "Strong Heroine"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a62971687b70290eb03ff9a",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Marry Me Twice, Mr. Grant",
+      "chapter_count": 62,
+      "read_count": 35606856,
+      "collect_count": 187104,
+      "chapter_id": "uyndazp1ja",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aaa",
+          "tag_name": "CEO"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a92",
+          "tag_name": "Housewife"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6916da8f686e13455b00b9d3",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Pregnant By The Luxury Empire Heir",
+      "chapter_count": 47,
+      "read_count": 14021673,
+      "collect_count": 62993,
+      "chapter_id": "o2mkuyii7d",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d210e4582b53a14081aa1",
+          "tag_name": "Sales"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aaa",
+          "tag_name": "CEO"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b6d",
+          "tag_name": "One Night Stand"
+        },
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a7f",
+          "tag_name": "Contemporary"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68c8fb62a739599c100ed1bf",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "When Love Walked Away",
+      "chapter_count": 76,
+      "read_count": 100752954,
+      "collect_count": 588232,
+      "chapter_id": "onqsywqwam",
+      "theme": [
+        "Family Drama"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b87",
+          "tag_name": "Family Drama"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6771c32e13a2b724ec0341ca",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Baby Trapped by the Billionaire",
+      "chapter_count": 78,
+      "read_count": 120592827,
+      "collect_count": 329095,
+      "chapter_id": "tnz2rsmfm4",
+      "theme": [
+        "Love After Marriage"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69d91acc42de055eb105ab81",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Runaway Single Mom, Safe in His Arms",
+      "chapter_count": 57,
+      "read_count": 155505523,
+      "collect_count": 1193289,
+      "chapter_id": "dfrr7r6as4",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ac1",
+          "tag_name": "Single Mom"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a92",
+          "tag_name": "Housewife"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6822a241bcbbb3c4ee08bd30",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "My Accidental Alpha's Desire",
+      "chapter_count": 77,
+      "read_count": 41638816,
+      "collect_count": 123888,
+      "chapter_id": "01992lpm41",
+      "theme": [
+        "Werewolf"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "677db51b4b143c5a8007f0f1",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "You Fired A Tech Genius",
+      "chapter_count": 59,
+      "read_count": 163098915,
+      "collect_count": 836809,
+      "chapter_id": "dubrwhl7xz",
+      "theme": [
+        "Hidden Identity"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b89",
+          "tag_name": "Comeback Story"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6791cc1fd96e3123cb0ca88d",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "I'm Pregnant, Let's Break Up!",
+      "chapter_count": 65,
+      "read_count": 69795763,
+      "collect_count": 235736,
+      "chapter_id": "i17tjrs6tb",
+      "theme": [
+        "Love Triangle"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b83",
+          "tag_name": "Toxic Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a18943221fde96a100f8ed8",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "My Alpha Boss Gave Me Triplets",
+      "chapter_count": 83,
+      "read_count": 53444121,
+      "collect_count": 206567,
+      "chapter_id": "2s3liygcny",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a06477801cfe98f60076ded",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Imperfect Marriage",
+      "chapter_count": 61,
+      "read_count": 38763862,
+      "collect_count": 159942,
+      "chapter_id": "v35d2vwuyg",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a9c",
+          "tag_name": "Artist"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aaa",
+          "tag_name": "CEO"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081af0",
+          "tag_name": "Love Triangle"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6982f814dd4450529f0ac76d",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Married The Richest Man After Being Dumped",
+      "chapter_count": 51,
+      "read_count": 4908078,
+      "collect_count": 29333,
+      "chapter_id": "ke13cmf4e8",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d210f4582b53a14081b4b",
+          "tag_name": "Caught Cheating"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081af4",
+          "tag_name": "Step-Siblings"
+        },
+        {
+          "tag_id": "676d210d4582b53a14081a00",
+          "tag_name": "Conspiracy"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "68270cf1b6c3cf13af0e26c2",
+          "tag_name": "Revenge"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "689aa21bb709670003083069",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Miss You After Goodbye",
+      "chapter_count": 75,
+      "read_count": 260556552,
+      "collect_count": 2677406,
+      "chapter_id": "ox7wept5ig",
+      "theme": [
+        "Comeback Story"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b89",
+          "tag_name": "Comeback Story"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6825b3f25b08ac3a230d912d",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Obsessed with His Silent Bride",
+      "chapter_count": 85,
+      "read_count": 159822262,
+      "collect_count": 733951,
+      "chapter_id": "bln14up5ho",
+      "theme": [
+        "All-Too-Late"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b83",
+          "tag_name": "Toxic Romance"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819c9",
+          "tag_name": "Mafia"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "67f6d31af51c3a3b9e0549f2",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Undercover Prison King",
+      "chapter_count": 80,
+      "read_count": 239125564,
+      "collect_count": 1671184,
+      "chapter_id": "0cu3z1zwkc",
+      "theme": [
+        "Hidden Identity"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b89",
+          "tag_name": "Comeback Story"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "67ec430800e09545a501247d",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Submitting to My Ex's Dad",
+      "chapter_count": 56,
+      "read_count": 162939276,
+      "collect_count": 843873,
+      "chapter_id": "ralq8msouf",
+      "theme": [
+        "Age Gap"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b85",
+          "tag_name": "Erotica"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a469b12d3f5c65f7f095b8a",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "You've Been Replaced, First Love",
+      "chapter_count": 73,
+      "read_count": 198363771,
+      "collect_count": 1455711,
+      "chapter_id": "rx53p6aert",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa2",
+          "tag_name": "Student"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aaf",
+          "tag_name": "Jock"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a331cd1d5cb2422d00af359",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "My X-Ray Vision Sees Right Through You",
+      "chapter_count": 62,
+      "read_count": 243584236,
+      "collect_count": 3112817,
+      "chapter_id": "j94ncw50lg",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa2",
+          "tag_name": "Student"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ab2",
+          "tag_name": "Super Warrior"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6825b16d10d861e01708bf53",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Hey Boss, Your Company is Getting Bombed",
+      "chapter_count": 73,
+      "read_count": 33488866,
+      "collect_count": 202712,
+      "chapter_id": "8j6wyhld63",
+      "theme": [
+        "Rags to Riches"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b8a",
+          "tag_name": "Rags to Riches"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a18b1c2bbfcc4fcd30a20b9",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Hockey Captain That Hates Me",
+      "chapter_count": 63,
+      "read_count": 57824917,
+      "collect_count": 336254,
+      "chapter_id": "bo9olee1oo",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a95",
+          "tag_name": "Athlete"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081afb",
+          "tag_name": "Enemies to Lovers"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a2789310be4f6029e0b557f",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Memory Reset: Mr. Restraint Begged for Love",
+      "chapter_count": 59,
+      "read_count": 8493090,
+      "collect_count": 47816,
+      "chapter_id": "sc9ii9w9ba",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6858fb34698cc855a209fe28",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Billionaire Female CEO from the Trailer Park",
+      "chapter_count": 70,
+      "read_count": 47662831,
+      "collect_count": 198425,
+      "chapter_id": "mktu6zb0hi",
+      "theme": [
+        "Strong Heroine"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b86",
+          "tag_name": "Strong Heroine"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6825b379ac2e521b7f0db504",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Queen Never Cry",
+      "chapter_count": 63,
+      "read_count": 133003332,
+      "collect_count": 877028,
+      "chapter_id": "5mlx1xjn8g",
+      "theme": [
+        "Housewife"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b86",
+          "tag_name": "Strong Heroine"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a211c74b6d9a41c8b01403f",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "High Society",
+      "chapter_count": 77,
+      "read_count": 47454016,
+      "collect_count": 204189,
+      "chapter_id": "vdde6w2ma3",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b83",
+          "tag_name": "Toxic Romance"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819cb",
+          "tag_name": "Fantasy"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a278a4569fc2d01e80892a3",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Debt of Desire and Love with a Billionaire",
+      "chapter_count": 41,
+      "read_count": 2969715,
+      "collect_count": 30753,
+      "chapter_id": "d8x41tf5wu",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a0f8432be29f7108105f4f8",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "I Accidentally Sexted My Enemy",
+      "chapter_count": 57,
+      "read_count": 289866061,
+      "collect_count": 2972882,
+      "chapter_id": "myfmgrrtxa",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa2",
+          "tag_name": "Student"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aaf",
+          "tag_name": "Jock"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69d91b111840476dfa0eba40",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Hate to Love You",
+      "chapter_count": 68,
+      "read_count": 140334121,
+      "collect_count": 1055168,
+      "chapter_id": "oirhmwned1",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69b34991f0e1f3b6030b4974",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Pucked in the Friend Zone",
+      "chapter_count": 64,
+      "read_count": 98020290,
+      "collect_count": 708411,
+      "chapter_id": "gbm84k7ia1",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "699a3b6b850d2b8e8208155f",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Cancel the Wedding, Queen Moves On",
+      "chapter_count": 71,
+      "read_count": 105631186,
+      "collect_count": 383331,
+      "chapter_id": "45kvfpsede",
+      "theme": [
+        "Hidden Identity"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        },
+        {
+          "tag_id": "676d210d4582b53a14081a08",
+          "tag_name": "Looking-for-Love"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "694b2440aef92798df032b95",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "My Sister Is the Warlord Queen",
+      "chapter_count": 68,
+      "read_count": 639655417,
+      "collect_count": 6969493,
+      "chapter_id": "eptoxgp7w8",
+      "theme": [
+        "Strong Heroine"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b86",
+          "tag_name": "Strong Heroine"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "690431ebb2b880f039018f4d",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Secret Between US",
+      "chapter_count": 50,
+      "read_count": 12650758,
+      "collect_count": 76993,
+      "chapter_id": "2z8b15ycdn",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081666",
+          "tag_name": "All"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b82",
+          "tag_name": "Second Chance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68d5a3937492825f6c0a6f08",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Countdown to Life: Rescue at 30,000 Feet",
+      "chapter_count": 65,
+      "read_count": 59871594,
+      "collect_count": 524826,
+      "chapter_id": "j1x5d8cr2d",
+      "theme": [
+        "Family Drama"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b87",
+          "tag_name": "Family Drama"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68dadaea23e33857e70a78f9",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Taming My Bullies",
+      "chapter_count": 81,
+      "read_count": 340560208,
+      "collect_count": 2126838,
+      "chapter_id": "co5ikuwhhv",
+      "theme": [
+        "Young Adult"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b88",
+          "tag_name": "Young Adult"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68a6962bc6417f9f23024919",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Midlife Flash Marriage: My Billionaire CEO",
+      "chapter_count": 54,
+      "read_count": 11824230,
+      "collect_count": 60252,
+      "chapter_id": "vj88ay5tdp",
+      "theme": [
+        "Family Drama"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081666",
+          "tag_name": "All"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "680755a6421039a0780bd65b",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Watch Out! She's a Mastermind Heiress",
+      "chapter_count": 67,
+      "read_count": 120780783,
+      "collect_count": 550555,
+      "chapter_id": "tefttdaot7",
+      "theme": [
+        "Age Gap"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b86",
+          "tag_name": "Strong Heroine"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "677db481a3cc638b8f0d8a59",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Heiress Blacklisted Her Husband",
+      "chapter_count": 85,
+      "read_count": 179905980,
+      "collect_count": 416022,
+      "chapter_id": "kxqdvp3yyx",
+      "theme": [
+        "Love After Divorce"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b82",
+          "tag_name": "Second Chance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "661059f6bdedd53ba70ee527",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Baby, Just Say Yes!",
+      "chapter_count": 83,
+      "read_count": 252868195,
+      "collect_count": 2087394,
+      "chapter_id": "yz2ap4tijh",
+      "theme": [
+        "Love After Marriage"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a2787e79a16b83b9c05c62e",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Mafia's Love Left Me No Way Out",
+      "chapter_count": 62,
+      "read_count": 2830549,
+      "collect_count": 26629,
+      "chapter_id": "pxjn62x8s0",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69d91b3ee15105112e0dc022",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Bound by Love",
+      "chapter_count": 118,
+      "read_count": 142745098,
+      "collect_count": 816480,
+      "chapter_id": "dm57uhmdms",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b84",
+          "tag_name": "Dark Romance"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819c9",
+          "tag_name": "Mafia"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69d91b7760fde4d6ec0efc06",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Seduction Game",
+      "chapter_count": 69,
+      "read_count": 62963961,
+      "collect_count": 346133,
+      "chapter_id": "20epjapwu7",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b88",
+          "tag_name": "Young Adult"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69b4ca382fa7f9e12b00f674",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Scandalous",
+      "chapter_count": 70,
+      "read_count": 169012932,
+      "collect_count": 1371396,
+      "chapter_id": "26vhq4emzf",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b84",
+          "tag_name": "Dark Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "697b24d9f7ba087a7d0356e6",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "In the Palm of His Hand",
+      "chapter_count": 73,
+      "read_count": 252202020,
+      "collect_count": 1557616,
+      "chapter_id": "hplxdvg7nn",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b84",
+          "tag_name": "Dark Romance"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819c9",
+          "tag_name": "Mafia"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69770f8ddeaf17de7608b2e0",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "A Vegas Happily Ever After",
+      "chapter_count": 67,
+      "read_count": 30098148,
+      "collect_count": 135303,
+      "chapter_id": "n2i4r9kjog",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "6979218e9e339e7cd60709b8",
+          "tag_name": "Billionaire"
+        },
+        {
+          "tag_id": "697927bf695d999b660bcfbd",
+          "tag_name": "Friends to Lovers"
+        },
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6972cc1f658e4f63f202b994",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Their Brother Lost in Space",
+      "chapter_count": 55,
+      "read_count": 90573186,
+      "collect_count": 1103733,
+      "chapter_id": "z5kfrjncad",
+      "theme": [
+        "Male"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b87",
+          "tag_name": "Family Drama"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "691a9cadc86ec5406f0bda5d",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Too Late for Love: 15 Days After Miscarriage",
+      "chapter_count": 60,
+      "read_count": 20665228,
+      "collect_count": 76802,
+      "chapter_id": "k00rweocqd",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b86",
+          "tag_name": "Strong Heroine"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68ec5fe750892c571f0509ae",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Someone Loved is Never Lost",
+      "chapter_count": 73,
+      "read_count": 63398835,
+      "collect_count": 283250,
+      "chapter_id": "lffusuengb",
+      "theme": [
+        "Family Drama"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b87",
+          "tag_name": "Family Drama"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68debeedb1751af04908a55f",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Hacker Heiress Strikes Back",
+      "chapter_count": 68,
+      "read_count": 90265869,
+      "collect_count": 553786,
+      "chapter_id": "uktt9opop9",
+      "theme": [
+        "Strong Heroine"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b86",
+          "tag_name": "Strong Heroine"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68c23465c69194e17d0d5f0d",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Was the Heiress Switched at Birth?",
+      "chapter_count": 51,
+      "read_count": 136363218,
+      "collect_count": 1368010,
+      "chapter_id": "3wptovm7s3",
+      "theme": [
+        "Revenge"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819d3",
+          "tag_name": "Emotional"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819cd",
+          "tag_name": "Classic"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "689bfb20fb303ed5f209d2ad",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "You Are My Destiny",
+      "chapter_count": 86,
+      "read_count": 70037007,
+      "collect_count": 250227,
+      "chapter_id": "7lvtp5noar",
+      "theme": [
+        "Toxic"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b83",
+          "tag_name": "Toxic Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6858fb989839201f9b033264",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Lost Quarterback Returns",
+      "chapter_count": 77,
+      "read_count": 250750783,
+      "collect_count": 2470884,
+      "chapter_id": "5560dq1wit",
+      "theme": [
+        "Family Drama"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b87",
+          "tag_name": "Family Drama"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6777604056f3bf9f960768eb",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "When Love Comes Too Late",
+      "chapter_count": 62,
+      "read_count": 38037370,
+      "collect_count": 145876,
+      "chapter_id": "1uf59wjjlv",
+      "theme": [
+        "All-Too-Late"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b87",
+          "tag_name": "Family Drama"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "67624d5d75f46bc2a80c3380",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Secret Strangers in Love",
+      "chapter_count": 76,
+      "read_count": 85392721,
+      "collect_count": 241005,
+      "chapter_id": "3shn6wre9g",
+      "theme": [
+        "Multiple Identities"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6746aa92c946defef504c9ff",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "True Heiress vs. Fake Queen Bee",
+      "chapter_count": 85,
+      "read_count": 695691171,
+      "collect_count": 4836957,
+      "chapter_id": "5epijo1kve",
+      "theme": [
+        "Hidden Identity"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b88",
+          "tag_name": "Young Adult"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "668c275431237d44a301fc09",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Heiress Strikes Back",
+      "chapter_count": 81,
+      "read_count": 129318501,
+      "collect_count": 446203,
+      "chapter_id": "0gqjh6t5ca",
+      "theme": [
+        "Mistaken Identity"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b86",
+          "tag_name": "Strong Heroine"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a7d21ead4f206c4400f1499",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Sweet Temptation",
+      "chapter_count": 66,
+      "read_count": 4682361,
+      "collect_count": 57915,
+      "chapter_id": "3km90n9z8j",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819c9",
+          "tag_name": "Mafia"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a50cf19863389044f0971ca",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Craving My British Cowboy",
+      "chapter_count": 60,
+      "read_count": 6732021,
+      "collect_count": 67838,
+      "chapter_id": "wqpidzh430",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081665",
+          "tag_name": "LGBTQ"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a18bf73a88aedd7ff0e368b",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Caged by His Twisted Love",
+      "chapter_count": 75,
+      "read_count": 40598331,
+      "collect_count": 204550,
+      "chapter_id": "34dz9t9kpt",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a9a",
+          "tag_name": "Crime Lord"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa7",
+          "tag_name": "Journalist"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69c0a298c87f09a7e10d8ffe",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Married The Mafioso I Saved",
+      "chapter_count": 54,
+      "read_count": 367439818,
+      "collect_count": 3773126,
+      "chapter_id": "c6259job53",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819cc",
+          "tag_name": "Romantic"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69c66c0c03e82c80ed093e46",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "My Secret Lover Is His Brother",
+      "chapter_count": 74,
+      "read_count": 210664438,
+      "collect_count": 1628124,
+      "chapter_id": "fmj6bl3a86",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b88",
+          "tag_name": "Young Adult"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6825b313f981e578730e6174",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Pregnant by My Ex's Professor Dad",
+      "chapter_count": 63,
+      "read_count": 203481744,
+      "collect_count": 1044906,
+      "chapter_id": "epzjow84b9",
+      "theme": [
+        "Age Gap"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "680755f6e2beaa8d5309d902",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Quarterback's First Love",
+      "chapter_count": 55,
+      "read_count": 67546756,
+      "collect_count": 400553,
+      "chapter_id": "uxi3k9cule",
+      "theme": [
+        "Campus Romance"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "66996eb1edbf48944f029af1",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Breaking the Ice",
+      "chapter_count": 70,
+      "read_count": 540985935,
+      "collect_count": 2195914,
+      "chapter_id": "34qm0l32af",
+      "theme": [
+        "Second Chance"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b82",
+          "tag_name": "Second Chance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a60170b103930ddda06a0a9",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Poker King Returns",
+      "chapter_count": 64,
+      "read_count": 13679173,
+      "collect_count": 127348,
+      "chapter_id": "8469e4snla",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081abe",
+          "tag_name": "Server"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ad1",
+          "tag_name": "Beggar"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a580b359cc3a55a2b08ad6d",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Keeping the Cowboy's Baby",
+      "chapter_count": 57,
+      "read_count": 60640150,
+      "collect_count": 397943,
+      "chapter_id": "2ifrck6osb",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a98",
+          "tag_name": "Doctor/Surgeon"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081afa",
+          "tag_name": "Pregnancy"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a4bde37cdb434b20e085b0a",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Faking It with My Ex's Best Friend",
+      "chapter_count": 56,
+      "read_count": 113866033,
+      "collect_count": 645347,
+      "chapter_id": "5qiq0lcdja",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a21e90ced9cf53ee8067221",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Not the Bride He Wanted",
+      "chapter_count": 57,
+      "read_count": 146074900,
+      "collect_count": 1246416,
+      "chapter_id": "x6swr6ferw",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa4",
+          "tag_name": "Alpha"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa5",
+          "tag_name": "Luna"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a0f7cb70736a2e9de0e9c52",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Alpha Daddy Make Me Yours",
+      "chapter_count": 59,
+      "read_count": 35394945,
+      "collect_count": 240939,
+      "chapter_id": "ph3mg3ic93",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a84",
+          "tag_name": "Adults Only"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa4",
+          "tag_name": "Alpha"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aab",
+          "tag_name": "Billionaire"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69e0b7f139a61953f9025ea7",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Love Under Fire",
+      "chapter_count": 45,
+      "read_count": 7374117,
+      "collect_count": 53196,
+      "chapter_id": "o9a3t3zd8f",
+      "theme": [
+        "Forbidden"
+      ],
+      "theme_list": [
+        {
+          "tag_name": "Forbidden"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69d918f2b996ba0ba60e8597",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Janitor Billionaire & His Swapped Bride",
+      "chapter_count": 76,
+      "read_count": 73712815,
+      "collect_count": 293639,
+      "chapter_id": "c59b04wh7n",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69a173523ffbc0444908a62c",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Bye EX, I'm Having Billionaire's Baby!",
+      "chapter_count": 65,
+      "read_count": 23220336,
+      "collect_count": 89153,
+      "chapter_id": "gxdtzwvu2s",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "6979218e9e339e7cd60709b8",
+          "tag_name": "Billionaire"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b4b",
+          "tag_name": "Caught Cheating"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b4c",
+          "tag_name": "Engagement Breakup"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b6d",
+          "tag_name": "One Night Stand"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081afa",
+          "tag_name": "Pregnancy"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69685874f215dd101d0d5356",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Dear Brother, You Loved Me Too Late",
+      "chapter_count": 82,
+      "read_count": 125258089,
+      "collect_count": 866465,
+      "chapter_id": "nqjubrzl85",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b88",
+          "tag_name": "Young Adult"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69701887c4f8492dc30528bf",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Fix You",
+      "chapter_count": 58,
+      "read_count": 47290996,
+      "collect_count": 238518,
+      "chapter_id": "58w653edwc",
+      "theme": [
+        "Fated Lovers"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68ec5fc14bfbf35b930548ea",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Bound by Honor",
+      "chapter_count": 93,
+      "read_count": 654636387,
+      "collect_count": 4280534,
+      "chapter_id": "3eu7ogg7ak",
+      "theme": [
+        "Dark Romance"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b84",
+          "tag_name": "Dark Romance"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819c9",
+          "tag_name": "Mafia"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6858fb5deb198a16ec0e6f83",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Dominated by My Dad's Boss",
+      "chapter_count": 73,
+      "read_count": 151636798,
+      "collect_count": 723613,
+      "chapter_id": "bh8zlf3u2k",
+      "theme": [
+        "Erotica"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b85",
+          "tag_name": "Erotica"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "676101d414d3779d1608fc2a",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Fake Married to My Billionaire CEO",
+      "chapter_count": 93,
+      "read_count": 135263988,
+      "collect_count": 341467,
+      "chapter_id": "wgo9am88sv",
+      "theme": [
+        "Love After Marriage"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "66a42016fad32867890cf233",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "My Secret Husband is My Boss",
+      "chapter_count": 72,
+      "read_count": 118741236,
+      "collect_count": 453154,
+      "chapter_id": "fpiyl0uzda",
+      "theme": [
+        "Mistaken Identity"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6aa7f9fc07ec76eb9509e921",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Billionaire's Forbidden Nanny",
+      "chapter_count": 66,
+      "read_count": 1076710,
+      "collect_count": 29048,
+      "chapter_id": "dxo692psgz",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081afe",
+          "tag_name": "Genius Babies"
+        },
+        {
+          "tag_id": "6979218e9e339e7cd60709b8",
+          "tag_name": "Billionaire"
+        },
+        {
+          "tag_id": "697928ddd68ece3bbd06be9e",
+          "tag_name": "Lost Child"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b4d",
+          "tag_name": "Identity Reveal"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a86cb6b65d0fbfc9a011c55",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Abandoned by the Duke, I'm the Divine Seraph",
+      "chapter_count": 42,
+      "read_count": 8674558,
+      "collect_count": 142127,
+      "chapter_id": "jbz1swmwih",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b8a",
+          "tag_name": "Rags to Riches"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819ce",
+          "tag_name": "Dark"
+        },
+        {
+          "tag_id": "676d210d4582b53a14081a52",
+          "tag_name": "Exciting"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69d91bd627497358110ee7ce",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Double Life of a Cell Block King",
+      "chapter_count": 60,
+      "read_count": 42831223,
+      "collect_count": 278614,
+      "chapter_id": "izehhsv7w6",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "6979218e9e339e7cd60709b8",
+          "tag_name": "Billionaire"
+        },
+        {
+          "tag_id": "69792b281f312a8ddf0f1b06",
+          "tag_name": "Secret Identity"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69d91be663ac6594310ce48b",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Taming My Bullies 3",
+      "chapter_count": 65,
+      "read_count": 77272395,
+      "collect_count": 354279,
+      "chapter_id": "ugxa9l3cvk",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa2",
+          "tag_name": "Student"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ab7",
+          "tag_name": "Strong-Willed"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69d91b958836620d0a0d5bdf",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Don't Blink, You'll Miss It",
+      "chapter_count": 69,
+      "read_count": 15136701,
+      "collect_count": 107142,
+      "chapter_id": "b35h7t63mw",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b89",
+          "tag_name": "Comeback Story"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69698269996bd9e2d300c73a",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Heiress Is Back, Three Brothers on Their Knees",
+      "chapter_count": 75,
+      "read_count": 41333212,
+      "collect_count": 155643,
+      "chapter_id": "2j6w1kvduo",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b86",
+          "tag_name": "Strong Heroine"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819fb",
+          "tag_name": "Dysfunctional-Family"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819cf",
+          "tag_name": "Suspenseful"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "694aea21e7b4a4d2ab0d7d5f",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Words",
+      "chapter_count": 67,
+      "read_count": 101387557,
+      "collect_count": 621107,
+      "chapter_id": "oz7ooiczmm",
+      "theme": [
+        "Second Chance"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b82",
+          "tag_name": "Second Chance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6937760c0dbba5e2ee0f4a43",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "In Love with a Single Farmer-Daddy",
+      "chapter_count": 83,
+      "read_count": 437674231,
+      "collect_count": 2710883,
+      "chapter_id": "d1to5q89jm",
+      "theme": [
+        "Sweet Romance"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69362dca0f1ca1629406d3d7",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Understated Guardian King",
+      "chapter_count": 56,
+      "read_count": 35159934,
+      "collect_count": 190876,
+      "chapter_id": "iisnvq0qyk",
+      "theme": [
+        "Comeback Story"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b89",
+          "tag_name": "Comeback Story"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6923bbd68bc07cff53085ab4",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "American Sniper: The Last Round",
+      "chapter_count": 63,
+      "read_count": 345480814,
+      "collect_count": 4011737,
+      "chapter_id": "goe7630u2k",
+      "theme": [
+        "Comeback Story"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b89",
+          "tag_name": "Comeback Story"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6916da90686e13455b00b9d5",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The MVP's Plus Size Love",
+      "chapter_count": 49,
+      "read_count": 9281614,
+      "collect_count": 48644,
+      "chapter_id": "a840rpmkd2",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a67",
+          "tag_name": "USA"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b20",
+          "tag_name": "Stadium"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ab7",
+          "tag_name": "Strong-Willed"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa2",
+          "tag_name": "Student"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "690d4f2bc93a882dd301aa1a",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Bound to the Rebel Wolf",
+      "chapter_count": 61,
+      "read_count": 102453976,
+      "collect_count": 472492,
+      "chapter_id": "mu3itlzh7z",
+      "theme": [
+        "Sweet Romance"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819cb",
+          "tag_name": "Fantasy"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68fad4c3ae2a8190890bbdf1",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Sweet Wild Bride of Mine",
+      "chapter_count": 74,
+      "read_count": 115745850,
+      "collect_count": 404096,
+      "chapter_id": "i6v1srheto",
+      "theme": [
+        "Sweet Romance"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "690afdf57658ff7b8c047b36",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "I Leashed A CEO!",
+      "chapter_count": 50,
+      "read_count": 13212946,
+      "collect_count": 79741,
+      "chapter_id": "f6c01yzgpr",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081666",
+          "tag_name": "All"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68debdd66704ca4a470c01cc",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Homeless Billionaire Baby Daddy",
+      "chapter_count": 55,
+      "read_count": 66614760,
+      "collect_count": 244963,
+      "chapter_id": "wm14jtc0t0",
+      "theme": [
+        "Sweet Romance"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68e61104990930e7130cc8b2",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Guarding Her Body, Claiming Her Heart",
+      "chapter_count": 53,
+      "read_count": 22197723,
+      "collect_count": 117450,
+      "chapter_id": "16bcltdtqm",
+      "theme": [
+        "Forbidden"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081666",
+          "tag_name": "All"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68c8fb3a7d022d88b000f0eb",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Trapped in the Boss's Embrace",
+      "chapter_count": 87,
+      "read_count": 164400175,
+      "collect_count": 834726,
+      "chapter_id": "55ut0wnfsg",
+      "theme": [
+        "Toxic Love"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b83",
+          "tag_name": "Toxic Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "688b2701ad6a89c3b60c1133",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "When Wife Won't Forgive",
+      "chapter_count": 77,
+      "read_count": 58524384,
+      "collect_count": 234689,
+      "chapter_id": "q38czmw6mp",
+      "theme": [
+        "Strong Heroine"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b86",
+          "tag_name": "Strong Heroine"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68a80965464e649eb9009808",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "You Drive Me Crazy",
+      "chapter_count": 78,
+      "read_count": 90455707,
+      "collect_count": 309308,
+      "chapter_id": "gy8aif299d",
+      "theme": [
+        "Sweet Romance"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "689d78ed706a951e700a01c7",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Beast on Her Leash",
+      "chapter_count": 56,
+      "read_count": 18894111,
+      "collect_count": 97263,
+      "chapter_id": "f8bu6nwtnz",
+      "theme": [
+        "Toxic Love"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081666",
+          "tag_name": "All"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        },
+        {
+          "tag_id": "676d210d4582b53a14081a58",
+          "tag_name": "Possessive"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819e3",
+          "tag_name": "Father-and-Son"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6858f9575bd2413a260a1eb2",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Sadness Knows No Boundaries",
+      "chapter_count": 61,
+      "read_count": 62946166,
+      "collect_count": 305551,
+      "chapter_id": "wf49ndqcia",
+      "theme": [
+        "Family Drama"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b87",
+          "tag_name": "Family Drama"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68244ec4c9eccf95e00b3209",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Dagger Kiss: Enchanted Forest",
+      "chapter_count": 30,
+      "read_count": 2068707,
+      "collect_count": 22965,
+      "chapter_id": "f6bqd1lnkj",
+      "theme": [
+        "LGBT"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081665",
+          "tag_name": "LGBTQ"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b77",
+          "tag_name": "Lesbian"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b4",
+          "tag_name": "Film"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819cb",
+          "tag_name": "Fantasy"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6807570bacbfcb9dcc0c9bb4",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Swallow Me Whole",
+      "chapter_count": 57,
+      "read_count": 316689129,
+      "collect_count": 3001829,
+      "chapter_id": "qwobyi348e",
+      "theme": [
+        "Friends to Lovers"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b85",
+          "tag_name": "Erotica"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6807565447c113d594077ca8",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "My Stepbrother's Dirty Secret",
+      "chapter_count": 62,
+      "read_count": 331375687,
+      "collect_count": 2391509,
+      "chapter_id": "yuzby5w2zl",
+      "theme": [
+        "Step Siblings"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b88",
+          "tag_name": "Young Adult"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "67e1dd63c794efd25f08931a",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "How to Tame a Silver Fox",
+      "chapter_count": 71,
+      "read_count": 634900965,
+      "collect_count": 5956889,
+      "chapter_id": "mvbjxatrcr",
+      "theme": [
+        "Age Gap"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b88",
+          "tag_name": "Young Adult"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6794217458c8dfcacc00b8be",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Pregnant by My Tough Daddy CEO",
+      "chapter_count": 79,
+      "read_count": 112090290,
+      "collect_count": 338204,
+      "chapter_id": "r9j2cvs05c",
+      "theme": [
+        "Pregnancy"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6753b6ca3fc663ea500b579a",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Quarterback Next Door",
+      "chapter_count": 87,
+      "read_count": 167103939,
+      "collect_count": 476519,
+      "chapter_id": "3zlhnqi6pe",
+      "theme": [
+        "Rom-Com"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b88",
+          "tag_name": "Young Adult"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "674e2cd5f97c5cc4d4030f73",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Mommy, I Got You A Date",
+      "chapter_count": 77,
+      "read_count": 48201421,
+      "collect_count": 147097,
+      "chapter_id": "flhkfkybu8",
+      "theme": [
+        "Reunion"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b82",
+          "tag_name": "Second Chance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "66ff3466df005948fa089723",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Fake it Till You Love Me",
+      "chapter_count": 83,
+      "read_count": 105756819,
+      "collect_count": 328698,
+      "chapter_id": "a27z46ry2m",
+      "theme": [
+        "Contract Lovers"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "66e250f17011b0fcb403c8d0",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Runaway Princess Bride",
+      "chapter_count": 87,
+      "read_count": 85688911,
+      "collect_count": 261360,
+      "chapter_id": "pkmptlv1iu",
+      "theme": [
+        "Love After Marriage"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "65b41d423be9855a620121cd",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "We Will Love Again",
+      "chapter_count": 53,
+      "read_count": 197294541,
+      "collect_count": 2321969,
+      "chapter_id": "rn1ltr3uqu",
+      "theme": [
+        "Revenge"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b82",
+          "tag_name": "Second Chance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "647ffff5be685964fe120217",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Fated to My Forbidden Alpha",
+      "chapter_count": 60,
+      "read_count": 329228776,
+      "collect_count": 3769130,
+      "chapter_id": "4tkogs1i",
+      "theme": [
+        "Fantasy"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b88",
+          "tag_name": "Young Adult"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819cb",
+          "tag_name": "Fantasy"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6aafa66280208b713c0e08c9",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Husband She Took for Granted",
+      "chapter_count": 63,
+      "read_count": 7136533,
+      "collect_count": 63116,
+      "chapter_id": "5usvrawxzu",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a98",
+          "tag_name": "Doctor/Surgeon"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ada",
+          "tag_name": "Scientist"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a7002db07b37ca2420bcffe",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Mafia Son: Unbroken By Betrayal",
+      "chapter_count": 40,
+      "read_count": 1342972,
+      "collect_count": 30912,
+      "chapter_id": "yl8tw3hbbd",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "68270cf1b6c3cf13af0e26c2",
+          "tag_name": "Revenge"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819ce",
+          "tag_name": "Dark"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819cf",
+          "tag_name": "Suspenseful"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a580e0abaa3c12b130cb57d",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "How to Wreck My Bully's Heart",
+      "chapter_count": 67,
+      "read_count": 30044023,
+      "collect_count": 209265,
+      "chapter_id": "9oe8xoobh5",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa2",
+          "tag_name": "Student"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ae3",
+          "tag_name": "Criminal"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a27878130454ed055071e65",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "QB! Look what you made me do!",
+      "chapter_count": 66,
+      "read_count": 4971313,
+      "collect_count": 40945,
+      "chapter_id": "nppq6slgsl",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69fb80fb9feee94a1309f720",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Your Love Broke My Heart",
+      "chapter_count": 52,
+      "read_count": 30800388,
+      "collect_count": 160655,
+      "chapter_id": "k6ys65tsja",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aab",
+          "tag_name": "Billionaire"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a93",
+          "tag_name": "Heiress/Socialite"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69d91bcb9f6094e9250565a5",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "When Forever Fell Apart",
+      "chapter_count": 65,
+      "read_count": 69557407,
+      "collect_count": 337636,
+      "chapter_id": "ict64k73he",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a92",
+          "tag_name": "Housewife"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aab",
+          "tag_name": "Billionaire"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69d91ada60fde4d6ec0efc04",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "XL Stands for Xtra Love",
+      "chapter_count": 56,
+      "read_count": 30336946,
+      "collect_count": 164395,
+      "chapter_id": "2j3yqhxlsx",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69c0a262b5d57818100485ef",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Hating and Loving My Adopted Brother",
+      "chapter_count": 65,
+      "read_count": 58005063,
+      "collect_count": 266589,
+      "chapter_id": "p17xs3yh3z",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b88",
+          "tag_name": "Young Adult"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68ec6024a7344dc50f009aff",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "How to Break a DILF",
+      "chapter_count": 68,
+      "read_count": 306695350,
+      "collect_count": 2501765,
+      "chapter_id": "kll0a7z5zd",
+      "theme": [
+        "Erotica"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b85",
+          "tag_name": "Erotica"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68debf6fbf5a7addc00ff0d6",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Leaving My Alpha Husband in Ice Cold Regret",
+      "chapter_count": 66,
+      "read_count": 84913554,
+      "collect_count": 335669,
+      "chapter_id": "1zxo2ltq1l",
+      "theme": [
+        "Revenge"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aea",
+          "tag_name": "Revenge"
+        },
+        {
+          "tag_id": "68270cf1b6c3cf13af0e26c2",
+          "tag_name": "Revenge"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68c8fb89d2ab7e32980fb28b",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Claimed by My Ex's Alpha Brother",
+      "chapter_count": 64,
+      "read_count": 199231332,
+      "collect_count": 1172840,
+      "chapter_id": "24h6a9wi19",
+      "theme": [
+        "Young Adult"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b88",
+          "tag_name": "Young Adult"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68c234702695ad507e01fc02",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "My Dear Daughter, Love Me Once More",
+      "chapter_count": 65,
+      "read_count": 45829546,
+      "collect_count": 207843,
+      "chapter_id": "pizjdn98e2",
+      "theme": [
+        "Family Drama"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b87",
+          "tag_name": "Family Drama"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68b9292947761f335e0a7b74",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "I Had a Baby without You",
+      "chapter_count": 59,
+      "read_count": 262290513,
+      "collect_count": 2551501,
+      "chapter_id": "p5kgqvat55",
+      "theme": [
+        "Sweet Romance"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819fb",
+          "tag_name": "Dysfunctional-Family"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68afbd239ced05f58b0e83b5",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Billionaire Married a Homeless Girl",
+      "chapter_count": 58,
+      "read_count": 166788583,
+      "collect_count": 928092,
+      "chapter_id": "mndizkr0j8",
+      "theme": [
+        "Sweet Romance"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68a77fac1967059c3c0457d2",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Don't Mess with a Prep School Princess",
+      "chapter_count": 58,
+      "read_count": 52276834,
+      "collect_count": 243367,
+      "chapter_id": "vt9vnsd79w",
+      "theme": [
+        "Young Adult"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b88",
+          "tag_name": "Young Adult"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68955a832bc50c718b009d8d",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Daisy Tucker and Mr. NYC",
+      "chapter_count": 77,
+      "read_count": 84267177,
+      "collect_count": 266081,
+      "chapter_id": "fxcfjh1dzy",
+      "theme": [
+        "Sweet Romance"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "687f2aff660c56461a0952a8",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "You Divorced a Genius Heiress",
+      "chapter_count": 68,
+      "read_count": 118997946,
+      "collect_count": 409688,
+      "chapter_id": "f5igaj203k",
+      "theme": [
+        "Strong Heroine"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b86",
+          "tag_name": "Strong Heroine"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6858f9ac22406d541c068b15",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Daddy Help! Mommy’s in Prison!",
+      "chapter_count": 88,
+      "read_count": 214679427,
+      "collect_count": 1055688,
+      "chapter_id": "yzlhfk2syi",
+      "theme": [
+        "Second Chance"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b82",
+          "tag_name": "Second Chance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "67b55429a9d0ac04b202017f",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Falling for My Ex's Mafia Dad",
+      "chapter_count": 94,
+      "read_count": 278140159,
+      "collect_count": 1469857,
+      "chapter_id": "tyy0zau3ah",
+      "theme": [
+        "Age Gap"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b84",
+          "tag_name": "Dark Romance"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819c9",
+          "tag_name": "Mafia"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "67e1da90dfbcc9f2610a2ca9",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Twilight Romance: Flash Marriage to Mature Tycoon",
+      "chapter_count": 79,
+      "read_count": 40785786,
+      "collect_count": 117217,
+      "chapter_id": "eg4tddgg4e",
+      "theme": [
+        "Flash Marriage"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "67c62da9fd52ffc9020984a5",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "My Loser Daddy is a Big Shot",
+      "chapter_count": 72,
+      "read_count": 36896262,
+      "collect_count": 128085,
+      "chapter_id": "53h159eehn",
+      "theme": [
+        "Super Warrior"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b89",
+          "tag_name": "Comeback Story"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819da",
+          "tag_name": "Military"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "67887e2258dceeba8200f5b7",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Gourmet CEO Turns out to Be My Baby's Dad",
+      "chapter_count": 79,
+      "read_count": 52033239,
+      "collect_count": 152381,
+      "chapter_id": "5sc5by3ysp",
+      "theme": [
+        "Mistaken Identity"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "675b8fc5111c95d759079ada",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Hart-Breaker",
+      "chapter_count": 67,
+      "read_count": 67915087,
+      "collect_count": 233495,
+      "chapter_id": "kw949987dm",
+      "theme": [
+        "Friends to Lovers"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b88",
+          "tag_name": "Young Adult"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6763331070d4a48fb00bc994",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Money, Guns, and a Merry Christmas",
+      "chapter_count": 70,
+      "read_count": 417073485,
+      "collect_count": 1013543,
+      "chapter_id": "ajkh3sdd1k",
+      "theme": [
+        "Hidden Identity"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b89",
+          "tag_name": "Comeback Story"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "66c3cde9b2e8a2b1c8045a71",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "My Sugar-coated Mafia Boss",
+      "chapter_count": 82,
+      "read_count": 130419438,
+      "collect_count": 444092,
+      "chapter_id": "3mnh3r59ci",
+      "theme": [
+        "Mafia"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819c9",
+          "tag_name": "Mafia"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "66a0210f5d109f94d1095bf0",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Billionaire's Masquerade",
+      "chapter_count": 79,
+      "read_count": 151206864,
+      "collect_count": 526101,
+      "chapter_id": "xpmfrnn3wp",
+      "theme": [
+        "Contract Lovers"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "654208935ec846a2e30698fa",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Fatal Attraction: The Hybrid Princess",
+      "chapter_count": 57,
+      "read_count": 67442928,
+      "collect_count": 448922,
+      "chapter_id": "9pxkjqtc",
+      "theme": [
+        "Fantasy"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b88",
+          "tag_name": "Young Adult"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819cb",
+          "tag_name": "Fantasy"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6abc88caa3fa99a20f001bf0",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "My Alpha Betrayed Me After I Got Pregnant",
+      "chapter_count": 30,
+      "read_count": 2523430,
+      "collect_count": 42811,
+      "chapter_id": "0tspd4y8yi",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "697925a8d6d065dacd09fe28",
+          "tag_name": "Werewolf"
+        },
+        {
+          "tag_id": "69792ca1bb0b7aac1603dece",
+          "tag_name": "Strong Heroine"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b50",
+          "tag_name": "Parent Identity Reveal"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b54",
+          "tag_name": "Secret Reveal"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a978d62d39ee22b0809a61a",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Heiress and Her Bodyguard",
+      "chapter_count": 58,
+      "read_count": 1311132,
+      "collect_count": 30723,
+      "chapter_id": "t07rdj4n9m",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "6979218e9e339e7cd60709b8",
+          "tag_name": "Billionaire"
+        },
+        {
+          "tag_id": "69792acad6d065dacd09fe2a",
+          "tag_name": "Romantic Suspense"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b5c",
+          "tag_name": "Murder"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b54",
+          "tag_name": "Secret Reveal"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a980076f13d3495f40738c7",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Stitches of Regret: The Mistaken Heartbeat",
+      "chapter_count": 71,
+      "read_count": 1031083,
+      "collect_count": 21867,
+      "chapter_id": "zfc7hfpccf",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "6979225ae8aeebf14008100b",
+          "tag_name": "Family Drama"
+        },
+        {
+          "tag_id": "69792744cb71594fae036f2b",
+          "tag_name": "Fated Lovers"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b6f",
+          "tag_name": "Meet Again"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b60",
+          "tag_name": "Breakup"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a83582174c9804c810424cc",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Salt Kiss",
+      "chapter_count": 62,
+      "read_count": 14032558,
+      "collect_count": 143866,
+      "chapter_id": "8fmvvnopg7",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081665",
+          "tag_name": "LGBTQ"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ad0",
+          "tag_name": "Bodyguard"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aab",
+          "tag_name": "Billionaire"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a8f2036ce8478256004c687",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Falling for My Ex's Mafia Dad 2",
+      "chapter_count": 63,
+      "read_count": 13227501,
+      "collect_count": 148463,
+      "chapter_id": "wzbly89cvz",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a9a",
+          "tag_name": "Crime Lord"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ab5",
+          "tag_name": "Independent Woman"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a601869953a7d189a0267a9",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Her Man Is the Son of Death",
+      "chapter_count": 66,
+      "read_count": 21113625,
+      "collect_count": 221348,
+      "chapter_id": "2k86c8inhj",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ad1",
+          "tag_name": "Beggar"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a93",
+          "tag_name": "Heiress/Socialite"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a67cca11ec24d81c80639bc",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Bound by Duty",
+      "chapter_count": 68,
+      "read_count": 24694035,
+      "collect_count": 166822,
+      "chapter_id": "m4r1m7cbjt",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a92",
+          "tag_name": "Housewife"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ab6",
+          "tag_name": "Damsel"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a67d06112cc28505607205a",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "God of Pain",
+      "chapter_count": 84,
+      "read_count": 29786679,
+      "collect_count": 197052,
+      "chapter_id": "v63u1i8jhy",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa2",
+          "tag_name": "Student"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ad9",
+          "tag_name": "Playboy"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a50162231243f4ece0229b8",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "I'll Make Your Daddy Mine",
+      "chapter_count": 68,
+      "read_count": 26581171,
+      "collect_count": 155724,
+      "chapter_id": "vwamf1tvt7",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a84",
+          "tag_name": "Adults Only"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aab",
+          "tag_name": "Billionaire"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ab9",
+          "tag_name": "Hot Daddy/DILF"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a3d730b0112aac7e20ddfff",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "American Sniper: The Kid of Guns",
+      "chapter_count": 66,
+      "read_count": 21698250,
+      "collect_count": 173210,
+      "chapter_id": "imdcuwfein",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ab2",
+          "tag_name": "Super Warrior"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b03",
+          "tag_name": "Mistaken Identity"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a3d99936928d9c1f409ed59",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Mafia Princess Returns",
+      "chapter_count": 68,
+      "read_count": 40912419,
+      "collect_count": 256777,
+      "chapter_id": "97mzda8n99",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a93",
+          "tag_name": "Heiress/Socialite"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ab7",
+          "tag_name": "Strong-Willed"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a3d980baaf954b86307ecc4",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Rise of the Caged King",
+      "chapter_count": 64,
+      "read_count": 41626882,
+      "collect_count": 320880,
+      "chapter_id": "c64mlyb4wn",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "68270cf1b6c3cf13af0e26c2",
+          "tag_name": "Revenge"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a3321d8db2a78841b024cd9",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Nero: Made Men",
+      "chapter_count": 64,
+      "read_count": 102117600,
+      "collect_count": 758470,
+      "chapter_id": "i8uoal8uom",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa2",
+          "tag_name": "Student"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081abe",
+          "tag_name": "Server"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a1f52bda2705ccbd5071c79",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Breaking My Bodyguard",
+      "chapter_count": 59,
+      "read_count": 21074842,
+      "collect_count": 132902,
+      "chapter_id": "esfmjrsgdb",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ad0",
+          "tag_name": "Bodyguard"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081ab6",
+          "tag_name": "Damsel"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a1cebc72b3d482f1904ee1d",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Fake Debutante and the True Billionaire",
+      "chapter_count": 54,
+      "read_count": 17896596,
+      "collect_count": 119005,
+      "chapter_id": "fnensz0j7u",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "69792744cb71594fae036f2b",
+          "tag_name": "Fated Lovers"
+        },
+        {
+          "tag_id": "6979218e9e339e7cd60709b8",
+          "tag_name": "Billionaire"
+        },
+        {
+          "tag_id": "676d210d4582b53a14081a5b",
+          "tag_name": "Charming"
+        },
+        {
+          "tag_id": "676d210d4582b53a14081a5a",
+          "tag_name": "Considerate"
+        },
+        {
+          "tag_id": "676d210d4582b53a14081a4f",
+          "tag_name": "Intimate"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69fecf5b20ab8d80080befaf",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Mafia Heiress’s Forbidden Obssession",
+      "chapter_count": 57,
+      "read_count": 13098967,
+      "collect_count": 82487,
+      "chapter_id": "lka6y546lc",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d210f4582b53a14081aff",
+          "tag_name": "Secret"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b10",
+          "tag_name": "Hidden Feelings"
+        },
+        {
+          "tag_id": "6979235891281db9e40bca5d",
+          "tag_name": "Mafia"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a93",
+          "tag_name": "Heiress/Socialite"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b18",
+          "tag_name": "Morals & Ethics"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69d91b034e68ac09390185be",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "End of the World, Start of My Empire",
+      "chapter_count": 66,
+      "read_count": 54573177,
+      "collect_count": 513119,
+      "chapter_id": "d5q5z8lvk4",
+      "theme": [
+        "Male"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b8a",
+          "tag_name": "Rags to Riches"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819cb",
+          "tag_name": "Fantasy"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69c0a327d4ec88728c059554",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "My Double Proxy Marriage to a Billionaire",
+      "chapter_count": 68,
+      "read_count": 86540661,
+      "collect_count": 311126,
+      "chapter_id": "p3sfltlqz7",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69c0a2c0679a90fdc80d4ec2",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Lucifer's Bride",
+      "chapter_count": 64,
+      "read_count": 49065013,
+      "collect_count": 285208,
+      "chapter_id": "bli3f9h5nu",
+      "theme": [
+        "Male"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819cb",
+          "tag_name": "Fantasy"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a67",
+          "tag_name": "USA"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69bffcaa7bf40980510e0d6b",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Corrupting My Billionaire Boss's Heart",
+      "chapter_count": 82,
+      "read_count": 58378546,
+      "collect_count": 219647,
+      "chapter_id": "md0tq1jvuv",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69b88396a5b6d3639400d47f",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Meet My Brothers",
+      "chapter_count": 51,
+      "read_count": 82879437,
+      "collect_count": 197769,
+      "chapter_id": "47h99qlapd",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b86",
+          "tag_name": "Strong Heroine"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69b883090fe6e918cf0a6741",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Gossip Godmother",
+      "chapter_count": 67,
+      "read_count": 22838386,
+      "collect_count": 127842,
+      "chapter_id": "b81hkocwsk",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa2",
+          "tag_name": "Student"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a9a",
+          "tag_name": "Crime Lord"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69ab77dad2f2cfe8f2089395",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Breathe",
+      "chapter_count": 70,
+      "read_count": 118893163,
+      "collect_count": 736736,
+      "chapter_id": "53lbjcp8gb",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "697b247d72205da95501bcf1",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Kissed by Claw and Fang",
+      "chapter_count": 73,
+      "read_count": 138170415,
+      "collect_count": 910671,
+      "chapter_id": "f9tlr55jw6",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b88",
+          "tag_name": "Young Adult"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "69770f5f0575988220032621",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Backstage Romance with the Popstar",
+      "chapter_count": 68,
+      "read_count": 36897538,
+      "collect_count": 167765,
+      "chapter_id": "sibm5ezbt9",
+      "theme": [
+        "Female"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b86",
+          "tag_name": "Strong Heroine"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "694a7051cfaa1f0d7e00d662",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "CEO and the Country Girl",
+      "chapter_count": 59,
+      "read_count": 59581420,
+      "collect_count": 254203,
+      "chapter_id": "pxknpddxo8",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d210f4582b53a14081b4b",
+          "tag_name": "Caught Cheating"
+        },
+        {
+          "tag_id": "676d21074582b53a14081666",
+          "tag_name": "All"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "694c357b064f1471500ea852",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Daughter of Zeus",
+      "chapter_count": 78,
+      "read_count": 135110868,
+      "collect_count": 677498,
+      "chapter_id": "5f8z4u2uil",
+      "theme": [
+        "Sweet Romance"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819cb",
+          "tag_name": "Fantasy"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68ec5ffa149d9ee25f0cb4c0",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Fated to Find You",
+      "chapter_count": 81,
+      "read_count": 215606263,
+      "collect_count": 1280473,
+      "chapter_id": "q6sse87uv9",
+      "theme": [
+        "Sweet Romance"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68d6d9874a593acf1d093be8",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Super Godfather: My Ex Begs Me on Her Knees",
+      "chapter_count": 63,
+      "read_count": 104576815,
+      "collect_count": 697847,
+      "chapter_id": "m71icnhfln",
+      "theme": [
+        "Rags to Riches"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b8a",
+          "tag_name": "Rags to Riches"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68ac9e836fa202798104e24a",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Dungeons of Ecstasy",
+      "chapter_count": 50,
+      "read_count": 21819168,
+      "collect_count": 139715,
+      "chapter_id": "kcf2491ctu",
+      "theme": [
+        "Forbidden"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081666",
+          "tag_name": "All"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b82",
+          "tag_name": "Second Chance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6883565dc255ace14a072541",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Mancini’s Forbidden Bride",
+      "chapter_count": 46,
+      "read_count": 50433876,
+      "collect_count": 232737,
+      "chapter_id": "nrruzjw2h3",
+      "theme": [
+        "Mafia"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081666",
+          "tag_name": "All"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b87",
+          "tag_name": "Family Drama"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6858fc06d565019f9c058b58",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "I'm Done Being a Yes-Man",
+      "chapter_count": 65,
+      "read_count": 87319417,
+      "collect_count": 449212,
+      "chapter_id": "mb5y96qb6r",
+      "theme": [
+        "Comeback Story"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b88",
+          "tag_name": "Young Adult"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6825b3d4440cf7c17309a7db",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Reborn to Love Mr. Right",
+      "chapter_count": 91,
+      "read_count": 210659848,
+      "collect_count": 1057750,
+      "chapter_id": "46895jp278",
+      "theme": [
+        "Time Travel"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b86",
+          "tag_name": "Strong Heroine"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "68244ea5e06d58e626070eb1",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Vampire Next Door",
+      "chapter_count": 64,
+      "read_count": 6995035,
+      "collect_count": 56035,
+      "chapter_id": "xrf684jrbw",
+      "theme": [
+        "Horror"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081666",
+          "tag_name": "All"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b4",
+          "tag_name": "Film"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b9",
+          "tag_name": "Horror"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819ce",
+          "tag_name": "Dark"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "67f790bf2e5020721707e329",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Secret Boss of the Five Keys",
+      "chapter_count": 62,
+      "read_count": 86101113,
+      "collect_count": 627553,
+      "chapter_id": "z8i05o9p1v",
+      "theme": [
+        "Mistaken Identity"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b89",
+          "tag_name": "Comeback Story"
+        },
+        {
+          "tag_id": "676d210d4582b53a140819c9",
+          "tag_name": "Mafia"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "67f7906c085fd270130b34b6",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Pretty Baby",
+      "chapter_count": 63,
+      "read_count": 62194636,
+      "collect_count": 325413,
+      "chapter_id": "c0ircgsorc",
+      "theme": [
+        "Genius Babies"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b86",
+          "tag_name": "Strong Heroine"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "677a0db90fc9407e14077c4c",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Surrender to My Professor",
+      "chapter_count": 69,
+      "read_count": 256511940,
+      "collect_count": 1053461,
+      "chapter_id": "mrycibnfse",
+      "theme": [
+        "Taboo"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b85",
+          "tag_name": "Erotica"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "675b8a0680590480bc08b778",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Secret Billionaire Returns on Christmas",
+      "chapter_count": 67,
+      "read_count": 39264739,
+      "collect_count": 128450,
+      "chapter_id": "7cfrm24jgl",
+      "theme": [
+        "Hidden Identity"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b89",
+          "tag_name": "Comeback Story"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "673707c920b97481660f2981",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "I Have Five Kick-Ass Brothers",
+      "chapter_count": 75,
+      "read_count": 77839227,
+      "collect_count": 205397,
+      "chapter_id": "hfy6bhs64w",
+      "theme": [
+        "Group Favorite"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b87",
+          "tag_name": "Family Drama"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6711d208d4469126fc0608cb",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "OMG, I'm Surrounded by Three Princes",
+      "chapter_count": 75,
+      "read_count": 61499437,
+      "collect_count": 202803,
+      "chapter_id": "qy0v52nxsa",
+      "theme": [
+        "Mistaken Identity"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c1",
+          "tag_name": "Romance"
+        },
+        {
+          "tag_id": "676d210f4582b53a14081b81",
+          "tag_name": "Sweet Romance"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "67132a8a34e42b31a40e6c8b",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Lost Prima Ballerina",
+      "chapter_count": 91,
+      "read_count": 118450651,
+      "collect_count": 302229,
+      "chapter_id": "uykw6jwgjn",
+      "theme": [
+        "Tear-Jerker"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c2",
+          "tag_name": "Drama"
+        },
+        {
+          "tag_id": "676d21104582b53a14081b87",
+          "tag_name": "Family Drama"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819c7",
+          "tag_name": "Modern"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a9a23d7d019e2250904d6a5",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "The Intern is the Undercover Boss",
+      "chapter_count": 62,
+      "read_count": 1707825,
+      "collect_count": 22984,
+      "chapter_id": "psbnqrbfyp",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "697925d606b01e55ee001506",
+          "tag_name": "Workplace"
+        },
+        {
+          "tag_id": "69792ca1bb0b7aac1603dece",
+          "tag_name": "Strong Heroine"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a62a25bff3dc346ee01104a",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Honey-Trapped My Fiancé's Billionaire Rival",
+      "chapter_count": 72,
+      "read_count": 66996804,
+      "collect_count": 158481,
+      "chapter_id": "0m5s7i3ofp",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a99",
+          "tag_name": "Lawyer"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aab",
+          "tag_name": "Billionaire"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a629f5ea1c787017500913a",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Take Me Back to the Night We Met",
+      "chapter_count": 76,
+      "read_count": 33155464,
+      "collect_count": 179075,
+      "chapter_id": "v09a66ptbq",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa7",
+          "tag_name": "Journalist"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a95",
+          "tag_name": "Athlete"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a500e84492dec4b5a02f556",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Nothing Escapes My Eyes",
+      "chapter_count": 59,
+      "read_count": 22674394,
+      "collect_count": 210760,
+      "chapter_id": "z4tzxwaak8",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081664",
+          "tag_name": "Male"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aaa",
+          "tag_name": "CEO"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081abe",
+          "tag_name": "Server"
+        }
+      ],
+      "special_desc_available": true
+    },
+    {
+      "book_id": "6a3d9547091cd749a8093d65",
+      "lang": "en",
+      "book_type": 1,
+      "book_title": "Her Billionaire Father Spoils Her Rotten",
+      "chapter_count": 75,
+      "read_count": 73860979,
+      "collect_count": 385460,
+      "chapter_id": "9dg455ds18",
+      "theme": [
+        "Playing Dumb"
+      ],
+      "theme_list": [
+        {
+          "tag_id": "676d21074582b53a14081663",
+          "tag_name": "Female"
+        },
+        {
+          "tag_id": "676d210c4582b53a140819b3",
+          "tag_name": "Series"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a83",
+          "tag_name": "All Ages"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081aa2",
+          "tag_name": "Student"
+        },
+        {
+          "tag_id": "676d210e4582b53a14081a93",
+          "tag_name": "Heiress/Socialite"
+        }
+      ],
+      "special_desc_available": true
+    }
+  ]
+}

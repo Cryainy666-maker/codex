@@ -1,0 +1,249 @@
+[
+  {
+    "platform": "reelshort",
+    "rank_candidates": 200,
+    "current_discovered": 299,
+    "known": 299,
+    "top": 20,
+    "links": 20,
+    "reference_chinese": 20,
+    "with_synopsis": 200,
+    "observed_at": "2026-10-14T17:22:11.356Z",
+    "health": {
+      "last_success_at": "2026-10-14T17:22:11.356Z",
+      "last_attempt": {
+        "job_id": "f2d8206b-194a-4096-a577-8553630b81d7",
+        "started_at": "2026-10-14T17:22:06.865Z",
+        "updated_at": "2026-10-14T17:22:11.419Z",
+        "status": "completed",
+        "stage": "done",
+        "error": null
+      },
+      "retained_success": false,
+      "cache_age_seconds": 418,
+      "coverage": {
+        "kind": "homepage_shelves",
+        "label": "TOP书架公开JSON候选；首页额外作品仅发现",
+        "candidate_count": 299,
+        "section_count": 11,
+        "sections": [
+          {
+            "name": "New Release",
+            "count": 10
+          },
+          {
+            "name": "TOP",
+            "count": 10
+          },
+          {
+            "name": "Reel Original 🌏",
+            "count": 10
+          },
+          {
+            "name": "Hidden Identity 🎭",
+            "count": 10
+          },
+          {
+            "name": "Love at First Sight 💘",
+            "count": 10
+          },
+          {
+            "name": "Second Chance 💫",
+            "count": 10
+          },
+          {
+            "name": "Pregnancy & Babies 🍼",
+            "count": 10
+          },
+          {
+            "name": "ReelShort Interactives 💕",
+            "count": 10
+          },
+          {
+            "name": "Young Love ❤",
+            "count": 10
+          },
+          {
+            "name": "ReelTalk 🎤",
+            "count": 10
+          },
+          {
+            "name": "More Recommended",
+            "count": 20
+          }
+        ],
+        "invalid_rows": 0,
+        "read_complete": true,
+        "platform_catalogue_complete": false,
+        "json_candidates": 200,
+        "dom_visible_current_page": 12,
+        "ui_pages_declared": 17,
+        "primary_path": "__NEXT_DATA__.props.pageProps.list",
+        "dom_order_checked": true,
+        "rankable_candidates": 200,
+        "homepage_only_discovery": 99,
+        "homepage_candidates": 120,
+        "source_priority": "TOP书架单一计数范围自排，首页仅补发现与备选证据，不混排",
+        "pages_read": 2
+      },
+      "source_version": "reelshort:3f331abc01991c985bdd76a3"
+    },
+    "missing_chinese": []
+  },
+  {
+    "platform": "dramabox",
+    "rank_candidates": 57,
+    "current_discovered": 57,
+    "known": 57,
+    "top": 20,
+    "links": 20,
+    "reference_chinese": 20,
+    "with_synopsis": 57,
+    "observed_at": "2026-10-14T17:13:15.952Z",
+    "health": {
+      "last_success_at": "2026-10-14T17:13:15.952Z",
+      "last_attempt": {
+        "job_id": "5fb1eb13-2e7a-439a-8f2a-7a8ab2dbcc9f",
+        "started_at": "2026-10-14T17:13:08.244Z",
+        "updated_at": "2026-10-14T17:13:17.055Z",
+        "status": "completed",
+        "stage": "done",
+        "error": null
+      },
+      "retained_success": false,
+      "cache_age_seconds": 953,
+      "coverage": {
+        "kind": "homepage_and_catalogue_pages",
+        "label": "官网书架及目录前3页",
+        "pages_read": 3,
+        "total_pages": 250,
+        "stop_reason": "本轮已核实的有界目录范围",
+        "homepage_candidates": 21,
+        "homepage_discovered": 21,
+        "homepage_without_verified_language": 0,
+        "rank_scope": "本次公开候选范围",
+        "candidate_count": 57,
+        "read_complete": true,
+        "platform_catalogue_complete": false,
+        "homepage_new_unique": 21,
+        "started_at": "2026-10-14T17:13:11.143Z",
+        "completed_at": "2026-10-14T17:13:15.952Z",
+        "max_capture_span_seconds": 300
+      },
+      "source_version": "dramabox:fffa28a159cf73f4ec1b28fe"
+    },
+    "missing_chinese": []
+  },
+  {
+    "platform": "goodshort",
+    "rank_candidates": 24,
+    "current_discovered": 24,
+    "known": 24,
+    "top": 20,
+    "links": 20,
+    "reference_chinese": 20,
+    "with_synopsis": 24,
+    "observed_at": "2026-10-14T11:55:38.576Z",
+    "health": {
+      "last_success_at": "2026-10-14T11:55:38.576Z",
+      "last_attempt": {
+        "job_id": "8402bb61-7c3a-483b-a937-2efd31d25cac",
+        "started_at": "2026-10-14T17:27:32.055Z",
+        "updated_at": "2026-10-14T17:27:34.267Z",
+        "status": "failed",
+        "stage": "catalog",
+        "error": "官网首目录返回0部作品；完整范围未采到，保留最近成功版"
+      },
+      "retained_success": true,
+      "cache_age_seconds": 20011,
+      "coverage": {
+        "kind": "popular_catalogue_pages",
+        "label": "官网热门目录前2页",
+        "pages_read": 2,
+        "total_pages": 288,
+        "total_declared": 3450,
+        "rank_scope": "本次公开候选范围",
+        "candidate_count": 24,
+        "read_complete": true,
+        "platform_catalogue_complete": false
+      },
+      "source_version": "goodshort:821dcec023682a18e87072ab"
+    },
+    "missing_chinese": []
+  },
+  {
+    "platform": "netshort",
+    "rank_candidates": 20,
+    "current_discovered": 20,
+    "known": 51,
+    "top": 20,
+    "links": 20,
+    "reference_chinese": 20,
+    "with_synopsis": 20,
+    "observed_at": "2026-10-14T17:13:18.250Z",
+    "health": {
+      "last_success_at": "2026-10-14T17:13:18.250Z",
+      "last_attempt": {
+        "job_id": "a35cc89f-5568-41ae-8286-472eba363867",
+        "started_at": "2026-10-14T17:13:17.655Z",
+        "updated_at": "2026-10-14T17:13:23.251Z",
+        "status": "completed",
+        "stage": "done",
+        "error": null
+      },
+      "retained_success": false,
+      "cache_age_seconds": 951,
+      "coverage": {
+        "kind": "official_hot_directory",
+        "label": "官网热门主目录第一页",
+        "pages_read": 1,
+        "total_declared": 8658,
+        "dom_order_checked": true,
+        "rank_scope": "平台热门主目录顺序；非公开播放量排行榜",
+        "candidate_count": 20,
+        "read_complete": true,
+        "platform_catalogue_complete": false
+      },
+      "source_version": "netshort:ee75af0884b13e7ff9c5b7d8"
+    },
+    "missing_chinese": []
+  },
+  {
+    "platform": "shortmax",
+    "rank_candidates": 87,
+    "current_discovered": 87,
+    "known": 87,
+    "top": 20,
+    "links": 20,
+    "reference_chinese": 20,
+    "with_synopsis": 0,
+    "observed_at": "2026-10-14T17:13:49.860Z",
+    "health": {
+      "last_success_at": "2026-10-14T17:13:49.860Z",
+      "last_attempt": {
+        "job_id": "110e9087-6bed-40ed-987f-f7864a0bf2fb",
+        "started_at": "2026-10-14T17:13:23.253Z",
+        "updated_at": "2026-10-14T17:13:49.879Z",
+        "status": "completed",
+        "stage": "done",
+        "error": null
+      },
+      "retained_success": false,
+      "cache_age_seconds": 919,
+      "coverage": {
+        "kind": "public_directory_work_pages",
+        "label": "本次官网首页公开候选及作品页",
+        "candidate_count": 87,
+        "discovered_directory_count": 87,
+        "read_complete": true,
+        "platform_catalogue_complete": false,
+        "started_at": "2026-10-14T17:13:25.789Z",
+        "completed_at": "2026-10-14T17:13:49.860Z",
+        "max_capture_span_seconds": 300,
+        "audio_language": "unknown"
+      },
+      "source_version": "shortmax:4a79b61602a542690f523b3a"
+    },
+    "missing_chinese": []
+  }
+]

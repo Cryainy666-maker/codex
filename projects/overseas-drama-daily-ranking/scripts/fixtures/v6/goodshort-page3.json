@@ -1,0 +1,500 @@
+{
+  "fixture_type": "actual official public page: minimal business JSON and observed anchors; no scripts, media, signatures or credentials",
+  "source_url": "https://www.goodshort.com/dramas/playlets?page=3",
+  "request_started_at": "2026-10-14T16:51:07.714Z",
+  "file_saved_at": "2026-10-14T16:51:08.023Z",
+  "original_html_sha256": "7fc0c6846f17f0117f7cf1e970ca6679dc7e68a38029316982715a19e9730157",
+  "catalogue": {
+    "popular": "POPULAR",
+    "total": 3450,
+    "totalPage": 288,
+    "bookList": [
+      {
+        "bookId": "31001368041",
+        "bookName": "Found My Daddy at the Construction Site",
+        "language": "ENGLISH",
+        "viewCountDisplay": "7.4M",
+        "viewCount": 2372314,
+        "followCount": 0,
+        "chapterCount": 60,
+        "tagsList": [
+          {
+            "id": 516,
+            "name": "Sweet",
+            "resourceUrl": "sweet-playlets-videos"
+          },
+          {
+            "id": 522,
+            "name": "Secret Identity",
+            "resourceUrl": "secret-identity-playlets-videos"
+          },
+          {
+            "id": 541,
+            "name": "Cute Kids",
+            "resourceUrl": "cute-kids-playlets-videos"
+          },
+          {
+            "id": 563,
+            "name": "Female CEO",
+            "resourceUrl": "female-ceo-playlets-videos"
+          },
+          {
+            "id": 592,
+            "name": "Contract Marriage",
+            "resourceUrl": "contract-marriage-playlets-videos"
+          },
+          {
+            "id": 600,
+            "name": "Love After Marriage",
+            "resourceUrl": "love-after-marriage-playlets-videos"
+          }
+        ]
+      },
+      {
+        "bookId": "31001691861",
+        "bookName": "Hero Husband's Apocalypse Harem",
+        "language": "ENGLISH",
+        "viewCountDisplay": "7.2M",
+        "viewCount": 2316983,
+        "followCount": 0,
+        "chapterCount": 63,
+        "tagsList": [
+          {
+            "id": 587,
+            "name": "Harem",
+            "resourceUrl": "harem-playlets-videos"
+          },
+          {
+            "id": 534,
+            "name": "System",
+            "resourceUrl": "system-playlets-videos"
+          },
+          {
+            "id": 518,
+            "name": "Underdog Rise",
+            "resourceUrl": "underdog-rise-playlets-videos"
+          },
+          {
+            "id": 558,
+            "name": "Small Potato",
+            "resourceUrl": "small-potato-playlets-videos"
+          },
+          {
+            "id": 591,
+            "name": "Counterattack",
+            "resourceUrl": "counterattack-playlets-videos"
+          }
+        ]
+      },
+      {
+        "bookId": "31000768973",
+        "bookName": "Becoming My Ex’s Mother in Law",
+        "language": "ENGLISH",
+        "viewCountDisplay": "6.8M",
+        "viewCount": 2195590,
+        "followCount": 0,
+        "chapterCount": 73,
+        "typeOneNames": [
+          "英文-女"
+        ],
+        "tagsList": [
+          {
+            "id": 516,
+            "name": "Sweet",
+            "resourceUrl": "sweet-playlets-videos"
+          },
+          {
+            "id": 527,
+            "name": "Destiny",
+            "resourceUrl": "destiny-playlets-videos"
+          },
+          {
+            "id": 581,
+            "name": "Cinderella",
+            "resourceUrl": "cinderella-playlets-videos"
+          },
+          {
+            "id": 613,
+            "name": "Age Gap",
+            "resourceUrl": "age-gap-playlets-videos"
+          }
+        ]
+      },
+      {
+        "bookId": "31000980606",
+        "bookName": "Returned To Make Them Pay",
+        "language": "ENGLISH",
+        "viewCountDisplay": "6.8M",
+        "viewCount": 2179111,
+        "followCount": 0,
+        "chapterCount": 77,
+        "typeOneNames": [
+          "英文-女"
+        ],
+        "tagsList": [
+          {
+            "id": 523,
+            "name": "Reborn",
+            "resourceUrl": "reborn-playlets-videos"
+          },
+          {
+            "id": 525,
+            "name": "Revenge",
+            "resourceUrl": "revenge-playlets-videos"
+          },
+          {
+            "id": 570,
+            "name": "Heiress",
+            "resourceUrl": "heiress-playlets-videos"
+          },
+          {
+            "id": 593,
+            "name": "Betrayal",
+            "resourceUrl": "betrayal-playlets-videos"
+          },
+          {
+            "id": 619,
+            "name": "Getting Back at Ex",
+            "resourceUrl": "getting-back-at-ex-playlets-videos"
+          }
+        ]
+      },
+      {
+        "bookId": "31001031243",
+        "bookName": "Accidentally Brought a CEO Home",
+        "language": "ENGLISH",
+        "viewCountDisplay": "6.7M",
+        "viewCount": 2149959,
+        "followCount": 0,
+        "chapterCount": 75,
+        "typeOneNames": [
+          "英文-女"
+        ],
+        "tagsList": [
+          {
+            "id": 522,
+            "name": "Secret Identity",
+            "resourceUrl": "secret-identity-playlets-videos"
+          },
+          {
+            "id": 516,
+            "name": "Sweet",
+            "resourceUrl": "sweet-playlets-videos"
+          },
+          {
+            "id": 540,
+            "name": "CEO",
+            "resourceUrl": "ceo-playlets-videos"
+          },
+          {
+            "id": 570,
+            "name": "Heiress",
+            "resourceUrl": "heiress-playlets-videos"
+          },
+          {
+            "id": 591,
+            "name": "Counterattack",
+            "resourceUrl": "counterattack-playlets-videos"
+          }
+        ]
+      },
+      {
+        "bookId": "31000998509",
+        "bookName": "Perfect Landing into your Arms",
+        "language": "ENGLISH",
+        "viewCountDisplay": "6.7M",
+        "viewCount": 2146112,
+        "followCount": 0,
+        "chapterCount": 80,
+        "typeOneNames": [
+          "英文-女"
+        ],
+        "tagsList": [
+          {
+            "id": 541,
+            "name": "Cute Kids",
+            "resourceUrl": "cute-kids-playlets-videos"
+          },
+          {
+            "id": 526,
+            "name": "Second Chance",
+            "resourceUrl": "second-chance-playlets-videos"
+          },
+          {
+            "id": 554,
+            "name": "Strong Female Lead",
+            "resourceUrl": "strong-female-lead-playlets-videos"
+          },
+          {
+            "id": 540,
+            "name": "CEO",
+            "resourceUrl": "ceo-playlets-videos"
+          },
+          {
+            "id": 612,
+            "name": "Misunderstanding",
+            "resourceUrl": "misunderstanding-playlets-videos"
+          }
+        ]
+      },
+      {
+        "bookId": "31001039626",
+        "bookName": "Desserts Lies and Love",
+        "language": "ENGLISH",
+        "viewCountDisplay": "6.6M",
+        "viewCount": 2109361,
+        "followCount": 0,
+        "chapterCount": 83,
+        "typeOneNames": [
+          "英文-女"
+        ],
+        "tagsList": [
+          {
+            "id": 516,
+            "name": "Sweet",
+            "resourceUrl": "sweet-playlets-videos"
+          },
+          {
+            "id": 527,
+            "name": "Destiny",
+            "resourceUrl": "destiny-playlets-videos"
+          },
+          {
+            "id": 540,
+            "name": "CEO",
+            "resourceUrl": "ceo-playlets-videos"
+          },
+          {
+            "id": 559,
+            "name": "Top Chef",
+            "resourceUrl": "top-chef-playlets-videos"
+          },
+          {
+            "id": 617,
+            "name": "Crush-to-love",
+            "resourceUrl": "crush-to-love-playlets-videos"
+          }
+        ]
+      },
+      {
+        "bookId": "31001150006",
+        "bookName": "A Billionaire Stay-at-home Dad's Two Treasures",
+        "language": "ENGLISH",
+        "viewCountDisplay": "6.6M",
+        "viewCount": 2105360,
+        "followCount": 0,
+        "chapterCount": 67,
+        "tagsList": [
+          {
+            "id": 541,
+            "name": "Cute Kids",
+            "resourceUrl": "cute-kids-playlets-videos"
+          },
+          {
+            "id": 527,
+            "name": "Destiny",
+            "resourceUrl": "destiny-playlets-videos"
+          },
+          {
+            "id": 540,
+            "name": "CEO",
+            "resourceUrl": "ceo-playlets-videos"
+          },
+          {
+            "id": 586,
+            "name": "One-Night Stand",
+            "resourceUrl": "one-night-stand-playlets-videos"
+          },
+          {
+            "id": 615,
+            "name": "Little Cupids",
+            "resourceUrl": "little-cupids-playlets-videos"
+          }
+        ]
+      },
+      {
+        "bookId": "31001186509",
+        "bookName": "The Breaking Point of Love",
+        "language": "ENGLISH",
+        "viewCountDisplay": "6.4M",
+        "viewCount": 2041662,
+        "followCount": 0,
+        "chapterCount": 60,
+        "tagsList": [
+          {
+            "id": 515,
+            "name": "Toxic Love",
+            "resourceUrl": "toxic-love-playlets-videos"
+          },
+          {
+            "id": 554,
+            "name": "Strong Female Lead",
+            "resourceUrl": "strong-female-lead-playlets-videos"
+          },
+          {
+            "id": 594,
+            "name": "Divorce",
+            "resourceUrl": "divorce-playlets-videos"
+          },
+          {
+            "id": 616,
+            "name": "Chasing Love",
+            "resourceUrl": "chasing-love-playlets-videos"
+          },
+          {
+            "id": 593,
+            "name": "Betrayal",
+            "resourceUrl": "betrayal-playlets-videos"
+          }
+        ]
+      },
+      {
+        "bookId": "31000721411",
+        "bookName": "Bound to the Bastard Billionaire",
+        "language": "ENGLISH",
+        "viewCountDisplay": "6.3M",
+        "viewCount": 2017939,
+        "followCount": 0,
+        "chapterCount": 61,
+        "typeOneNames": [
+          "英文-女"
+        ],
+        "tagsList": [
+          {
+            "id": 516,
+            "name": "Sweet",
+            "resourceUrl": "sweet-playlets-videos"
+          },
+          {
+            "id": 517,
+            "name": "Marriage",
+            "resourceUrl": "marriage-playlets-videos"
+          },
+          {
+            "id": 540,
+            "name": "CEO",
+            "resourceUrl": "ceo-playlets-videos"
+          },
+          {
+            "id": 591,
+            "name": "Counterattack",
+            "resourceUrl": "counterattack-playlets-videos"
+          },
+          {
+            "id": 592,
+            "name": "Contract Marriage",
+            "resourceUrl": "contract-marriage-playlets-videos"
+          }
+        ]
+      },
+      {
+        "bookId": "31001309511",
+        "bookName": "He Took A Mistress I Took the Sky",
+        "language": "ENGLISH",
+        "viewCountDisplay": "6.3M",
+        "viewCount": 2016649,
+        "followCount": 0,
+        "chapterCount": 62,
+        "tagsList": [
+          {
+            "id": 515,
+            "name": "Toxic Love",
+            "resourceUrl": "toxic-love-playlets-videos"
+          },
+          {
+            "id": 523,
+            "name": "Reborn",
+            "resourceUrl": "reborn-playlets-videos"
+          },
+          {
+            "id": 554,
+            "name": "Strong Female Lead",
+            "resourceUrl": "strong-female-lead-playlets-videos"
+          },
+          {
+            "id": 619,
+            "name": "Getting Back at Ex",
+            "resourceUrl": "getting-back-at-ex-playlets-videos"
+          }
+        ]
+      },
+      {
+        "bookId": "31000647924",
+        "bookName": "[ENG DUB] Please Behave Yourself, Mr. Gordon",
+        "language": "ENGLISH",
+        "viewCountDisplay": "6.2M",
+        "viewCount": 1993136,
+        "followCount": 0,
+        "chapterCount": 100,
+        "typeOneNames": [
+          "英文-女"
+        ],
+        "labels": [
+          "Marriage",
+          "Love-Triangle",
+          "Revenge",
+          "Sweet",
+          "Billionaire",
+          "True Love"
+        ],
+        "tagsList": [
+          {
+            "id": 517,
+            "name": "Marriage",
+            "resourceUrl": "marriage-playlets-videos"
+          },
+          {
+            "id": 518,
+            "name": "Underdog Rise",
+            "resourceUrl": "underdog-rise-playlets-videos"
+          },
+          {
+            "id": 522,
+            "name": "Secret Identity",
+            "resourceUrl": "secret-identity-playlets-videos"
+          },
+          {
+            "id": 554,
+            "name": "Strong Female Lead",
+            "resourceUrl": "strong-female-lead-playlets-videos"
+          },
+          {
+            "id": 591,
+            "name": "Counterattack",
+            "resourceUrl": "counterattack-playlets-videos"
+          },
+          {
+            "id": 594,
+            "name": "Divorce",
+            "resourceUrl": "divorce-playlets-videos"
+          }
+        ]
+      }
+    ]
+  },
+  "work_hrefs": [
+    "/drama/found-my-daddy-at-the-construction-site-31001368041",
+    "/drama/hero-husband-s-apocalypse-harem-31001691861",
+    "/drama/becoming-my-ex-s-mother-in-law-31000768973",
+    "/drama/returned-to-make-them-pay-31000980606",
+    "/drama/accidentally-brought-a-ceo-home-31001031243",
+    "/drama/perfect-landing-into-your-arms-31000998509",
+    "/drama/desserts-lies-and-love-31001039626",
+    "/drama/a-billionaire-stay-at-home-dad-s-two-treasures-31001150006",
+    "/drama/the-breaking-point-of-love-31001186509",
+    "/drama/bound-to-the-bastard-billionaire-31000721411",
+    "/drama/he-took-a-mistress-i-took-the-sky-31001309511",
+    "/drama/eng-dub-please-behave-yourself-mr-gordon-31000647924"
+  ],
+  "pagination_hrefs": [
+    "https://www.goodshort.com/dramas/playlets?page=3",
+    "https://www.goodshort.com/dramas/playlets?page=2",
+    "https://www.goodshort.com/dramas/playlets?page=4",
+    "/dramas/playlets?page=2",
+    "/dramas/playlets?page=3",
+    "/dramas/playlets?page=4",
+    "/dramas/playlets?page=5",
+    "/dramas/playlets?page=6",
+    "/dramas/playlets?page=288"
+  ]
+}

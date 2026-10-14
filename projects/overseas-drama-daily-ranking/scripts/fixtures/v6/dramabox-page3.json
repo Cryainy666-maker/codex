@@ -1,0 +1,229 @@
+{
+  "fixture_type": "actual official public page: minimal business JSON and observed anchors; no scripts, media, signatures or credentials",
+  "source_url": "https://www.dramabox.com/browse/0/3",
+  "request_started_at": "2026-10-14T16:51:07.743Z",
+  "file_saved_at": "2026-10-14T16:51:08.149Z",
+  "original_html_sha256": "7172351db15f7a630dc12f5edf25910701467660947513765021d8109d91f911",
+  "catalogue": {
+    "pageNo": 3,
+    "pages": 250,
+    "locale": "en",
+    "typeTwoId": 0,
+    "bookList": [
+      {
+        "bookId": "42000030040",
+        "bookName": "I Unmarked My Cheating Alpha",
+        "language": "ENGLISH",
+        "viewCountDisplay": "18.9K",
+        "followCount": 1654,
+        "chapterCount": 40,
+        "labels": [
+          "Strong Female Lead",
+          "Revenge"
+        ],
+        "tags": [
+          "Strong Female Lead",
+          "Revenge"
+        ]
+      },
+      {
+        "bookId": "42000030254",
+        "bookName": "They Mocked My Zero Mana—Then I Built a Railgun",
+        "language": "ENGLISH",
+        "viewCountDisplay": "19.5K",
+        "followCount": 622,
+        "chapterCount": 30,
+        "labels": [
+          "Level-Up",
+          "Playing Dumb"
+        ],
+        "tags": [
+          "Level-Up",
+          "Playing Dumb"
+        ]
+      },
+      {
+        "bookId": "42000030255",
+        "bookName": "Abandoned Queen Becomes Lucifer's Bride",
+        "language": "ENGLISH",
+        "viewCountDisplay": "15.4K",
+        "followCount": 1712,
+        "chapterCount": 30,
+        "labels": [
+          "Second Chance",
+          "Revenge"
+        ],
+        "tags": [
+          "Second Chance",
+          "Revenge"
+        ]
+      },
+      {
+        "bookId": "42000030634",
+        "bookName": "Addicted to Touching Him ",
+        "language": "ENGLISH",
+        "viewCountDisplay": "11.8K",
+        "followCount": 1536,
+        "chapterCount": 35,
+        "labels": [
+          "Forbidden Love",
+          "Redemption"
+        ],
+        "tags": [
+          "Forbidden Love",
+          "Redemption"
+        ]
+      },
+      {
+        "bookId": "42000030249",
+        "bookName": "Paternity Wheel: I Flipped Their Gamble Table",
+        "language": "ENGLISH",
+        "viewCountDisplay": "18.3K",
+        "followCount": 739,
+        "chapterCount": 30,
+        "labels": [
+          "Revenge",
+          "Toxic Love"
+        ],
+        "tags": [
+          "Revenge",
+          "Toxic Love"
+        ]
+      },
+      {
+        "bookId": "42000030257",
+        "bookName": "Refuse to Be My Thieving Sister's Scapegoat Anymore",
+        "language": "ENGLISH",
+        "viewCountDisplay": "10.9K",
+        "followCount": 1110,
+        "chapterCount": 30,
+        "labels": [
+          "Strong Female Lead",
+          "Family Intrigue"
+        ],
+        "tags": [
+          "Strong Female Lead",
+          "Family Intrigue"
+        ]
+      },
+      {
+        "bookId": "42000029822",
+        "bookName": "Lost Everything—Now He Owns the Casino",
+        "language": "ENGLISH",
+        "viewCountDisplay": "12.5K",
+        "followCount": 390,
+        "chapterCount": 30,
+        "labels": [
+          "Comeback Story",
+          "Revenge"
+        ],
+        "tags": [
+          "Comeback Story",
+          "Revenge"
+        ]
+      },
+      {
+        "bookId": "42000029648",
+        "bookName": "He Slept With My Brother—I Made Him Pay",
+        "language": "ENGLISH",
+        "viewCountDisplay": "18.8K",
+        "followCount": 1564,
+        "chapterCount": 30,
+        "labels": [
+          "Revenge",
+          "Contract Lover"
+        ],
+        "tags": [
+          "Revenge",
+          "Contract Lover"
+        ]
+      },
+      {
+        "bookId": "42000030412",
+        "bookName": "The Exiled Prince Is the First Dragon",
+        "language": "ENGLISH",
+        "viewCountDisplay": "12.7K",
+        "followCount": 2376,
+        "chapterCount": 45,
+        "labels": [
+          "Dragon",
+          "Comeback Story"
+        ],
+        "tags": [
+          "Dragon",
+          "Comeback Story"
+        ]
+      },
+      {
+        "bookId": "42000029788",
+        "bookName": "The Last Woman: Seven Titans Go Crazy for Me",
+        "language": "ENGLISH",
+        "viewCountDisplay": "11.0K",
+        "followCount": 882,
+        "chapterCount": 30,
+        "labels": [
+          "Billionaire",
+          "Destined Love"
+        ],
+        "tags": [
+          "Billionaire",
+          "Destined Love"
+        ]
+      },
+      {
+        "bookId": "42000029930",
+        "bookName": "My Fake Husband Is My Daughter’s Billionaire Dad",
+        "language": "ENGLISH",
+        "viewCountDisplay": "11.8K",
+        "followCount": 2088,
+        "chapterCount": 61,
+        "labels": [
+          "Single Mom",
+          "Love After Marriage"
+        ],
+        "tags": [
+          "Single Mom",
+          "Love After Marriage"
+        ]
+      },
+      {
+        "bookId": "42000030363",
+        "bookName": "The Five-Year-Old Witch Storms the Noble House",
+        "language": "ENGLISH",
+        "viewCountDisplay": "0",
+        "followCount": 1217,
+        "chapterCount": 45,
+        "labels": [
+          "Strong Female Lead",
+          "Revenge"
+        ],
+        "tags": [
+          "Strong Female Lead",
+          "Revenge"
+        ]
+      }
+    ]
+  },
+  "work_hrefs": [
+    "/drama/42000030040/I-Unmarked-My-Cheating-Alpha",
+    "/drama/42000030254/They-Mocked-My-Zero-Mana%E2%80%94Then-I-Built-a-Railgun",
+    "/drama/42000030255/Abandoned-Queen-Becomes-Lucifers-Bride",
+    "/drama/42000030634/Addicted-to-Touching-Him-",
+    "/drama/42000030249/Paternity-Wheel-I-Flipped-Their-Gamble-Table",
+    "/drama/42000030257/Refuse-to-Be-My-Thieving-Sisters-Scapegoat-Anymore",
+    "/drama/42000029822/Lost-Everything%E2%80%94Now-He-Owns-the-Casino",
+    "/drama/42000029648/He-Slept-With-My-Brother%E2%80%94I-Made-Him-Pay",
+    "/drama/42000030412/The-Exiled-Prince-Is-the-First-Dragon",
+    "/drama/42000029788/The-Last-Woman-Seven-Titans-Go-Crazy-for-Me",
+    "/drama/42000029930/My-Fake-Husband-Is-My-Daughters-Billionaire-Dad",
+    "/drama/42000030363/The-Five-Year-Old-Witch-Storms-the-Noble-House"
+  ],
+  "pagination_hrefs": [
+    "https://www.dramabox.com/browse/0/3",
+    "/browse/0/2",
+    "/browse/0/4",
+    "/browse/0/3",
+    "/browse/0/5",
+    "/browse/0/250"
+  ]
+}

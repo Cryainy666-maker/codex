@@ -6,10 +6,12 @@ import {sqliteBinding} from './sqlite-binding.mjs';
 import {handleOwnedRequest,collectAllOwnedOnce} from '../app/lib/owned-engine.mjs';
 import {handleRankingRequest} from '../app/lib/rankings.mjs';
 import {OwnedStore} from '../app/lib/owned-store.mjs';
+import {acquireDataLock,resetInterrupted} from './local-data.mjs';
 const port=Number(process.env.DRAMAPULSE_PORT||5173),dataDir=path.resolve(process.env.DRAMAPULSE_DATA_DIR||'data'),publicRoot=path.resolve('local-dist');
 if(!Number.isInteger(port)||port<1024||port>65535)throw new Error('本机端口无效');
 await fs.access(path.join(publicRoot,'index.html'));await fs.mkdir(dataDir,{recursive:true});
-const database=new DatabaseSync(path.join(dataDir,'dramapulse.sqlite'));database.exec('PRAGMA journal_mode=WAL; CREATE TABLE IF NOT EXISTS ranking_state(key text PRIMARY KEY NOT NULL,value text NOT NULL)');
+const dataLock=await acquireDataLock(dataDir);
+const database=new DatabaseSync(dataLock.file);database.exec('PRAGMA journal_mode=WAL; CREATE TABLE IF NOT EXISTS ranking_state(key text PRIMARY KEY NOT NULL,value text NOT NULL)');resetInterrupted(database);
 const binding=sqliteBinding(database),store=new OwnedStore(binding),background=new Set(),intervalMs=30*60000;
 let enabled=(await store.get('own:local:scheduler'))?.enabled===true,timer=null,nextAt=null,stopping=false;
 function track(promise){background.add(promise);promise.catch(e=>console.error('独立采集：',String(e.message).slice(0,160))).finally(()=>background.delete(promise));}
@@ -34,7 +36,7 @@ const server=http.createServer(async(req,res)=>{
    if(req.method!=='GET'||url.pathname==='/api/update')response=json({retired:true,detail:'旧第三方更新已停用'},410);
    else{response=await handleRankingRequest(request,binding,{access});if(url.pathname==='/api/boards'&&response.ok){const data=await response.json();response=json({...data,can_update:false,plan:{status:'retired',time:null},source_update_time:'历史参考'});}}
   }else{
-   const file=path.resolve(publicRoot,'.'+decodeURIComponent(url.pathname==='/'||url.pathname==='/archive'?'/index.html':url.pathname));
+   const file=path.resolve(publicRoot,'.'+decodeURIComponent(url.pathname==='/'||url.pathname==='/archive'?'/index.html':url.pathname==='/guide'?'/guide.html':url.pathname));
    if(file!==publicRoot&&!file.startsWith(publicRoot+path.sep))response=json({detail:'地址无效'},400);
    else{try{const data=await fs.readFile(file);response=new Response(data,{headers:{'Content-Type':types[path.extname(file)]||'application/octet-stream','Cache-Control':url.pathname.startsWith('/assets/')?'public,max-age=31536000,immutable':'no-cache'}});}catch{response=json({detail:'页面不存在'},404);}}
   }
@@ -42,5 +44,5 @@ const server=http.createServer(async(req,res)=>{
  }catch(error){res.writeHead(500,{'Content-Type':'text/plain; charset=utf-8'});res.end('本机服务暂时无法处理请求');console.error(String(error.message).slice(0,160));}
 });
 server.listen(port,'127.0.0.1',()=>console.log(`DramaPulse 独立本机版：http://127.0.0.1:${port}\n数据库：${dataDir}\n官方直接采集，无需Codex或模型；自动采集${enabled?'已开启':'默认关闭，可在界面开启'}。Ctrl+C 停止。`));
-async function stop(){if(stopping)return;stopping=true;clearTimeout(timer);server.close();await Promise.allSettled([...background]);database.close();process.exit(0);}
+async function stop(){if(stopping)return;stopping=true;clearTimeout(timer);server.close();await Promise.allSettled([...background]);database.close();await dataLock.release();process.exit(0);}
 process.on('SIGINT',stop);process.on('SIGTERM',stop);

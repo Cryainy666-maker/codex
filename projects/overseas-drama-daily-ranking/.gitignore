@@ -57,3 +57,6 @@ next-env.d.ts
 /data/
 /local-dist/
 *.tsbuildinfo
+backups/
+*.sqlite
+*.sqlite-*

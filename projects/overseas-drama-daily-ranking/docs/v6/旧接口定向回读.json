@@ -1,0 +1,42 @@
+{
+  "production": false,
+  "checks": [
+    {
+      "route": "/api/update",
+      "method": "POST",
+      "status": 410,
+      "location": null,
+      "bytes": 82,
+      "ms": 83,
+      "passed": true
+    },
+    {
+      "route": "/api/update",
+      "method": "POST",
+      "status": 503,
+      "location": null,
+      "bytes": 125,
+      "ms": 21,
+      "passed": false,
+      "failed_body": "Your worker restarted mid-request. Please try sending the request again. Only GET or HEAD requests are retried automatically."
+    },
+    {
+      "route": "/api/update",
+      "method": "GET",
+      "status": 410,
+      "location": null,
+      "bytes": 92,
+      "ms": 6,
+      "passed": true
+    },
+    {
+      "route": "/api/update",
+      "method": "POST",
+      "status": 410,
+      "location": null,
+      "bytes": 82,
+      "ms": 8,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "package_path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\运行包 空格",
+  "freeze_source": "runtime-review2",
+  "runtime_source": "Host Node.exe copied to an independent D path; no fresh installation",
+  "node_version": "v24.19.0",
+  "same_machine_isolation": true,
+  "another_computer_tested": false,
+  "full_npm_first_install_tested": false,
+  "cloud_or_production_tested": false,
+  "shared_PATH_changed": false,
+  "source_modified": false,
+  "diagnostic_cmd": null,
+  "diagnostic_only": false,
+  "checks": [
+    {
+      "name": "runtime-manifest exact source files",
+      "status": "pass",
+      "elapsed_ms": 31,
+      "detail": {
+        "manifest_sha256": "a8924a0078a8c45d7f378ec8c17abf82c9bf12ebbc494ffc5363c124bb2eeb97",
+        "files_verified": 43,
+        "version": 6
+      }
+    },
+    {
+      "name": "formal root CMDs are UTF8 no-BOM CRLF",
+      "status": "pass",
+      "elapsed_ms": 3,
+      "detail": [
+        {
+          "name": "启动本地运行版.cmd",
+          "bytes": 273,
+          "CR": 10,
+          "LF": 10,
+          "sha256": "4f8385e5732c7795b77e96638b2ff6b2c6acb444840f8764f7cacb289e568c97"
+        },
+        {
+          "name": "备份本地数据.cmd",
+          "bytes": 186,
+          "CR": 9,
+          "LF": 9,
+          "sha256": "93ddaf3181f13146f1185bfc3152c663348463ea7ff0e0e8cf6d70c3b3881a86"
+        }
+      ]
+    },
+    {
+      "name": "independent Node24 no npm or Codex in PATH",
+      "status": "pass",
+      "elapsed_ms": 302,
+      "detail": {
+        "version": "v24.19.0",
+        "exe": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\independent-node24\\node.exe",
+        "path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\independent-node24;C:\\Windows\\System32;C:\\Windows",
+        "sqlite": "function",
+        "backup": "function",
+        "node_sha256": "3602f2bb1a10f2cbab4c36886218a33c1ab3db87290e73b033c46c77147d0237",
+        "npm_available": false,
+        "node_origin": "Copied only Node.exe from host bundled runtime into independent D directory; not a fresh official installer or another PC."
+      }
+    },
+    {
+      "name": "CMD launcher handles Chinese-space cwd and prebuilt runtime",
+      "status": "pass",
+      "elapsed_ms": 257,
+      "detail": {
+        "cwd": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\运行包 空格",
+        "url": "http://127.0.0.1:5297",
+        "diagnostic_only": false,
+        "logs": "DramaPulse 独立本机版：http://127.0.0.1:5297\n数据库：D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\测试资料 空格\\冷启动数据库\n官方直接采集，无需Codex或模型；自动采集默认关闭，可在界面开启。Ctrl+C 停止。\n"
+      }
+    },
+    {
+      "name": "root assets and both guide routes return 200",
+      "status": "pass",
+      "elapsed_ms": 50,
+      "detail": {
+        "root_ms": 3,
+        "guide_ms": 16,
+        "guide_html_ms": 15,
+        "guide_redirected": false,
+        "guide_sha256": "e1673b62c4d314bf61609bbb5b474752d532c09f1a97d7850bb463fbb7f5953e",
+        "assets": [
+          {
+            "url": "/assets/index-D71Creqs.js",
+            "status": 200,
+            "ms": 4
+          },
+          {
+            "url": "/assets/index-DJSalTU8.css",
+            "status": 200,
+            "ms": 11
+          }
+        ]
+      }
+    },
+    {
+      "name": "five real bundled seed Top20 without official-site fetching",
+      "status": "pass",
+      "elapsed_ms": 149,
+      "detail": {
+        "platforms": [
+          {
+            "platform": "reelshort",
+            "rows": 20,
+            "candidates": 200,
+            "discovery_candidates": 299,
+            "verified_links": 20,
+            "first_episode_entries": 20,
+            "observation_id": "seed:reelshort:3f331abc01991c985bdd76a3",
+            "observed_at": "2026-10-14T17:22:11.356Z",
+            "content_fingerprint": "3f331abc01991c985bdd76a386fd9217045f2df97c4b8b249e10eb097ad8b32f",
+            "health": {
+              "last_success_at": "2026-10-14T17:22:11.356Z",
+              "last_attempt": {
+                "job_id": "f2d8206b-194a-4096-a577-8553630b81d7",
+                "started_at": "2026-10-14T17:22:06.865Z",
+                "updated_at": "2026-10-14T17:22:11.419Z",
+                "status": "completed",
+                "stage": "done",
+                "error": null
+              },
+              "retained_success": false,
+              "cache_age_seconds": 2411,
+              "coverage": {
+                "kind": "homepage_shelves",
+                "label": "TOP书架公开JSON候选；首页额外作品仅发现",
+                "candidate_count": 299,
+                "section_count": 11,
+                "sections": [
+                  {
+                    "name": "New Release",
+                    "count": 10
+                  },
+                  {
+                    "name": "TOP",
+                    "count": 10
+                  },
+                  {
+                    "name": "Reel Original 🌏",
+                    "count": 10
+                  },
+                  {
+                    "name": "Hidden Identity 🎭",
+                    "count": 10
+                  },
+                  {
+                    "name": "Love at First Sight 💘",
+                    "count": 10
+                  },
+                  {
+                    "name": "Second Chance 💫",
+                    "count": 10
+                  },
+                  {
+                    "name": "Pregnancy & Babies 🍼",
+                    "count": 10
+                  },
+                  {
+                    "name": "ReelShort Interactives 💕",
+                    "count": 10
+                  },
+                  {
+                    "name": "Young Love ❤",
+                    "count": 10
+                  },
+                  {
+                    "name": "ReelTalk 🎤",
+                    "count": 10
+                  },
+                  {
+                    "name": "More Recommended",
+                    "count": 20
+                  }
+                ],
+                "invalid_rows": 0,
+                "read_complete": true,
+                "platform_catalogue_complete": false,
+                "json_candidates": 200,
+                "dom_visible_current_page": 12,
+                "ui_pages_declared": 17,
+                "primary_path": "__NEXT_DATA__.props.pageProps.list",
+                "dom_order_checked": true,
+                "rankable_candidates": 200,
+                "homepage_only_discovery": 99,
+                "homepage_candidates": 120,
+                "source_priority": "TOP书架单一计数范围自排，首页仅补发现与备选证据，不混排",
+                "pages_read": 2
+              },
+              "source_version": "reelshort:3f331abc01991c985bdd76a3"
+            },
+            "request_ms": 75
+          },
+          {
+            "platform": "dramabox",
+            "rows": 20,
+            "candidates": 57,
+            "discovery_candidates": 57,
+            "verified_links": 20,
+            "first_episode_entries": 20,
+            "observation_id": "seed:dramabox:14606bbbb881e70a41235f39",
+            "observed_at": "2026-10-14T17:13:15.952Z",
+            "content_fingerprint": "14606bbbb881e70a41235f392549333efd9089425dd18188333c3f250900c1e4",
+            "health": {
+              "last_success_at": "2026-10-14T17:13:15.952Z",
+              "last_attempt": {
+                "job_id": "5fb1eb13-2e7a-439a-8f2a-7a8ab2dbcc9f",
+                "started_at": "2026-10-14T17:13:08.244Z",
+                "updated_at": "2026-10-14T17:13:17.055Z",
+                "status": "completed",
+                "stage": "done",
+                "error": null
+              },
+              "retained_success": false,
+              "cache_age_seconds": 2946,
+              "coverage": {
+                "kind": "homepage_and_catalogue_pages",
+                "label": "官网书架及目录前3页",
+                "pages_read": 3,
+                "total_pages": 250,
+                "stop_reason": "本轮已核实的有界目录范围",
+                "homepage_candidates": 21,
+                "homepage_discovered": 21,
+                "homepage_without_verified_language": 0,
+                "rank_scope": "本次公开候选范围",
+                "candidate_count": 57,
+                "read_complete": true,
+                "platform_catalogue_complete": false,
+                "homepage_new_unique": 21,
+                "started_at": "2026-10-14T17:13:11.143Z",
+                "completed_at": "2026-10-14T17:13:15.952Z",
+                "max_capture_span_seconds": 300
+              },
+              "source_version": "dramabox:14606bbbb881e70a41235f39"
+            },
+            "request_ms": 22
+          },
+          {
+            "platform": "goodshort",
+            "rows": 20,
+            "candidates": 24,
+            "discovery_candidates": 24,
+            "verified_links": 20,
+            "first_episode_entries": 20,
+            "observation_id": "seed:goodshort:a1457817c1c0cd909c1a2bb6",
+            "observed_at": "2026-10-14T11:55:38.576Z",
+            "content_fingerprint": "a1457817c1c0cd909c1a2bb6222247c7c93df6b5a584903b4a8badb93b73aba9",
+            "health": {
+              "last_success_at": "2026-10-14T11:55:38.576Z",
+              "last_attempt": {
+                "job_id": "8402bb61-7c3a-483b-a937-2efd31d25cac",
+                "started_at": "2026-10-14T17:27:32.055Z",
+                "updated_at": "2026-10-14T17:27:34.267Z",
+                "status": "failed",
+                "stage": "catalog",
+                "error": "官网首目录返回0部作品；完整范围未采到，保留最近成功版"
+              },
+              "retained_success": true,
+              "cache_age_seconds": 22004,
+              "coverage": {
+                "kind": "popular_catalogue_pages",
+                "label": "官网热门目录前2页",
+                "pages_read": 2,
+                "total_pages": 288,
+                "total_declared": 3450,
+                "rank_scope": "本次公开候选范围",
+                "candidate_count": 24,
+                "read_complete": true,
+                "platform_catalogue_complete": false
+              },
+              "source_version": "goodshort:a1457817c1c0cd909c1a2bb6"
+            },
+            "request_ms": 15
+          },
+          {
+            "platform": "netshort",
+            "rows": 20,
+            "candidates": 20,
+            "discovery_candidates": 20,
+            "verified_links": 20,
+            "first_episode_entries": 20,
+            "observation_id": "seed:netshort:f5e8018f6acf3e04abc9ef08",
+            "observed_at": "2026-10-14T17:13:18.250Z",
+            "content_fingerprint": "f5e8018f6acf3e04abc9ef0800a44858331b663c2d49836c09e2a838c9c8308c",
+            "health": {
+              "last_success_at": "2026-10-14T17:13:18.250Z",
+              "last_attempt": {
+                "job_id": "a35cc89f-5568-41ae-8286-472eba363867",
+                "started_at": "2026-10-14T17:13:17.655Z",
+                "updated_at": "2026-10-14T17:13:23.251Z",
+                "status": "completed",
+                "stage": "done",
+                "error": null
+              },
+              "retained_success": false,
+              "cache_age_seconds": 2944,
+              "coverage": {
+                "kind": "official_hot_directory",
+                "label": "官网热门主目录第一页",
+                "pages_read": 1,
+                "total_declared": 8658,
+                "dom_order_checked": true,
+                "rank_scope": "平台热门主目录顺序；非公开播放量排行榜",
+                "candidate_count": 20,
+                "read_complete": true,
+                "platform_catalogue_complete": false
+              },
+              "source_version": "netshort:f5e8018f6acf3e04abc9ef08"
+            },
+            "request_ms": 14
+          },
+          {
+            "platform": "shortmax",
+            "rows": 20,
+            "candidates": 87,
+            "discovery_candidates": 87,
+            "verified_links": 20,
+            "first_episode_entries": 20,
+            "observation_id": "seed:shortmax:2147475f867f9325ce1e1a17",
+            "observed_at": "2026-10-14T17:13:49.860Z",
+            "content_fingerprint": "2147475f867f9325ce1e1a17c60d14f438df8d96a8952d94482a773b643b54e2",
+            "health": {
+              "last_success_at": "2026-10-14T17:13:49.860Z",
+              "last_attempt": {
+                "job_id": "110e9087-6bed-40ed-987f-f7864a0bf2fb",
+                "started_at": "2026-10-14T17:13:23.253Z",
+                "updated_at": "2026-10-14T17:13:49.879Z",
+                "status": "completed",
+                "stage": "done",
+                "error": null
+              },
+              "retained_success": false,
+              "cache_age_seconds": 2913,
+              "coverage": {
+                "kind": "public_directory_work_pages",
+                "label": "本次官网首页公开候选及作品页",
+                "candidate_count": 87,
+                "discovered_directory_count": 87,
+                "read_complete": true,
+                "platform_catalogue_complete": false,
+                "started_at": "2026-10-14T17:13:25.789Z",
+                "completed_at": "2026-10-14T17:13:49.860Z",
+                "max_capture_span_seconds": 300,
+                "audio_language": "unknown"
+              },
+              "source_version": "shortmax:2147475f867f9325ce1e1a17"
+            },
+            "request_ms": 17
+          }
+        ],
+        "automatic_collection": false,
+        "external_fetch_attempts": 0
+      }
+    },
+    {
+      "name": "latest rank/discovery and retained failure seed remain distinct",
+      "status": "pass",
+      "elapsed_ms": 0,
+      "detail": {
+        "reel_rank_candidates": 200,
+        "reel_discovery_candidates": 299,
+        "dramabox_candidates": 57,
+        "goodshort_candidates": 24,
+        "goodshort_health": {
+          "last_success_at": "2026-10-14T11:55:38.576Z",
+          "last_attempt": {
+            "job_id": "8402bb61-7c3a-483b-a937-2efd31d25cac",
+            "started_at": "2026-10-14T17:27:32.055Z",
+            "updated_at": "2026-10-14T17:27:34.267Z",
+            "status": "failed",
+            "stage": "catalog",
+            "error": "官网首目录返回0部作品；完整范围未采到，保留最近成功版"
+          },
+          "retained_success": true,
+          "cache_age_seconds": 22004,
+          "coverage": {
+            "kind": "popular_catalogue_pages",
+            "label": "官网热门目录前2页",
+            "pages_read": 2,
+            "total_pages": 288,
+            "total_declared": 3450,
+            "rank_scope": "本次公开候选范围",
+            "candidate_count": 24,
+            "read_complete": true,
+            "platform_catalogue_complete": false
+          },
+          "source_version": "goodshort:a1457817c1c0cd909c1a2bb6"
+        }
+      }
+    },
+    {
+      "name": "same canonical DB blocks backup restore CLI and second server",
+      "status": "pass",
+      "elapsed_ms": 197,
+      "detail": {
+        "backup": "refused",
+        "restore": "refused before input read",
+        "cli": "refused with canonical case alias",
+        "second_server": "refused",
+        "external_fetch_attempts": 0
+      }
+    },
+    {
+      "name": "crash-restart releases OS lock and preserves seed observations",
+      "status": "pass",
+      "elapsed_ms": 452,
+      "detail": {
+        "restart": "success",
+        "observations_unchanged": true,
+        "old_job": "failed with preserved audit",
+        "old_active_job": null,
+        "scheduler_enabled": false
+      }
+    },
+    {
+      "name": "backup CMD runs through independent Node with closed service",
+      "status": "pass",
+      "elapsed_ms": 165,
+      "detail": {
+        "file": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\运行包 空格\\backups\\dramapulse-2026-10-14T18-02-23-238Z.sqlite",
+        "sha256": "1fb4a2ede498f2d94cd42da8d68784948b205cdd0fcd5df6e1435eaf074e2bfd",
+        "records": 739,
+        "no_npm": true
+      }
+    },
+    {
+      "name": "consistent SQLite backup includes committed WAL and manifest",
+      "status": "pass",
+      "elapsed_ms": 58,
+      "detail": {
+        "file": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\测试资料 空格\\备份 with space.sqlite",
+        "manifest": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\测试资料 空格\\备份 with space.sqlite.manifest.json",
+        "format": "dramapulse-sqlite-backup-v1",
+        "application_version": 6,
+        "created_at": "2026-10-14T18:02:23.386Z",
+        "bytes": 2113536,
+        "sha256": "459f2b8b2643e4e53c0f120fb032844bf86489a0a095747376152ae1c428930a",
+        "records": 742,
+        "fixture_wal_bytes": 2364912,
+        "existing_backup_preserved_sha256": "459f2b8b2643e4e53c0f120fb032844bf86489a0a095747376152ae1c428930a"
+      }
+    },
+    {
+      "name": "corrupt wrong-version record-count and foreign backups cannot replace target",
+      "status": "pass",
+      "elapsed_ms": 40,
+      "detail": [
+        {
+          "case": "bad-hash",
+          "target_preserved_sha256": "2bea2a762253c98ecd9278d345edd28f90fa8a5b111a214bc96939a19fcd8425"
+        },
+        {
+          "case": "wrong-version",
+          "target_preserved_sha256": "2bea2a762253c98ecd9278d345edd28f90fa8a5b111a214bc96939a19fcd8425"
+        },
+        {
+          "case": "wrong-record-count",
+          "target_preserved_sha256": "2bea2a762253c98ecd9278d345edd28f90fa8a5b111a214bc96939a19fcd8425"
+        },
+        {
+          "case": "foreign-sqlite",
+          "target_preserved_sha256": "2bea2a762253c98ecd9278d345edd28f90fa8a5b111a214bc96939a19fcd8425"
+        }
+      ]
+    },
+    {
+      "name": "restore 256MiB preflight rejects oversized input without touching target",
+      "status": "pass",
+      "elapsed_ms": 8,
+      "detail": {
+        "input_bytes": 268435457,
+        "limit_bytes": 268435456,
+        "manifest_read_required": false,
+        "target_preserved_sha256": "2bea2a762253c98ecd9278d345edd28f90fa8a5b111a214bc96939a19fcd8425",
+        "oversized_fixture_removed": true
+      }
+    },
+    {
+      "name": "offline restore CLI preserves previous DB and history while revoking jobs",
+      "status": "pass",
+      "elapsed_ms": 113,
+      "detail": {
+        "restored": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\测试资料 空格\\WAL恢复数据库\\dramapulse.sqlite",
+        "previous_database": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\测试资料 空格\\WAL恢复数据库\\before-restore-2026-10-14T18-02-23-566Z-5bb4f0c1.sqlite",
+        "records": 742,
+        "scheduler_enabled": false,
+        "old_active_jobs_revoked": true,
+        "history_projection_unchanged": true
+      }
+    },
+    {
+      "name": "preserved old DB can be backed up and restored as rollback",
+      "status": "pass",
+      "elapsed_ms": 110,
+      "detail": {
+        "rollback_marker_restored": true,
+        "original_backup_reinstalled": true
+      }
+    },
+    {
+      "name": "after restore a new manual job works using only injected fixture",
+      "status": "pass",
+      "elapsed_ms": 40,
+      "detail": {
+        "status": "completed",
+        "new_manual_job": true,
+        "fixture_calls": 21,
+        "observations_added": 1,
+        "official_network_used": false
+      }
+    },
+    {
+      "name": "no official-site fetch occurred across runtime smoke tests",
+      "status": "pass",
+      "elapsed_ms": 1,
+      "detail": {
+        "blocked_external_attempts": 0,
+        "scope": "global-fetch preload for spawned runtime/CLI; manual job used injected frozen HTML"
+      }
+    }
+  ],
+  "passed": 17,
+  "failed": 0
+}

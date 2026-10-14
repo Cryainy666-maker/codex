@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-10-14T17:54:38.522Z",
+  "scope": "依据本轮先前官方普通GET与实采样本，不额外联网；讨论可行性不宣称增长榜已产生",
+  "metric_contract": [
+    "增长仅是已验证同字段/精度/来源通道版本的双时点公开数值差，不是平台公布的真实观看事件/人数",
+    "ID、语种/版本必须一致；来源通道、范围或语义变化重新建基线，不能跨主页/TOP或平台混排",
+    "近1h/24h/7d分别需要对应有效历史观测，展示实际跨度，不外推、不日增除24、不把缺测填0",
+    "当前与基线均真实有效且非回退；新作品、离榜后没有当前读数、区域/入口不匹配单列待积累",
+    "至少20条同平台范围内有效可比作品才能称该范围增长Top20；不足时显示真实条数/待积累，不借旧或未知行补齐",
+    "自然日增长与近24小时滚动观测分别定义，不将任意两次采集都叫日增；7天榜同理",
+    "每周爆火入口可先开发为空状态，但实际7天公开字段增量不证明完播、收入或增长原因"
+  ],
+  "platforms": [
+    {
+      "platform": "reelshort",
+      "candidate_scope": "TOP200唯一主榜；首页99 only发现，累计发现299",
+      "fields": [
+        "read_count",
+        "collect_count"
+      ],
+      "precision": "public_integer",
+      "daily": "feasible_pending_same_TOP_version_24h_or_declared_day_boundary_baseline",
+      "manual_1h": "feasible_pending_valid_prior_1h_observation",
+      "weekly_7d": "feasible_pending_valid_7d_history",
+      "ready_from_current15_export": false,
+      "boundaries": "新TOP通道不能和旧homepage比较；只有一次手动读取不会产生小时差；read_count实际观看事件含义未确认。"
+    },
+    {
+      "platform": "shortmax",
+      "candidate_scope": "正常官网首页87个ID和逐剧匹配公开详情；原始语种未知则保留未知",
+      "fields": [
+        "playNum",
+        "collectNum"
+      ],
+      "precision": "public_integer",
+      "daily": "feasible_pending_comparable_baseline_and20accepted_current_reads",
+      "manual_1h": "feasible_pending_comparable_prior_1h_read",
+      "weekly_7d": "feasible_pending_valid_7d_history",
+      "ready_from_current15_export": false,
+      "boundaries": "匹配Nuxt真实data而非开发占位或密文；此前两个样本playNum=3*collectNum，不能称真实小时播放/收藏动作。逐条source_read_at参与比较。"
+    },
+    {
+      "platform": "dramabox",
+      "candidate_scope": "公开有限目录前3页及身份核对首页",
+      "fields": [
+        "viewCountDisplay"
+      ],
+      "precision": "display_rounded",
+      "daily": "unsupported_quantitative_growth",
+      "manual_1h": "unsupported_quantitative_growth",
+      "weekly_7d": "unsupported_quantitative_growth",
+      "boundaries": "可显示原始展示约值/目录自排；不从约值或未核viewCount/followCount换算差值。用户对目录+待积累的发布范围未答复前，不计增长目标完成。"
+    },
+    {
+      "platform": "goodshort",
+      "candidate_scope": "旧成功前2页24保留；当前首目录空，第三页只具解析fixture证据",
+      "fields": [
+        "viewCountDisplay"
+      ],
+      "precision": "display_rounded",
+      "daily": "unsupported_quantitative_growth",
+      "manual_1h": "unsupported_quantitative_growth",
+      "weekly_7d": "unsupported_quantitative_growth",
+      "boundaries": "当前完整范围不可验收，失败保旧；即使恢复到36，约值仍不能算真实小时/日/周增量。"
+    },
+    {
+      "platform": "netshort",
+      "candidate_scope": "正常热门主目录第一页20顺序",
+      "fields": [],
+      "precision": "not_published",
+      "daily": "unsupported_without_verified_counter",
+      "manual_1h": "unsupported_without_verified_counter",
+      "weekly_7d": "unsupported_without_verified_counter",
+      "boundaries": "可保留官方主目录顺序和真实第一集入口；不得把推荐组件计数或热度标签当增量。"
+    },
+    {
+      "platform": "dramawave",
+      "candidate_scope": "尚未验收当前正常20目录",
+      "fields": [],
+      "precision": "unknown",
+      "daily": "not_enabled",
+      "manual_1h": "not_enabled",
+      "weekly_7d": "not_enabled",
+      "boundaries": "Coming-soon0和活动页不构成有效计数，不能补零。"
+    },
+    {
+      "platform": "freereels",
+      "candidate_scope": "官网宣传shell，未验收20个身份/入口",
+      "fields": [],
+      "precision": "unknown",
+      "daily": "not_enabled",
+      "manual_1h": "not_enabled",
+      "weekly_7d": "not_enabled",
+      "boundaries": "网站/应用公司已确认不等于剧目统计源可用。"
+    },
+    {
+      "platform": "tiktok",
+      "candidate_scope": "没有本轮合法授权剧目实体/计数集",
+      "fields": [
+        "documented_video.view_count, not_observed"
+      ],
+      "precision": "documented_only",
+      "daily": "pending_authorized_source_and_entity_mapping",
+      "manual_1h": "pending_authorized_source_and_entity_mapping",
+      "weekly_7d": "pending_authorized_source_and_entity_mapping",
+      "boundaries": "Display API授权用户视频不是全球短剧库；视频/分集与剧目映射需要证据，本轮不调用API或访问账号。"
+    }
+  ],
+  "minimum_e2e": [
+    "首次采集无基线→待积累",
+    "有对应真实基线且至少20可比→只在同平台范围内排序",
+    "同渠道回退/失效/缺页→拒绝本次或剔除不可比，旧成功原时间保留",
+    "新通道/未知语种后来确认→重建比较，不迁移旧量",
+    "手动按钮立即保存当前值，有历史才显示近1h；不等待期间伪造小时值",
+    "7d查询无足够历史为空，合成边界与真实七天运行证据分开"
+  ],
+  "deployment_or_goal_complete": false
+}

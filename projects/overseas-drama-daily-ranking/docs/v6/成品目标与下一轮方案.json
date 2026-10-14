@@ -1,0 +1,185 @@
+{
+  "phase": "next-round daily/hourly/weekly product goal; separate from v6 foundation approval",
+  "status": "design_discussed_independent_implementation_allowed_source_set_and_publication_pending",
+  "date": "2026-10-15",
+  "reviewer": "ranking_final_review",
+  "independent_proposal_votes": {
+    "agree": 9,
+    "conditional": 1,
+    "disagree": 0,
+    "unknown": 0
+  },
+  "joint_votes": "9/10 design agreements; critical source-set gate unresolved, no publishing approval.",
+  "critical_unresolved": "First-edition source set and exact-count capability; nine votes cannot override this source gate.",
+  "checkpoints": [
+    {
+      "id": 1,
+      "status": "agree",
+      "topic": "真实基线与覆盖",
+      "acceptance": "逐作品使用真实公开字段读取时点。1h容差±10分钟、24h±30分钟、168h建议±60分钟，均显示实际间隔。至少20个同口径有效可比作品才输出20条；同时展示当前排名候选M、可比N和缺测原因。N>=20不等于覆盖整个M，完整范围声明须与覆盖一致。永久档案取基线，不只查UI最近80条。",
+      "main_status": "agree",
+      "owner": "main implementation; ranking_final_review independent review",
+      "steps": [
+        "先保留当前v6回退点和当前真实证据",
+        "按该项验收实现必要改动",
+        "隔离回归并实际端到端回读，失败返工"
+      ]
+    },
+    {
+      "id": 2,
+      "status": "agree",
+      "topic": "串行任务与恢复",
+      "acceptance": "每源独立lease/成功指针，总队列串行，重复定时槽幂等；失败保旧并推进其它源。正常后台重启可恢复已明确启用的新官方计划，同时废止旧运行job/lease并保留审计。backup restore/import默认暂停新计划，旧第三方计划持续停用。错过时段记录缺测，不补造过去观测。",
+      "main_status": "agree",
+      "owner": "main implementation; github_upload_check runtime consultation; ranking_final_review review",
+      "steps": [
+        "先保留当前v6回退点和当前真实证据",
+        "按该项验收实现必要改动",
+        "隔离回归并实际端到端回读，失败返工"
+      ]
+    },
+    {
+      "id": 3,
+      "status": "agree",
+      "topic": "手动最近1h入口",
+      "acceptance": "“立即观测最近1h”实际启动官方读取，以新结束时点比较已有合格1h基线；只读刷新不得冒充采集。无基线显示待积累，不拿累计值、缓存刷新时钟或更短间隔折算成1h。区分查看已有榜和立即观测，重复点击复用准确job；跨源/历史结果受scope保护。",
+      "main_status": "agree",
+      "owner": "main implementation; ranking_final_review independent review",
+      "steps": [
+        "先保留当前v6回退点和当前真实证据",
+        "按该项验收实现必要改动",
+        "隔离回归并实际端到端回读，失败返工"
+      ]
+    },
+    {
+      "id": 4,
+      "status": "agree",
+      "topic": "默认增长与不足",
+      "acceptance": "可增长来源默认24h增长榜；不足20时如实N条和N/20状态，0仅来自两次有效相同数值，不填0、不自动回退累计榜。其它口径保留明确独立累计/目录入口，增长页说明不支持。各页CSV、日期、范围和模式一致。",
+      "main_status": "agree",
+      "owner": "main implementation; ranking_final_review independent review",
+      "steps": [
+        "先保留当前v6回退点和当前真实证据",
+        "按该项验收实现必要改动",
+        "隔离回归并实际端到端回读，失败返工"
+      ]
+    },
+    {
+      "id": 5,
+      "status": "conditional",
+      "topic": "同口径与第一版来源范围",
+      "acceptance": "同平台、作品/版本语言、字段、精度、semantic_version、rank资格才可比；TOP与首页、约值、目录、第三方历史不混排/不跨基线。简介变动不造增长。ReelShort/ShortMax是当前公开整数来源；其余六源缺精确字段或稳定完整身份，不能填精确增长。",
+      "condition": "主侧结合用户偏好明确第一版核心验收源集合：是否接受仅在已具备可比公开整数的来源实现精确增长，并保留其它源状态。若要求八源均有精确增长，此关键数据能力缺口不能被九成得分覆盖。",
+      "main_status": "conditional",
+      "owner": "main implementation; ranking_final_review independent review",
+      "steps": [
+        "先保留当前v6回退点和当前真实证据",
+        "按该项验收实现必要改动",
+        "隔离回归并实际端到端回读，失败返工"
+      ]
+    },
+    {
+      "id": 6,
+      "status": "agree",
+      "topic": "每周入口与含义",
+      "acceptance": "周榜为滚动168h公开计数绝对增量Top20，稳定ID处理并列，保存结束观测和逐行基线refs。不得拼每日Top20、外推24h或推断收入/完播/因果；0和无正增量真实显示，不用“爆火”名称声称未观测增长。没有同语义版7日真实历史时待积累。",
+      "main_status": "agree",
+      "owner": "main implementation; ranking_final_review independent review",
+      "steps": [
+        "先保留当前v6回退点和当前真实证据",
+        "按该项验收实现必要改动",
+        "隔离回归并实际端到端回读，失败返工"
+      ]
+    },
+    {
+      "id": 7,
+      "status": "agree",
+      "topic": "官方原片直达",
+      "acceptance": "当前每个排名作品以准确ID/原名/语种核官方剧集或准确作品播放/App入口，记录HTTP/页面身份与核对时间。预告/资料页不能计为正片验收，不为凑20隐藏或重排真实排名。链接覆盖不足单列；实际播放抽样与20个页面身份核对分开。",
+      "main_status": "agree",
+      "owner": "main implementation; ranking_final_review independent review",
+      "steps": [
+        "先保留当前v6回退点和当前真实证据",
+        "按该项验收实现必要改动",
+        "隔离回归并实际端到端回读，失败返工"
+      ]
+    },
+    {
+      "id": 8,
+      "status": "agree",
+      "topic": "独立日观测与细采",
+      "acceptance": "使用独立Node后台或可靠托管调度，不依赖Codex会话/前端浏览。每天固定墙钟时段，新官方计划有自己的ID及配置。1h±10m下建议轻量可增长来源10min细采；30min为节省请求可选模式，任意点击可能无合格1h基线，须明确状态。每轮覆盖声明范围，不能仅采旧Top20却声称完整候选增长榜。尊重源失败/限频，保旧并记录缺测。",
+      "main_status": "agree",
+      "owner": "main implementation; github_upload_check runtime consultation; ranking_final_review review",
+      "steps": [
+        "先保留当前v6回退点和当前真实证据",
+        "按该项验收实现必要改动",
+        "隔离回归并实际端到端回读，失败返工"
+      ]
+    },
+    {
+      "id": 9,
+      "status": "agree",
+      "topic": "权限、暂停与权威库",
+      "acceptance": "仅所有者/既有安全服务授权可开计划和手动写入，viewer只读；秘密不进源码/日志。暂停撤销对应自动job写入权并停止新派发，迟到回调不提交快照/覆盖新writer；手动任务明确独立。发布前确定一个生产权威存储和稳定触发链路；本地SQLite与托管D1不暗称自动同步。",
+      "main_status": "agree",
+      "owner": "main implementation; github_upload_check runtime consultation; ranking_final_review review",
+      "steps": [
+        "先保留当前v6回退点和当前真实证据",
+        "按该项验收实现必要改动",
+        "隔离回归并实际端到端回读，失败返工"
+      ]
+    },
+    {
+      "id": 10,
+      "status": "agree",
+      "topic": "一次端到端和发布门禁",
+      "acceptance": "冻结后至少一次实际owner流程贯通：定时触发→官方计数→持久观测→24h/手动1h/168h计算→桌面/CSV→官方入口→暂停/重启/恢复。算法合成测试与真实时间窗分别登记；返工只重查受影响项。无历史时真实积累1h/24h/7d，不能移时钟冒充。托管实际调度及权限有验证路径，全部核心验收后才发布；目前v6基础通过不代表成品ready。",
+      "main_status": "agree",
+      "owner": "main implementation; ranking_final_review independent review",
+      "steps": [
+        "先保留当前v6回退点和当前真实证据",
+        "按该项验收实现必要改动",
+        "隔离回归并实际端到端回读，失败返工"
+      ]
+    }
+  ],
+  "feasibility": {
+    "metric": "real differences of the same official public integer counter, not independently measured viewing events",
+    "current_exact_sources": [
+      "reelshort",
+      "shortmax"
+    ],
+    "baseline_tolerance_minutes": {
+      "1h": 10,
+      "24h": 30,
+      "168h": 60
+    },
+    "clock_rule": "Counter row read time is authoritative. Never reset historical timestamps during import/restart/restore.",
+    "steady_operation": "A continuously operating backend process or reliable scheduled trigger on an online host is necessary; a separate codebase is not. Existing Node backend can be run independently as a managed background process.",
+    "thirty_minute_mode": "With 30min spacing and 1h±10min tolerance, arbitrary manual endpoint times can have no eligible baseline. Do not silently widen tolerance or report an older window as live.",
+    "seven_day_proof": "Absent valid archived history with the exact current source semantics, genuine weekly validation must await real 168h accumulation.",
+    "raw_link_limit": "Trailer-only entries remain visibly separate; they do not fulfill an original full-episode link requirement."
+  },
+  "next_actions": [
+    "Confirm core source set using actual capability matrix.",
+    "Choose production authority and persistent trigger; separate ordinary restart from restoration.",
+    "Implement 168h history lookup, default24h view and manual1h acquisition semantics.",
+    "Run isolated regressions then one genuine complete flow; continue real observation until 7d criteria are satisfied.",
+    "Publish only after all core checks and production scheduling authorization are actually met."
+  ],
+  "operations": {
+    "source_edits": 0,
+    "production_database_writes": 0,
+    "browser": false,
+    "source_requests": 0,
+    "recursive_agents": false
+  },
+  "joint_agreements": 9,
+  "agreement_rate": 0.9,
+  "performance_followup": {
+    "observed_issue": "Raw observation evidence_refs/row_times are sent with UI history; one-observation Reel board was196252bytes. Larger archive payload not yet measured.",
+    "proposal": "Keep immutable internal evidence and row clocks in DB; send only UI-required observation fields publicly; measure payload and page speed after change.",
+    "is_v6_completed_fix": false
+  }
+}

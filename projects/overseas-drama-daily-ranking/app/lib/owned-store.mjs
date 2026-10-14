@@ -1,6 +1,7 @@
 import {identity,formatOwnedCount} from './source-adapters.mjs';
 import {referenceTitle} from './owned-titles.mjs';
-const stableCounter=row=>{const {identity_read_at,...sourceFields}=row.source_fields||{};return [row.id,row.original_title,row.language,row.episodes,row.tags,row.book_type,row.content_kind,row.counter,row.collection,row.native_positions,row.native_rank,sourceFields,row.alternate_source_displays];};
+import {analyzeWork} from './owned-analysis.mjs';
+const stableCounter=row=>{const {identity_read_at,...sourceFields}=row.source_fields||{};return [row.id,row.original_title,row.language,row.episodes,row.tags,row.book_type,row.content_kind,row.counter,row.collection,row.native_positions,row.native_rank,row.rank_eligible,sourceFields,row.alternate_source_displays?.map(({source_read_at,...evidence})=>evidence)];};
 const hash=async value=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(value))))).map(v=>v.toString(16).padStart(2,'0')).join('');
 export function observedGrowth(row,observations,snapshots,at,hours){
  if(row.counter.growth_supported===false||row.counter.precision!=='public_integer'||!Number.isSafeInteger(row.counter.value))return {value:null,reason:row.counter.precision==='display_rounded'?'官网仅公开约值，不计算小时或日增长':'官网未公开可比整数计数',baseline_at:null};
@@ -9,7 +10,7 @@ export function observedGrowth(row,observations,snapshots,at,hours){
  const candidates=observations.filter(o=>timeOf(o)<=at&&Math.abs(timeOf(o)-target)<=tolerance).sort((a,b)=>Math.abs(timeOf(a)-target)-Math.abs(timeOf(b)-target)||timeOf(b)-timeOf(a));
  for(const observation of candidates){
   const baseline=snapshots.get(observation.snapshot_id)?.rows.find(r=>r.id===identity(row));
-  if(!baseline)continue;
+  if(!baseline||baseline.rank_eligible===false)continue;
   if(baseline.counter.field!==row.counter.field||baseline.counter.semantic_version!==row.counter.semantic_version||baseline.counter.precision!==row.counter.precision)continue;
   if(row.counter.precision!=='public_integer')return {value:null,reason:'来源精度不足',baseline_at:null};
   const baseline_ms=timeOf(observation),baseline_at=observation.row_times?.[identity(row)]||observation.observed_at;
@@ -27,14 +28,31 @@ export class OwnedStore{
  async set(key,value){return this.statement(key,value).run();}
  async multi(keys){const found=new Map();for(let offset=0;offset<keys.length;offset+=80){const part=keys.slice(offset,offset+80);const rows=(await this.db.prepare('SELECT key,value FROM ranking_state WHERE key IN ('+part.map(()=>'?').join(',')+')').bind(...part).all()).results;for(const row of rows)found.set(row.key,JSON.parse(row.value));}return found;}
  async observations(platform){return (await this.get('own:observations:'+platform))||[];}
- async seedInitial(catalog,observed_at,entries){
+ async evidenceBatch(rows,at){
+  const refs={},statements=[];
+  for(const row of rows){const evidence={platform:row.platform,work_id:row.work_id,id:row.id,original_title:row.original_title,language:row.language,source_url:row.source_url,synopsis:typeof row.synopsis==='string'?row.synopsis:'',evidence_scope:row.evidence_scope||'official_synopsis',tags:row.tags||[]},fingerprint=await hash(evidence),id=row.id+':'+fingerprint.slice(0,24);refs[row.id]=id;statements.push(this.statement('own:evidence:'+id,{...evidence,evidence_id:id,evidence_hash:fingerprint,first_observed_at:at},true));}
+  return {refs,statements};
+ }
+ async attempt(job,at=Date.now()){
+  if(job.platform==='all')return;
+  const value={job_id:job.id,started_at:job.started_at,updated_at:new Date(at).toISOString(),status:job.status,stage:job.stage,error:job.error||null};
+  await this.db.prepare("INSERT INTO ranking_state(key,value) SELECT ?,? WHERE EXISTS (SELECT 1 FROM ranking_state WHERE key=? AND value=?) AND EXISTS (SELECT 1 FROM ranking_state WHERE key=? AND json_extract(value,'$.token')=?) ON CONFLICT(key) DO UPDATE SET value=excluded.value").bind('own:attempt:'+job.platform,JSON.stringify(value),'own:active:'+job.platform,JSON.stringify(job.id),'own:lease:'+job.platform,job.token).run();
+ }
+ async sourceHealth(platform,at=Date.now()){
+  const meta=await this.get('own:meta:'+platform),attempt=await this.get('own:attempt:'+platform);
+  const job=attempt?.job_id?await this.get('own:job:'+attempt.job_id):null,last=attempt?{...attempt,status:job?.status||attempt.status,stage:job?.stage||attempt.stage,error:job?.error||attempt.error,updated_at:job?.completed_at||job?.updated_at||attempt.updated_at}:null;
+  return {last_success_at:meta?.last_success_at||null,last_attempt:last,retained_success:!!meta?.last_success_at&&(last?.status==='failed'||meta.last_status==='failed'),cache_age_seconds:meta?.last_success_at?Math.max(0,Math.round((at-Date.parse(meta.last_success_at))/1000)):null,coverage:meta?.coverage||null,source_version:meta?.current_snapshot_id||null};
+ }
+ async seedInitial(catalog,observed_at,entries,last_attempt=null){
   const rows=catalog.rows.slice().sort((a,b)=>a.id.localeCompare(b.id)),fingerprint=await hash(rows.map(stableCounter)),snapshot_id=catalog.platform+':'+fingerprint.slice(0,24);
   const snapshot={...catalog,rows,id:snapshot_id,fingerprint,first_captured_at:observed_at},observation={id:'seed:'+snapshot_id,platform:catalog.platform,snapshot_id,observed_at,at_ms:Date.parse(observed_at),candidate_count:rows.length,unchanged:false,row_times:Object.fromEntries(rows.filter(r=>r.source_read_at).map(r=>[r.id,r.source_read_at]))};
   const pool=Object.fromEntries(rows.map(r=>[r.id,{...r,first_seen_at:observed_at,last_seen_at:observed_at}]));
+  const evidence=await this.evidenceBatch(rows,observed_at);observation.evidence_refs=evidence.refs;
   await this.db.batch([
+   ...evidence.statements,
    this.statement('own:snapshot:'+snapshot_id,snapshot,true),this.statement('own:observations:'+catalog.platform,[observation],true),this.statement('own:observation:'+catalog.platform+':'+observation.id,observation,true),this.statement('own:catalog:'+catalog.platform,pool,true),
    this.statement('own:meta:'+catalog.platform,{platform:catalog.platform,last_success_at:observed_at,current_snapshot_id:snapshot_id,current_observation_id:observation.id,candidate_count:rows.length,known_work_count:rows.length,coverage:catalog.coverage,last_status:'success',last_error:null},true),
-   ...entries.map(({row,entry})=>this.statement('own:link:'+row.id,entry,true)),this.statement('own:seed:'+catalog.platform,{ready:true,real_source_at:observed_at},true),...(catalog.platform==='reelshort'?[this.statement('own:seed:v4',{ready:true,real_source_at:observed_at},true)]:[])
+   ...entries.map(({row,entry})=>this.statement('own:link:'+row.id,entry,true)),...(last_attempt?[this.statement('own:attempt:'+catalog.platform,last_attempt,true)]:[]),this.statement('own:seed:'+catalog.platform,{ready:true,real_source_at:observed_at},true),...(catalog.platform==='reelshort'?[this.statement('own:seed:v4',{ready:true,real_source_at:observed_at},true)]:[])
   ]);
  }
  async capture(catalog,at=Date.now()){
@@ -44,6 +62,7 @@ export class OwnedStore{
   const existing=await this.get('own:snapshot:'+snapshot_id),observations=await this.observations(catalog.platform),previous=observations[0],observed_at=new Date(at).toISOString();
   const snapshot={...catalog,rows,id:snapshot_id,fingerprint,first_captured_at:existing?.first_captured_at||observed_at};
   const observation={id:crypto.randomUUID(),platform:catalog.platform,snapshot_id,observed_at,at_ms:at,candidate_count:rows.length,unchanged:previous?.snapshot_id===snapshot_id,row_times:Object.fromEntries(rows.filter(r=>r.source_read_at).map(r=>[r.id,r.source_read_at]))};
+  const evidence=await this.evidenceBatch(rows,observed_at);observation.evidence_refs=evidence.refs;
   // Content may be reused; observed_at always represents this real successful read.
   const retained=[observation,...observations].filter(o=>at-o.at_ms<=15*86400000).slice(0,1500);
   if(!await this.get('own:archive:migrated:'+catalog.platform)){
@@ -52,7 +71,7 @@ export class OwnedStore{
   }
   const pool=(await this.get('own:catalog:'+catalog.platform))||{},nextPool={...pool};
   for(const row of rows)nextPool[row.id]={...row,last_seen_at:observed_at,first_seen_at:pool[row.id]?.first_seen_at||observed_at};
-  await this.db.batch([this.statement('own:snapshot:'+snapshot_id,snapshot,true),this.statement('own:observation:'+catalog.platform+':'+observation.id,observation,true),this.statement('own:observations:'+catalog.platform,retained),this.statement('own:catalog:'+catalog.platform,nextPool),this.statement('own:meta:'+catalog.platform,{platform:catalog.platform,last_success_at:observed_at,current_snapshot_id:snapshot_id,current_observation_id:observation.id,candidate_count:rows.length,known_work_count:Object.keys(nextPool).length,coverage:catalog.coverage,last_status:'success',last_error:null})]);
+  await this.db.batch([...evidence.statements,this.statement('own:snapshot:'+snapshot_id,snapshot,true),this.statement('own:observation:'+catalog.platform+':'+observation.id,observation,true),this.statement('own:observations:'+catalog.platform,retained),this.statement('own:catalog:'+catalog.platform,nextPool),this.statement('own:meta:'+catalog.platform,{platform:catalog.platform,last_success_at:observed_at,current_snapshot_id:snapshot_id,current_observation_id:observation.id,candidate_count:rows.length,known_work_count:Object.keys(nextPool).length,coverage:catalog.coverage,last_status:'success',last_error:null})]);
   return {observation,snapshot,reused_content:!!existing};
  }
  async links(rows){return this.multi(rows.map(r=>'own:link:'+r.id));}
@@ -77,14 +96,16 @@ export class OwnedStore{
   for(const hours of [1,24]){const tolerance=(hours===1?10*60000:30*60000)+10*60000,target=current.at_ms-hours*3600000;const archived=(await this.db.prepare("SELECT value FROM ranking_state WHERE key LIKE ? AND json_extract(value,'$.at_ms') BETWEEN ? AND ?").bind('own:observation:'+platform+':%',target-tolerance,target+tolerance).all()).results;for(const r of archived){const o=JSON.parse(r.value);comparable.set(o.id,o);}for(const o of [...comparable.values()].filter(o=>Math.abs(o.at_ms-target)<=tolerance))wanted.push(o.snapshot_id);}
   const ids=[...new Set(wanted)],values=await this.multi(ids.map(id=>'own:snapshot:'+id)),invalidBaselines=await this.multi(ids.map(id=>'own:invalid:'+id)),snapshots=new Map([...values].filter(([,value])=>!invalidBaselines.has('own:invalid:'+value.id)).map(([key,value])=>[key.slice('own:snapshot:'.length),value]));
   const linkValues=await this.links(snapshot.rows);
-  const decorated=snapshot.rows.map(row=>{const link=linkValues.get('own:link:'+row.id),same=link?.original_title===row.original_title&&link?.language===row.language&&link?.work_id===row.work_id,source_read_at=current.row_times?.[row.id]||current.observed_at,rowAt=Date.parse(source_read_at);return {...row,...referenceTitle(row),source_read_at,growth_1h:observedGrowth(row,[...comparable.values()],snapshots,rowAt,1),growth_24h:observedGrowth(row,[...comparable.values()],snapshots,rowAt,24),entry:same?link:null,total_display:row.counter.precision==='display_rounded'?row.counter.raw_display+'（约）':formatOwnedCount(row.counter.value),collection_display:formatOwnedCount(row.collection.value)};});
-  const filtered=decorated.filter(row=>(language==='all'||row.language===language)&&(!search||[row.title_zh,row.original_title,...row.tags].filter(Boolean).join(' ').toLowerCase().includes(search.toLowerCase())));
+  const evidenceValues=await this.multi([...new Set(Object.values(current.evidence_refs||{}))].map(id=>'own:evidence:'+id));
+  const decorated=snapshot.rows.map(row=>{const evidence=evidenceValues.get('own:evidence:'+current.evidence_refs?.[row.id]),content=evidence?.id===row.id&&evidence.original_title===row.original_title&&evidence.language===row.language?{...row,synopsis:evidence.synopsis,tags:evidence.tags,source_url:evidence.source_url,evidence_scope:evidence.evidence_scope,evidence_id:evidence.evidence_id,evidence_observed_at:current.row_times?.[row.id]||current.observed_at}:{...row,evidence_id:null,evidence_observed_at:snapshot.first_captured_at,evidence_legacy:true};const link=linkValues.get('own:link:'+row.id),same=link?.original_title===row.original_title&&link?.language===row.language&&link?.work_id===row.work_id,source_read_at=current.row_times?.[row.id]||current.observed_at,rowAt=Date.parse(source_read_at);return {...content,...referenceTitle(row),source_read_at,growth_1h:observedGrowth(row,[...comparable.values()],snapshots,rowAt,1),growth_24h:observedGrowth(row,[...comparable.values()],snapshots,rowAt,24),entry:same?link:null,total_display:row.counter.precision==='display_rounded'?row.counter.raw_display+'（约）':formatOwnedCount(row.counter.value),collection_display:formatOwnedCount(row.collection.value)};});
+  const ranked=decorated.filter(row=>row.rank_eligible!==false);
+  const filtered=ranked.filter(row=>(language==='all'||row.language===language)&&(!search||[row.title_zh,row.original_title,...row.tags].filter(Boolean).join(' ').toLowerCase().includes(search.toLowerCase())));
   const key=sort==='1h'?'growth_1h':sort==='24h'?'growth_24h':null;
   const eligible=key?filtered.filter(row=>row[key].value!==null):filtered;
   const native=snapshot.metric?.ranking_mode==='native';
   eligible.sort((a,b)=>(key?b[key].value-a[key].value:native?a.native_rank-b.native_rank:b.counter.value-a.counter.value)||a.id.localeCompare(b.id));
-  const rows=eligible.slice(0,Math.max(1,Math.min(200,limit))).map((row,i)=>({...row,rank:i+1,display_tied:!key&&!native&&row.counter.precision==='display_rounded'&&eligible.some(other=>other.id!==row.id&&other.counter.value===row.counter.value),sort_value:key?row[key].value:native?row.native_rank:row.counter.value,sort_display:key?formatOwnedCount(row[key].value):native?'#'+row.native_rank:row.total_display}));
-  return {platform,meta,observed_at:current.observed_at,observation_id:current.id,rows,sort,candidate_count:snapshot.rows.length,filtered_count:filtered.length,eligible_count:eligible.length,verified_link_count:rows.filter(r=>r.entry?.status==='verified').length,coverage:snapshot.coverage,metric:snapshot.metric,languages:[...new Set(snapshot.rows.map(r=>r.language))],history:await this.history(platform),baseline_status:key&&filtered.length>0&&eligible.length===0?(snapshot.metric?.growth_supported===false?'该来源未公开可比计数，暂不提供变化榜':sort==='1h'?'一小时基线正在积累':'24小时基线正在积累'):null,content_fingerprint:snapshot.fingerprint,source_updated_at:null};
+  const rows=eligible.slice(0,Math.max(1,Math.min(200,limit))).map((row,i)=>({...row,analysis:analyzeWork(row),rank:i+1,display_tied:!key&&!native&&row.counter.precision==='display_rounded'&&eligible.some(other=>other.id!==row.id&&other.counter.value===row.counter.value),sort_value:key?row[key].value:native?row.native_rank:row.counter.value,sort_display:key?formatOwnedCount(row[key].value):native?'#'+row.native_rank:row.total_display}));
+  return {platform,meta,observed_at:current.observed_at,observation_id:current.id,rows,sort,candidate_count:ranked.length,discovery_candidate_count:snapshot.rows.length,filtered_count:filtered.length,eligible_count:eligible.length,verified_link_count:rows.filter(r=>r.entry?.status==='verified').length,coverage:snapshot.coverage,metric:snapshot.metric,languages:[...new Set(snapshot.rows.map(r=>r.language))],history:await this.history(platform),baseline_status:key&&filtered.length>0&&eligible.length===0?(snapshot.metric?.growth_supported===false?'该来源未公开可比计数，暂不提供变化榜':sort==='1h'?'一小时基线正在积累':'24小时基线正在积累'):null,content_fingerprint:snapshot.fingerprint,source_updated_at:null};
  }
  async recent(platform,at=Date.now()){
   const within=(await this.observations(platform)).filter(o=>o.at_ms>=at-3600000&&o.at_ms<=at),invalid=await this.multi([...new Set(within.map(o=>'own:invalid:'+o.snapshot_id))]),observations=within.filter(o=>!invalid.has('own:invalid:'+o.snapshot_id));

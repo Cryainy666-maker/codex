@@ -804,5 +804,209 @@ export default {
     "directory_locale": null,
     "title_zh": "从赶海拾荒者到海鲜之王",
     "status": "human_reference"
+  },
+  "reelshort:en:6746aa92c946defef504c9ff": {
+    "original_title": "True Heiress vs. Fake Queen Bee",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "真千金对决假女王"
+  },
+  "reelshort:en:68ec5fc14bfbf35b930548ea": {
+    "original_title": "Bound by Honor",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "荣誉之约"
+  },
+  "reelshort:en:694b2440aef92798df032b95": {
+    "original_title": "My Sister Is the Warlord Queen",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "我的姐姐是战神女王"
+  },
+  "reelshort:en:67e1dd63c794efd25f08931a": {
+    "original_title": "How to Tame a Silver Fox",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "如何驯服魅力熟男"
+  },
+  "reelshort:en:66996eb1edbf48944f029af1": {
+    "original_title": "Breaking the Ice",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "打破冰封"
+  },
+  "reelshort:en:6937760c0dbba5e2ee0f4a43": {
+    "original_title": "In Love with a Single Farmer-Daddy",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "爱上单亲农场奶爸"
+  },
+  "reelshort:en:6763331070d4a48fb00bc994": {
+    "original_title": "Money, Guns, and a Merry Christmas",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "金钱、枪火与圣诞快乐"
+  },
+  "reelshort:en:69c0a298c87f09a7e10d8ffe": {
+    "original_title": "Married The Mafioso I Saved",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "嫁给我救下的黑帮大佬"
+  },
+  "reelshort:en:6923bbd68bc07cff53085ab4": {
+    "original_title": "American Sniper: The Last Round",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "美国狙击手：最后一发子弹"
+  },
+  "reelshort:en:68dadaea23e33857e70a78f9": {
+    "original_title": "Taming My Bullies",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "驯服我的霸凌者"
+  },
+  "reelshort:en:6807565447c113d594077ca8": {
+    "original_title": "My Stepbrother's Dirty Secret",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "继兄的隐秘"
+  },
+  "reelshort:en:647ffff5be685964fe120217": {
+    "original_title": "Fated to My Forbidden Alpha",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "命定禁忌阿尔法"
+  },
+  "reelshort:en:6807570bacbfcb9dcc0c9bb4": {
+    "original_title": "Swallow Me Whole",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "将我彻底吞没"
+  },
+  "reelshort:en:68ec6024a7344dc50f009aff": {
+    "original_title": "How to Break a DILF",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "如何征服魅力奶爸"
+  },
+  "reelshort:en:6a0f8432be29f7108105f4f8": {
+    "original_title": "I Accidentally Sexted My Enemy",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "误把暧昧短信发给宿敌"
+  },
+  "reelshort:en:67b55429a9d0ac04b202017f": {
+    "original_title": "Falling for My Ex's Mafia Dad",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "爱上前任的黑帮父亲"
+  },
+  "reelshort:en:68b9292947761f335e0a7b74": {
+    "original_title": "I Had a Baby without You",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "没有你，我也生下了孩子"
+  },
+  "reelshort:en:689aa21bb709670003083069": {
+    "original_title": "Miss You After Goodbye",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "告别后仍想你"
+  },
+  "dramabox:en:42000029648": {
+    "original_title": "He Slept With My Brother—I Made Him Pay",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "他与我的兄弟同床，我让他付出代价"
+  },
+  "dramabox:en:42000030459": {
+    "original_title": "Blind Marriage Billionaire Husband",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "盲婚：我的亿万富翁丈夫"
+  },
+  "netshort:en:2105565187901628418": {
+    "original_title": "Queen of God-Slaying: The Law of Thorns",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "弑神女王：荆棘法则"
+  },
+  "netshort:en:2105564432914333697": {
+    "original_title": "Final Hunt:First Blood",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "最终猎杀：第一滴血"
+  },
+  "netshort:en:2105567125523275778": {
+    "original_title": "The SSS-Rank Life God They Called Trash",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "被嘲为废物的SSS级生命之神"
+  },
+  "netshort:en:2105565756775088129": {
+    "original_title": "Abyssal Judgment：Absolute Submission Of The Monster Queen",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "深渊裁决：怪物女王的绝对臣服"
+  },
+  "netshort:en:2110205088289124354": {
+    "original_title": "Crown of Thorns",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "荆棘王冠"
+  },
+  "netshort:en:2110188741546356737": {
+    "original_title": "The Real Mrs. Sterling Is My Mom",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "真正的斯特林夫人是我妈妈"
+  },
+  "netshort:en:2109211218322800642": {
+    "original_title": "Trade Four Kings for a Mad Wolf",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "舍弃四位王者，选择疯狼"
+  },
+  "netshort:en:2110187564175872002": {
+    "original_title": "Bonded to My Boyfriend's Brother",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "与男友哥哥缔结羁绊"
+  },
+  "netshort:en:2110184113547132929": {
+    "original_title": "They Locked Out the Billionaire Who Owned the House",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "他们把豪宅的亿万富翁主人拒之门外"
+  },
+  "netshort:en:2110215230913167361": {
+    "original_title": "Agent Seven vs. the Royal Casino",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "七号特工对决皇家赌场"
+  },
+  "netshort:en:2110212515516563458": {
+    "original_title": "Claimed by My Alpha Rival",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "被我的阿尔法宿敌认定"
+  },
+  "netshort:en:2110208792916512769": {
+    "original_title": "When the Songs Have Faded",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "当歌声散去"
+  },
+  "netshort:en:2110191700011270146": {
+    "original_title": "I Killed a Devil—Now His Double Is Obsessed with Me",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "我杀了恶魔，他的替身却痴迷于我"
+  },
+  "netshort:en:2110195557864980482": {
+    "original_title": "Too Late To Claim My Cub",
+    "language": "en",
+    "directory_locale": null,
+    "title_zh": "太迟了，别再认领我的孩子"
   }
 };

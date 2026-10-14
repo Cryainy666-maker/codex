@@ -1,0 +1,590 @@
+{
+  "reviewed_at": "2026-10-14T18:01:26.859Z",
+  "samples": [
+    {
+      "platform": "reelshort",
+      "rank": 1,
+      "id": "reelshort:en:6752885d3d9eb9334300b6ca",
+      "original_title": "Found A Homeless Billionaire Husband for Christmas",
+      "title_zh": "圣诞捡到流浪亿万富翁老公",
+      "translation_label": "中文参考译名",
+      "translation_review": "圣诞、无家可归/流浪、亿万富翁丈夫的信息与原题对应；参考译名。",
+      "source_scope": "catalog_excerpt",
+      "source_observed_at": "2026-10-14T17:22:11.355Z",
+      "source_summary_sha256": "0150e2aa18e3ee12eca1c02fae034f4c3f7fb3a7013a06dd468bc180cda2580d",
+      "source_text_and_clock_unchanged": true,
+      "expected_labels": [
+        "背叛或关系破裂线索",
+        "受辱或被贬低线索"
+      ],
+      "manual_semantic_review": "supported_bounded_clues",
+      "exact_support_fragments": [
+        "humiliated",
+        "betrayed"
+      ],
+      "quote_checks": [
+        {
+          "label": "背叛或关系破裂线索",
+          "literal_quote": true,
+          "source_url_matches": true,
+          "conditional_question": true,
+          "source_text_length": 130
+        },
+        {
+          "label": "受辱或被贬低线索",
+          "literal_quote": true,
+          "source_url_matches": true,
+          "conditional_question": true,
+          "source_text_length": 130
+        }
+      ],
+      "producer_unknown": true,
+      "platform_relations_separate": true,
+      "metric": {
+        "field": "read_count",
+        "precision": "public_integer",
+        "semantic_version": "reelshort.read_count.top-shelf-v2",
+        "growth_supported": null
+      },
+      "first_episode_entry_status_declared": "verified",
+      "entry_playback_this_review": "not_tested",
+      "positive_growth_this_review": "not_in_real_samples",
+      "top_level_growth_fields_exported": false
+    },
+    {
+      "platform": "reelshort",
+      "rank": 2,
+      "id": "reelshort:en:6746aa92c946defef504c9ff",
+      "original_title": "True Heiress vs. Fake Queen Bee",
+      "title_zh": "真千金对决假女王",
+      "translation_label": "中文参考译名",
+      "translation_review": "保持真继承人与假Queen Bee的对立，女王是参考称法，未冒称官方译名。",
+      "source_scope": "catalog_excerpt",
+      "source_observed_at": "2026-10-14T17:22:11.355Z",
+      "source_summary_sha256": "60ae0ca613d1e31468dc9149b693ccec7c23a8174a98a96833194dd5ead6e700",
+      "source_text_and_clock_unchanged": true,
+      "expected_labels": [
+        "身份线索"
+      ],
+      "manual_semantic_review": "supported_bounded_clues",
+      "exact_support_fragments": [
+        "conceal her true identity"
+      ],
+      "quote_checks": [
+        {
+          "label": "身份线索",
+          "literal_quote": true,
+          "source_url_matches": true,
+          "conditional_question": true,
+          "source_text_length": 127
+        }
+      ],
+      "producer_unknown": true,
+      "platform_relations_separate": true,
+      "metric": {
+        "field": "read_count",
+        "precision": "public_integer",
+        "semantic_version": "reelshort.read_count.top-shelf-v2",
+        "growth_supported": null
+      },
+      "first_episode_entry_status_declared": "verified",
+      "entry_playback_this_review": "not_tested",
+      "positive_growth_this_review": "not_in_real_samples",
+      "top_level_growth_fields_exported": false
+    },
+    {
+      "platform": "reelshort",
+      "rank": 3,
+      "id": "reelshort:en:68ec5fc14bfbf35b930548ea",
+      "original_title": "Bound by Honor",
+      "title_zh": "荣誉之约",
+      "translation_label": "中文参考译名",
+      "translation_review": "荣誉之约为意译，保留英文原名及参考标签，不当作Cora Reilly小说官方中文名。",
+      "source_scope": "catalog_excerpt",
+      "source_observed_at": "2026-10-14T17:22:11.355Z",
+      "source_summary_sha256": "2a8ad3ea61ed6738e53cb84a0d3177ae89f5076964877aa085773e252a5935f2",
+      "source_text_and_clock_unchanged": true,
+      "expected_labels": [],
+      "manual_semantic_review": "safe_no_matching_rule",
+      "exact_support_fragments": [],
+      "quote_checks": [],
+      "producer_unknown": true,
+      "platform_relations_separate": true,
+      "metric": {
+        "field": "read_count",
+        "precision": "public_integer",
+        "semantic_version": "reelshort.read_count.top-shelf-v2",
+        "growth_supported": null
+      },
+      "first_episode_entry_status_declared": "verified",
+      "entry_playback_this_review": "not_tested",
+      "positive_growth_this_review": "not_in_real_samples",
+      "top_level_growth_fields_exported": false
+    },
+    {
+      "platform": "dramabox",
+      "rank": 1,
+      "id": "dramabox:en:42000030254",
+      "original_title": "They Mocked My Zero Mana—Then I Built a Railgun",
+      "title_zh": "他们嘲笑我毫无法力，直到我造出电磁炮",
+      "translation_label": "中文参考译名",
+      "translation_review": "零法力、嘲笑和电磁炮与原题对应。",
+      "source_scope": "official_synopsis",
+      "source_observed_at": "2026-10-14T17:13:15.952Z",
+      "source_summary_sha256": "30563f648f1cddca10ecdefd33b6ea379500d2f03c9936c3cef83277f6d15e89",
+      "source_text_and_clock_unchanged": true,
+      "expected_labels": [
+        "受辱或被贬低线索"
+      ],
+      "manual_semantic_review": "supported_bounded_clues",
+      "exact_support_fragments": [
+        "mocked as a fraud"
+      ],
+      "quote_checks": [
+        {
+          "label": "受辱或被贬低线索",
+          "literal_quote": true,
+          "source_url_matches": true,
+          "conditional_question": true,
+          "source_text_length": 93
+        }
+      ],
+      "producer_unknown": true,
+      "platform_relations_separate": true,
+      "metric": {
+        "field": "viewCountDisplay",
+        "precision": "display_rounded",
+        "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+        "growth_supported": false
+      },
+      "first_episode_entry_status_declared": "verified",
+      "entry_playback_this_review": "not_tested",
+      "positive_growth_this_review": "not_in_real_samples",
+      "top_level_growth_fields_exported": false
+    },
+    {
+      "platform": "dramabox",
+      "rank": 2,
+      "id": "dramabox:en:42000030304",
+      "original_title": "Island Game: My CEO's Obsession",
+      "title_zh": "孤岛游戏：总裁对我的痴迷",
+      "translation_label": "中文参考译名",
+      "translation_review": "岛屿游戏、CEO与痴迷对应。",
+      "source_scope": "official_synopsis",
+      "source_observed_at": "2026-10-14T17:13:15.952Z",
+      "source_summary_sha256": "a9a15853e706f3474a1c9510e25dec96fb67a5c0af402f2550346e5399254abb",
+      "source_text_and_clock_unchanged": true,
+      "expected_labels": [
+        "身份冒充线索"
+      ],
+      "manual_semantic_review": "supported_bounded_clues",
+      "exact_support_fragments": [
+        "an impostor"
+      ],
+      "quote_checks": [
+        {
+          "label": "身份冒充线索",
+          "literal_quote": true,
+          "source_url_matches": true,
+          "conditional_question": true,
+          "source_text_length": 113
+        }
+      ],
+      "producer_unknown": true,
+      "platform_relations_separate": true,
+      "metric": {
+        "field": "viewCountDisplay",
+        "precision": "display_rounded",
+        "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+        "growth_supported": false
+      },
+      "first_episode_entry_status_declared": "verified",
+      "entry_playback_this_review": "not_tested",
+      "positive_growth_this_review": "not_in_real_samples",
+      "top_level_growth_fields_exported": false
+    },
+    {
+      "platform": "dramabox",
+      "rank": 3,
+      "id": "dramabox:en:41000100714",
+      "original_title": "Profit Prophecy",
+      "title_zh": "财富预言",
+      "translation_label": "中文参考译名",
+      "translation_review": "财富预言为Profit Prophecy参考意译。",
+      "source_scope": "official_synopsis",
+      "source_observed_at": "2026-10-14T17:13:15.952Z",
+      "source_summary_sha256": "17536f253f73b224ead70a13105f7b672802a399a625e2944255ac6ce6b940e2",
+      "source_text_and_clock_unchanged": true,
+      "expected_labels": [
+        "意外事件线索"
+      ],
+      "manual_semantic_review": "supported_bounded_clues",
+      "exact_support_fragments": [
+        "Lightning strikes."
+      ],
+      "quote_checks": [
+        {
+          "label": "意外事件线索",
+          "literal_quote": true,
+          "source_url_matches": true,
+          "conditional_question": true,
+          "source_text_length": 18
+        }
+      ],
+      "producer_unknown": true,
+      "platform_relations_separate": true,
+      "metric": {
+        "field": "viewCountDisplay",
+        "precision": "display_rounded",
+        "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+        "growth_supported": false
+      },
+      "first_episode_entry_status_declared": "verified",
+      "entry_playback_this_review": "not_tested",
+      "positive_growth_this_review": "not_in_real_samples",
+      "top_level_growth_fields_exported": false
+    },
+    {
+      "platform": "goodshort",
+      "rank": 1,
+      "id": "goodshort:en:31001113972",
+      "original_title": "Blood and Bones of the Disowned Daughter",
+      "title_zh": "被逐之女的血与骨",
+      "translation_label": "中文参考译名",
+      "translation_review": "被逐/被断绝关系的女儿及血与骨与原题对应。",
+      "source_scope": "official_synopsis",
+      "source_observed_at": "2026-10-14T11:55:38.576Z",
+      "source_summary_sha256": "9ebe8255db79c4d7c4b8030884d40498f4e8311bb7b1133752e26c35695d8761",
+      "source_text_and_clock_unchanged": true,
+      "expected_labels": [
+        "复仇或反击线索"
+      ],
+      "manual_semantic_review": "supported_bounded_clues",
+      "exact_support_fragments": [
+        "revenge has just begun"
+      ],
+      "quote_checks": [
+        {
+          "label": "复仇或反击线索",
+          "literal_quote": true,
+          "source_url_matches": true,
+          "conditional_question": true,
+          "source_text_length": 36
+        }
+      ],
+      "producer_unknown": true,
+      "platform_relations_separate": true,
+      "metric": {
+        "field": "viewCountDisplay",
+        "precision": "display_rounded",
+        "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+        "growth_supported": false
+      },
+      "first_episode_entry_status_declared": "verified",
+      "entry_playback_this_review": "not_tested",
+      "positive_growth_this_review": "not_in_real_samples",
+      "top_level_growth_fields_exported": false
+    },
+    {
+      "platform": "goodshort",
+      "rank": 2,
+      "id": "goodshort:en:31000881454",
+      "original_title": "A Mistaken Surrogate for the Ruthless Billionaire",
+      "title_zh": "误成冷酷亿万富翁的代孕妈妈",
+      "translation_label": "中文参考译名",
+      "translation_review": "误成代孕者、冷酷亿万富翁与原题对应。",
+      "source_scope": "official_synopsis",
+      "source_observed_at": "2026-10-14T11:55:38.576Z",
+      "source_summary_sha256": "767cf0b4ee048339990d0c7675fa09185fc43b9e80846dd0a72d749fb4c5520d",
+      "source_text_and_clock_unchanged": true,
+      "expected_labels": [
+        "背叛或关系破裂线索"
+      ],
+      "manual_semantic_review": "supported_bounded_clues",
+      "exact_support_fragments": [
+        "husband Alex cheating"
+      ],
+      "quote_checks": [
+        {
+          "label": "背叛或关系破裂线索",
+          "literal_quote": true,
+          "source_url_matches": true,
+          "conditional_question": true,
+          "source_text_length": 169
+        }
+      ],
+      "producer_unknown": true,
+      "platform_relations_separate": true,
+      "metric": {
+        "field": "viewCountDisplay",
+        "precision": "display_rounded",
+        "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+        "growth_supported": false
+      },
+      "first_episode_entry_status_declared": "verified",
+      "entry_playback_this_review": "not_tested",
+      "positive_growth_this_review": "not_in_real_samples",
+      "top_level_growth_fields_exported": false
+    },
+    {
+      "platform": "goodshort",
+      "rank": 3,
+      "id": "goodshort:en:31000835181",
+      "original_title": "Don't Challenge the Lady Billionaire",
+      "title_zh": "别挑战亿万女富豪",
+      "translation_label": "中文参考译名",
+      "translation_review": "别挑战女亿万富翁与原题对应。",
+      "source_scope": "official_synopsis",
+      "source_observed_at": "2026-10-14T11:55:38.576Z",
+      "source_summary_sha256": "bdf7f3f5c6b88ebd41c03357133e10b6207c5ad2ba5b9511d8868f237f7507ee",
+      "source_text_and_clock_unchanged": true,
+      "expected_labels": [
+        "复仇或反击线索"
+      ],
+      "manual_semantic_review": "supported_bounded_clues",
+      "exact_support_fragments": [
+        "To get revenge on Charles"
+      ],
+      "quote_checks": [
+        {
+          "label": "复仇或反击线索",
+          "literal_quote": true,
+          "source_url_matches": true,
+          "conditional_question": true,
+          "source_text_length": 81
+        }
+      ],
+      "producer_unknown": true,
+      "platform_relations_separate": true,
+      "metric": {
+        "field": "viewCountDisplay",
+        "precision": "display_rounded",
+        "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+        "growth_supported": false
+      },
+      "first_episode_entry_status_declared": "verified",
+      "entry_playback_this_review": "not_tested",
+      "positive_growth_this_review": "not_in_real_samples",
+      "top_level_growth_fields_exported": false
+    },
+    {
+      "platform": "netshort",
+      "rank": 1,
+      "id": "netshort:en:2105565187901628418",
+      "original_title": "Queen of God-Slaying: The Law of Thorns",
+      "title_zh": "弑神女王：荆棘法则",
+      "translation_label": "中文参考译名",
+      "translation_review": "弑神女王与荆棘法则对应。",
+      "source_scope": "official_synopsis",
+      "source_observed_at": "2026-10-14T17:13:18.250Z",
+      "source_summary_sha256": "a96712b0b65b54fe51e34042d66d8bb60032de474b9f656562dc5517fe7eeb36",
+      "source_text_and_clock_unchanged": true,
+      "expected_labels": [
+        "归来线索"
+      ],
+      "manual_semantic_review": "supported_bounded_clues",
+      "exact_support_fragments": [
+        "crawls back to the mortal realm"
+      ],
+      "quote_checks": [
+        {
+          "label": "归来线索",
+          "literal_quote": true,
+          "source_url_matches": true,
+          "conditional_question": true,
+          "source_text_length": 386
+        }
+      ],
+      "producer_unknown": true,
+      "platform_relations_separate": true,
+      "metric": {
+        "field": "not_published",
+        "precision": "unknown",
+        "semantic_version": "netshort.hotseries.marketing-order-v2",
+        "growth_supported": false
+      },
+      "first_episode_entry_status_declared": "verified",
+      "entry_playback_this_review": "not_tested",
+      "positive_growth_this_review": "not_in_real_samples",
+      "top_level_growth_fields_exported": false
+    },
+    {
+      "platform": "netshort",
+      "rank": 2,
+      "id": "netshort:en:2105564432914333697",
+      "original_title": "Final Hunt:First Blood",
+      "title_zh": "最终猎杀：第一滴血",
+      "translation_label": "中文参考译名",
+      "translation_review": "最终猎杀与First Blood对应，不等于其他同名作品身份。",
+      "source_scope": "official_synopsis",
+      "source_observed_at": "2026-10-14T17:13:18.250Z",
+      "source_summary_sha256": "040822b9da4814f03738a00a441545fc73713e7878c8265a78c0e60ac15eb589",
+      "source_text_and_clock_unchanged": true,
+      "expected_labels": [
+        "阴谋或压迫线索"
+      ],
+      "manual_semantic_review": "supported_bounded_clues",
+      "exact_support_fragments": [
+        "conspiracies and tyranny"
+      ],
+      "quote_checks": [
+        {
+          "label": "阴谋或压迫线索",
+          "literal_quote": true,
+          "source_url_matches": true,
+          "conditional_question": true,
+          "source_text_length": 196
+        }
+      ],
+      "producer_unknown": true,
+      "platform_relations_separate": true,
+      "metric": {
+        "field": "not_published",
+        "precision": "unknown",
+        "semantic_version": "netshort.hotseries.marketing-order-v2",
+        "growth_supported": false
+      },
+      "first_episode_entry_status_declared": "verified",
+      "entry_playback_this_review": "not_tested",
+      "positive_growth_this_review": "not_in_real_samples",
+      "top_level_growth_fields_exported": false
+    },
+    {
+      "platform": "netshort",
+      "rank": 3,
+      "id": "netshort:en:2105567125523275778",
+      "original_title": "The SSS-Rank Life God They Called Trash",
+      "title_zh": "被嘲为废物的SSS级生命之神",
+      "translation_label": "中文参考译名",
+      "translation_review": "被称为废物、SSS级与生命之神对应。",
+      "source_scope": "official_synopsis",
+      "source_observed_at": "2026-10-14T17:13:18.250Z",
+      "source_summary_sha256": "74a1434a0a4a598df9882641c6c6dba05b226bfdcc4d9f7e005e6212da2d57a4",
+      "source_text_and_clock_unchanged": true,
+      "expected_labels": [
+        "隐藏实力线索",
+        "阴谋或压迫线索"
+      ],
+      "manual_semantic_review": "supported_bounded_clues",
+      "exact_support_fragments": [
+        "secretly holds an SSS-rank Life Sovereign talent",
+        "dark magic conspiracy"
+      ],
+      "quote_checks": [
+        {
+          "label": "隐藏实力线索",
+          "literal_quote": true,
+          "source_url_matches": true,
+          "conditional_question": true,
+          "source_text_length": 112
+        },
+        {
+          "label": "阴谋或压迫线索",
+          "literal_quote": true,
+          "source_url_matches": true,
+          "conditional_question": true,
+          "source_text_length": 114
+        }
+      ],
+      "producer_unknown": true,
+      "platform_relations_separate": true,
+      "metric": {
+        "field": "not_published",
+        "precision": "unknown",
+        "semantic_version": "netshort.hotseries.marketing-order-v2",
+        "growth_supported": false
+      },
+      "first_episode_entry_status_declared": "verified",
+      "entry_playback_this_review": "not_tested",
+      "positive_growth_this_review": "not_in_real_samples",
+      "top_level_growth_fields_exported": false
+    },
+    {
+      "platform": "shortmax",
+      "rank": 1,
+      "id": "shortmax:unknown:11168",
+      "original_title": "Medical Genius Is Not Someone to Mess with",
+      "title_zh": "医学天才不好惹",
+      "translation_label": "中文参考译名",
+      "translation_review": "医学天才不好惹与原题对应，不能据片名填剧情分析。",
+      "source_scope": "official_synopsis",
+      "source_observed_at": "2026-10-14T17:13:28.381Z",
+      "source_summary_sha256": null,
+      "source_text_and_clock_unchanged": true,
+      "expected_labels": [],
+      "manual_semantic_review": "correctly_insufficient",
+      "exact_support_fragments": [],
+      "quote_checks": [],
+      "producer_unknown": true,
+      "platform_relations_separate": true,
+      "metric": {
+        "field": "playNum",
+        "precision": "public_integer",
+        "semantic_version": "shortmax.playNum.en-page-v1",
+        "growth_supported": true
+      },
+      "first_episode_entry_status_declared": "verified",
+      "entry_playback_this_review": "not_tested",
+      "positive_growth_this_review": "not_in_real_samples",
+      "top_level_growth_fields_exported": false
+    },
+    {
+      "platform": "shortmax",
+      "rank": 2,
+      "id": "shortmax:unknown:14614",
+      "original_title": "My Farmer Dad Is Secretly an Archmage",
+      "title_zh": "农夫爸爸竟是隐世大魔导师",
+      "translation_label": "中文参考译名",
+      "translation_review": "大魔导师与农夫爸爸对应；隐世为参考意译，不据此推断隐居经历。",
+      "source_scope": "official_synopsis",
+      "source_observed_at": "2026-10-14T17:13:31.700Z",
+      "source_summary_sha256": null,
+      "source_text_and_clock_unchanged": true,
+      "expected_labels": [],
+      "manual_semantic_review": "correctly_insufficient",
+      "exact_support_fragments": [],
+      "quote_checks": [],
+      "producer_unknown": true,
+      "platform_relations_separate": true,
+      "metric": {
+        "field": "playNum",
+        "precision": "public_integer",
+        "semantic_version": "shortmax.playNum.en-page-v1",
+        "growth_supported": true
+      },
+      "first_episode_entry_status_declared": "verified",
+      "entry_playback_this_review": "not_tested",
+      "positive_growth_this_review": "not_in_real_samples",
+      "top_level_growth_fields_exported": false
+    },
+    {
+      "platform": "shortmax",
+      "rank": 3,
+      "id": "shortmax:unknown:18550",
+      "original_title": "Mommy I'm not lying（updating）",
+      "title_zh": "妈妈，我没有撒谎（更新中）",
+      "translation_label": "中文参考译名",
+      "translation_review": "妈妈我没有撒谎以及更新中标记与原题对应。",
+      "source_scope": "official_synopsis",
+      "source_observed_at": "2026-10-14T17:13:29.670Z",
+      "source_summary_sha256": null,
+      "source_text_and_clock_unchanged": true,
+      "expected_labels": [],
+      "manual_semantic_review": "correctly_insufficient",
+      "exact_support_fragments": [],
+      "quote_checks": [],
+      "producer_unknown": true,
+      "platform_relations_separate": true,
+      "metric": {
+        "field": "playNum",
+        "precision": "public_integer",
+        "semantic_version": "shortmax.playNum.en-page-v1",
+        "growth_supported": true
+      },
+      "first_episode_entry_status_declared": "verified",
+      "entry_playback_this_review": "not_tested",
+      "positive_growth_this_review": "not_in_real_samples",
+      "top_level_growth_fields_exported": false
+    }
+  ]
+}

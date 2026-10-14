@@ -1,0 +1,78 @@
+{
+  "freeze_source": "runtime-review5",
+  "package_proof": {
+    "manifest_sha256": "4f66f9dea3e8a36eb636fdd929187def5b5edc5d539aadf0b7c85b447c98e355",
+    "files_including_manifest": 44,
+    "bytes": 7000074,
+    "changed_module": "scripts/data-backup.mjs",
+    "backup_sha256": "174fe79565882069fa20e4e2f26a92819e3daf254c1f1783d2a3a70c1bbce0cc",
+    "unchanged_mapped_files": 42
+  },
+  "checks": [
+    {
+      "name": "r5 manifest hashes and delta exactly one mapped module",
+      "status": "pass",
+      "detail": {
+        "manifest_sha256": "4f66f9dea3e8a36eb636fdd929187def5b5edc5d539aadf0b7c85b447c98e355",
+        "files_including_manifest": 44,
+        "bytes": 7000074,
+        "changed_module": "scripts/data-backup.mjs",
+        "backup_sha256": "174fe79565882069fa20e4e2f26a92819e3daf254c1f1783d2a3a70c1bbce0cc",
+        "unchanged_mapped_files": 42
+      }
+    },
+    {
+      "name": "successful backup CLI captures WAL and removes tmp main WAL SHM",
+      "status": "pass",
+      "detail": {
+        "file": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run5\\备份定向资料 空格\\成功备份.sqlite",
+        "sha256": "51b6056b1b182689fbe73859ddd9eb43e5b783a2c6c0e1c1c938aebc85a678a6",
+        "records": 743,
+        "committed_WAL_preserved": true,
+        "no_pending_main_WAL_SHM": true
+      }
+    },
+    {
+      "name": "copy-time foreign sentinel refused and own temp artifacts cleaned",
+      "status": "pass",
+      "detail": {
+        "exit_code": 1,
+        "sentinel_preserved": true,
+        "sentinel_sha256": "6e3d0760e439b050ad4e8b8ac963dde2b16f61f472990df4462163b237efc90c",
+        "copyfile_exclusive": true,
+        "own_manifest_removed": true,
+        "no_pending_main_WAL_SHM": true
+      }
+    },
+    {
+      "name": "preserved rollback database backup CLI is consistent and clean",
+      "status": "pass",
+      "detail": {
+        "file": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run5\\备份定向资料 空格\\回退库备份.sqlite",
+        "sha256": "9573271f5e3e3e98a297d84e965222874b4ff40efccecb382209e98e14d11d26",
+        "previous_old_marker_preserved": true,
+        "no_pending_main_WAL_SHM": true,
+        "official_fetch_attempts": 0
+      }
+    }
+  ],
+  "passed": 4,
+  "failed": 0,
+  "directed_scope": "only package hash and three changed backup paths",
+  "same_machine_isolation": true,
+  "shared_PATH_modified": false,
+  "production_DB_used": false,
+  "source_modified": false,
+  "inherited": {
+    "runtime": "r2 unchanged startup/CMD/routes/seed/health/runtime-lock/restart and format/limit tests after hash proof",
+    "r4": "existing foreign target refusal; empty target CLI restore; legal target CLI restore plus old DB rollback; injected staged installation failure rollback/cleanup",
+    "superseded": "r4 backup pending WAL/SHM cleanup failures",
+    "not_inherited": "new daily schedule or cloud acceptance"
+  },
+  "not_tested": [
+    "another physical PC",
+    "full npm installation",
+    "new daily/1h/7d goal",
+    "cloud deployment"
+  ]
+}

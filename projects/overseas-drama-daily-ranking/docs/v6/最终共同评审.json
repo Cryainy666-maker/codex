@@ -1,0 +1,198 @@
+{
+  "reviewer": "ranking_final_review",
+  "date": "2026-10-15",
+  "scope": "v6基础源、证据分析、健康显示、独立运行与备份恢复；保存版本，不发布。下一轮每日/小时/周成品目标另行讨论和验收。",
+  "effective_frozen_input": {
+    "base": "../v6-source-frozen-r2",
+    "base_manifest_sha256": "6d9c95db4668db72238b0e15045f06ed8d69f4b0cf8ef4355cdb4c15129529c4",
+    "delta": "../v6-r5-delta",
+    "delta_manifest_sha256": "ced59b210fdfe1c01e49f5381afc9b0d1be0071e5caef8efd1a5b0b19c9abb76",
+    "document_correction": "../v6-doc-correction",
+    "document_manifest_sha256": "7cb8452357d38a7f755fdb0006010555e4959206a50ce0f93b5a9d45f83e0a6e",
+    "only_overlays": [
+      "scripts/data-backup.mjs",
+      "scripts/verify-depth.mjs",
+      "RANKINGS-UPDATE.md"
+    ],
+    "assembly_proof": "assembly-proof.json",
+    "base_sha256_pass": "192/192",
+    "effective_sha256_pass": "192/192"
+  },
+  "implementation_vote": {
+    "agree": 9,
+    "conditional": 1,
+    "disagree": 0,
+    "unknown": 0,
+    "total": 10,
+    "agreement_rate": 0.9,
+    "threshold": 0.9,
+    "unresolved_critical_blockers_in_reviewed_scope": 0,
+    "meaning": "这是独立搭档的最终实施票；主侧需登记对应实施票。旧方案设计10/10不替代实施验收。本轮9票不覆盖下一轮来源能力、定时运行或成品发布门槛。"
+  },
+  "checkpoints": [
+    {
+      "id": 1,
+      "status": "agree",
+      "topic": "范围、版本和授权",
+      "evidence": "只读冻结输入和192项SHA核对，累积覆盖仅两源码文件与一文档；我的写入仅评审/隔离目录。未执行部署、付费、手机设计、旧雷达或权限变更。主侧报告旧自动任务仍暂停。",
+      "limit": "Sites/GitHub当前在线状态为主侧证据；本次没有浏览器或云端回读。保存非部署版本与用户已授权的私有源码上传可继续，网站发布仍待全部成品核心验收。",
+      "main_status": "agree"
+    },
+    {
+      "id": 2,
+      "status": "agree",
+      "topic": "三待接入来源",
+      "evidence": "冻结来源注册表保留DramaWave/FreeReels/TikTok的具体缺口及启用条件，未以旧截图或第三方榜填成当前官方Top20。",
+      "limit": "不代表这三源已经接入，不代表八平台具备精确增长指标。",
+      "main_status": "agree"
+    },
+    {
+      "id": 3,
+      "status": "agree",
+      "topic": "正常公开目录、身份和口径",
+      "evidence": "独立源回放5/5及平台24/24；ReelShort仅TOP公开书架200候选具排名资格，首页发现池不混排。来源语义版本切换、发现-only、invalid均不进入可比基线；分页/身份失败保旧。其他平台约值/目录模式与整数模式分开。",
+      "limit": "这是冻结代码和已清理真实样本的离线回放，不是我现场采集或证明平台全集；官网整数也不是独立测量的真实观看事件。",
+      "main_status": "agree"
+    },
+    {
+      "id": 4,
+      "status": "agree",
+      "topic": "成功缓存与尝试状态",
+      "evidence": "冻结API及隔离检查区分最近成功观测、当前尝试/失败和链接核对时间；失败不改旧成功时钟或覆盖旧版。跨范围结果保护与既有队列隔离保持。",
+      "limit": "主侧真实Reel小时榜和ShortMax超时保旧另记为主侧实跑证据，不当作我的浏览器验收。",
+      "main_status": "agree"
+    },
+    {
+      "id": 5,
+      "status": "conditional",
+      "topic": "有证据的简介分析",
+      "evidence": "原文evidence哈希及所选observation refs独立于计数版本；按ID/原名/语种核对，历史回看选择的原文。逐字quote与来源限制、无简介不作剧情判断、平台经营者和作品制作方分开已有代码及隔离证据。英语15真实样本质量为质量搭档证据。纠正文档明确按当前official-evidence-rules-v2重新解释历史原文。",
+      "conditions": [
+        "非英语真实样本质量尚未完成，不能称不同语言的分析均通过。",
+        "历史原规则输出重放未实现：当前仅保留历史原文，使用当前规则解释，不缓存或重放当时旧规则结果。若下一轮仍要求规则输出可重放，须另行明确范围并实现验收。"
+      ],
+      "counted_as_agree": false,
+      "critical_blocker": false,
+      "main_status": "conditional"
+    },
+    {
+      "id": 6,
+      "status": "agree",
+      "topic": "指南和冷启动证据",
+      "evidence": "本机/guide与兼容alias对应正确静态资产，首访、重定向、Worker启动分段测量保留。原164秒现象未复现；本地Worker热重启503和稳定旧API410分开登记。",
+      "limit": "没有宣称原164秒根因已解决，也没有宣称云端新版冷启动或调度已通过。",
+      "main_status": "agree"
+    },
+    {
+      "id": 7,
+      "status": "agree",
+      "topic": "无Codex依赖的运行包",
+      "evidence": "冻结纯Node24构建运行包与源码包边界清楚；读取的运行搭档证据包含同机隔离r2正式17/17，未变启动器、路由、资源、种子、锁与重启项有哈希继承依据，r5真实CLI4/4。",
+      "limit": "上述CLI是运行搭档实跑，本次我未重做其整套启动器；没有另一台物理电脑或完整npm首次安装验收。预构建包直接运行不要求npm/Codex，不以同机测试冒称异机通过。",
+      "main_status": "agree"
+    },
+    {
+      "id": 8,
+      "status": "agree",
+      "topic": "一致备份、目标保护和失败恢复",
+      "evidence": "r5独立depth19/19及我编写的定向5/5：外来目标拒绝且字节不变；空目录恢复20行20入口并撤销旧writer/自动；合法旧库保留；并发sentinel不覆盖且本次manifest/pending清理；安装失败准确回滚原库且无staged WAL/SHM。",
+      "limit": "隔离资料与内存/文件夹具测试，没有生产库写入；恢复后保留旧任务审计、废止旧lease并关闭自动，不承诺所有崩溃点原游标无损续抓。",
+      "main_status": "agree"
+    },
+    {
+      "id": 9,
+      "status": "agree",
+      "topic": "历史性能与永久档案",
+      "evidence": "真实小库与隔离10万条压力基准规模分开记录，SQL p50/p95用于判断读取风险；没有为未成立瓶颈裁剪永久观测或强制全库迁移。",
+      "limit": "约19ms压力查询只说明SQL层；不等于JSON序列化、传输、浏览器解析和渲染性能通过。下一轮须量board/history响应体及80历史映射体积，再验证最小public history投影。",
+      "main_status": "agree"
+    },
+    {
+      "id": 10,
+      "status": "agree",
+      "topic": "冻结独立复核和诚实交付",
+      "evidence": "主侧唯一源码写入；独立复核固定r2+r5+doc，原缺陷留存、受影响回归重新运行。设计票与实施票、独立运行与其他搭档/主侧实跑分开。未完成来源、语言、云端、异机和日周成品目标单列。",
+      "limit": "本次可收口基础版本、源码包与证据；不代表每日稳定官方调度、真实24h/168h榜和全部原片播放已验收。",
+      "main_status": "agree"
+    }
+  ],
+  "independent_execution": {
+    "base_r2_suites": {
+      "verify_owned": "26/26",
+      "verify_platforms": "24/24",
+      "verify_depth_then": "16/16",
+      "verify_source_depth": "5/5",
+      "unique_base_checks": 71,
+      "report": "../review-v6-r2/builtin-test-summary.json"
+    },
+    "latest_r5_affected_suite": {
+      "verify_depth": "19/19",
+      "report": "depth-summary.json"
+    },
+    "effective_builtin_coverage": {
+      "checks": 74,
+      "passed": 74,
+      "basis": "26+24+5由本次未变化模块的独立r2运行继承，depth16由r5重新执行的19替代；不是所有74在r5全套重跑，也不重复合计71+19。"
+    },
+    "custom_targeted_regressions": {
+      "checks": 5,
+      "passed": 5,
+      "report": "targeted-backup-results.json",
+      "script": "targeted-backup-regressions.mjs"
+    },
+    "official_source_network_requests": 0,
+    "production_database_writes": 0,
+    "browser_operations": 0,
+    "source_edits": 0,
+    "deployment_operations": 0,
+    "recursive_agents": 0
+  },
+  "reviewed_other_evidence": {
+    "runtime_report": "../portable-check/正式r5定向收口评审.json",
+    "runtime_r5_actual": "../portable-check/runtime-r5-备份定向实际验收.json",
+    "runtime_r5_actual_result": "4/4",
+    "runtime_manifest_sha256": "4f66f9dea3e8a36eb636fdd929187def5b5edc5d539aadf0b7c85b447c98e355",
+    "runtime_inheritance": "r2正式17/17及r4不受backup-finally影响的目标/恢复测试由运行搭档记录；r4两项pending残留失败不抹去，r5受影响路径通过后取代。",
+    "analysis_quality": "英语目录15实样通过为质量搭档证据；本次未独立做非英语样本。",
+    "main_live_flow": "主侧报告Reel02:14观测完成：hour20行、20第一集页面身份、基线01:22实际0.87h。ShortMax本轮官网超时保旧，未计成功。",
+    "media_playback": "本次没有媒体播放；官方页面身份通过不等同免费全集或实际播放。"
+  },
+  "resolved_findings": [
+    {
+      "id": "restore_foreign_existing_target",
+      "severity": "P2",
+      "prior": "r2接受外来SQLite目标并替换，只保留旧文件。",
+      "r5": "先验证项目目标，外来目标原字节/记录保持。",
+      "independent_recheck": "targeted-backup-results第1项"
+    },
+    {
+      "id": "backup_check_then_rename_race",
+      "severity": "P2",
+      "prior": "r2初次exists检查后rename可覆盖随后出现的目标。",
+      "r5": "manifest wx占位+COPYFILE_EXCL，竞态目标不覆盖，失败仅清理本次产物。",
+      "independent_recheck": "targeted-backup-results第4项"
+    },
+    {
+      "id": "backup_pending_sidecars",
+      "severity": "P2",
+      "prior": "r4成功/拒绝路径仍留下pending WAL/SHM，为运行搭档发现。",
+      "r5": "finally清理pending主文件/WAL/SHM，定向成功与竞态拒绝通过。",
+      "independent_recheck": "depth19及targeted第4项；运行搭档r5真实CLI4/4"
+    }
+  ],
+  "remaining_limits": [
+    "第5非英语真实样本与旧规则输出重放条件未完成，不计同意。",
+    "DramaWave/FreeReels/TikTok仍未接入；约值与目录不能产生精确增长。",
+    "实际官网计数是同字段公开数值变化，不保证真实观看事件或全平台全集。",
+    "云端未部署，稳定新官方定时、24h和168h成品链路未最终验收。",
+    "同机独立运行不替代异机测试；SQL压力不替代完整前端性能。",
+    "下一轮需确定核心可增长来源和权威生产库；既有30分钟模式不能保证任意手动点击都有1h±10分钟基线。"
+  ],
+  "next_round_plan": "../review-plan/成品目标_下一轮10点草案.json",
+  "final_result": "独立最终实施票9/10达到本轮90%门槛；当前冻结基础范围没有遗留关键阻断。可完成非部署源码版本及已授权私有源码交付。第5保留条件；全部日/小时/周成品核心验收后才可发布，下一轮草案仍需主侧明确票及来源scope。",
+  "joint_agreements": 9,
+  "joint_agreement_rate": 0.9,
+  "delivery_source_commit": "bfe11ee3b1773e0d2b83ab0ab1c5f24eed777f97",
+  "goal_status": "active; full daily/hourly/weekly product not completed",
+  "publication_allowed_now": false
+}
