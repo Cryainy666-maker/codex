@@ -1,0 +1,12 @@
+{
+  "site_version": 5,
+  "source_commit": "11f34518b372d9cafc2e6be4190046b08efd96d0",
+  "archive": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\outputs\\v5_多平台_20261014\\海外短剧每日榜单_本地源码包_v5_20261014.zip",
+  "archive_bytes": 5254705,
+  "archive_sha256": "f8df6459b21cd0e8c42429b4454d5c6d2bad84efea21a5c460c55e751a6c1305",
+  "file_count": 180,
+  "integrity_passed": true,
+  "runtime_state_or_credentials_included": false,
+  "original_vendor_javascript_included": false,
+  "snapshot": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v5_多平台_20261014\\upload-snapshot"
+}

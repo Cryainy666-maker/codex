@@ -1,0 +1,3919 @@
+{
+  "catalog": {
+    "platform": "dramabox",
+    "language": "en-page",
+    "source_kind": "official_catalog",
+    "source_url": "https://www.dramabox.com/browse/0",
+    "rows": [
+      {
+        "platform": "dramabox",
+        "work_id": "41000100714",
+        "language": "en",
+        "original_title": "Profit Prophecy",
+        "episodes": 60,
+        "tags": [
+          "Modern",
+          "The Chosen One"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000100714/Profit-Prophecy",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 10
+          }
+        ],
+        "native_rank": 10,
+        "counter": {
+          "value": 18900,
+          "raw_display": "18.9K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 18857,
+          "followCount": null,
+          "viewCountDisplay": "18.9K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000100714/Profit-Prophecy",
+          "identity_read_at": "2026-10-14T12:14:41.265Z"
+        },
+        "synopsis": "They say the chances of winning the lottery are the same as getting struck by lightning. So it'd be nut and absurd to have both happen to you, right? You're broke. You're abandoned. You're kicked out of your girl's house by her all-about-political image father. You've reached rock bottom. Lightning strikes. You are different now. You're gonna make all rich, spoiled folks respect you, envy you, or even better, fear you.",
+        "id": "dramabox:en:41000100714"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "41000102472",
+        "language": "en",
+        "original_title": "Fortunes Unveiled: My Husband Is a Big Shot",
+        "episodes": 89,
+        "tags": [
+          "Modern",
+          "Family Intrigue"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000102472/Fortunes-Unveiled-My-Husband-Is-a-Big-Shot",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 19
+          }
+        ],
+        "native_rank": 19,
+        "counter": {
+          "value": 14400,
+          "raw_display": "14.4K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 14401,
+          "followCount": null,
+          "viewCountDisplay": "14.4K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000102472/Fortunes-Unveiled-My-Husband-Is-a-Big-Shot",
+          "identity_read_at": "2026-10-14T12:14:42.058Z"
+        },
+        "synopsis": "On the first day of Chinese New Year, Jay Wade pays a visit to his wife's family, only to be ill-treated with contempt. Little do they know that Jay is, in fact, the chairman of Win Corp, one of the top ten companies in the world.",
+        "id": "dramabox:en:41000102472"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "41000102810",
+        "language": "en",
+        "original_title": "Return of the Dominant Queen",
+        "episodes": 65,
+        "tags": [
+          "Strong Female Lead",
+          "Single Mom"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000102810/Return-of-the-Dominant-Queen",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 21
+          }
+        ],
+        "native_rank": 21,
+        "counter": {
+          "value": 10500,
+          "raw_display": "10.5K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 10490,
+          "followCount": null,
+          "viewCountDisplay": "10.5K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000102810/Return-of-the-Dominant-Queen",
+          "identity_read_at": "2026-10-14T12:14:42.254Z"
+        },
+        "synopsis": "Layla Moore, formerly the second-in-command at Seradel Palace, moved to Redville with her daughter, Clara Moore. Six months ago, Clara married Harry Chase, who has subjected her to abuse and violence. Not only is Harry a poor husband, but he also conspires with a bandit named Michael Kane for personal gain. As word of their schemes spreads, Layla returns to Seradel, reclaiming her throne as queen to save her daughter and thwart Michael's conspiracy once and for all.",
+        "id": "dramabox:en:41000102810"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "41000102839",
+        "language": "en",
+        "original_title": "A Breath Away From Forever",
+        "episodes": 104,
+        "tags": [
+          "Second Chance",
+          "Single Mom"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000102839/A-Breath-Away-From-Forever",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 20
+          }
+        ],
+        "native_rank": 20,
+        "counter": {
+          "value": 10000,
+          "raw_display": "10.0K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 10040,
+          "followCount": null,
+          "viewCountDisplay": "10.0K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000102839/A-Breath-Away-From-Forever",
+          "identity_read_at": "2026-10-14T12:14:42.057Z"
+        },
+        "synopsis": "Five years ago, Callista Summers rescued Jeremiah Fuller when he was drugged. She then pursued her career abroad, driven by her initial self-doubt as a housekeeper. Over time, Callista became a renowned designer and a devoted mother to her son, Scotty Fuller. When she learns of Jeremiah’s kidney failure, she selflessly returns to donate her kidney, saving him once more. However, misunderstandings breed animosity between them.",
+        "id": "dramabox:en:41000102839"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "41000102849",
+        "language": "en",
+        "original_title": "The Unrivaled Overlord",
+        "episodes": 93,
+        "tags": [
+          "War God",
+          "Modern"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000102849/The-Unrivaled-Overlord",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 18
+          }
+        ],
+        "native_rank": 18,
+        "counter": {
+          "value": 12900,
+          "raw_display": "12.9K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 12866,
+          "followCount": null,
+          "viewCountDisplay": "12.9K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000102849/The-Unrivaled-Overlord",
+          "identity_read_at": "2026-10-14T12:14:42.075Z"
+        },
+        "synopsis": "Theo Larsen, alias the Overlord, commands a Wolf Army of a million strong. Shrouding his identity, he ties the knot with Sarah Welsh, the daughter of the prosperous Welsh family, securing the future of Glory Group before ascending to the pinnacle of his life.",
+        "id": "dramabox:en:41000102849"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "41000104164",
+        "language": "en",
+        "original_title": "Ascension to the Lost Throne",
+        "episodes": 87,
+        "tags": [
+          "War God",
+          "Modern"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000104164/Ascension-to-the-Lost-Throne",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 14
+          }
+        ],
+        "native_rank": 14,
+        "counter": {
+          "value": 12300,
+          "raw_display": "12.3K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 12309,
+          "followCount": null,
+          "viewCountDisplay": "12.3K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000104164/Ascension-to-the-Lost-Throne",
+          "identity_read_at": "2026-10-14T12:14:41.768Z"
+        },
+        "synopsis": "After defeating the Killer Sect, the Lord of War, Harry White, is forced to leave the War Sect with his wife due to family conflicts. Unexpectedly, the Killer Sect rejuvenates and collaborates with Harry’s brother, John White, to take him down. Even Harry’s wife betrays him and stands against him. Thanks to Mary Norris, Harry stands a chance to win this battle.",
+        "id": "dramabox:en:41000104164"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "41000105010",
+        "language": "en",
+        "original_title": "Her Journey Beyond the Script",
+        "episodes": 80,
+        "tags": [
+          "Strong Female Lead",
+          "Palace Intrigue"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000105010/-Her-Journey-Beyond-the-Script",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 15
+          }
+        ],
+        "native_rank": 15,
+        "counter": {
+          "value": 13500,
+          "raw_display": "13.5K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 13542,
+          "followCount": null,
+          "viewCountDisplay": "13.5K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000105010/-Her-Journey-Beyond-the-Script",
+          "identity_read_at": "2026-10-14T12:14:41.694Z"
+        },
+        "synopsis": "Charlotte Chase has been whisked into a romance novel! Unfortunately, she takes the role of the antagonist whose every move and decision is rife with… well, stupidity. It is apparent that \"Charlotte Chase\" was only written to show how much better the Female Lead is. Her inescapable ending, as decided by the book, is death.Charlotte knows she has to get out of the Male Lead, Fred's, life before she is dragged into a whirlwind of power plays and conspiracies.",
+        "id": "dramabox:en:41000105010"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "41000105758",
+        "language": "en",
+        "original_title": "Queen of the Battlefield: Her Return to Glory",
+        "episodes": 91,
+        "tags": [
+          "Family Bonds",
+          "Strong Female Lead"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000105758/Queen-of-the-Battlefield-Her-Return-to-Glory",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 7
+          }
+        ],
+        "native_rank": 7,
+        "counter": {
+          "value": 15700,
+          "raw_display": "15.7K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 15713,
+          "followCount": null,
+          "viewCountDisplay": "15.7K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000105758/Queen-of-the-Battlefield-Her-Return-to-Glory",
+          "identity_read_at": "2026-10-14T12:14:40.804Z"
+        },
+        "synopsis": "Sophie Devin uses her formidable strength to defend the nation in honor of her father and brother, who lost their lives on the battlefield. However, for the sake of assuring her mother, she promises to hide her capabilities and stop involving herself in the battles. Instead, she marries Blake Jaffe, the man her mother has chosen for her, and embraces a life as an ordinary woman. On their wedding day, Blake leaves for a mission and returns only a year later.",
+        "id": "dramabox:en:41000105758"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "41000105764",
+        "language": "en",
+        "original_title": "Love The Way You Lie",
+        "episodes": 59,
+        "tags": [
+          "Love After Marriage",
+          "Revenge"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000105764/Love-The-Way-You-Lie",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 3
+          }
+        ],
+        "native_rank": 3,
+        "counter": {
+          "value": 18200,
+          "raw_display": "18.2K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 18185,
+          "followCount": null,
+          "viewCountDisplay": "18.2K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000105764/Love-The-Way-You-Lie",
+          "identity_read_at": "2026-10-14T12:14:40.527Z"
+        },
+        "synopsis": "Molly’s sister didn’t just swipe her boyfriend Connor—she also snatched her inheritance, leaving Molly high and dry. Fueled by alcohol and vengeance, Molly hatches a wild plan: seduce Connor’s attractive uncle, Adrian. Little does she know, her half-baked scheme works a little too well, because Adrian soon finds himself head over heels for Molly.",
+        "id": "dramabox:en:41000105764"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "41000106089",
+        "language": "en",
+        "original_title": "Spoiled by Four Billionaires",
+        "episodes": 54,
+        "tags": [
+          "Family Bonds",
+          "Strong Female Lead"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000106089/Spoiled-by-Four-Billionaires",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 11
+          }
+        ],
+        "native_rank": 11,
+        "counter": {
+          "value": 17200,
+          "raw_display": "17.2K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 17180,
+          "followCount": null,
+          "viewCountDisplay": "17.2K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000106089/Spoiled-by-Four-Billionaires",
+          "identity_read_at": "2026-10-14T12:14:41.181Z"
+        },
+        "synopsis": "Yvonne, who had no family of her own, financially supported her boyfriend Josh through his college years. However, once Josh found success, he left her for Clair, a woman with deep pockets. Together, Josh and Clair made Yvonne's life miserable, not realizing that Yvonne was actually a lost daughter of the wealthy Hoffman family. When her three powerful brothers and her fiancé finally located her, they rallied to her side to help her exact revenge on Josh.",
+        "id": "dramabox:en:41000106089"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "41000106704",
+        "language": "en",
+        "original_title": "The Lost Heir: His Dawn of Reckoning",
+        "episodes": 96,
+        "tags": [
+          "Divine Tycoon",
+          "Modern"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000106704/The-Lost-Heir-His-Dawn-of-Reckoning",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 8
+          }
+        ],
+        "native_rank": 8,
+        "counter": {
+          "value": 12500,
+          "raw_display": "12.5K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 12487,
+          "followCount": null,
+          "viewCountDisplay": "12.5K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000106704/The-Lost-Heir-His-Dawn-of-Reckoning",
+          "identity_read_at": "2026-10-14T12:14:40.934Z"
+        },
+        "synopsis": "Troy Levin puts his heart and soul into designing a patent and gifts it to his fiancée, hoping it will earn her commendation from Traxon Group. Unbeknownst to him, she has already betrayed him and is plotting to break his leg to curry favor with a wealthy man. To his surprise, the chairwoman of Traxon Group identifies him as her long-lost son.",
+        "id": "dramabox:en:41000106704"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "41000106749",
+        "language": "en",
+        "original_title": "Masked Magnate: The Dominant Son-in-Law (DUBBED)",
+        "episodes": 120,
+        "tags": [
+          "Son-in-Law",
+          "Modern"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000106749/Masked-Magnate-The-Dominant-Son-in-Law-DUBBED",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 6
+          }
+        ],
+        "native_rank": 6,
+        "counter": {
+          "value": 13700,
+          "raw_display": "13.7K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 13688,
+          "followCount": null,
+          "viewCountDisplay": "13.7K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000106749/Masked-Magnate-The-Dominant-Son-in-Law-DUBBED",
+          "identity_read_at": "2026-10-14T12:14:40.848Z"
+        },
+        "synopsis": "After being reunited with his biological father, Chris Bell assumes the CEO position at the Olgow branch of Apex Group. However, at his father-in-law's birthday party, he faces rejection from the family table, labeled as a useless live-in son-in-law. His challenges escalate as his wife faces disdain alongside him, a suitor tries to take her away, developers attempt to forcibly demolish their home, and his daughter falls victim to a brutal attack by a wealthy man.",
+        "id": "dramabox:en:41000106749"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "41000107530",
+        "language": "en",
+        "original_title": "All My Love, All for You",
+        "episodes": 70,
+        "tags": [
+          "Family Bonds",
+          "Love After Marriage"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000107530/All-My-Love-All-for-You",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 9
+          }
+        ],
+        "native_rank": 9,
+        "counter": {
+          "value": 12500,
+          "raw_display": "12.5K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 12461,
+          "followCount": null,
+          "viewCountDisplay": "12.5K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000107530/All-My-Love-All-for-You",
+          "identity_read_at": "2026-10-14T12:14:41.414Z"
+        },
+        "synopsis": "To raise money for her tuition, Mona Leed works as a courier, where she meets Jim Judd and unexpectedly becomes pregnant. Her family, however, plans to marry her off to an older man in exchange for 500 thousand dollars. Determined to escape her family’s control, Mona decides to keep the baby and refuses the arranged marriage. Learning of her situation and recognizing Mona’s innocence, Jim steps in, bringing her home and caring for her.",
+        "id": "dramabox:en:41000107530"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "41000107542",
+        "language": "en",
+        "original_title": "The Best Mistake Ever",
+        "episodes": 57,
+        "tags": [
+          "Billionaire",
+          "Love Triangle"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000107542/The-Best-Mistake-Ever",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 13
+          }
+        ],
+        "native_rank": 13,
+        "counter": {
+          "value": 18500,
+          "raw_display": "18.5K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 18549,
+          "followCount": null,
+          "viewCountDisplay": "18.5K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000107542/The-Best-Mistake-Ever",
+          "identity_read_at": "2026-10-14T12:14:41.818Z"
+        },
+        "synopsis": "A nerdy but smart girl, NIA, has a one night stand with billion-dollar fashion empire Owner, JAMES, and he mistakes Nia’s best friend, SELINE, for the girl he found himself infatuated and had relations with. As Seline and Nia serve as his first and second assistant, the web of friendship and love gets beyond entangled…",
+        "id": "dramabox:en:41000107542"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "41000107757",
+        "language": "en",
+        "original_title": "How to Divorce a Billionaire",
+        "episodes": 60,
+        "tags": [
+          "Second Chance",
+          "Love After Marriage"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000107757/How-to-Divorce-a-Billionaire",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 12
+          }
+        ],
+        "native_rank": 12,
+        "counter": {
+          "value": 18900,
+          "raw_display": "18.9K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 18851,
+          "followCount": null,
+          "viewCountDisplay": "18.9K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000107757/How-to-Divorce-a-Billionaire",
+          "identity_read_at": "2026-10-14T12:14:41.193Z"
+        },
+        "synopsis": "A female lawyer is unexpectedly hired by her estranged billionaire husband to be his divorce attorney. Amidst a series of misunderstandings, they rediscover their feelings for each other.",
+        "id": "dramabox:en:41000107757"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "41000110515",
+        "language": "en",
+        "original_title": "Escape With Boss's Baby",
+        "episodes": 53,
+        "tags": [
+          "Billionaire",
+          "Hidden Identity"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000110515/Escape-With-Bosss-Baby",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 2
+          }
+        ],
+        "native_rank": 2,
+        "counter": {
+          "value": 16700,
+          "raw_display": "16.7K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 16694,
+          "followCount": null,
+          "viewCountDisplay": "16.7K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000110515/Escape-With-Bosss-Baby",
+          "identity_read_at": "2026-10-14T12:14:40.526Z"
+        },
+        "synopsis": "Hermione Garcia is a famous computer genius and the heiress to the Garcia family,the wealthiest family in the South. She falls in love with Chris Evans, the President of LM Corporation, after he saves her at a banquet three years ago. To seek a genuine connection, Hermione conceals her identity and takes on the role of Chris's chief secretary, secretly dating him for three years.",
+        "id": "dramabox:en:41000110515"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000013481",
+        "language": "en",
+        "original_title": "Silence! Boss Lady Speaks",
+        "episodes": 63,
+        "tags": [
+          "Strong Female Lead",
+          "Revenge"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/42000013481/Silence-Boss-Lady-Speaks",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 16
+          }
+        ],
+        "native_rank": 16,
+        "counter": {
+          "value": 11400,
+          "raw_display": "11.4K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 11381,
+          "followCount": null,
+          "viewCountDisplay": "11.4K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/42000013481/Silence-Boss-Lady-Speaks",
+          "identity_read_at": "2026-10-14T12:14:41.690Z"
+        },
+        "synopsis": "Eleanor, a reclusive heiress returning from Africa, is mistaken for a penniless charity worker and publicly humiliated by her ex and his family. But when a mysterious CEO, Sebastian, sees something rare in her and proposes marriage, their union sends shockwaves through high society. As her enemies push too far, Eleanor fights back—revealing her true identity as Thunder Lady, the secret CEO of the world’s most powerful investment syndicate.",
+        "id": "dramabox:en:42000013481"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000013483",
+        "language": "en",
+        "original_title": "Revenge Puck",
+        "episodes": 56,
+        "tags": [
+          "Revenge",
+          "Contract Lover"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/42000013483/Revenge-Puck",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 17
+          }
+        ],
+        "native_rank": 17,
+        "counter": {
+          "value": 10700,
+          "raw_display": "10.7K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 10663,
+          "followCount": null,
+          "viewCountDisplay": "10.7K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/42000013483/Revenge-Puck",
+          "identity_read_at": "2026-10-14T12:14:42.081Z"
+        },
+        "synopsis": "Lucy has just been cheated on and dumped by her ex-boyfriend and hockey star Adam. She makes a deal to fake date his biggest hockey rival, Blake, to throw off his game until the end of the playoffs.",
+        "id": "dramabox:en:42000013483"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000018529",
+        "language": "en",
+        "original_title": "Tempest：The Last Mecha",
+        "episodes": 58,
+        "tags": [
+          "The Chosen One",
+          "Sci-Fi"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/42000018529/Tempest%EF%BC%9AThe-Last-Mecha",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 1
+          }
+        ],
+        "native_rank": 1,
+        "counter": {
+          "value": 11300,
+          "raw_display": "11.3K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 11318,
+          "followCount": null,
+          "viewCountDisplay": "11.3K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/42000018529/Tempest%EF%BC%9AThe-Last-Mecha",
+          "identity_read_at": "2026-10-14T12:14:40.475Z"
+        },
+        "synopsis": "Broken by his parents' deaths, Colt Thorne, the Mech King, hides as a lowly janitor after being saved by Freya. But when Freya, the woman he secretly loves, is betrayed and forced into a lethal mech duel, Colt must unleash his hidden identity. Unlocking his legendary 100% Neural Sync, he commands The Tempest to crush his enemies and save the world from an extinction-level alien swarm!",
+        "id": "dramabox:en:42000018529"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000024788",
+        "language": "en",
+        "original_title": "Wet Hot Summer with the Boy I Lost",
+        "episodes": 60,
+        "tags": [
+          "Forbidden Love",
+          "Love Triangle"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/42000024788/Wet-Hot-Summer-with-the-Boy-I-Lost",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 5
+          }
+        ],
+        "native_rank": 5,
+        "counter": {
+          "value": 13300,
+          "raw_display": "13.3K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 13255,
+          "followCount": null,
+          "viewCountDisplay": "13.3K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/42000024788/Wet-Hot-Summer-with-the-Boy-I-Lost",
+          "identity_read_at": "2026-10-14T12:14:40.849Z"
+        },
+        "synopsis": "On the last day of school, Skye bets her biggest bully she'll lose her virginity to the hottest guy, Luke, over the summer. But shy Skye has never even been kissed. When her irresistibly hot neighbor Grayson offers to teach her how to win Luke over, sparks fly between them instead. Soon, Skye realizes the one guy she swore she'd never want is the one she can't resist.",
+        "id": "dramabox:en:42000024788"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000025248",
+        "language": "en",
+        "original_title": "Betrothed to a Beggar, Crowned a Dragon Queen",
+        "episodes": 45,
+        "tags": [
+          "Revenge",
+          "Forbidden Love"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/42000025248/Betrothed-to-a-Beggar-Crowned-a-Dragon-Queen",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 4
+          }
+        ],
+        "native_rank": 4,
+        "counter": {
+          "value": 18500,
+          "raw_display": "18.5K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 18493,
+          "followCount": null,
+          "viewCountDisplay": "18.5K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/42000025248/Betrothed-to-a-Beggar-Crowned-a-Dragon-Queen",
+          "identity_read_at": "2026-10-14T12:14:40.552Z"
+        },
+        "synopsis": "Betrayed by her fiancé and mocked by her family, Lyra chooses a penniless, hornless stranger as her destined mate. But \"Ethan\" is actually Aurelian, the legendary Dragon God in disguise. As jealous Astrid turns to forbidden magic and deadly enemies close in, Lyra must fight for love, dignity, and her true power—until the discarded daughter rises from humiliation to become the Dragon Queen.",
+        "id": "dramabox:en:42000025248"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000027595",
+        "language": "en",
+        "original_title": "Breaking My Mafia Bodyguard",
+        "episodes": 51,
+        "tags": [
+          "Forbidden Love",
+          "Mafia"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000027595/Breaking-My-Mafia-Bodyguard",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 9
+          }
+        ],
+        "native_rank": 9,
+        "counter": {
+          "value": 11700,
+          "raw_display": "11.7K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 5791,
+          "viewCountDisplay": "11.7K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "When rebellious mafia heiress Tara is placed under the watch of Christian, her father's dangerously seductive protégé and the feared Prince of the Underworld, she plots to seduce him into letting her escape. But her scheme backfires when she falls for the one man she can never have.",
+        "id": "dramabox:en:42000027595"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000029564",
+        "language": "en",
+        "original_title": "Three Dragonlings and the Dawnfire Heir",
+        "episodes": 70,
+        "tags": [
+          "Strong Female Lead",
+          "Lost Child"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000029564/Three-Dragonlings-and-the-Dawnfire-Heir",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 5
+          }
+        ],
+        "native_rank": 5,
+        "counter": {
+          "value": 14100,
+          "raw_display": "14.1K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 627,
+          "viewCountDisplay": "14.1K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Betrayed by her fiancé and stepsister, who tear the Dawnfire Core from her body and cast her into the Abyssal Rift, Princess Serena survives and gives birth to three dragonlings. Five years later, she returns to reclaim her power and destroy her enemies, following a trail of magical relics into the Middle and High Realms—uncovering a conflict tied to her bloodline and the ancient Drakari.",
+        "id": "dramabox:en:42000029564"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000029769",
+        "language": "en",
+        "original_title": "My Swapped Rogue Husband is the Lycan King",
+        "episodes": 51,
+        "tags": [
+          "Family Bonds",
+          "Destined Love"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000029769/My-Swapped-Rogue-Husband-is-the-Lycan-King",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 8
+          }
+        ],
+        "native_rank": 8,
+        "counter": {
+          "value": 0,
+          "raw_display": "0",
+          "precision": "display_rounded",
+          "display_step": 1,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1073,
+          "viewCountDisplay": "0",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Gloria, a rare-blooded future Luna, is framed, killed, and reborn on her wedding day. Determined to change her fate, she abandons her cruel ex-fiancé and marries the mysterious Lycan King, Kaelen. After falling in love with him, she flees with their child to protect him, only to face her ex-fiancé’s schemes and countless misunderstandings. In a final twist, Gloria discovers that Kaelen is the father of her child, and their family of three finally reunites.",
+        "id": "dramabox:en:42000029769"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000029892",
+        "language": "en",
+        "original_title": "The Rise of the Tidal Queen",
+        "episodes": 50,
+        "tags": [
+          "Family Bonds",
+          "Strong Female Lead"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000029892/The-Rise-of-the-Tidal-Queen",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 7
+          }
+        ],
+        "native_rank": 7,
+        "counter": {
+          "value": 12700,
+          "raw_display": "12.7K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 241,
+          "viewCountDisplay": "12.7K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "As my daughter’s touch dims the sacred crystal, my handmaiden Coral declares her worthless. Sirius condemns her. But I see deception in Coral’s eyes—I will uncover the truth behind the test and reclaim my child’s legacy.",
+        "id": "dramabox:en:42000029892"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000029957",
+        "language": "en",
+        "original_title": "Deadliest Prison: The Female Warden Is My Plaything",
+        "episodes": 45,
+        "tags": [
+          "Gamified World",
+          "Monster Horde"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000029957/Deadliest-Prison-The-Female-Warden-Is-My-Plaything",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 11
+          }
+        ],
+        "native_rank": 11,
+        "counter": {
+          "value": 10900,
+          "raw_display": "10.9K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1375,
+          "viewCountDisplay": "10.9K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Falsely convicted, Noah is locked in deadly Greystone Prison, where surviving 72 hours grants freedom. He unlocks a strange system to raise icy warden Victoria’s affection. Behind brutal rules and blood‑thirsty monsters lurks the prison’s hidden will. Can Noah conquer Victoria, outwit deadly traps, and escape before being trapped forever?",
+        "id": "dramabox:en:42000029957"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000029967",
+        "language": "en",
+        "original_title": "Move Aside, I'm the True Dragon Awakener",
+        "episodes": 50,
+        "tags": [
+          "Strong Female Lead",
+          "Revenge"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000029967/Move-Aside-Im-the-True-Dragon-Awakener",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 4
+          }
+        ],
+        "native_rank": 4,
+        "counter": {
+          "value": 17400,
+          "raw_display": "17.4K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1007,
+          "viewCountDisplay": "17.4K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Celine, the legendary Dragon Awakener, hides her identity to find her missing dragon. But when a servant’s daughter steals her name and claims her power, Celine is mocked as a nobody. As the Dragon Trials begin and sparks fly with her fiancé Ellis, how long can she stay hidden before the dragons reveal the truth?",
+        "id": "dramabox:en:42000029967"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000029981",
+        "language": "en",
+        "original_title": "Addicted to My Ruthless First Love",
+        "episodes": 52,
+        "tags": [
+          "Second Chance",
+          "Forced Love"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000029981/Addicted-to-My-Ruthless-First-Love",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 7
+          }
+        ],
+        "native_rank": 7,
+        "counter": {
+          "value": 16800,
+          "raw_display": "16.8K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 3229,
+          "viewCountDisplay": "16.8K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "When talented cabaret singer COLETTE is sold to the ruthless Duke of the Underworld, she discovers her captor, the kingpin, is JULIEN—her childhood first love who has spent ten years believing she abandoned him. When Julien coerces her into a contract marriage that makes her his protected star, their bitter reunion ignites into a dangerously addictive affair, forcing them to confront the betrayal that tore them apart before their enemies destroy their second chance at love.",
+        "id": "dramabox:en:42000029981"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000030040",
+        "language": "en",
+        "original_title": "I Unmarked My Cheating Alpha",
+        "episodes": 40,
+        "tags": [
+          "Strong Female Lead",
+          "Revenge"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030040/I-Unmarked-My-Cheating-Alpha",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 6
+          }
+        ],
+        "native_rank": 6,
+        "counter": {
+          "value": 18900,
+          "raw_display": "18.9K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1171,
+          "viewCountDisplay": "18.9K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "For five years Eve waited to renew her bond with Kane and crown him Alpha King. Then she learns he and his mistress plan to have her perform the Unmarking Ritual so he can walk free. Cast out and stripped of everything, she returns to her father's pack as the true heir of the Moon Goddess line, and to Adrian, the fiance she once left behind.",
+        "id": "dramabox:en:42000030040"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000030250",
+        "language": "en",
+        "original_title": "Reborn: Swapping Back My Son from His Mistress",
+        "episodes": 30,
+        "tags": [
+          "Revenge",
+          "Betrayal"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030250/Reborn-Swapping-Back-My-Son-from-His-Mistress",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 2
+          }
+        ],
+        "native_rank": 2,
+        "counter": {
+          "value": 12600,
+          "raw_display": "12.6K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1800,
+          "viewCountDisplay": "12.6K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "As I lie dying, my sister Rose boasts she'll take my husband and my fortune. Then she reveals the truth: she swapped our babies, murdered mine, and turned the son I raised against me. But I am reborn on the day I give birth, with one chance to swap my baby back. This time, Rose, Ryan, and every lie they built will face a mother who remembers everything.",
+        "id": "dramabox:en:42000030250"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000030252",
+        "language": "en",
+        "original_title": "Ex Faked My Fertility Shots, Now He Begs While I Carry Twins",
+        "episodes": 30,
+        "tags": [
+          "Billionaire",
+          "Revenge"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030252/Ex-Faked-My-Fertility-Shots-Now-He-Begs-While-I-Carry-Twins",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 3
+          }
+        ],
+        "native_rank": 3,
+        "counter": {
+          "value": 12200,
+          "raw_display": "12.2K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1109,
+          "viewCountDisplay": "12.2K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Three years after Chloe nearly died saving Arthur, he repays her with fake fertility shots, a mistress, and a hidden son set to inherit everything. But Chloe has divorce papers, a design career waiting, and Victor, the billionaire who never stopped loving her. Arthur and Elena stole her dream of motherhood. Now Chloe is walking away, carrying twins and a revenge they never saw coming.",
+        "id": "dramabox:en:42000030252"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000030254",
+        "language": "en",
+        "original_title": "They Mocked My Zero Mana—Then I Built a Railgun",
+        "episodes": 30,
+        "tags": [
+          "Level-Up",
+          "Playing Dumb"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030254/They-Mocked-My-Zero-Mana%E2%80%94Then-I-Built-a-Railgun",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 12
+          }
+        ],
+        "native_rank": 12,
+        "counter": {
+          "value": 19500,
+          "raw_display": "19.5K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 447,
+          "viewCountDisplay": "19.5K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Judged to have zero mana, physics professor Leon is mocked as a fraud inside a magic academy. With a palm-sized sprite only he can see, he builds the arcane science system the court fears - and when duelist Seraphina finally challenges him, he answers with a railgun no spell can undo.",
+        "id": "dramabox:en:42000030254"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000030255",
+        "language": "en",
+        "original_title": "Abandoned Queen Becomes Lucifer's Bride",
+        "episodes": 30,
+        "tags": [
+          "Second Chance",
+          "Revenge"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030255/Abandoned-Queen-Becomes-Lucifers-Bride",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 9
+          }
+        ],
+        "native_rank": 9,
+        "counter": {
+          "value": 15400,
+          "raw_display": "15.4K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1297,
+          "viewCountDisplay": "15.4K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Queen Lily is murdered by Ella, who steals her crown and her husband King Derek. Lily strikes a deal with Lucifer, the Lord of Hell: if Derek recognizes her within seven days while she appears as a maid, she will live again; if not, she belongs to hell. Back at the palace, Lily suffers endless humiliation and learns the full cruel truth. Giving up on her unfaithful ex\u001ehusband, she accepts Lucifer’s protection.",
+        "id": "dramabox:en:42000030255"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000030256",
+        "language": "en",
+        "original_title": "Zero Worth Without Me",
+        "episodes": 42,
+        "tags": [
+          "Modern",
+          "Revenge"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000030256/Zero-Worth-Without-Me",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 1
+          }
+        ],
+        "native_rank": 1,
+        "counter": {
+          "value": 14000,
+          "raw_display": "14.0K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 193,
+          "viewCountDisplay": "14.0K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "After his treacherous wife and her lover steal his company, Ethan Ward revokes the trillion-dollar patents that built her empire. Partnering with the President instead, he mercilessly crushes the desperate duo when they attempt to forge his authorization.",
+        "id": "dramabox:en:42000030256"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000030257",
+        "language": "en",
+        "original_title": "Refuse to Be My Thieving Sister's Scapegoat Anymore",
+        "episodes": 30,
+        "tags": [
+          "Strong Female Lead",
+          "Family Intrigue"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030257/Refuse-to-Be-My-Thieving-Sisters-Scapegoat-Anymore",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 11
+          }
+        ],
+        "native_rank": 11,
+        "counter": {
+          "value": 10900,
+          "raw_display": "10.9K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 764,
+          "viewCountDisplay": "10.9K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "For twenty-five years, Evelyn has been branded a thief and forced to take the blame for her favored sister, Serena. When a stolen necklace exposes her family’s cruel deception, Evelyn gathers proof, walks away, and begins a new life filming wildlife abroad. But as Serena’s crimes unravel and regret consumes those who betrayed her, Evelyn must decide whether blood ties deserve forgiveness—or whether freedom means never looking back.",
+        "id": "dramabox:en:42000030257"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000030258",
+        "language": "en",
+        "original_title": "My Fierce General Dad Is Obsessed with Pink",
+        "episodes": 30,
+        "tags": [
+          "Family Bonds",
+          "Hidden Identity"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000030258/My-Fierce-General-Dad-Is-Obsessed-with-Pink",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 12
+          }
+        ],
+        "native_rank": 12,
+        "counter": {
+          "value": 11700,
+          "raw_display": "11.7K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 605,
+          "viewCountDisplay": "11.7K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "My father, Roland, is the kingdom's fiercest general, but he loves silk, pink bows, and crying into rose handkerchiefs. I thought marrying Victor Hargrave would protect my future. Instead, he hands my dowry to Ruby, lets her destroy my pregnancy, and mocks my father for being weak. Then Mother arrives with fifty thousand riders, and the court's prettiest joke may become Victor's nightmare.",
+        "id": "dramabox:en:42000030258"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000030259",
+        "language": "en",
+        "original_title": "My Parents Stole My Life's Work for Sister, So I Severed Ties",
+        "episodes": 30,
+        "tags": [
+          "Strong Female Lead",
+          "Revenge"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030259/My-Parents-Stole-My-Lifes-Work-for-Sister-So-I-Severed-Ties",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 5
+          }
+        ],
+        "native_rank": 5,
+        "counter": {
+          "value": 14500,
+          "raw_display": "14.5K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1368,
+          "viewCountDisplay": "14.5K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Gifted botanist Nora has long been exploited by her biased parents and hypocritical sister Chloe, who rob her of her research achievements. After the rare \"Silver Ghost Orchid\" she cultivated with her own hands was forcibly taken away and she was viciously expelled, she resolutely signed an agreement to sever all ties with the family. Little did they know that the orchid would wither and rot within 24 hours without her specially formulated nutrient solution.",
+        "id": "dramabox:en:42000030259"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000030304",
+        "language": "en",
+        "original_title": "Island Game: My CEO's Obsession",
+        "episodes": 50,
+        "tags": [
+          "Love After Marriage",
+          "Billionaire"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000030304/Island-Game-My-CEOs-Obsession",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 10
+          }
+        ],
+        "native_rank": 10,
+        "counter": {
+          "value": 19200,
+          "raw_display": "19.2K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 8165,
+          "viewCountDisplay": "19.2K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Noah is a male Omega, and nobody knows. To clear his father’s debt he sells one night on a private island in a wig and a mask, and wakes the wrong Alpha — Hawk Lawrence, his new boss. A swapped wristband sends Hawk after an impostor while Noah hides a pregnancy and his parents put a price on him. He has been sold his whole life. One man refuses to buy.",
+        "id": "dramabox:en:42000030304"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000030441",
+        "language": "en",
+        "original_title": "The Young Master's Demon Companions",
+        "episodes": 61,
+        "tags": [
+          "Transmigration",
+          "Redemption"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000030441/The-Young-Masters-Demon-Companions",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 4
+          }
+        ],
+        "native_rank": 4,
+        "counter": {
+          "value": 13700,
+          "raw_display": "13.7K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 902,
+          "viewCountDisplay": "13.7K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Student Vesper transmigrates into an otome game as the villainous eldest son fated to be killed by his four demon companions. He abandons cruelty, uses foreknowledge and warmth to heal their trauma, exposes a treasonous plot, and builds a devoted bond with them.",
+        "id": "dramabox:en:42000030441"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000030444",
+        "language": "en",
+        "original_title": "Reborn at 10：The World's Greatest Magician",
+        "episodes": 40,
+        "tags": [
+          "Rebirth",
+          "The Chosen One"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000030444/Reborn-at-10%EF%BC%9AThe-Worlds-Greatest-Magician",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 6
+          }
+        ],
+        "native_rank": 6,
+        "counter": {
+          "value": 15600,
+          "raw_display": "15.6K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 558,
+          "viewCountDisplay": "15.6K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Master illusionist Will Quinn is framed and reincarnates as overlooked heir Noah Blackwood. Using observation and strategy, he deciphers clues, turns scorn into advantage, and uncovers the conspiracy linking his past and present—restoring honor through truth.",
+        "id": "dramabox:en:42000030444"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000030502",
+        "language": "en",
+        "original_title": "My Husband Is Not You",
+        "episodes": 50,
+        "tags": [
+          "Revenge",
+          "Hidden Identity"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030502/My-Husband-Is-Not-You",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 8
+          }
+        ],
+        "native_rank": 8,
+        "counter": {
+          "value": 14800,
+          "raw_display": "14.8K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1851,
+          "viewCountDisplay": "14.8K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Reborn after dying heartbroken, Princess Aurelia vows never to choose Marcus, the duke who betrayed her. Instead, she picks Charles, a sharp-tongued, seemingly penniless earl—and discovers he’s the hidden heir to a powerful kingdom. As Marcus realizes he loved Aurelia all along, his desperate attempts to win her back only prove how much he has lost. This time, Aurelia will choose her own future—and the man who truly stands by her.",
+        "id": "dramabox:en:42000030502"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000030503",
+        "language": "en",
+        "original_title": "The Father-In-Law's Forbidden Commands",
+        "episodes": 42,
+        "tags": [
+          "Forbidden Love",
+          "Hidden Identity"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030503/TheFather-In-LawsForbiddenCommands",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 1
+          }
+        ],
+        "native_rank": 1,
+        "counter": {
+          "value": 13400,
+          "raw_display": "13.4K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 6861,
+          "viewCountDisplay": "13.4K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "In 1980s America, Ella secretly submits to a mysterious Master every Wednesday, desperate to calm the cravings her platonic marriage can't satisfy. But when she and her husband move into his father's mansion, she discovers the horrifying truth: her Master is her father-in-law, Lucas! Ella tries to end their forbidden affair. Lucas refuses. Now she's trapped under the same roof as her husband and the man who knows her darkest desires. How long can she hide the truth?",
+        "id": "dramabox:en:42000030503"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000030634",
+        "language": "en",
+        "original_title": "Addicted to Touching Him",
+        "episodes": 35,
+        "tags": [
+          "Forbidden Love",
+          "Redemption"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030634/Addicted-to-Touching-Him-",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 10
+          }
+        ],
+        "native_rank": 10,
+        "counter": {
+          "value": 11800,
+          "raw_display": "11.8K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1246,
+          "viewCountDisplay": "11.8K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "A national swimming team candidate cursed to die on his twenty-second birthday (Kang I-ha), and a Water God whose senses and divine powers return only when touching him (Shin Ji-an), face a cruel fate to save each other in this fantasy redemption romance.",
+        "id": "dramabox:en:42000030634"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000030761",
+        "language": "en",
+        "original_title": "Second Life to Unmask Their Lies",
+        "episodes": 45,
+        "tags": [
+          "Revenge",
+          "Justice Served"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000030761/Second-Life-to-Unmask-Their-Lies",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 3
+          }
+        ],
+        "native_rank": 3,
+        "counter": {
+          "value": 12500,
+          "raw_display": "12.5K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 100,
+          "viewCountDisplay": "12.5K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "A staged “car accident” leaves Sloane Reed as a wheelchair‑bound “victim”. Claire Carter sacrifices her wealth and takes loans to cover her treatment, believing she is atoning for her husband Victor Drake’s fault. She discovers their deception when she sees Sloane stand and laugh at her with Victor before she dies. Reborn the day Sloane moves into her home, Claire vows to make the pair face their comeuppance.",
+        "id": "dramabox:en:42000030761"
+      },
+      {
+        "platform": "dramabox",
+        "work_id": "42000030763",
+        "language": "en",
+        "original_title": "Reborn Vows: Beyond Deception to Success",
+        "episodes": 79,
+        "tags": [
+          "Military",
+          "Love After Marriage"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000030763/Reborn-Vows-Beyond-Deception-to-Success",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 2
+          }
+        ],
+        "native_rank": 2,
+        "counter": {
+          "value": 18400,
+          "raw_display": "18.4K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 204,
+          "viewCountDisplay": "18.4K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Reborn at 18, genius researcher Claire Hayes evades Dylan Benson’s betrayal. A blind‑date mix‑up brings her a flash‑marriage with Mariton‑stationed Miles Hayes. On Mariton Island, their contractual marriage deepens into real love through trials. Claire becomes Deputy Director of Mariton Institute, living a rewarding life with Miles in career, love and family.",
+        "id": "dramabox:en:42000030763"
+      }
+    ],
+    "coverage": {
+      "kind": "homepage_and_catalogue_pages",
+      "label": "官网书架及目录前2页",
+      "pages_read": 2,
+      "total_pages": 250,
+      "homepage_candidates": 21,
+      "homepage_discovered": 21,
+      "homepage_without_verified_language": 0,
+      "rank_scope": "本次公开候选范围",
+      "candidate_count": 45,
+      "read_complete": true,
+      "platform_catalogue_complete": false,
+      "homepage_new_unique": 21,
+      "started_at": "2026-10-14T12:14:39.742Z",
+      "completed_at": "2026-10-14T12:14:42.255Z",
+      "max_capture_span_seconds": 300
+    },
+    "metric": {
+      "field": "viewCountDisplay",
+      "label": "官网展示量（约）",
+      "ranking_mode": "counter",
+      "precision": "display_rounded",
+      "growth_supported": false,
+      "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+      "meaning": "按官网原始展示量约值排序，并列按作品ID；不将原始字段换算成播放或小时变化。"
+    },
+    "id": "dramabox:e56417587bab6e511d51dc9b",
+    "fingerprint": "e56417587bab6e511d51dc9b7e1dabb16954007fd7b38eda96c15c5d8b83f703",
+    "first_captured_at": "2026-10-14T12:14:42.255Z"
+  },
+  "observed_at": "2026-10-14T12:14:42.255Z",
+  "entries": [
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "41000100714",
+        "language": "en",
+        "original_title": "Profit Prophecy",
+        "episodes": 60,
+        "tags": [
+          "Modern",
+          "The Chosen One"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000100714/Profit-Prophecy",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 10
+          }
+        ],
+        "native_rank": 10,
+        "counter": {
+          "value": 18900,
+          "raw_display": "18.9K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 18857,
+          "followCount": null,
+          "viewCountDisplay": "18.9K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000100714/Profit-Prophecy",
+          "identity_read_at": "2026-10-14T12:14:41.265Z"
+        },
+        "synopsis": "They say the chances of winning the lottery are the same as getting struck by lightning. So it'd be nut and absurd to have both happen to you, right? You're broke. You're abandoned. You're kicked out of your girl's house by her all-about-political image father. You've reached rock bottom. Lightning strikes. You are different now. You're gonna make all rich, spoiled folks respect you, envy you, or even better, fear you.",
+        "id": "dramabox:en:41000100714"
+      },
+      "entry": {
+        "work_id": "41000100714",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Profit Prophecy",
+        "url": "https://www.dramabox.com/video/41000100714_Profit-Prophecy/552044747_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/41000100714_Profit-Prophecy/552044747_Episode-1",
+        "evidence_title": "Profit Prophecy Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T12:14:43.491Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "41000102472",
+        "language": "en",
+        "original_title": "Fortunes Unveiled: My Husband Is a Big Shot",
+        "episodes": 89,
+        "tags": [
+          "Modern",
+          "Family Intrigue"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000102472/Fortunes-Unveiled-My-Husband-Is-a-Big-Shot",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 19
+          }
+        ],
+        "native_rank": 19,
+        "counter": {
+          "value": 14400,
+          "raw_display": "14.4K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 14401,
+          "followCount": null,
+          "viewCountDisplay": "14.4K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000102472/Fortunes-Unveiled-My-Husband-Is-a-Big-Shot",
+          "identity_read_at": "2026-10-14T12:14:42.058Z"
+        },
+        "synopsis": "On the first day of Chinese New Year, Jay Wade pays a visit to his wife's family, only to be ill-treated with contempt. Little do they know that Jay is, in fact, the chairman of Win Corp, one of the top ten companies in the world.",
+        "id": "dramabox:en:41000102472"
+      },
+      "entry": {
+        "work_id": "41000102472",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Fortunes Unveiled: My Husband Is a Big Shot",
+        "url": "https://www.dramabox.com/video/41000102472_Fortunes-Unveiled-My-Husband-Is-a-Big-Shot/566962433_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/41000102472_Fortunes-Unveiled-My-Husband-Is-a-Big-Shot/566962433_Episode-1",
+        "evidence_title": "Fortunes Unveiled: My Husband Is a Big Shot Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T12:14:44.474Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "41000105758",
+        "language": "en",
+        "original_title": "Queen of the Battlefield: Her Return to Glory",
+        "episodes": 91,
+        "tags": [
+          "Family Bonds",
+          "Strong Female Lead"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000105758/Queen-of-the-Battlefield-Her-Return-to-Glory",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 7
+          }
+        ],
+        "native_rank": 7,
+        "counter": {
+          "value": 15700,
+          "raw_display": "15.7K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 15713,
+          "followCount": null,
+          "viewCountDisplay": "15.7K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000105758/Queen-of-the-Battlefield-Her-Return-to-Glory",
+          "identity_read_at": "2026-10-14T12:14:40.804Z"
+        },
+        "synopsis": "Sophie Devin uses her formidable strength to defend the nation in honor of her father and brother, who lost their lives on the battlefield. However, for the sake of assuring her mother, she promises to hide her capabilities and stop involving herself in the battles. Instead, she marries Blake Jaffe, the man her mother has chosen for her, and embraces a life as an ordinary woman. On their wedding day, Blake leaves for a mission and returns only a year later.",
+        "id": "dramabox:en:41000105758"
+      },
+      "entry": {
+        "work_id": "41000105758",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Queen of the Battlefield: Her Return to Glory",
+        "url": "https://www.dramabox.com/video/41000105758_Queen-of-the-Battlefield-Her-Return-to-Glory/578625142_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/41000105758_Queen-of-the-Battlefield-Her-Return-to-Glory/578625142_Episode-1",
+        "evidence_title": "Queen of the Battlefield: Her Return to Glory Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T12:14:44.434Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "41000105764",
+        "language": "en",
+        "original_title": "Love The Way You Lie",
+        "episodes": 59,
+        "tags": [
+          "Love After Marriage",
+          "Revenge"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000105764/Love-The-Way-You-Lie",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 3
+          }
+        ],
+        "native_rank": 3,
+        "counter": {
+          "value": 18200,
+          "raw_display": "18.2K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 18185,
+          "followCount": null,
+          "viewCountDisplay": "18.2K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000105764/Love-The-Way-You-Lie",
+          "identity_read_at": "2026-10-14T12:14:40.527Z"
+        },
+        "synopsis": "Molly’s sister didn’t just swipe her boyfriend Connor—she also snatched her inheritance, leaving Molly high and dry. Fueled by alcohol and vengeance, Molly hatches a wild plan: seduce Connor’s attractive uncle, Adrian. Little does she know, her half-baked scheme works a little too well, because Adrian soon finds himself head over heels for Molly.",
+        "id": "dramabox:en:41000105764"
+      },
+      "entry": {
+        "work_id": "41000105764",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Love The Way You Lie",
+        "url": "https://www.dramabox.com/video/41000105764_Love-The-Way-You-Lie/578668219_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/41000105764_Love-The-Way-You-Lie/578668219_Episode-1",
+        "evidence_title": "Love The Way You Lie Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T12:14:44.020Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "41000106089",
+        "language": "en",
+        "original_title": "Spoiled by Four Billionaires",
+        "episodes": 54,
+        "tags": [
+          "Family Bonds",
+          "Strong Female Lead"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000106089/Spoiled-by-Four-Billionaires",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 11
+          }
+        ],
+        "native_rank": 11,
+        "counter": {
+          "value": 17200,
+          "raw_display": "17.2K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 17180,
+          "followCount": null,
+          "viewCountDisplay": "17.2K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000106089/Spoiled-by-Four-Billionaires",
+          "identity_read_at": "2026-10-14T12:14:41.181Z"
+        },
+        "synopsis": "Yvonne, who had no family of her own, financially supported her boyfriend Josh through his college years. However, once Josh found success, he left her for Clair, a woman with deep pockets. Together, Josh and Clair made Yvonne's life miserable, not realizing that Yvonne was actually a lost daughter of the wealthy Hoffman family. When her three powerful brothers and her fiancé finally located her, they rallied to her side to help her exact revenge on Josh.",
+        "id": "dramabox:en:41000106089"
+      },
+      "entry": {
+        "work_id": "41000106089",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Spoiled by Four Billionaires",
+        "url": "https://www.dramabox.com/video/41000106089_Spoiled-by-Four-Billionaires/579445393_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/41000106089_Spoiled-by-Four-Billionaires/579445393_Episode-1",
+        "evidence_title": "Spoiled by Four Billionaires Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T12:14:43.920Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "41000107542",
+        "language": "en",
+        "original_title": "The Best Mistake Ever",
+        "episodes": 57,
+        "tags": [
+          "Billionaire",
+          "Love Triangle"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000107542/The-Best-Mistake-Ever",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 13
+          }
+        ],
+        "native_rank": 13,
+        "counter": {
+          "value": 18500,
+          "raw_display": "18.5K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 18549,
+          "followCount": null,
+          "viewCountDisplay": "18.5K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000107542/The-Best-Mistake-Ever",
+          "identity_read_at": "2026-10-14T12:14:41.818Z"
+        },
+        "synopsis": "A nerdy but smart girl, NIA, has a one night stand with billion-dollar fashion empire Owner, JAMES, and he mistakes Nia’s best friend, SELINE, for the girl he found himself infatuated and had relations with. As Seline and Nia serve as his first and second assistant, the web of friendship and love gets beyond entangled…",
+        "id": "dramabox:en:41000107542"
+      },
+      "entry": {
+        "work_id": "41000107542",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "The Best Mistake Ever",
+        "url": "https://www.dramabox.com/video/41000107542_The-Best-Mistake-Ever/582167869_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/41000107542_The-Best-Mistake-Ever/582167869_Episode-1",
+        "evidence_title": "The Best Mistake Ever Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T12:14:43.523Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "41000107757",
+        "language": "en",
+        "original_title": "How to Divorce a Billionaire",
+        "episodes": 60,
+        "tags": [
+          "Second Chance",
+          "Love After Marriage"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000107757/How-to-Divorce-a-Billionaire",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 12
+          }
+        ],
+        "native_rank": 12,
+        "counter": {
+          "value": 18900,
+          "raw_display": "18.9K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 18851,
+          "followCount": null,
+          "viewCountDisplay": "18.9K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000107757/How-to-Divorce-a-Billionaire",
+          "identity_read_at": "2026-10-14T12:14:41.193Z"
+        },
+        "synopsis": "A female lawyer is unexpectedly hired by her estranged billionaire husband to be his divorce attorney. Amidst a series of misunderstandings, they rediscover their feelings for each other.",
+        "id": "dramabox:en:41000107757"
+      },
+      "entry": {
+        "work_id": "41000107757",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "How to Divorce a Billionaire",
+        "url": "https://www.dramabox.com/video/41000107757_How-to-Divorce-a-Billionaire/582468611_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/41000107757_How-to-Divorce-a-Billionaire/582468611_Episode-1",
+        "evidence_title": "How to Divorce a Billionaire Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T12:14:43.546Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "41000110515",
+        "language": "en",
+        "original_title": "Escape With Boss's Baby",
+        "episodes": 53,
+        "tags": [
+          "Billionaire",
+          "Hidden Identity"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/41000110515/Escape-With-Bosss-Baby",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 2
+          }
+        ],
+        "native_rank": 2,
+        "counter": {
+          "value": 16700,
+          "raw_display": "16.7K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 16694,
+          "followCount": null,
+          "viewCountDisplay": "16.7K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/41000110515/Escape-With-Bosss-Baby",
+          "identity_read_at": "2026-10-14T12:14:40.526Z"
+        },
+        "synopsis": "Hermione Garcia is a famous computer genius and the heiress to the Garcia family,the wealthiest family in the South. She falls in love with Chris Evans, the President of LM Corporation, after he saves her at a banquet three years ago. To seek a genuine connection, Hermione conceals her identity and takes on the role of Chris's chief secretary, secretly dating him for three years.",
+        "id": "dramabox:en:41000110515"
+      },
+      "entry": {
+        "work_id": "41000110515",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Escape With Boss's Baby",
+        "url": "https://www.dramabox.com/video/41000110515_Escape-With-Boss-s-Baby/585509625_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/41000110515_Escape-With-Boss-s-Baby/585509625_Episode-1",
+        "evidence_title": "Escape With Boss's Baby Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T12:14:44.501Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000025248",
+        "language": "en",
+        "original_title": "Betrothed to a Beggar, Crowned a Dragon Queen",
+        "episodes": 45,
+        "tags": [
+          "Revenge",
+          "Forbidden Love"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/",
+        "candidate_url": "https://www.dramabox.com/drama/42000025248/Betrothed-to-a-Beggar-Crowned-a-Dragon-Queen",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/",
+            "position": 4
+          }
+        ],
+        "native_rank": 4,
+        "counter": {
+          "value": 18500,
+          "raw_display": "18.5K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 18493,
+          "followCount": null,
+          "viewCountDisplay": "18.5K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算",
+          "identity_source_url": "https://www.dramabox.com/drama/42000025248/Betrothed-to-a-Beggar-Crowned-a-Dragon-Queen",
+          "identity_read_at": "2026-10-14T12:14:40.552Z"
+        },
+        "synopsis": "Betrayed by her fiancé and mocked by her family, Lyra chooses a penniless, hornless stranger as her destined mate. But \"Ethan\" is actually Aurelian, the legendary Dragon God in disguise. As jealous Astrid turns to forbidden magic and deadly enemies close in, Lyra must fight for love, dignity, and her true power—until the discarded daughter rises from humiliation to become the Dragon Queen.",
+        "id": "dramabox:en:42000025248"
+      },
+      "entry": {
+        "work_id": "42000025248",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Betrothed to a Beggar, Crowned a Dragon Queen",
+        "url": "https://www.dramabox.com/video/42000025248_Betrothed-to-a-Beggar-Crowned-a-Dragon-Queen/701528680_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000025248_Betrothed-to-a-Beggar-Crowned-a-Dragon-Queen/701528680_Episode-1",
+        "evidence_title": "Betrothed to a Beggar, Crowned a Dragon Queen Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T12:14:43.869Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000029564",
+        "language": "en",
+        "original_title": "Three Dragonlings and the Dawnfire Heir",
+        "episodes": 70,
+        "tags": [
+          "Strong Female Lead",
+          "Lost Child"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000029564/Three-Dragonlings-and-the-Dawnfire-Heir",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 5
+          }
+        ],
+        "native_rank": 5,
+        "counter": {
+          "value": 14100,
+          "raw_display": "14.1K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 627,
+          "viewCountDisplay": "14.1K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Betrayed by her fiancé and stepsister, who tear the Dawnfire Core from her body and cast her into the Abyssal Rift, Princess Serena survives and gives birth to three dragonlings. Five years later, she returns to reclaim her power and destroy her enemies, following a trail of magical relics into the Middle and High Realms—uncovering a conflict tied to her bloodline and the ancient Drakari.",
+        "id": "dramabox:en:42000029564"
+      },
+      "entry": {
+        "work_id": "42000029564",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Three Dragonlings and the Dawnfire Heir",
+        "url": "https://www.dramabox.com/video/42000029564_Three-Dragonlings-and-the-Dawnfire-Heir/701710788_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000029564_Three-Dragonlings-and-the-Dawnfire-Heir/701710788_Episode-1",
+        "evidence_title": "Three Dragonlings and the Dawnfire Heir Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:37.091Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000029892",
+        "language": "en",
+        "original_title": "The Rise of the Tidal Queen",
+        "episodes": 50,
+        "tags": [
+          "Family Bonds",
+          "Strong Female Lead"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000029892/The-Rise-of-the-Tidal-Queen",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 7
+          }
+        ],
+        "native_rank": 7,
+        "counter": {
+          "value": 12700,
+          "raw_display": "12.7K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 241,
+          "viewCountDisplay": "12.7K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "As my daughter’s touch dims the sacred crystal, my handmaiden Coral declares her worthless. Sirius condemns her. But I see deception in Coral’s eyes—I will uncover the truth behind the test and reclaim my child’s legacy.",
+        "id": "dramabox:en:42000029892"
+      },
+      "entry": {
+        "work_id": "42000029892",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "The Rise of the Tidal Queen",
+        "url": "https://www.dramabox.com/video/42000029892_The-Rise-of-the-Tidal-Queen/701728086_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000029892_The-Rise-of-the-Tidal-Queen/701728086_Episode-1",
+        "evidence_title": "The Rise of the Tidal Queen Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:37.814Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000029967",
+        "language": "en",
+        "original_title": "Move Aside, I'm the True Dragon Awakener",
+        "episodes": 50,
+        "tags": [
+          "Strong Female Lead",
+          "Revenge"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000029967/Move-Aside-Im-the-True-Dragon-Awakener",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 4
+          }
+        ],
+        "native_rank": 4,
+        "counter": {
+          "value": 17400,
+          "raw_display": "17.4K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1007,
+          "viewCountDisplay": "17.4K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Celine, the legendary Dragon Awakener, hides her identity to find her missing dragon. But when a servant’s daughter steals her name and claims her power, Celine is mocked as a nobody. As the Dragon Trials begin and sparks fly with her fiancé Ellis, how long can she stay hidden before the dragons reveal the truth?",
+        "id": "dramabox:en:42000029967"
+      },
+      "entry": {
+        "work_id": "42000029967",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Move Aside, I'm the True Dragon Awakener",
+        "url": "https://www.dramabox.com/video/42000029967_Move-Aside-I-m-the-True-Dragon-Awakener/701760586_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000029967_Move-Aside-I-m-the-True-Dragon-Awakener/701760586_Episode-1",
+        "evidence_title": "Move Aside, I'm the True Dragon Awakener Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:36.258Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000029981",
+        "language": "en",
+        "original_title": "Addicted to My Ruthless First Love",
+        "episodes": 52,
+        "tags": [
+          "Second Chance",
+          "Forced Love"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000029981/Addicted-to-My-Ruthless-First-Love",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 7
+          }
+        ],
+        "native_rank": 7,
+        "counter": {
+          "value": 16800,
+          "raw_display": "16.8K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 3229,
+          "viewCountDisplay": "16.8K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "When talented cabaret singer COLETTE is sold to the ruthless Duke of the Underworld, she discovers her captor, the kingpin, is JULIEN—her childhood first love who has spent ten years believing she abandoned him. When Julien coerces her into a contract marriage that makes her his protected star, their bitter reunion ignites into a dangerously addictive affair, forcing them to confront the betrayal that tore them apart before their enemies destroy their second chance at love.",
+        "id": "dramabox:en:42000029981"
+      },
+      "entry": {
+        "work_id": "42000029981",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Addicted to My Ruthless First Love",
+        "url": "https://www.dramabox.com/video/42000029981_Addicted-to-My-Ruthless-First-Love/701762998_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000029981_Addicted-to-My-Ruthless-First-Love/701762998_Episode-1",
+        "evidence_title": "Addicted to My Ruthless First Love Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:36.669Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000030040",
+        "language": "en",
+        "original_title": "I Unmarked My Cheating Alpha",
+        "episodes": 40,
+        "tags": [
+          "Strong Female Lead",
+          "Revenge"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030040/I-Unmarked-My-Cheating-Alpha",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 6
+          }
+        ],
+        "native_rank": 6,
+        "counter": {
+          "value": 18900,
+          "raw_display": "18.9K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1171,
+          "viewCountDisplay": "18.9K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "For five years Eve waited to renew her bond with Kane and crown him Alpha King. Then she learns he and his mistress plan to have her perform the Unmarking Ritual so he can walk free. Cast out and stripped of everything, she returns to her father's pack as the true heir of the Moon Goddess line, and to Adrian, the fiance she once left behind.",
+        "id": "dramabox:en:42000030040"
+      },
+      "entry": {
+        "work_id": "42000030040",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "I Unmarked My Cheating Alpha",
+        "url": "https://www.dramabox.com/video/42000030040_I-Unmarked-My-Cheating-Alpha/701755540_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000030040_I-Unmarked-My-Cheating-Alpha/701755540_Episode-1",
+        "evidence_title": "I Unmarked My Cheating Alpha Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:35.898Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000030250",
+        "language": "en",
+        "original_title": "Reborn: Swapping Back My Son from His Mistress",
+        "episodes": 30,
+        "tags": [
+          "Revenge",
+          "Betrayal"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030250/Reborn-Swapping-Back-My-Son-from-His-Mistress",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 2
+          }
+        ],
+        "native_rank": 2,
+        "counter": {
+          "value": 12600,
+          "raw_display": "12.6K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1800,
+          "viewCountDisplay": "12.6K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "As I lie dying, my sister Rose boasts she'll take my husband and my fortune. Then she reveals the truth: she swapped our babies, murdered mine, and turned the son I raised against me. But I am reborn on the day I give birth, with one chance to swap my baby back. This time, Rose, Ryan, and every lie they built will face a mother who remembers everything.",
+        "id": "dramabox:en:42000030250"
+      },
+      "entry": {
+        "work_id": "42000030250",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Reborn: Swapping Back My Son from His Mistress",
+        "url": "https://www.dramabox.com/video/42000030250_Reborn-Swapping-Back-My-Son-from-His-Mistress/701760932_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000030250_Reborn-Swapping-Back-My-Son-from-His-Mistress/701760932_Episode-1",
+        "evidence_title": "Reborn: Swapping Back My Son from His Mistress Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:37.820Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000030252",
+        "language": "en",
+        "original_title": "Ex Faked My Fertility Shots, Now He Begs While I Carry Twins",
+        "episodes": 30,
+        "tags": [
+          "Billionaire",
+          "Revenge"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030252/Ex-Faked-My-Fertility-Shots-Now-He-Begs-While-I-Carry-Twins",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 3
+          }
+        ],
+        "native_rank": 3,
+        "counter": {
+          "value": 12200,
+          "raw_display": "12.2K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1109,
+          "viewCountDisplay": "12.2K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Three years after Chloe nearly died saving Arthur, he repays her with fake fertility shots, a mistress, and a hidden son set to inherit everything. But Chloe has divorce papers, a design career waiting, and Victor, the billionaire who never stopped loving her. Arthur and Elena stole her dream of motherhood. Now Chloe is walking away, carrying twins and a revenge they never saw coming.",
+        "id": "dramabox:en:42000030252"
+      },
+      "entry": {
+        "work_id": "42000030252",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Ex Faked My Fertility Shots, Now He Begs While I Carry Twins",
+        "url": "https://www.dramabox.com/video/42000030252_Ex-Faked-My-Fertility-Shots-Now-He-Begs-While-I-Carry-Twins/701760962_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000030252_Ex-Faked-My-Fertility-Shots-Now-He-Begs-While-I-Carry-Twins/701760962_Episode-1",
+        "evidence_title": "Ex Faked My Fertility Shots, Now He Begs While I Carry Twins Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:38.193Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000030254",
+        "language": "en",
+        "original_title": "They Mocked My Zero Mana—Then I Built a Railgun",
+        "episodes": 30,
+        "tags": [
+          "Level-Up",
+          "Playing Dumb"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030254/They-Mocked-My-Zero-Mana%E2%80%94Then-I-Built-a-Railgun",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 12
+          }
+        ],
+        "native_rank": 12,
+        "counter": {
+          "value": 19500,
+          "raw_display": "19.5K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 447,
+          "viewCountDisplay": "19.5K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Judged to have zero mana, physics professor Leon is mocked as a fraud inside a magic academy. With a palm-sized sprite only he can see, he builds the arcane science system the court fears - and when duelist Seraphina finally challenges him, he answers with a railgun no spell can undo.",
+        "id": "dramabox:en:42000030254"
+      },
+      "entry": {
+        "work_id": "42000030254",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "They Mocked My Zero Mana—Then I Built a Railgun",
+        "url": "https://www.dramabox.com/video/42000030254_They-Mocked-My-Zero-Mana%E2%80%94Then-I-Built-a-Railgun/701761857_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000030254_They-Mocked-My-Zero-Mana%E2%80%94Then-I-Built-a-Railgun/701761857_Episode-1",
+        "evidence_title": "They Mocked My Zero Mana—Then I Built a Railgun Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:35.764Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000030255",
+        "language": "en",
+        "original_title": "Abandoned Queen Becomes Lucifer's Bride",
+        "episodes": 30,
+        "tags": [
+          "Second Chance",
+          "Revenge"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030255/Abandoned-Queen-Becomes-Lucifers-Bride",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 9
+          }
+        ],
+        "native_rank": 9,
+        "counter": {
+          "value": 15400,
+          "raw_display": "15.4K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1297,
+          "viewCountDisplay": "15.4K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Queen Lily is murdered by Ella, who steals her crown and her husband King Derek. Lily strikes a deal with Lucifer, the Lord of Hell: if Derek recognizes her within seven days while she appears as a maid, she will live again; if not, she belongs to hell. Back at the palace, Lily suffers endless humiliation and learns the full cruel truth. Giving up on her unfaithful ex\u001ehusband, she accepts Lucifer’s protection.",
+        "id": "dramabox:en:42000030255"
+      },
+      "entry": {
+        "work_id": "42000030255",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Abandoned Queen Becomes Lucifer's Bride",
+        "url": "https://www.dramabox.com/video/42000030255_Abandoned-Queen-Becomes-Lucifer-s-Bride/701762394_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000030255_Abandoned-Queen-Becomes-Lucifer-s-Bride/701762394_Episode-1",
+        "evidence_title": "Abandoned Queen Becomes Lucifer's Bride Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:36.658Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000030256",
+        "language": "en",
+        "original_title": "Zero Worth Without Me",
+        "episodes": 42,
+        "tags": [
+          "Modern",
+          "Revenge"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000030256/Zero-Worth-Without-Me",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 1
+          }
+        ],
+        "native_rank": 1,
+        "counter": {
+          "value": 14000,
+          "raw_display": "14.0K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 193,
+          "viewCountDisplay": "14.0K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "After his treacherous wife and her lover steal his company, Ethan Ward revokes the trillion-dollar patents that built her empire. Partnering with the President instead, he mercilessly crushes the desperate duo when they attempt to forge his authorization.",
+        "id": "dramabox:en:42000030256"
+      },
+      "entry": {
+        "work_id": "42000030256",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Zero Worth Without Me",
+        "url": "https://www.dramabox.com/video/42000030256_Zero-Worth-Without-Me/701743561_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000030256_Zero-Worth-Without-Me/701743561_Episode-1",
+        "evidence_title": "Zero Worth Without Me Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:37.419Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000030259",
+        "language": "en",
+        "original_title": "My Parents Stole My Life's Work for Sister, So I Severed Ties",
+        "episodes": 30,
+        "tags": [
+          "Strong Female Lead",
+          "Revenge"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030259/My-Parents-Stole-My-Lifes-Work-for-Sister-So-I-Severed-Ties",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 5
+          }
+        ],
+        "native_rank": 5,
+        "counter": {
+          "value": 14500,
+          "raw_display": "14.5K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1368,
+          "viewCountDisplay": "14.5K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Gifted botanist Nora has long been exploited by her biased parents and hypocritical sister Chloe, who rob her of her research achievements. After the rare \"Silver Ghost Orchid\" she cultivated with her own hands was forcibly taken away and she was viciously expelled, she resolutely signed an agreement to sever all ties with the family. Little did they know that the orchid would wither and rot within 24 hours without her specially formulated nutrient solution.",
+        "id": "dramabox:en:42000030259"
+      },
+      "entry": {
+        "work_id": "42000030259",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "My Parents Stole My Life's Work for Sister, So I Severed Ties",
+        "url": "https://www.dramabox.com/video/42000030259_My-Parents-Stole-My-Life-s-Work-for-Sister-So-I-Severed-Ties/701764270_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000030259_My-Parents-Stole-My-Life-s-Work-for-Sister-So-I-Severed-Ties/701764270_Episode-1",
+        "evidence_title": "My Parents Stole My Life's Work for Sister, So I Severed Ties Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:37.043Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000030304",
+        "language": "en",
+        "original_title": "Island Game: My CEO's Obsession",
+        "episodes": 50,
+        "tags": [
+          "Love After Marriage",
+          "Billionaire"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000030304/Island-Game-My-CEOs-Obsession",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 10
+          }
+        ],
+        "native_rank": 10,
+        "counter": {
+          "value": 19200,
+          "raw_display": "19.2K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 8165,
+          "viewCountDisplay": "19.2K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Noah is a male Omega, and nobody knows. To clear his father’s debt he sells one night on a private island in a wig and a mask, and wakes the wrong Alpha — Hawk Lawrence, his new boss. A swapped wristband sends Hawk after an impostor while Noah hides a pregnancy and his parents put a price on him. He has been sold his whole life. One man refuses to buy.",
+        "id": "dramabox:en:42000030304"
+      },
+      "entry": {
+        "work_id": "42000030304",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Island Game: My CEO's Obsession",
+        "url": "https://www.dramabox.com/video/42000030304_Island-Game-My-CEO-s-Obsession/701759752_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000030304_Island-Game-My-CEO-s-Obsession/701759752_Episode-1",
+        "evidence_title": "Island Game: My CEO's Obsession Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:35.743Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000030441",
+        "language": "en",
+        "original_title": "The Young Master's Demon Companions",
+        "episodes": 61,
+        "tags": [
+          "Transmigration",
+          "Redemption"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000030441/The-Young-Masters-Demon-Companions",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 4
+          }
+        ],
+        "native_rank": 4,
+        "counter": {
+          "value": 13700,
+          "raw_display": "13.7K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 902,
+          "viewCountDisplay": "13.7K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Student Vesper transmigrates into an otome game as the villainous eldest son fated to be killed by his four demon companions. He abandons cruelty, uses foreknowledge and warmth to heal their trauma, exposes a treasonous plot, and builds a devoted bond with them.",
+        "id": "dramabox:en:42000030441"
+      },
+      "entry": {
+        "work_id": "42000030441",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "The Young Master's Demon Companions",
+        "url": "https://www.dramabox.com/video/42000030441_The-Young-Master-s-Demon-Companions/701751499_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000030441_The-Young-Master-s-Demon-Companions/701751499_Episode-1",
+        "evidence_title": "The Young Master's Demon Companions Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:37.455Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000030444",
+        "language": "en",
+        "original_title": "Reborn at 10：The World's Greatest Magician",
+        "episodes": 40,
+        "tags": [
+          "Rebirth",
+          "The Chosen One"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000030444/Reborn-at-10%EF%BC%9AThe-Worlds-Greatest-Magician",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 6
+          }
+        ],
+        "native_rank": 6,
+        "counter": {
+          "value": 15600,
+          "raw_display": "15.6K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 558,
+          "viewCountDisplay": "15.6K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Master illusionist Will Quinn is framed and reincarnates as overlooked heir Noah Blackwood. Using observation and strategy, he deciphers clues, turns scorn into advantage, and uncovers the conspiracy linking his past and present—restoring honor through truth.",
+        "id": "dramabox:en:42000030444"
+      },
+      "entry": {
+        "work_id": "42000030444",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Reborn at 10：The World's Greatest Magician",
+        "url": "https://www.dramabox.com/video/42000030444_Reborn-at-10-The-World-s-Greatest-Magician/701751406_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000030444_Reborn-at-10-The-World-s-Greatest-Magician/701751406_Episode-1",
+        "evidence_title": "Reborn at 10：The World's Greatest Magician Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:36.670Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000030502",
+        "language": "en",
+        "original_title": "My Husband Is Not You",
+        "episodes": 50,
+        "tags": [
+          "Revenge",
+          "Hidden Identity"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030502/My-Husband-Is-Not-You",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 8
+          }
+        ],
+        "native_rank": 8,
+        "counter": {
+          "value": 14800,
+          "raw_display": "14.8K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1851,
+          "viewCountDisplay": "14.8K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Reborn after dying heartbroken, Princess Aurelia vows never to choose Marcus, the duke who betrayed her. Instead, she picks Charles, a sharp-tongued, seemingly penniless earl—and discovers he’s the hidden heir to a powerful kingdom. As Marcus realizes he loved Aurelia all along, his desperate attempts to win her back only prove how much he has lost. This time, Aurelia will choose her own future—and the man who truly stands by her.",
+        "id": "dramabox:en:42000030502"
+      },
+      "entry": {
+        "work_id": "42000030502",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "My Husband Is Not You",
+        "url": "https://www.dramabox.com/video/42000030502_My-Husband-Is-Not-You/701765084_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000030502_My-Husband-Is-Not-You/701765084_Episode-1",
+        "evidence_title": "My Husband Is Not You Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:37.022Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000030503",
+        "language": "en",
+        "original_title": "The Father-In-Law's Forbidden Commands",
+        "episodes": 42,
+        "tags": [
+          "Forbidden Love",
+          "Hidden Identity"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030503/TheFather-In-LawsForbiddenCommands",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 1
+          }
+        ],
+        "native_rank": 1,
+        "counter": {
+          "value": 13400,
+          "raw_display": "13.4K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 6861,
+          "viewCountDisplay": "13.4K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "In 1980s America, Ella secretly submits to a mysterious Master every Wednesday, desperate to calm the cravings her platonic marriage can't satisfy. But when she and her husband move into his father's mansion, she discovers the horrifying truth: her Master is her father-in-law, Lucas! Ella tries to end their forbidden affair. Lucas refuses. Now she's trapped under the same roof as her husband and the man who knows her darkest desires. How long can she hide the truth?",
+        "id": "dramabox:en:42000030503"
+      },
+      "entry": {
+        "work_id": "42000030503",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "The Father-In-Law's Forbidden Commands",
+        "url": "https://www.dramabox.com/video/42000030503_The-Father-In-Law-s-Forbidden-Commands/701765512_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000030503_The-Father-In-Law-s-Forbidden-Commands/701765512_Episode-1",
+        "evidence_title": "The Father-In-Law's Forbidden Commands Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:37.455Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000030634",
+        "language": "en",
+        "original_title": "Addicted to Touching Him",
+        "episodes": 35,
+        "tags": [
+          "Forbidden Love",
+          "Redemption"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0/2",
+        "candidate_url": "https://www.dramabox.com/drama/42000030634/Addicted-to-Touching-Him-",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0/2",
+            "position": 10
+          }
+        ],
+        "native_rank": 10,
+        "counter": {
+          "value": 11800,
+          "raw_display": "11.8K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 1246,
+          "viewCountDisplay": "11.8K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "A national swimming team candidate cursed to die on his twenty-second birthday (Kang I-ha), and a Water God whose senses and divine powers return only when touching him (Shin Ji-an), face a cruel fate to save each other in this fantasy redemption romance.",
+        "id": "dramabox:en:42000030634"
+      },
+      "entry": {
+        "work_id": "42000030634",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Addicted to Touching Him",
+        "url": "https://www.dramabox.com/video/42000030634_Addicted-to-Touching-Him/701763085_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000030634_Addicted-to-Touching-Him/701763085_Episode-1",
+        "evidence_title": "Addicted to Touching Him Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:38.185Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000030761",
+        "language": "en",
+        "original_title": "Second Life to Unmask Their Lies",
+        "episodes": 45,
+        "tags": [
+          "Revenge",
+          "Justice Served"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000030761/Second-Life-to-Unmask-Their-Lies",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 3
+          }
+        ],
+        "native_rank": 3,
+        "counter": {
+          "value": 12500,
+          "raw_display": "12.5K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 100,
+          "viewCountDisplay": "12.5K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "A staged “car accident” leaves Sloane Reed as a wheelchair‑bound “victim”. Claire Carter sacrifices her wealth and takes loans to cover her treatment, believing she is atoning for her husband Victor Drake’s fault. She discovers their deception when she sees Sloane stand and laugh at her with Victor before she dies. Reborn the day Sloane moves into her home, Claire vows to make the pair face their comeuppance.",
+        "id": "dramabox:en:42000030761"
+      },
+      "entry": {
+        "work_id": "42000030761",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Second Life to Unmask Their Lies",
+        "url": "https://www.dramabox.com/video/42000030761_Second-Life-to-Unmask-Their-Lies/701769794_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000030761_Second-Life-to-Unmask-Their-Lies/701769794_Episode-1",
+        "evidence_title": "Second Life to Unmask Their Lies Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:37.805Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "dramabox",
+        "work_id": "42000030763",
+        "language": "en",
+        "original_title": "Reborn Vows: Beyond Deception to Success",
+        "episodes": 79,
+        "tags": [
+          "Military",
+          "Love After Marriage"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.dramabox.com/browse/0",
+        "candidate_url": "https://www.dramabox.com/drama/42000030763/Reborn-Vows-Beyond-Deception-to-Success",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.dramabox.com/browse/0",
+            "position": 2
+          }
+        ],
+        "native_rank": 2,
+        "counter": {
+          "value": 18400,
+          "raw_display": "18.4K",
+          "precision": "display_rounded",
+          "display_step": 100,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "dramabox.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": null,
+          "followCount": 204,
+          "viewCountDisplay": "18.4K",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Reborn at 18, genius researcher Claire Hayes evades Dylan Benson’s betrayal. A blind‑date mix‑up brings her a flash‑marriage with Mariton‑stationed Miles Hayes. On Mariton Island, their contractual marriage deepens into real love through trials. Claire becomes Deputy Director of Mariton Institute, living a rewarding life with Miles in career, love and family.",
+        "id": "dramabox:en:42000030763"
+      },
+      "entry": {
+        "work_id": "42000030763",
+        "platform": "dramabox",
+        "language": "en",
+        "original_title": "Reborn Vows: Beyond Deception to Success",
+        "url": "https://www.dramabox.com/video/42000030763_Reborn-Vows-Beyond-Deception-to-Success/701770115_Episode-1",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.dramabox.com/video/42000030763_Reborn-Vows-Beyond-Deception-to-Success/701770115_Episode-1",
+        "evidence_title": "Reborn Vows: Beyond Deception to Success Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:36.291Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    }
+  ]
+}

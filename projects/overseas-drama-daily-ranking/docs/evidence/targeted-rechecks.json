@@ -1,0 +1,103 @@
+{
+  "frozen_input": "review-r3-input",
+  "scope": "only queue ownership recovery and source retraction deltas",
+  "checks": 12,
+  "passed": 12,
+  "network_requests": 0,
+  "production_database_writes": 0,
+  "browser_used": false,
+  "playback_verified": false,
+  "results": [
+    {
+      "name": "superseded queued child preserves the newer writer and permits every later source",
+      "passed": true,
+      "status": "completed",
+      "cursor": 5,
+      "source_results": 5,
+      "fixture_fetches": 4,
+      "new_writer_preserved": true,
+      "successful_pointers_preserved": true
+    },
+    {
+      "name": "superseded partial child preserves the newer writer and permits every later source",
+      "passed": true,
+      "status": "completed",
+      "cursor": 5,
+      "source_results": 5,
+      "fixture_fetches": 4,
+      "new_writer_preserved": true,
+      "successful_pointers_preserved": true
+    },
+    {
+      "name": "superseded running child preserves the newer writer and permits every later source",
+      "passed": true,
+      "status": "completed",
+      "cursor": 5,
+      "source_results": 5,
+      "fixture_fetches": 4,
+      "new_writer_preserved": true,
+      "successful_pointers_preserved": true
+    },
+    {
+      "name": "expired running child without a replacement revokes late writes and moves the parent forward",
+      "passed": true,
+      "queue_completed": true,
+      "late_renew_rejected": true,
+      "late_cache_write_rejected": true
+    },
+    {
+      "name": "owned idle queued remains resumable after its previous lease time passes",
+      "passed": true,
+      "not_retired": true,
+      "claim_succeeded": true,
+      "token_preserved": true
+    },
+    {
+      "name": "owned idle partial remains resumable after its previous lease time passes",
+      "passed": true,
+      "not_retired": true,
+      "claim_succeeded": true,
+      "token_preserved": true
+    },
+    {
+      "name": "healthy running child is not retired",
+      "passed": true,
+      "not_retired": true
+    },
+    {
+      "name": "renewal between the stale pre-read and retirement batch prevents retirement atomically",
+      "passed": true,
+      "interleaving_injected": true,
+      "healthy_renewal_preserved": true
+    },
+    {
+      "name": "a newer writer arriving between the pre-read and retirement batch keeps its lease and active pointer",
+      "passed": true,
+      "interleaving_injected": true,
+      "newer_writer_preserved": true,
+      "old_token_rejected": true
+    },
+    {
+      "name": "retracted latest content renders no rows, contributes zero recent reads, and retains audit evidence",
+      "passed": true,
+      "rows": 0,
+      "recent_reads": 0,
+      "audit_retained": true
+    },
+    {
+      "name": "valid counter baseline continues to produce a genuine observed difference",
+      "passed": true,
+      "rows": 20,
+      "observed_difference": 10
+    },
+    {
+      "name": "retracted counter baseline is excluded while the latest valid data and history remain available",
+      "passed": true,
+      "latest_rows": 20,
+      "invalid_baseline_used": false,
+      "hour_rows": 0,
+      "recent_valid_reads": 1,
+      "audit_records": 2
+    }
+  ]
+}

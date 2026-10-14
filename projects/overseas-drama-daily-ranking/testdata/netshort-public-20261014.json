@@ -1,0 +1,208 @@
+{
+  "code": 200,
+  "msg": "OK",
+  "data": {
+    "board": {
+      "scope": "netshort",
+      "selected_platforms": [
+        "netshort"
+      ],
+      "rank_type": "collection_delta",
+      "criteria": "收藏增量榜：按收藏增量排名",
+      "metric_label": "收藏量",
+      "trend_label": "增量趋势",
+      "data_updated_at": "2026-10-14",
+      "covered_until": "2026-10-14",
+      "cross_platform_note": null
+    },
+    "items": [
+      {
+        "id": "bmV0c2hvcnR8MjEwMzc4NDg5NzU5NTY0NTk1NHxlbl9VUw",
+        "platform": "netshort",
+        "platform_name": "NetShort",
+        "language": "en_US",
+        "rank_no": 1,
+        "title": "恐怖游戏：她是怪物，我却看到辣妹",
+        "original_name": "Horror Game: She’s a Monster, I See a Hottie",
+        "language_count": 4,
+        "episode_count": 51,
+        "pay_caption": "前 8 集免费",
+        "topics": [
+          {
+            "code": "奇遇脑洞",
+            "name": "奇遇脑洞"
+          },
+          {
+            "code": "悬疑犯罪",
+            "name": "悬疑犯罪"
+          },
+          {
+            "code": "奇幻玄幻",
+            "name": "奇幻玄幻"
+          }
+        ],
+        "play_count": null,
+        "play_display": null,
+        "collection_count": 1264400,
+        "collection_display": "126.4万",
+        "trend_cnt": 81300,
+        "trend_cnt_display": "↑8.1万",
+        "trend_pct": 6.872,
+        "trend_display": "↑6.872%",
+        "cross_board_tags": []
+      },
+      {
+        "id": "bmV0c2hvcnR8MjEwODM4NjUyODYzMjU4NjI0MXxlbl9VUw",
+        "platform": "netshort",
+        "platform_name": "NetShort",
+        "language": "en_US",
+        "rank_no": 2,
+        "title": "黑帮大佬们的满级保姆",
+        "original_name": "The Mafia Bosses' Max-Level Nanny",
+        "language_count": 1,
+        "episode_count": 30,
+        "pay_caption": "前 6 集免费",
+        "topics": [
+          {
+            "code": "重生穿越",
+            "name": "重生穿越"
+          },
+          {
+            "code": "萌宝带娃",
+            "name": "萌宝带娃"
+          },
+          {
+            "code": "悬疑犯罪",
+            "name": "悬疑犯罪"
+          }
+        ],
+        "play_count": null,
+        "play_display": null,
+        "collection_count": 202900,
+        "collection_display": "20.2万",
+        "trend_cnt": 73100,
+        "trend_cnt_display": "↑7.3万",
+        "trend_pct": 56.317,
+        "trend_display": "↑56.317%",
+        "cross_board_tags": []
+      },
+      {
+        "id": "bmV0c2hvcnR8MjEwNDgzMTc1MzkzMTU5OTg3NHxlbl9VUw",
+        "platform": "netshort",
+        "platform_name": "NetShort",
+        "language": "en_US",
+        "rank_no": 3,
+        "title": "别让盲眼千金的狗死去",
+        "original_name": "Don't Let The Blind Heiress's Dog Die",
+        "language_count": 7,
+        "episode_count": 40,
+        "pay_caption": "前 8 集免费",
+        "topics": [
+          {
+            "code": "豪门都市",
+            "name": "豪门都市"
+          },
+          {
+            "code": "逆袭复仇",
+            "name": "逆袭复仇"
+          },
+          {
+            "code": "反转揭秘",
+            "name": "反转揭秘"
+          }
+        ],
+        "play_count": null,
+        "play_display": null,
+        "collection_count": 628100,
+        "collection_display": "62.8万",
+        "trend_cnt": 70300,
+        "trend_cnt_display": "↑7万",
+        "trend_pct": 12.603,
+        "trend_display": "↑12.603%",
+        "cross_board_tags": []
+      },
+      {
+        "id": "bmV0c2hvcnR8MjEwMjk3Mzc2MzE1Mzk1Mjc2OXxlbl9VUw",
+        "platform": "netshort",
+        "platform_name": "NetShort",
+        "language": "en_US",
+        "rank_no": 4,
+        "title": "黑帮老大雇来的大力继母",
+        "original_name": "The Don's Hired Muscle Stepmom",
+        "language_count": 1,
+        "episode_count": 30,
+        "pay_caption": "前 8 集免费",
+        "topics": [
+          {
+            "code": "婚恋契约",
+            "name": "婚恋契约"
+          },
+          {
+            "code": "霸总甜宠",
+            "name": "霸总甜宠"
+          },
+          {
+            "code": "情感言情",
+            "name": "情感言情"
+          }
+        ],
+        "play_count": null,
+        "play_display": null,
+        "collection_count": 735200,
+        "collection_display": "73.5万",
+        "trend_cnt": 61500,
+        "trend_cnt_display": "↑6.1万",
+        "trend_pct": 9.129,
+        "trend_display": "↑9.129%",
+        "cross_board_tags": []
+      },
+      {
+        "id": "bmV0c2hvcnR8MjA5OTc4NTA4MzQ5MDM3MzYzM3xlbl9VUw",
+        "platform": "netshort",
+        "platform_name": "NetShort",
+        "language": "en_US",
+        "rank_no": 5,
+        "title": "从奴隶到龙王",
+        "original_name": "The Slave Who Became Dragon King",
+        "language_count": 1,
+        "episode_count": 42,
+        "pay_caption": "前 7 集免费",
+        "topics": [
+          {
+            "code": "逆袭复仇",
+            "name": "逆袭复仇"
+          },
+          {
+            "code": "马甲身份",
+            "name": "马甲身份"
+          },
+          {
+            "code": "奇幻玄幻",
+            "name": "奇幻玄幻"
+          }
+        ],
+        "play_count": null,
+        "play_display": null,
+        "collection_count": 1957300,
+        "collection_display": "195.7万",
+        "trend_cnt": 56600,
+        "trend_cnt_display": "↑5.6万",
+        "trend_pct": 2.978,
+        "trend_display": "↑2.978%",
+        "cross_board_tags": [
+          {
+            "rank_type": "collection_total",
+            "name": "收藏总榜第23",
+            "rank_no": 23
+          }
+        ]
+      }
+    ],
+    "pagination": {
+      "page": 1,
+      "size": 5,
+      "total": 1000,
+      "total_pages": 200
+    }
+  }
+}

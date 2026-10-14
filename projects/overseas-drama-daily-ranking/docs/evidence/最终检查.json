@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-10-14T13:00:26.844Z",
+  "source_unit_checks": 50,
+  "results": [
+    {
+      "name": "owned-regressions",
+      "exit_code": 0,
+      "passed": true,
+      "elapsed_ms": 176
+    },
+    {
+      "name": "platform-regressions",
+      "exit_code": 0,
+      "passed": true,
+      "elapsed_ms": 331
+    },
+    {
+      "name": "typescript",
+      "exit_code": 0,
+      "passed": true,
+      "elapsed_ms": 3015
+    },
+    {
+      "name": "local-build",
+      "exit_code": 0,
+      "passed": true,
+      "elapsed_ms": 649
+    }
+  ]
+}

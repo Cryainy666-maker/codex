@@ -1,0 +1,21 @@
+{
+ "scope":"v5多平台官方独立榜单，桌面优化，保存不发布",
+ "participants":["/root","/root/ranking_final_review"],
+ "checkpoints":[
+  {"id":1,"design":"仅官方正常公开来源，默认手动","main":"agree","partner":"agree"},
+  {"id":2,"design":"八平台统一切换，各自显示接入与失败状态","main":"agree","partner":"agree"},
+  {"id":3,"design":"至少20合法候选才完整，官方10条不拼成官方20条","main":"agree","partner":"agree"},
+  {"id":4,"design":"精确字段、展示约值和官方目录顺序分别展示；约值保留原串、精度与并列规则","main":"agree","partner":"agree"},
+  {"id":5,"design":"缺指标为null，不补0，不用目录序号构造增长；缩写计数禁小时与日变化","main":"agree","partner":"agree"},
+  {"id":6,"design":"稳定ID、语种、原名和直达官方页身份核验","main":"agree","partner":"agree"},
+  {"id":7,"design":"平台独立历史，失败保留成功指针","main":"agree","partner":"agree"},
+  {"id":8,"design":"总更新串行队列、按平台独立job/lease，分段续跑；失败和失权不污染下一平台","main":"agree","partner":"agree"},
+  {"id":9,"design":"桌面快速切换与缓存、计数更新和链接核对分开；界面简洁","main":"agree","partner":"agree"},
+  {"id":10,"design":"保存源码包、使用文档和测试证据；不发布、不新增手机设计、不恢复旧雷达；核心不用收费API","main":"agree","partner":"agree"}
+ ],
+ "agreement":10,
+ "total":10,
+ "rate":1,
+ "blocking_source_rules":"达成设计共识不等于所有平台接入成功。无法核实公开20条目录、稳定身份或指标的源，保留未接入状态；不填造数、未验证链接、付费数据或Manju历史作为实时回退。",
+ "partner_conditions_accepted":["原始展示量及精度保存，约值不冒充精确播放","独立平台写锁及成功指针，总队列仅协调，不共享或覆盖平台数据"]
+}

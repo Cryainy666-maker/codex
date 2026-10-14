@@ -1,0 +1,2501 @@
+{
+  "catalog": {
+    "platform": "goodshort",
+    "language": "en-page",
+    "source_kind": "official_catalog",
+    "source_url": "https://www.goodshort.com/dramas/playlets",
+    "rows": [
+      {
+        "platform": "goodshort",
+        "work_id": "31000584793",
+        "language": "en",
+        "original_title": "Billionaire CEO’s Obsession",
+        "episodes": 87,
+        "tags": [
+          "Destiny",
+          "CEO",
+          "Strong Female Lead",
+          "Family Reunion",
+          "Hate-love"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/billionaire-ceo-s-obsession-31000584793",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 7
+          }
+        ],
+        "native_rank": 7,
+        "counter": {
+          "value": 14100000,
+          "raw_display": "14.1M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 4503483,
+          "followCount": 0,
+          "viewCountDisplay": "14.1M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Naomi who was born with a silver spoon in her mouth ended up poor because she was secretly swapped at birth by a backstabber. However, she still grew up to be an independent and strong woman under perpetual abuse and contempt. Since the moment she saved the heir who was being hunted, Destiny has set its wheels in motion. Six year later, they met each other again, fell in love but were torn apart by a family feud after Naomi found out the true circumstances of her birth... A love story full of ups and downs unfolds...",
+        "id": "goodshort:en:31000584793"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31000636867",
+        "language": "en",
+        "original_title": "The Alpha's Rejected Mate",
+        "episodes": 75,
+        "tags": [
+          "Toxic Love",
+          "Destiny",
+          "Werewolf",
+          "Slave",
+          "Love Triangle"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/the-alpha-s-rejected-mate-31000636867",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 3
+          }
+        ],
+        "native_rank": 3,
+        "counter": {
+          "value": 9400000,
+          "raw_display": "9.4M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 3013468,
+          "followCount": 0,
+          "viewCountDisplay": "9.4M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Mira kills her alpha's brother on her 18th birthday. To make matters worse, the alpha is Mira's mate and he witnesses that. Mira is relegated to be a slave and locked in a dungeon. She's in deep distress. Will a visit from the alpha king bring an unexpected turn?",
+        "id": "goodshort:en:31000636867"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31000662271",
+        "language": "en",
+        "original_title": "Perfect Love",
+        "episodes": 56,
+        "tags": [
+          "Sweet",
+          "Marriage",
+          "CEO",
+          "Crush-to-love"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/perfect-love-31000662271",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 8
+          }
+        ],
+        "native_rank": 8,
+        "counter": {
+          "value": 8600000,
+          "raw_display": "8.6M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 2747792,
+          "followCount": 0,
+          "viewCountDisplay": "8.6M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Talented jewelry designer Ada Prescott's life has hit a low point after her boyfriend cheated on her and her sister falsely accused her of plagiarism. While getting drunk in a bar, she accidentally meets her ex-boyfriend's uncle, Max Worthington, the heir to a powerful plutocracy. By mistake, the two become a contractual couple. At first, Ada doesn't have a crush on Max and wants to end the relationship, but as they get along, Ada gradually falls in love with his thoughtfulness. And Max on Ada is early \"premeditation\" - Ada has not remembered, years ago in an encounter, he actually fell in love with her at first sight...",
+        "id": "goodshort:en:31000662271"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31000673472",
+        "language": "en",
+        "original_title": "[ENG DUB] Flash Marriage CEO Spoils Me a Lot",
+        "episodes": 100,
+        "tags": [
+          "Sweet",
+          "CEO",
+          "Flash-Marriage"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/eng-dub-flash-marriage-ceo-spoils-me-a-lot-31000673472",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 5
+          }
+        ],
+        "native_rank": 5,
+        "counter": {
+          "value": 8800000,
+          "raw_display": "8.8M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 2818488,
+          "followCount": 0,
+          "viewCountDisplay": "8.8M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Lisa Elsher's life takes a dramatic turn when she's betrayed by her sister and fiancé. Acting on impulse, she marries a wealthy tycoon she barely knows, and her life transforms in unexpected ways. As she fights back against those who have wronged her, she reclaims what rightfully belongs to her. Amidst adversity, she finds solace in the man who becomes her ally in times of trouble. When her ex-fiancé pleads for reconciliation, the man she recently met swiftly kicks him aside.\"Whoever touches my woman dies!\" the man declares domineeringly.",
+        "id": "goodshort:en:31000673472"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31000688865",
+        "language": "en",
+        "original_title": "Love by Contract",
+        "episodes": 65,
+        "tags": [
+          "Marriage",
+          "CEO",
+          "Billionaire",
+          "Contract Marriage"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/love-by-contract-31000688865",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 4
+          }
+        ],
+        "native_rank": 4,
+        "counter": {
+          "value": 9000000,
+          "raw_display": "9.0M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 2868800,
+          "followCount": 0,
+          "viewCountDisplay": "9.0M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Working at an adult novelty shop, Nia Turner discovers one day that one of her customers is actually her husband, Marcus Hayes. Worse, he is having an affair with her half-sister, Arielle. Overwhelmed with humiliation, Nia drowns her sorrows in a nightclub, where she crosses paths with Leo Mitchell, a rich tycoon. After they strike a deal and enter into a fake marriage, true romance blossoms despite themselves, and Nia receives valuable support from Leo in her career. As she rises to become a successful CEO of Starlight Entertainment, both her personal and professional lives reach new heights of achievement.",
+        "id": "goodshort:en:31000688865"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31000810138",
+        "language": "en",
+        "original_title": "Will You Be My Love Again?",
+        "episodes": 72,
+        "tags": [
+          "Marriage",
+          "Redemption",
+          "Cinderella",
+          "CEO",
+          "Misidentification"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/will-you-be-my-love-again-31000810138",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 12
+          }
+        ],
+        "native_rank": 12,
+        "counter": {
+          "value": 10700000,
+          "raw_display": "10.7M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 3435121,
+          "followCount": 0,
+          "viewCountDisplay": "10.7M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "George, the heir to a wealthy family, was saved by Melody when they were children. He gave her a lucky necklace and promised to find her when they grew up and repay the favor. After years of searching in vain, George marries a woman with a crippled leg. He lets others bully her, even causing her to miss her mother's last moments. She asks for a divorce, and George discovers too late that she was Melody all along. Realizing how badly he treated her, George decides to get her back. But Melody also runs into trouble when she goes back to her father who always disliked her, and her tormenting stepmother and stepsister. Will Melody be able to get back what she deserves?",
+        "id": "goodshort:en:31000810138"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31000835181",
+        "language": "en",
+        "original_title": "Don't Challenge the Lady Billionaire",
+        "episodes": 83,
+        "tags": [
+          "Strong Female Lead",
+          "Marriage",
+          "Dynamic Duo",
+          "Comeback",
+          "Female CEO"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/don-t-challenge-the-lady-billionaire-31000835181",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 3
+          }
+        ],
+        "native_rank": 3,
+        "counter": {
+          "value": 25900000,
+          "raw_display": "25.9M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 8250330,
+          "followCount": 0,
+          "viewCountDisplay": "25.9M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Juliet, the president of a top financial conglomerate, hides her identity for love. She silently gives her all for seven years, only to be abandoned by her profit-driven boyfriend, Charles. To get revenge on Charles, she has a flash marriage with Charles' boss, Tristian. At an upcoming banquet, Charles is about to face this new couples...",
+        "id": "goodshort:en:31000835181"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31000840274",
+        "language": "en",
+        "original_title": "Fated Deal with the Mafia King",
+        "episodes": 89,
+        "tags": [
+          "Marriage",
+          "Mafia",
+          "Heiress",
+          "Flash-Marriage"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/fated-deal-with-the-mafia-king-31000840274",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 8
+          }
+        ],
+        "native_rank": 8,
+        "counter": {
+          "value": 13500000,
+          "raw_display": "13.5M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 4308807,
+          "followCount": 0,
+          "viewCountDisplay": "13.5M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "A family conspiracy put Molly’s life in danger, but mafia boss Jack helped her survive and rise from the ashes. Little did they know, a greater conspiracy was awaiting them...",
+        "id": "goodshort:en:31000840274"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31000843365",
+        "language": "en",
+        "original_title": "My Second Husband’s A Prince Charming!",
+        "episodes": 86,
+        "tags": [
+          "Sweet",
+          "Marriage",
+          "Housewife",
+          "Billionaire",
+          "Crush-to-love"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/my-second-husband-s-a-prince-charming-31000843365",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 2
+          }
+        ],
+        "native_rank": 2,
+        "counter": {
+          "value": 9800000,
+          "raw_display": "9.8M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 3124042,
+          "followCount": 0,
+          "viewCountDisplay": "9.8M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "To revenge her disloyal husband and the vicious homewrecker, Ashley gets entangled with a sexy, enigmatic Mr. Big, who harbors especial feelings for her....",
+        "id": "goodshort:en:31000843365"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31000848316",
+        "language": "en",
+        "original_title": "Leashed to My Demanding Boss 24/7",
+        "episodes": 77,
+        "tags": [
+          "Destiny",
+          "Office Romance",
+          "Royal",
+          "One-Night Stand",
+          "Mutual Love"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/leashed-to-my-demanding-boss-24-7-31000848316",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 7
+          }
+        ],
+        "native_rank": 7,
+        "counter": {
+          "value": 8700000,
+          "raw_display": "8.7M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 2797165,
+          "followCount": 0,
+          "viewCountDisplay": "8.7M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Beth’s world shatters when her boyfriend proposes to her sister on her birthday. Heartbroken, she drunkenly marries a stranger in Vegas, then flees the next morning with no memory of him. Back home, she starts a new job as the assistant to the charismatic billionaire Logan Bennette—only to discover he’s the man she married. And to top it all off, she’s pregnant.",
+        "id": "goodshort:en:31000848316"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31000865838",
+        "language": "en",
+        "original_title": "The Lady Boss is Done Pretending",
+        "episodes": 72,
+        "tags": [
+          "Secret Identity",
+          "Female CEO",
+          "Marriage",
+          "Dynamic Duo"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/the-lady-boss-is-done-pretending-31000865838",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 9
+          }
+        ],
+        "native_rank": 9,
+        "counter": {
+          "value": 12800000,
+          "raw_display": "12.8M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 4089274,
+          "followCount": 0,
+          "viewCountDisplay": "12.8M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Eva Washington is a billionaire heiress who hides her identity to support her husband Kevin as he works up the ranks. However, just as he’s about to sign a big contract, Kevin cheated with a mistress and kicked Eva to the dirt. In her grief, Eva married Ryan Jones, who needed a contract wife, but had no idea that Ryan was actually a secret billionaire himself! All of Eva’s tormentors will pay the price for their foolishness.",
+        "id": "goodshort:en:31000865838"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31000881454",
+        "language": "en",
+        "original_title": "A Mistaken Surrogate for the Ruthless Billionaire",
+        "episodes": 75,
+        "tags": [
+          "Pregnancy",
+          "Sweet",
+          "CEO"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/a-mistaken-surrogate-for-the-ruthless-billionaire-31000881454",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 2
+          }
+        ],
+        "native_rank": 2,
+        "counter": {
+          "value": 33000000,
+          "raw_display": "33.0M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 10534168,
+          "followCount": 0,
+          "viewCountDisplay": "33.0M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Luciana Bridge caught her husband Alex cheating on her just as she was about to tell him the good news that she was pregnant with his baby after artificial insemination. Then she learnt of the sperm mix-up that has left her carrying the child of powerful billionaire David Carlson. Lulu moves into David's mansion to become his secret surrogate and openly fiancée, only to discover that he wants more than just her surrogacy services.",
+        "id": "goodshort:en:31000881454"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31000889702",
+        "language": "en",
+        "original_title": "The Lady Boss from Betrayed to Beloved",
+        "episodes": 77,
+        "tags": [
+          "Marriage",
+          "Secret Identity",
+          "CEO",
+          "Strong Female Lead",
+          "Counterattack"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/the-lady-boss-from-betrayed-to-beloved-31000889702",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 9
+          }
+        ],
+        "native_rank": 9,
+        "counter": {
+          "value": 8500000,
+          "raw_display": "8.5M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 2709825,
+          "followCount": 0,
+          "viewCountDisplay": "8.5M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Isabella hid her wealthy identity for the sake of her loved one Luka, anonymously funding all his dreams. However, once Luka gained success, he abandoned Isabella because of her poverty and turned to marry the wealthy heiress Vita. Heartbroken, Isabella accepted a marriage proposal from Aiden, the billionaire who had been secretly admiring her. Together, they vowed to ensure Luka gets the punishment he deserved...",
+        "id": "goodshort:en:31000889702"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31000915837",
+        "language": "en",
+        "original_title": "My Gangster Baby Daddy Pampers Me to Paradise",
+        "episodes": 67,
+        "tags": [
+          "Pregnancy",
+          "Sweet",
+          "Mafia",
+          "Cinderella"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/my-gangster-baby-daddy-pampers-me-to-paradise-31000915837",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 6
+          }
+        ],
+        "native_rank": 6,
+        "counter": {
+          "value": 8800000,
+          "raw_display": "8.8M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 2809288,
+          "followCount": 0,
+          "viewCountDisplay": "8.8M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Fiona's father is addicted to gambling and plunges their family into poverty, making it even harder for Fiona to support her bed-ridden mother. Fiona has no choice but to work in a club. However, as fate would have it, Fiona meets the gangster boss Leonard and saves his life. But who could have thought she’d get herself pregnant that night......",
+        "id": "goodshort:en:31000915837"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31000938056",
+        "language": "en",
+        "original_title": "I'm a Queen Not a Mistress",
+        "episodes": 71,
+        "tags": [
+          "Misunderstanding",
+          "Revenge",
+          "Female CEO",
+          "Cheating"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/i-m-queen-not-a-mistress-31000938056",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 11
+          }
+        ],
+        "native_rank": 11,
+        "counter": {
+          "value": 8100000,
+          "raw_display": "8.1M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 2583318,
+          "followCount": 0,
+          "viewCountDisplay": "8.1M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "The richest woman in the world, Sarah, returns to the US to attend the wedding ceremony of her only son, Teddy But she‘s mistaken by Teddy's fiancée Lucinda as Teddy’s mistress, so Lucinda brutalizes Sarah, insults her, and takes indecent photos of her. Until Teddy arrives and furiously yells：Sarah is my mom!",
+        "id": "goodshort:en:31000938056"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31000942861",
+        "language": "en",
+        "original_title": "Mistaken for a Gold Digger",
+        "episodes": 68,
+        "tags": [
+          "Love After Marriage",
+          "CEO",
+          "Sweet",
+          "Marriage",
+          "Flash-Marriage"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/mistaken-for-a-gold-digger-31000942861",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 6
+          }
+        ],
+        "native_rank": 6,
+        "counter": {
+          "value": 15000000,
+          "raw_display": "15.0M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 4796812,
+          "followCount": 0,
+          "viewCountDisplay": "15.0M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Lila needs money to save an orphanage, while William is a billionaire who hates gold-diggers. Though they suddenly become married, William decides to hide his riches thinking that Lila could just be after his money. As time passes, William falls deeply in love with Lila… problem is, she hates liars more than anyone else.",
+        "id": "goodshort:en:31000942861"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31000979640",
+        "language": "en",
+        "original_title": "Uncle Richard is My Baby Daddy",
+        "episodes": 77,
+        "tags": [
+          "Age Gap",
+          "Reborn",
+          "Sweet",
+          "CEO",
+          "Pregnancy"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/uncle-richard-is-my-baby-daddy-31000979640",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 1
+          }
+        ],
+        "native_rank": 1,
+        "counter": {
+          "value": 10500000,
+          "raw_display": "10.5M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 3361966,
+          "followCount": 0,
+          "viewCountDisplay": "10.5M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Jocelyn was killed after catching her husband Colton cheating on her with her half-sister. Miraculously, God gave her a second chance and sent her back to the moment she was proposed to three years ago. This time she wouldn't let them get away with it, but she didn't expect to find herself pregnant with a baby from Colton's uncle, Richard Asher.",
+        "id": "goodshort:en:31000979640"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31000991502",
+        "language": "en",
+        "original_title": "A Blind Date with my Mr. Meant-to-Be",
+        "episodes": 72,
+        "tags": [
+          "Little Cupids",
+          "Sweet",
+          "Destiny",
+          "Cute Kids"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/a-blind-date-with-my-mr-meant-to-be-31000991502",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 4
+          }
+        ],
+        "native_rank": 4,
+        "counter": {
+          "value": 23700000,
+          "raw_display": "23.7M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 7569852,
+          "followCount": 0,
+          "viewCountDisplay": "23.7M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Jessica, a struggling single mother who loses her daughter, Lola, to child services. ​ Years later, she unknowingly marries billionaire James Parker, Zoe's adoptive father. As secrets unravel, Jessica discovers Zoe is her long-lost daughter. Together, they overcome betrayal, threats, and heartbreak to reunite as a loving family.",
+        "id": "goodshort:en:31000991502"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31001045490",
+        "language": "en",
+        "original_title": "Kidnapped by the Mafia",
+        "episodes": 87,
+        "tags": [
+          "Marriage",
+          "Mafia",
+          "Contract Marriage",
+          "Love After Marriage"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/kidnapped-by-the-mafia-31001045490",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 5
+          }
+        ],
+        "native_rank": 5,
+        "counter": {
+          "value": 18300000,
+          "raw_display": "18.3M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 5851181,
+          "followCount": 0,
+          "viewCountDisplay": "18.3M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Sold by her boyfriend to the mafia king Vincenzo as his contract bride, Violet plans her escape. Yet she discovers Vincenzo's heart of gold... that belongs to her. When danger strikes, Vincenzo saves Violet and suffers grave injuries, leading her to marry him out of duty and gratitude. But during their wedding ceremony, an assassination plot unfolds…",
+        "id": "goodshort:en:31001045490"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31001099700",
+        "language": "en",
+        "original_title": "Trapped and Redeemed By His Love",
+        "episodes": 73,
+        "tags": [
+          "Toxic Love",
+          "Second Chance",
+          "Cute Kids",
+          "Misunderstanding",
+          "Chasing Love"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/trapped-and-redeemed-by-his-love-31001099700",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 11
+          }
+        ],
+        "native_rank": 11,
+        "counter": {
+          "value": 12500000,
+          "raw_display": "12.5M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 3992053,
+          "followCount": 0,
+          "viewCountDisplay": "12.5M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Saddled with her father’s crippling debt, Yvette breaks up with her boyfriend Archer by pretending to sleep with another man. But while chasing her, Archer gets run over by a car and nearly dies. Years later, Yvette is secretly raising Archer’s son, while Archer’s conquered the business world. When their paths cross again, their mutual hatred and repressed love engulf them both like flames…",
+        "id": "goodshort:en:31001099700"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31001113972",
+        "language": "en",
+        "original_title": "Blood and Bones of the Disowned Daughter",
+        "episodes": 64,
+        "tags": [
+          "Family",
+          "Heiress",
+          "Regret"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/blood-and-bones-of-the-disowned-daughter-31001113972",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 1
+          }
+        ],
+        "native_rank": 1,
+        "counter": {
+          "value": 38800000,
+          "raw_display": "38.8M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 12361048,
+          "followCount": 0,
+          "viewCountDisplay": "38.8M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Natalie was once the Parson family's cherished daughter, but her world was shattered when Monica was unmasked as the true heiress. Manipulated by Monica, she was framed for their grandmother's murder and cast out by her family to a hellish reform school. Two years later, she was released, only to be forced into a marriage with a notorious alcoholic playboy. As the truth about her past and the horrors of that \"school\" come to light, Natalie watches everyone with a cold stare. Her storm of revenge has just begun.",
+        "id": "goodshort:en:31001113972"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31001127159",
+        "language": "en",
+        "original_title": "Big Bad Daddy You Are Busted",
+        "episodes": 52,
+        "tags": [
+          "Cute Kids",
+          "Family",
+          "CEO",
+          "Comeback",
+          "Flash-Marriage"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/big-bad-daddy-you-are-busted-31001127159",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 12
+          }
+        ],
+        "native_rank": 12,
+        "counter": {
+          "value": 7500000,
+          "raw_display": "7.5M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 2398913,
+          "followCount": 0,
+          "viewCountDisplay": "7.5M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Once a feared underworld lord, Eddie chose a quiet life. Four years later, she returns—Nora Olson, a stunning CEO, holding a child—and shatters his calm world: ‘She’s yours. Marry me, and be her father.’ A flash marriage. Family betrayal. Corporate war. And just when she needs saving most, the richest man alive calls her new husband… son!",
+        "id": "goodshort:en:31001127159"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31001165456",
+        "language": "en",
+        "original_title": "This Time I Choose Mr. Mafia",
+        "episodes": 68,
+        "tags": [
+          "Reborn",
+          "Sweet",
+          "Mafia",
+          "Mutual Love",
+          "Getting Back at Ex"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/this-time-i-choose-mr-mafia-31001165456",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 10
+          }
+        ],
+        "native_rank": 10,
+        "counter": {
+          "value": 8199999.999999999,
+          "raw_display": "8.2M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 2621314,
+          "followCount": 0,
+          "viewCountDisplay": "8.2M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Stella was destroyed by the man she loved and his mistress. Her family, her name, her life were all gone. But fate rewinds the clock. Back at the husband-selection gala, she ditches her ex and shocks everyone by choosing Adrian, the ruthless mafia king no one dares to cross. Adrian gives her power, protection, and passion — until she discovers his secret: he wasn’t her weapon… he was her shield, all along.",
+        "id": "goodshort:en:31001165456"
+      },
+      {
+        "platform": "goodshort",
+        "work_id": "31001190038",
+        "language": "en",
+        "original_title": "Baby Daddy That's Not Your Kid!",
+        "episodes": 73,
+        "tags": [
+          "Cute Kids",
+          "Office Romance",
+          "Attorney",
+          "One-Night Stand",
+          "Misidentification"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/baby-daddy-that-s-not-your-kid-31001190038",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 10
+          }
+        ],
+        "native_rank": 10,
+        "counter": {
+          "value": 12700000,
+          "raw_display": "12.7M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 4051995,
+          "followCount": 0,
+          "viewCountDisplay": "12.7M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Cleaner Betty’s night shift takes a fateful turn: she rescues a drugged stranger—unaware he’s elite tycoon Eli—and they share an impulsive night. The next morning, she slips away to help her best friend Ivy out of a crisis, , leaving Eli desperate to find her. Seizing the chance, Ivy poses as Eli’s mystery woman, lying outright that her ex-husband’s child is his—and steals Betty’s place entirely. Betty discovers she’s pregnant soon after starting medical school, raising the baby alone. Six years later, she becomes Eli’s household private physician. From their first meeting, Eli can’t shake the mother-daughter pair’s uncanny familiarity—a connection that makes him question everything…",
+        "id": "goodshort:en:31001190038"
+      }
+    ],
+    "coverage": {
+      "kind": "popular_catalogue_pages",
+      "label": "官网热门目录前2页",
+      "pages_read": 2,
+      "total_pages": 288,
+      "total_declared": 3450,
+      "rank_scope": "本次公开候选范围",
+      "candidate_count": 24,
+      "read_complete": true,
+      "platform_catalogue_complete": false
+    },
+    "metric": {
+      "field": "viewCountDisplay",
+      "label": "官网展示量（约）",
+      "ranking_mode": "counter",
+      "precision": "display_rounded",
+      "growth_supported": false,
+      "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+      "meaning": "按官网原始展示量约值排序，并列按作品ID；不将原始字段换算成播放或小时变化。"
+    },
+    "id": "goodshort:821dcec023682a18e87072ab",
+    "fingerprint": "821dcec023682a18e87072aba9f57d8292a16d6a616360cef7c1926651554ce1",
+    "first_captured_at": "2026-10-14T11:55:38.576Z"
+  },
+  "observed_at": "2026-10-14T11:55:38.576Z",
+  "entries": [
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31000584793",
+        "language": "en",
+        "original_title": "Billionaire CEO’s Obsession",
+        "episodes": 87,
+        "tags": [
+          "Destiny",
+          "CEO",
+          "Strong Female Lead",
+          "Family Reunion",
+          "Hate-love"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/billionaire-ceo-s-obsession-31000584793",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 7
+          }
+        ],
+        "native_rank": 7,
+        "counter": {
+          "value": 14100000,
+          "raw_display": "14.1M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 4503483,
+          "followCount": 0,
+          "viewCountDisplay": "14.1M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Naomi who was born with a silver spoon in her mouth ended up poor because she was secretly swapped at birth by a backstabber. However, she still grew up to be an independent and strong woman under perpetual abuse and contempt. Since the moment she saved the heir who was being hunted, Destiny has set its wheels in motion. Six year later, they met each other again, fell in love but were torn apart by a family feud after Naomi found out the true circumstances of her birth... A love story full of ups and downs unfolds...",
+        "id": "goodshort:en:31000584793"
+      },
+      "entry": {
+        "work_id": "31000584793",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "Billionaire CEO’s Obsession",
+        "url": "https://www.goodshort.com/episode/billionaire-ceo-s-obsession-31000584793/001-5337573",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/billionaire-ceo-s-obsession-31000584793/001-5337573",
+        "evidence_title": "Billionaire CEO’s Obsession - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:41.231Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31000636867",
+        "language": "en",
+        "original_title": "The Alpha's Rejected Mate",
+        "episodes": 75,
+        "tags": [
+          "Toxic Love",
+          "Destiny",
+          "Werewolf",
+          "Slave",
+          "Love Triangle"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/the-alpha-s-rejected-mate-31000636867",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 3
+          }
+        ],
+        "native_rank": 3,
+        "counter": {
+          "value": 9400000,
+          "raw_display": "9.4M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 3013468,
+          "followCount": 0,
+          "viewCountDisplay": "9.4M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Mira kills her alpha's brother on her 18th birthday. To make matters worse, the alpha is Mira's mate and he witnesses that. Mira is relegated to be a slave and locked in a dungeon. She's in deep distress. Will a visit from the alpha king bring an unexpected turn?",
+        "id": "goodshort:en:31000636867"
+      },
+      "entry": {
+        "work_id": "31000636867",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "The Alpha's Rejected Mate",
+        "url": "https://www.goodshort.com/episode/the-alpha-s-rejected-mate-31000636867/001-5923812",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/the-alpha-s-rejected-mate-31000636867/001-5923812",
+        "evidence_title": "The Alpha's Rejected Mate - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:47.344Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31000662271",
+        "language": "en",
+        "original_title": "Perfect Love",
+        "episodes": 56,
+        "tags": [
+          "Sweet",
+          "Marriage",
+          "CEO",
+          "Crush-to-love"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/perfect-love-31000662271",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 8
+          }
+        ],
+        "native_rank": 8,
+        "counter": {
+          "value": 8600000,
+          "raw_display": "8.6M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 2747792,
+          "followCount": 0,
+          "viewCountDisplay": "8.6M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Talented jewelry designer Ada Prescott's life has hit a low point after her boyfriend cheated on her and her sister falsely accused her of plagiarism. While getting drunk in a bar, she accidentally meets her ex-boyfriend's uncle, Max Worthington, the heir to a powerful plutocracy. By mistake, the two become a contractual couple. At first, Ada doesn't have a crush on Max and wants to end the relationship, but as they get along, Ada gradually falls in love with his thoughtfulness. And Max on Ada is early \"premeditation\" - Ada has not remembered, years ago in an encounter, he actually fell in love with her at first sight...",
+        "id": "goodshort:en:31000662271"
+      },
+      "entry": {
+        "work_id": "31000662271",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "Perfect Love",
+        "url": "https://www.goodshort.com/episode/perfect-love-31000662271/001-6439092",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/perfect-love-31000662271/001-6439092",
+        "evidence_title": "Perfect Love - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:48.607Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31000673472",
+        "language": "en",
+        "original_title": "[ENG DUB] Flash Marriage CEO Spoils Me a Lot",
+        "episodes": 100,
+        "tags": [
+          "Sweet",
+          "CEO",
+          "Flash-Marriage"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/eng-dub-flash-marriage-ceo-spoils-me-a-lot-31000673472",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 5
+          }
+        ],
+        "native_rank": 5,
+        "counter": {
+          "value": 8800000,
+          "raw_display": "8.8M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 2818488,
+          "followCount": 0,
+          "viewCountDisplay": "8.8M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Lisa Elsher's life takes a dramatic turn when she's betrayed by her sister and fiancé. Acting on impulse, she marries a wealthy tycoon she barely knows, and her life transforms in unexpected ways. As she fights back against those who have wronged her, she reclaims what rightfully belongs to her. Amidst adversity, she finds solace in the man who becomes her ally in times of trouble. When her ex-fiancé pleads for reconciliation, the man she recently met swiftly kicks him aside.\"Whoever touches my woman dies!\" the man declares domineeringly.",
+        "id": "goodshort:en:31000673472"
+      },
+      "entry": {
+        "work_id": "31000673472",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "[ENG DUB] Flash Marriage CEO Spoils Me a Lot",
+        "url": "https://www.goodshort.com/episode/eng-dub-flash-marriage-ceo-spoils-me-a-lot-31000673472/001-6691495",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/eng-dub-flash-marriage-ceo-spoils-me-a-lot-31000673472/001-6691495",
+        "evidence_title": "[ENG DUB] Flash Marriage CEO Spoils Me a Lot - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:48.054Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31000688865",
+        "language": "en",
+        "original_title": "Love by Contract",
+        "episodes": 65,
+        "tags": [
+          "Marriage",
+          "CEO",
+          "Billionaire",
+          "Contract Marriage"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/love-by-contract-31000688865",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 4
+          }
+        ],
+        "native_rank": 4,
+        "counter": {
+          "value": 9000000,
+          "raw_display": "9.0M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 2868800,
+          "followCount": 0,
+          "viewCountDisplay": "9.0M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Working at an adult novelty shop, Nia Turner discovers one day that one of her customers is actually her husband, Marcus Hayes. Worse, he is having an affair with her half-sister, Arielle. Overwhelmed with humiliation, Nia drowns her sorrows in a nightclub, where she crosses paths with Leo Mitchell, a rich tycoon. After they strike a deal and enter into a fake marriage, true romance blossoms despite themselves, and Nia receives valuable support from Leo in her career. As she rises to become a successful CEO of Starlight Entertainment, both her personal and professional lives reach new heights of achievement.",
+        "id": "goodshort:en:31000688865"
+      },
+      "entry": {
+        "work_id": "31000688865",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "Love by Contract",
+        "url": "https://www.goodshort.com/episode/love-by-contract-31000688865/001-7072828",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/love-by-contract-31000688865/001-7072828",
+        "evidence_title": "Love by Contract - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:47.953Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31000810138",
+        "language": "en",
+        "original_title": "Will You Be My Love Again?",
+        "episodes": 72,
+        "tags": [
+          "Marriage",
+          "Redemption",
+          "Cinderella",
+          "CEO",
+          "Misidentification"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/will-you-be-my-love-again-31000810138",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 12
+          }
+        ],
+        "native_rank": 12,
+        "counter": {
+          "value": 10700000,
+          "raw_display": "10.7M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 3435121,
+          "followCount": 0,
+          "viewCountDisplay": "10.7M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "George, the heir to a wealthy family, was saved by Melody when they were children. He gave her a lucky necklace and promised to find her when they grew up and repay the favor. After years of searching in vain, George marries a woman with a crippled leg. He lets others bully her, even causing her to miss her mother's last moments. She asks for a divorce, and George discovers too late that she was Melody all along. Realizing how badly he treated her, George decides to get her back. But Melody also runs into trouble when she goes back to her father who always disliked her, and her tormenting stepmother and stepsister. Will Melody be able to get back what she deserves?",
+        "id": "goodshort:en:31000810138"
+      },
+      "entry": {
+        "work_id": "31000810138",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "Will You Be My Love Again?",
+        "url": "https://www.goodshort.com/episode/will-you-be-my-love-again-31000810138/001-9294909",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/will-you-be-my-love-again-31000810138/001-9294909",
+        "evidence_title": "Will You Be My Love Again? - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:41.887Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31000835181",
+        "language": "en",
+        "original_title": "Don't Challenge the Lady Billionaire",
+        "episodes": 83,
+        "tags": [
+          "Strong Female Lead",
+          "Marriage",
+          "Dynamic Duo",
+          "Comeback",
+          "Female CEO"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/don-t-challenge-the-lady-billionaire-31000835181",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 3
+          }
+        ],
+        "native_rank": 3,
+        "counter": {
+          "value": 25900000,
+          "raw_display": "25.9M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 8250330,
+          "followCount": 0,
+          "viewCountDisplay": "25.9M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Juliet, the president of a top financial conglomerate, hides her identity for love. She silently gives her all for seven years, only to be abandoned by her profit-driven boyfriend, Charles. To get revenge on Charles, she has a flash marriage with Charles' boss, Tristian. At an upcoming banquet, Charles is about to face this new couples...",
+        "id": "goodshort:en:31000835181"
+      },
+      "entry": {
+        "work_id": "31000835181",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "Don't Challenge the Lady Billionaire",
+        "url": "https://www.goodshort.com/episode/don-t-challenge-the-lady-billionaire-31000835181/001-9775693",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/don-t-challenge-the-lady-billionaire-31000835181/001-9775693",
+        "evidence_title": "Don't Challenge the Lady Billionaire - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:39.244Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31000840274",
+        "language": "en",
+        "original_title": "Fated Deal with the Mafia King",
+        "episodes": 89,
+        "tags": [
+          "Marriage",
+          "Mafia",
+          "Heiress",
+          "Flash-Marriage"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/fated-deal-with-the-mafia-king-31000840274",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 8
+          }
+        ],
+        "native_rank": 8,
+        "counter": {
+          "value": 13500000,
+          "raw_display": "13.5M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 4308807,
+          "followCount": 0,
+          "viewCountDisplay": "13.5M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "A family conspiracy put Molly’s life in danger, but mafia boss Jack helped her survive and rise from the ashes. Little did they know, a greater conspiracy was awaiting them...",
+        "id": "goodshort:en:31000840274"
+      },
+      "entry": {
+        "work_id": "31000840274",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "Fated Deal with the Mafia King",
+        "url": "https://www.goodshort.com/episode/fated-deal-with-the-mafia-king-31000840274/001-9849973",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/fated-deal-with-the-mafia-king-31000840274/001-9849973",
+        "evidence_title": "Fated Deal with the Mafia King - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:40.970Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31000843365",
+        "language": "en",
+        "original_title": "My Second Husband’s A Prince Charming!",
+        "episodes": 86,
+        "tags": [
+          "Sweet",
+          "Marriage",
+          "Housewife",
+          "Billionaire",
+          "Crush-to-love"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/my-second-husband-s-a-prince-charming-31000843365",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 2
+          }
+        ],
+        "native_rank": 2,
+        "counter": {
+          "value": 9800000,
+          "raw_display": "9.8M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 3124042,
+          "followCount": 0,
+          "viewCountDisplay": "9.8M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "To revenge her disloyal husband and the vicious homewrecker, Ashley gets entangled with a sexy, enigmatic Mr. Big, who harbors especial feelings for her....",
+        "id": "goodshort:en:31000843365"
+      },
+      "entry": {
+        "work_id": "31000843365",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "My Second Husband’s A Prince Charming!",
+        "url": "https://www.goodshort.com/episode/my-second-husband-s-a-prince-charming-31000843365/001-9901655",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/my-second-husband-s-a-prince-charming-31000843365/001-9901655",
+        "evidence_title": "My Second Husband’s A Prince Charming! - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:42.429Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31000848316",
+        "language": "en",
+        "original_title": "Leashed to My Demanding Boss 24/7",
+        "episodes": 77,
+        "tags": [
+          "Destiny",
+          "Office Romance",
+          "Royal",
+          "One-Night Stand",
+          "Mutual Love"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/leashed-to-my-demanding-boss-24-7-31000848316",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 7
+          }
+        ],
+        "native_rank": 7,
+        "counter": {
+          "value": 8700000,
+          "raw_display": "8.7M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 2797165,
+          "followCount": 0,
+          "viewCountDisplay": "8.7M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Beth’s world shatters when her boyfriend proposes to her sister on her birthday. Heartbroken, she drunkenly marries a stranger in Vegas, then flees the next morning with no memory of him. Back home, she starts a new job as the assistant to the charismatic billionaire Logan Bennette—only to discover he’s the man she married. And to top it all off, she’s pregnant.",
+        "id": "goodshort:en:31000848316"
+      },
+      "entry": {
+        "work_id": "31000848316",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "Leashed to My Demanding Boss 24/7",
+        "url": "https://www.goodshort.com/episode/leashed-to-my-demanding-boss-24-7-31000848316/001-9999437",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/leashed-to-my-demanding-boss-24-7-31000848316/001-9999437",
+        "evidence_title": "Leashed to My Demanding Boss 24/7 - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:48.600Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31000865838",
+        "language": "en",
+        "original_title": "The Lady Boss is Done Pretending",
+        "episodes": 72,
+        "tags": [
+          "Secret Identity",
+          "Female CEO",
+          "Marriage",
+          "Dynamic Duo"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/the-lady-boss-is-done-pretending-31000865838",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 9
+          }
+        ],
+        "native_rank": 9,
+        "counter": {
+          "value": 12800000,
+          "raw_display": "12.8M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 4089274,
+          "followCount": 0,
+          "viewCountDisplay": "12.8M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Eva Washington is a billionaire heiress who hides her identity to support her husband Kevin as he works up the ranks. However, just as he’s about to sign a big contract, Kevin cheated with a mistress and kicked Eva to the dirt. In her grief, Eva married Ryan Jones, who needed a contract wife, but had no idea that Ryan was actually a secret billionaire himself! All of Eva’s tormentors will pay the price for their foolishness.",
+        "id": "goodshort:en:31000865838"
+      },
+      "entry": {
+        "work_id": "31000865838",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "The Lady Boss is Done Pretending",
+        "url": "https://www.goodshort.com/episode/the-lady-boss-is-done-pretending-31000865838/001-10276261",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/the-lady-boss-is-done-pretending-31000865838/001-10276261",
+        "evidence_title": "The Lady Boss is Done Pretending - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:40.807Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31000881454",
+        "language": "en",
+        "original_title": "A Mistaken Surrogate for the Ruthless Billionaire",
+        "episodes": 75,
+        "tags": [
+          "Pregnancy",
+          "Sweet",
+          "CEO"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/a-mistaken-surrogate-for-the-ruthless-billionaire-31000881454",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 2
+          }
+        ],
+        "native_rank": 2,
+        "counter": {
+          "value": 33000000,
+          "raw_display": "33.0M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 10534168,
+          "followCount": 0,
+          "viewCountDisplay": "33.0M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Luciana Bridge caught her husband Alex cheating on her just as she was about to tell him the good news that she was pregnant with his baby after artificial insemination. Then she learnt of the sperm mix-up that has left her carrying the child of powerful billionaire David Carlson. Lulu moves into David's mansion to become his secret surrogate and openly fiancée, only to discover that he wants more than just her surrogacy services.",
+        "id": "goodshort:en:31000881454"
+      },
+      "entry": {
+        "work_id": "31000881454",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "A Mistaken Surrogate for the Ruthless Billionaire",
+        "url": "https://www.goodshort.com/episode/a-mistaken-surrogate-for-the-ruthless-billionaire-31000881454/001-10552229",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/a-mistaken-surrogate-for-the-ruthless-billionaire-31000881454/001-10552229",
+        "evidence_title": "A Mistaken Surrogate for the Ruthless Billionaire - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:39.709Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31000915837",
+        "language": "en",
+        "original_title": "My Gangster Baby Daddy Pampers Me to Paradise",
+        "episodes": 67,
+        "tags": [
+          "Pregnancy",
+          "Sweet",
+          "Mafia",
+          "Cinderella"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/my-gangster-baby-daddy-pampers-me-to-paradise-31000915837",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 6
+          }
+        ],
+        "native_rank": 6,
+        "counter": {
+          "value": 8800000,
+          "raw_display": "8.8M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 2809288,
+          "followCount": 0,
+          "viewCountDisplay": "8.8M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Fiona's father is addicted to gambling and plunges their family into poverty, making it even harder for Fiona to support her bed-ridden mother. Fiona has no choice but to work in a club. However, as fate would have it, Fiona meets the gangster boss Leonard and saves his life. But who could have thought she’d get herself pregnant that night......",
+        "id": "goodshort:en:31000915837"
+      },
+      "entry": {
+        "work_id": "31000915837",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "My Gangster Baby Daddy Pampers Me to Paradise",
+        "url": "https://www.goodshort.com/episode/my-gangster-baby-daddy-pampers-me-to-paradise-31000915837/001-11187764",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/my-gangster-baby-daddy-pampers-me-to-paradise-31000915837/001-11187764",
+        "evidence_title": "My Gangster Baby Daddy Pampers Me to Paradise - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:48.027Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31000942861",
+        "language": "en",
+        "original_title": "Mistaken for a Gold Digger",
+        "episodes": 68,
+        "tags": [
+          "Love After Marriage",
+          "CEO",
+          "Sweet",
+          "Marriage",
+          "Flash-Marriage"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/mistaken-for-a-gold-digger-31000942861",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 6
+          }
+        ],
+        "native_rank": 6,
+        "counter": {
+          "value": 15000000,
+          "raw_display": "15.0M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 4796812,
+          "followCount": 0,
+          "viewCountDisplay": "15.0M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Lila needs money to save an orphanage, while William is a billionaire who hates gold-diggers. Though they suddenly become married, William decides to hide his riches thinking that Lila could just be after his money. As time passes, William falls deeply in love with Lila… problem is, she hates liars more than anyone else.",
+        "id": "goodshort:en:31000942861"
+      },
+      "entry": {
+        "work_id": "31000942861",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "Mistaken for a Gold Digger",
+        "url": "https://www.goodshort.com/episode/mistaken-for-a-gold-digger-31000942861/001-11612599",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/mistaken-for-a-gold-digger-31000942861/001-11612599",
+        "evidence_title": "Mistaken for a Gold Digger - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:40.296Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31000979640",
+        "language": "en",
+        "original_title": "Uncle Richard is My Baby Daddy",
+        "episodes": 77,
+        "tags": [
+          "Age Gap",
+          "Reborn",
+          "Sweet",
+          "CEO",
+          "Pregnancy"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+        "candidate_url": "https://www.goodshort.com/drama/uncle-richard-is-my-baby-daddy-31000979640",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets?page=2",
+            "position": 1
+          }
+        ],
+        "native_rank": 1,
+        "counter": {
+          "value": 10500000,
+          "raw_display": "10.5M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 3361966,
+          "followCount": 0,
+          "viewCountDisplay": "10.5M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Jocelyn was killed after catching her husband Colton cheating on her with her half-sister. Miraculously, God gave her a second chance and sent her back to the moment she was proposed to three years ago. This time she wouldn't let them get away with it, but she didn't expect to find herself pregnant with a baby from Colton's uncle, Richard Asher.",
+        "id": "goodshort:en:31000979640"
+      },
+      "entry": {
+        "work_id": "31000979640",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "Uncle Richard is My Baby Daddy",
+        "url": "https://www.goodshort.com/episode/uncle-richard-is-my-baby-daddy-31000979640/001-12069102",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/uncle-richard-is-my-baby-daddy-31000979640/001-12069102",
+        "evidence_title": "Uncle Richard is My Baby Daddy - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:42.779Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31000991502",
+        "language": "en",
+        "original_title": "A Blind Date with my Mr. Meant-to-Be",
+        "episodes": 72,
+        "tags": [
+          "Little Cupids",
+          "Sweet",
+          "Destiny",
+          "Cute Kids"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/a-blind-date-with-my-mr-meant-to-be-31000991502",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 4
+          }
+        ],
+        "native_rank": 4,
+        "counter": {
+          "value": 23700000,
+          "raw_display": "23.7M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 7569852,
+          "followCount": 0,
+          "viewCountDisplay": "23.7M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Jessica, a struggling single mother who loses her daughter, Lola, to child services. ​ Years later, she unknowingly marries billionaire James Parker, Zoe's adoptive father. As secrets unravel, Jessica discovers Zoe is her long-lost daughter. Together, they overcome betrayal, threats, and heartbreak to reunite as a loving family.",
+        "id": "goodshort:en:31000991502"
+      },
+      "entry": {
+        "work_id": "31000991502",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "A Blind Date with my Mr. Meant-to-Be",
+        "url": "https://www.goodshort.com/episode/a-blind-date-with-my-mr-meant-to-be-31000991502/001-12373380",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/a-blind-date-with-my-mr-meant-to-be-31000991502/001-12373380",
+        "evidence_title": "A Blind Date with my Mr. Meant-to-Be - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:40.292Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31001045490",
+        "language": "en",
+        "original_title": "Kidnapped by the Mafia",
+        "episodes": 87,
+        "tags": [
+          "Marriage",
+          "Mafia",
+          "Contract Marriage",
+          "Love After Marriage"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/kidnapped-by-the-mafia-31001045490",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 5
+          }
+        ],
+        "native_rank": 5,
+        "counter": {
+          "value": 18300000,
+          "raw_display": "18.3M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 5851181,
+          "followCount": 0,
+          "viewCountDisplay": "18.3M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Sold by her boyfriend to the mafia king Vincenzo as his contract bride, Violet plans her escape. Yet she discovers Vincenzo's heart of gold... that belongs to her. When danger strikes, Vincenzo saves Violet and suffers grave injuries, leading her to marry him out of duty and gratitude. But during their wedding ceremony, an assassination plot unfolds…",
+        "id": "goodshort:en:31001045490"
+      },
+      "entry": {
+        "work_id": "31001045490",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "Kidnapped by the Mafia",
+        "url": "https://www.goodshort.com/episode/kidnapped-by-the-mafia-31001045490/001-13174683",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/kidnapped-by-the-mafia-31001045490/001-13174683",
+        "evidence_title": "Kidnapped by the Mafia - Trailer",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:40.120Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31001099700",
+        "language": "en",
+        "original_title": "Trapped and Redeemed By His Love",
+        "episodes": 73,
+        "tags": [
+          "Toxic Love",
+          "Second Chance",
+          "Cute Kids",
+          "Misunderstanding",
+          "Chasing Love"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/trapped-and-redeemed-by-his-love-31001099700",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 11
+          }
+        ],
+        "native_rank": 11,
+        "counter": {
+          "value": 12500000,
+          "raw_display": "12.5M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 3992053,
+          "followCount": 0,
+          "viewCountDisplay": "12.5M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Saddled with her father’s crippling debt, Yvette breaks up with her boyfriend Archer by pretending to sleep with another man. But while chasing her, Archer gets run over by a car and nearly dies. Years later, Yvette is secretly raising Archer’s son, while Archer’s conquered the business world. When their paths cross again, their mutual hatred and repressed love engulf them both like flames…",
+        "id": "goodshort:en:31001099700"
+      },
+      "entry": {
+        "work_id": "31001099700",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "Trapped and Redeemed By His Love",
+        "url": "https://www.goodshort.com/episode/trapped-and-redeemed-by-his-love-31001099700/001-14114578",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/trapped-and-redeemed-by-his-love-31001099700/001-14114578",
+        "evidence_title": "Trapped and Redeemed By His Love - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:41.831Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31001113972",
+        "language": "en",
+        "original_title": "Blood and Bones of the Disowned Daughter",
+        "episodes": 64,
+        "tags": [
+          "Family",
+          "Heiress",
+          "Regret"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/blood-and-bones-of-the-disowned-daughter-31001113972",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 1
+          }
+        ],
+        "native_rank": 1,
+        "counter": {
+          "value": 38800000,
+          "raw_display": "38.8M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 12361048,
+          "followCount": 0,
+          "viewCountDisplay": "38.8M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Natalie was once the Parson family's cherished daughter, but her world was shattered when Monica was unmasked as the true heiress. Manipulated by Monica, she was framed for their grandmother's murder and cast out by her family to a hellish reform school. Two years later, she was released, only to be forced into a marriage with a notorious alcoholic playboy. As the truth about her past and the horrors of that \"school\" come to light, Natalie watches everyone with a cold stare. Her storm of revenge has just begun.",
+        "id": "goodshort:en:31001113972"
+      },
+      "entry": {
+        "work_id": "31001113972",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "Blood and Bones of the Disowned Daughter",
+        "url": "https://www.goodshort.com/episode/blood-and-bones-of-the-disowned-daughter-31001113972/001-14268808",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/blood-and-bones-of-the-disowned-daughter-31001113972/001-14268808",
+        "evidence_title": "Blood and Bones of the Disowned Daughter - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:38.814Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "goodshort",
+        "work_id": "31001190038",
+        "language": "en",
+        "original_title": "Baby Daddy That's Not Your Kid!",
+        "episodes": 73,
+        "tags": [
+          "Cute Kids",
+          "Office Romance",
+          "Attorney",
+          "One-Night Stand",
+          "Misidentification"
+        ],
+        "content_kind": "series",
+        "source_url": "https://www.goodshort.com/dramas/playlets",
+        "candidate_url": "https://www.goodshort.com/drama/baby-daddy-that-s-not-your-kid-31001190038",
+        "candidate_method": "official_href",
+        "native_positions": [
+          {
+            "section": "https://www.goodshort.com/dramas/playlets",
+            "position": 10
+          }
+        ],
+        "native_rank": 10,
+        "counter": {
+          "value": 12700000,
+          "raw_display": "12.7M",
+          "precision": "display_rounded",
+          "display_step": 100000,
+          "growth_supported": false,
+          "field": "viewCountDisplay",
+          "semantic_version": "goodshort.viewCountDisplay.rounded-v1",
+          "scope": "official_public_display"
+        },
+        "collection": {
+          "field": "unverified",
+          "value": null,
+          "precision": "unknown"
+        },
+        "source_fields": {
+          "viewCount": 4051995,
+          "followCount": 0,
+          "viewCountDisplay": "12.7M",
+          "note": "未核实原始整数字段与展示量的换算；不用于增量计算"
+        },
+        "synopsis": "Cleaner Betty’s night shift takes a fateful turn: she rescues a drugged stranger—unaware he’s elite tycoon Eli—and they share an impulsive night. The next morning, she slips away to help her best friend Ivy out of a crisis, , leaving Eli desperate to find her. Seizing the chance, Ivy poses as Eli’s mystery woman, lying outright that her ex-husband’s child is his—and steals Betty’s place entirely. Betty discovers she’s pregnant soon after starting medical school, raising the baby alone. Six years later, she becomes Eli’s household private physician. From their first meeting, Eli can’t shake the mother-daughter pair’s uncanny familiarity—a connection that makes him question everything…",
+        "id": "goodshort:en:31001190038"
+      },
+      "entry": {
+        "work_id": "31001190038",
+        "platform": "goodshort",
+        "language": "en",
+        "original_title": "Baby Daddy That's Not Your Kid!",
+        "url": "https://www.goodshort.com/episode/baby-daddy-that-s-not-your-kid-31001190038/001-15613825",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://www.goodshort.com/episode/baby-daddy-that-s-not-your-kid-31001190038/001-15613825",
+        "evidence_title": "Baby Daddy That's Not Your Kid! - Episode 1",
+        "method": "official_href_page_identity_checked",
+        "checked_at": "2026-10-14T11:55:41.912Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    }
+  ]
+}

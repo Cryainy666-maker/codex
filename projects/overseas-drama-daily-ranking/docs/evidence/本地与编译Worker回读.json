@@ -1,0 +1,166 @@
+{
+  "checked_at": "2026-10-14T13:09:17.014Z",
+  "production_tested": false,
+  "external_collection_requested": false,
+  "checks": 19,
+  "passed": 19,
+  "rows": [
+    {
+      "runtime": "standalone-local",
+      "platform": "reelshort",
+      "status": 200,
+      "rows": 20,
+      "passed": true,
+      "local_ms": 39
+    },
+    {
+      "runtime": "standalone-local",
+      "platform": "dramabox",
+      "status": 200,
+      "rows": 20,
+      "passed": true,
+      "local_ms": 5
+    },
+    {
+      "runtime": "standalone-local",
+      "platform": "goodshort",
+      "status": 200,
+      "rows": 20,
+      "passed": true,
+      "local_ms": 17
+    },
+    {
+      "runtime": "standalone-local",
+      "platform": "netshort",
+      "status": 200,
+      "rows": 20,
+      "passed": true,
+      "local_ms": 15
+    },
+    {
+      "runtime": "standalone-local",
+      "platform": "shortmax",
+      "status": 200,
+      "rows": 20,
+      "passed": true,
+      "local_ms": 6
+    },
+    {
+      "runtime": "standalone-local",
+      "platform": "dramawave",
+      "status": 200,
+      "rows": 0,
+      "passed": true,
+      "local_ms": 6
+    },
+    {
+      "runtime": "standalone-local",
+      "platform": "freereels",
+      "status": 200,
+      "rows": 0,
+      "passed": true,
+      "local_ms": 16
+    },
+    {
+      "runtime": "standalone-local",
+      "platform": "tiktok",
+      "status": 200,
+      "rows": 0,
+      "passed": true,
+      "local_ms": 15
+    },
+    {
+      "runtime": "compiled-worker-local",
+      "platform": "reelshort",
+      "status": 200,
+      "rows": 20,
+      "passed": true,
+      "local_ms": 118
+    },
+    {
+      "runtime": "compiled-worker-local",
+      "platform": "dramabox",
+      "status": 200,
+      "rows": 20,
+      "passed": true,
+      "local_ms": 35
+    },
+    {
+      "runtime": "compiled-worker-local",
+      "platform": "goodshort",
+      "status": 200,
+      "rows": 20,
+      "passed": true,
+      "local_ms": 29
+    },
+    {
+      "runtime": "compiled-worker-local",
+      "platform": "netshort",
+      "status": 200,
+      "rows": 20,
+      "passed": true,
+      "local_ms": 32
+    },
+    {
+      "runtime": "compiled-worker-local",
+      "platform": "shortmax",
+      "status": 200,
+      "rows": 20,
+      "passed": true,
+      "local_ms": 37
+    },
+    {
+      "runtime": "compiled-worker-local",
+      "platform": "dramawave",
+      "status": 200,
+      "rows": 0,
+      "passed": true,
+      "local_ms": 13
+    },
+    {
+      "runtime": "compiled-worker-local",
+      "platform": "freereels",
+      "status": 200,
+      "rows": 0,
+      "passed": true,
+      "local_ms": 17
+    },
+    {
+      "runtime": "compiled-worker-local",
+      "platform": "tiktok",
+      "status": 200,
+      "rows": 0,
+      "passed": true,
+      "local_ms": 19
+    },
+    {
+      "runtime": "compiled-worker-local",
+      "path": "/api/owned/jobs",
+      "method": "POST",
+      "status": 403,
+      "expected": 403,
+      "passed": true
+    },
+    {
+      "runtime": "compiled-worker-local",
+      "path": "/api/update",
+      "method": "POST",
+      "status": 410,
+      "expected": 410,
+      "passed": true
+    },
+    {
+      "runtime": "compiled-worker-local",
+      "path": "/guide.html",
+      "method": "GET",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    }
+  ],
+  "local_worker_first_guide_redirect_ms": 163737,
+  "warm_guide_check": {
+    "compiled_worker": 200,
+    "standalone": 200
+  }
+}

@@ -1,0 +1,1776 @@
+{
+  "catalog": {
+    "platform": "netshort",
+    "language": "en-page",
+    "source_kind": "official_catalog",
+    "source_url": "https://netshort.com/hotseries",
+    "rows": [
+      {
+        "platform": "netshort",
+        "work_id": "2108494677951983618",
+        "library_id": "2108494673082396674",
+        "language": "en",
+        "original_title": "Caged Top Scorer, Hidden Heiress",
+        "episodes": 63,
+        "tags": [],
+        "synopsis": "Back home with her acceptance letter, Su Wan is splashed with blood and locked in a dog cage while foster sister Su Miaomiao steals her identity to enter a rich family. Su Wan escapes and exposes the lie, only to see her birth parents cherish the impostor. Scars, allergies, a crescent burn mark: will the next banquet become a trial?",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 19,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 19
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/caged-top-scorer-hidden-heiress-2108494677951983618",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2108494677951983618"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2109468071124418561",
+        "library_id": "2109468067211132929",
+        "language": "en",
+        "original_title": "From Sea Scavenger to Seafood King",
+        "episodes": 94,
+        "tags": [],
+        "synopsis": "Beaten to the edge of death, Finn Cho is bound to the Treasure Radar System and sells his catch to Jones Group for 500,000. A Fluorescent Blue-Ringed Squid and the Centennial Sea Willow Pearl win him a million-a-month deal from Miles Shaw. But Ken Chan sabotages the boat. Can Finn survive and turn the wager around?",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 20,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 20
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/from-sea-scavenger-to-seafood-king-2109468071124418561",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2109468071124418561"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2109832275413057537",
+        "library_id": "2109832244211625986",
+        "language": "en",
+        "original_title": "The Night I Became Her Bunny",
+        "episodes": 40,
+        "tags": [],
+        "synopsis": "Betrayed by her fiancé and best friend on her wedding day, Lyra makes a million-dollar deal with his powerful, seductive stepmother, Eleanor. What begins as a secret arrangement spirals into a forbidden romance. In this game of control and desire, who will surrender her heart first?",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 12,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 12
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/the-night-i-became-her-bunny-2109832275413057537",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2109832275413057537"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2109936539615514625",
+        "library_id": "2109934878285250562",
+        "language": "en",
+        "original_title": "Unmasked: I'm a Superhero!",
+        "episodes": 33,
+        "tags": [],
+        "synopsis": "Bruce, a billionaire and masked superhero posing as a lowly security guard, catches his wife cheating during a terrorist attack. Worse, he learns he was just a cheap stand-in for her first love! He divorces her, reveals his true identity, strips her of everything, and falls for her younger sister. Now his ex is drowning in regret!",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 5,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 5
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/unmasked-im-a-superhero-2109936539615514625",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2109936539615514625"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2109943328314634241",
+        "library_id": "2109942171345240065",
+        "language": "en",
+        "original_title": "Forbidden Crush on My Mafia Guardian",
+        "episodes": 60,
+        "tags": [],
+        "synopsis": "Samantha falls for “Uncle Victor,” her father’s best friend and lifelong protector. Though he loves her too, loyalty forces him to leave. After he secretly donates a kidney to save her, Samantha uncovers the truth and fights to reclaim their forbidden love.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 7,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 7
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/forbidden-crush-on-my-mafia-guardian-2109943328314634241",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2109943328314634241"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2109945051020152834",
+        "library_id": "2109944228445827073",
+        "language": "en",
+        "original_title": "The Medusa of The Fishing Viliage",
+        "episodes": 35,
+        "tags": [],
+        "synopsis": "Cursed by Athena, Medusa's gaze petrifies men—yet pure Helena survives and befriends her. Helena elopes and dies; her kids bury her at sea. Wearing Helena's skin, she finds the husband is an abuser who killed her. Feigning submission, she petrifies him—the children's fierce guardian mother.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 3,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 3
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/the-medusa-of-the-fishing-viliage-2109945051020152834",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2109945051020152834"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2109945784788467714",
+        "library_id": "2109945334773198849",
+        "language": "en",
+        "original_title": "Don't Mess with the 200-Pound Girl",
+        "episodes": 34,
+        "tags": [],
+        "synopsis": "Framed to death by fake friend Chloe, obese Mika is reborn with a succubus system: draining high-quality men's money or adoration becomes beauty points. This time, she plays it smart—school quarterback, mysterious family heir, and aloof painter all fall for her. Mika: \"I want much money and much love!\"",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 10,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 10
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/dont-mess-with-the-200-pound-girl-2109945784788467714",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2109945784788467714"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2110181809515282434",
+        "library_id": "2110181191576858625",
+        "language": "en",
+        "original_title": "THE BILLIONAIRE FISHERMAN:My Little Lucky Charm",
+        "episodes": 30,
+        "tags": [],
+        "synopsis": "Ruined and blacklisted by a ruthless mafia boss in 1946, poor fisherman Logan rescues 3-year-old Nova from a giant sea shell—only to find she can command the ocean! Guided by his little lucky charm, Logan hauls in priceless pearls, legendary tuna, and exposes the boss’s toxic crimes at a VIP Governor's banquet. Watch him crush the monopoly and rise as the new billionaire port tycoon!",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 11,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 11
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/the-billionaire-fishermanmy-little-lucky-charm-2110181809515282434",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110181809515282434"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2110190979232706561",
+        "library_id": "2110190248568176642",
+        "language": "en",
+        "original_title": "After Becoming Cinderella's Wicked Stepsister",
+        "episodes": 40,
+        "tags": [],
+        "synopsis": "A modern woman, killed by her cousin over an inheritance, wakes as Anastasia—the wicked stepsister of Cinderella. Refusing the script, she dumps the sleazy prince, builds a trade empire as the richest woman, and sees through Cinderella's sweet act. She falls for Gwyn, the cursed duke—her the only cure to his curse, him her strongest shield.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 1,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 1
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/after-becoming-cinderellas-wicked-stepsister-2110190979232706561",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110190979232706561"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2110192667595264002",
+        "library_id": "2110191820459102210",
+        "language": "en",
+        "original_title": "I Married My One-Night Stand",
+        "episodes": 38,
+        "tags": [],
+        "synopsis": "Five years after a Halloween one-night stand vanished from her memory, jewelry designer Claire impulsively marries William, unaware he is the billionaire CEO from her past. As love grows behind his poor-programmer disguise, a stolen design, buried memories, and a hidden pregnancy put their marriage to the test.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 8,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 8
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/i-married-my-one-night-stand-2110192667595264002",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110192667595264002"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2110194726885277697",
+        "library_id": "2110193876766969858",
+        "language": "en",
+        "original_title": "The Grim Reaper's Trick or Treat",
+        "episodes": 34,
+        "tags": [],
+        "synopsis": "I'm the Grim Reaper. My best friend Eleanor was beaten to death by her husband. That night, I took over her body. By day, I learn to cook and sew, playing the \"normal mom.\" By night, I put on my black robe and roam the town—teaching every abusive husband a lesson. Every woman here thinks I'm their guardian angel. They bring me candy every day. But they have no clue the angel they're worshipping is actually the Reaper who comes for the dead.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 18,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 18
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/the-grim-reapers-trick-or-treat-2110194726885277697",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110194726885277697"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2110198345512665090",
+        "library_id": "2110197741566443522",
+        "language": "en",
+        "original_title": "Don't Mess With the Benchwarmer",
+        "episodes": 30,
+        "tags": [],
+        "synopsis": "Drugged into obesity and bullied, basketball prodigy Mark uses a magical Wishing Willow to reclaim the court—only to discover he's heir to a billion-dollar fortune.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 14,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 14
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/dont-mess-with-the-benchwarmer-2110198345512665090",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110198345512665090"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2110200206311444482",
+        "library_id": "2110199473126129666",
+        "language": "en",
+        "original_title": "Back to 2005 The Fat Husband Strikes Back",
+        "episodes": 35,
+        "tags": [],
+        "synopsis": "Retired NFL star Elias wakes up in 2005, trapped in the body of a 280-pound loser who blew his wife Vera's wages on his mistress—and owed loan sharks. To win Vera back, he uses future fashion know-how to launch a sportswear line, pay off every debt, and rebuild his body from zero. Three months later, a brand-new Elias makes his stunning debut.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 17,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 17
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/back-to-2005-the-fat-husband-strikes-back-2110200206311444482",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110200206311444482"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2110202596968251394",
+        "library_id": "2110202082650112002",
+        "language": "en",
+        "original_title": "Raising Baby Beasts, I won everyone over",
+        "episodes": 32,
+        "tags": [],
+        "synopsis": "Chloe, a kindergarten teacher, gets teleported to an orc kingdom, where she can hear the inner thoughts of beast‑infant cubs. Drawing on modern childcare skills, she saves Prince Orion, who was nearly killed by harmful orc traditional customs. She relieves his hidden illness, allergies and life‑threatening suffocation risks. She gains the Flying‑Lion King’s trust, defeats a veteran orc nanny, and rises from a trial maid to a chief childcare specialist fought over by six orc clans.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 4,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 4
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/raising-baby-beasts-i-won-everyone-over-2110202596968251394",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110202596968251394"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2110206002110525442",
+        "library_id": "2110205360742715394",
+        "language": "en",
+        "original_title": "My Shifter Mate Thought I’d Never Leave",
+        "episodes": 25,
+        "tags": [],
+        "synopsis": "Lena, a foster-care girl, is matched with snow-leopard brothers Adrian and Chase for a one-year trial bond. She gives her all, but Chase scorns her as a lapdog; only Adrian protects her. She learns that those who treat you better deserve more. She stops giving to Chase and chooses Adrian. Too late, Chase clings and begs. Lena walks away, clear-eyed.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 13,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 13
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/my-shifter-mate-thought-id-never-leave-2110206002110525442",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110206002110525442"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2110213459050418178",
+        "library_id": "2110212866252648449",
+        "language": "en",
+        "original_title": "The Dragon King’s Hired Son",
+        "episodes": 35,
+        "tags": [],
+        "synopsis": "Six years after a night with a wounded black dragon, human slave Elia is raising their son Theo alone. When Prince Drake, threatened with losing the throne because he has no heir, hires Theo to pose as his son, mother and child enter a palace where his scheming uncle will stop at nothing to expose them.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 9,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 9
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/the-dragon-kings-hired-son-2110213459050418178",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110213459050418178"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2110214361006125058",
+        "library_id": "2110213648444215298",
+        "language": "en",
+        "original_title": "My Succubus Glow Up",
+        "episodes": 36,
+        "tags": [],
+        "synopsis": "Max was once an overweight college outcast betrayed by his best friend Seth and crush Jessica. After rebirth, he makes a deal with a succubus, gaining cash-back powers and a stunning transformation. Now rich and attractive, Max exposes their lies, defeats his enemies, and wins the heart of heiress Ruby.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 6,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 6
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/my-succubus-glow-up-2110214361006125058",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110214361006125058"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2110216668112412674",
+        "library_id": "2110216220483702786",
+        "language": "en",
+        "original_title": "The Billionaire Wife Reborn as the Ice Queen",
+        "episodes": 30,
+        "tags": [],
+        "synopsis": "Sienna Vance, heir to a vast fortune, was tricked into a fake marriage with Julian. He drugged her, left her infertile, and made her raise his lover's son. After taking her trust, he pushed her from a helicopter. Reborn on the day of the transfer, Sienna tears up the papers, gathers proof, and exposes them at a gala. Then she takes his empire apart.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 15,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 15
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/the-billionaire-wife-reborn-as-the-ice-queen-2110216668112412674",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110216668112412674"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2110218417774714881",
+        "library_id": "2110217837064933377",
+        "language": "en",
+        "original_title": "My Baby Said Run",
+        "episodes": 35,
+        "tags": [],
+        "synopsis": "At her wedding, Chloe Sterling awakens thanks to her unborn baby's warning, exposes her cheating fiancé Brandon Voss and stepsister Ashley Sterling, and learns mafia boss Damon Brooks is her baby's real father. She calls off the wedding, slaps the scumbag in the face, and ends up with Damon.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 2,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 2
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/my-baby-said-run-2110218417774714881",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110218417774714881"
+      },
+      {
+        "platform": "netshort",
+        "work_id": "2110253039317340161",
+        "library_id": "2110253015711797249",
+        "language": "en",
+        "original_title": "Mistress of Thunder",
+        "episodes": 42,
+        "tags": [],
+        "synopsis": "The Thunder Goddess is reborn as Astrid, a scorned daughter in a male-ruled duchy. Her father and half-brother steal her lightning and claim the victory. At the tournament, she reveals her divinity, reclaims the hammer, and slays the serpent. She saves her foster mother, exposes the plot, and rules the duchy as its Thunder Goddess.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 16,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 16
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/mistress-of-thunder-2110253039317340161",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110253039317340161"
+      }
+    ],
+    "coverage": {
+      "kind": "official_hot_directory",
+      "label": "官网热门主目录第一页",
+      "pages_read": 1,
+      "total_declared": 8612,
+      "dom_order_checked": true,
+      "rank_scope": "平台热门主目录顺序；非公开播放量排行榜",
+      "candidate_count": 20,
+      "read_complete": true,
+      "platform_catalogue_complete": false
+    },
+    "metric": {
+      "field": "not_published",
+      "label": "官方热门目录顺序",
+      "ranking_mode": "native",
+      "precision": "unknown",
+      "growth_supported": false,
+      "semantic_version": "netshort.hotseries.marketing-order-v2",
+      "meaning": "保留官网热门主目录的作品顺序，已与页面目录核对；平台未公开可验证计数，不推算播放或收藏。"
+    },
+    "id": "netshort:ea38cc566201f8f3c18437a8",
+    "fingerprint": "ea38cc566201f8f3c18437a841d7e8f46f7c14ce2b0ad63ed41675d5417c159a",
+    "first_captured_at": "2026-10-14T12:21:31.886Z"
+  },
+  "observed_at": "2026-10-14T12:21:31.886Z",
+  "entries": [
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2108494677951983618",
+        "library_id": "2108494673082396674",
+        "language": "en",
+        "original_title": "Caged Top Scorer, Hidden Heiress",
+        "episodes": 63,
+        "tags": [],
+        "synopsis": "Back home with her acceptance letter, Su Wan is splashed with blood and locked in a dog cage while foster sister Su Miaomiao steals her identity to enter a rich family. Su Wan escapes and exposes the lie, only to see her birth parents cherish the impostor. Scars, allergies, a crescent burn mark: will the next banquet become a trial?",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 19,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 19
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/caged-top-scorer-hidden-heiress-2108494677951983618",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2108494677951983618"
+      },
+      "entry": {
+        "work_id": "2108494677951983618",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "Caged Top Scorer, Hidden Heiress",
+        "url": "https://netshort.com/episode/caged-top-scorer-hidden-heiress-2108494677951983618",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/caged-top-scorer-hidden-heiress-2108494677951983618",
+        "evidence_title": "Caged Top Scorer, Hidden Heiress EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T12:21:35.506Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2109468071124418561",
+        "library_id": "2109468067211132929",
+        "language": "en",
+        "original_title": "From Sea Scavenger to Seafood King",
+        "episodes": 94,
+        "tags": [],
+        "synopsis": "Beaten to the edge of death, Finn Cho is bound to the Treasure Radar System and sells his catch to Jones Group for 500,000. A Fluorescent Blue-Ringed Squid and the Centennial Sea Willow Pearl win him a million-a-month deal from Miles Shaw. But Ken Chan sabotages the boat. Can Finn survive and turn the wager around?",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 20,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 20
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/from-sea-scavenger-to-seafood-king-2109468071124418561",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2109468071124418561"
+      },
+      "entry": {
+        "work_id": "2109468071124418561",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "From Sea Scavenger to Seafood King",
+        "url": "https://netshort.com/episode/from-sea-scavenger-to-seafood-king-2109468071124418561",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/from-sea-scavenger-to-seafood-king-2109468071124418561",
+        "evidence_title": "From Sea Scavenger to Seafood King EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T12:21:35.265Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2109832275413057537",
+        "library_id": "2109832244211625986",
+        "language": "en",
+        "original_title": "The Night I Became Her Bunny",
+        "episodes": 40,
+        "tags": [],
+        "synopsis": "Betrayed by her fiancé and best friend on her wedding day, Lyra makes a million-dollar deal with his powerful, seductive stepmother, Eleanor. What begins as a secret arrangement spirals into a forbidden romance. In this game of control and desire, who will surrender her heart first?",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 12,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 12
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/the-night-i-became-her-bunny-2109832275413057537",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2109832275413057537"
+      },
+      "entry": {
+        "work_id": "2109832275413057537",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "The Night I Became Her Bunny",
+        "url": "https://netshort.com/episode/the-night-i-became-her-bunny-2109832275413057537",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/the-night-i-became-her-bunny-2109832275413057537",
+        "evidence_title": "The Night I Became Her Bunny EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T11:55:52.919Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2109936539615514625",
+        "library_id": "2109934878285250562",
+        "language": "en",
+        "original_title": "Unmasked: I'm a Superhero!",
+        "episodes": 33,
+        "tags": [],
+        "synopsis": "Bruce, a billionaire and masked superhero posing as a lowly security guard, catches his wife cheating during a terrorist attack. Worse, he learns he was just a cheap stand-in for her first love! He divorces her, reveals his true identity, strips her of everything, and falls for her younger sister. Now his ex is drowning in regret!",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 5,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 5
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/unmasked-im-a-superhero-2109936539615514625",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2109936539615514625"
+      },
+      "entry": {
+        "work_id": "2109936539615514625",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "Unmasked: I'm a Superhero!",
+        "url": "https://netshort.com/episode/unmasked-im-a-superhero-2109936539615514625",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/unmasked-im-a-superhero-2109936539615514625",
+        "evidence_title": "Unmasked: I'm a Superhero! EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T11:55:50.516Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2109943328314634241",
+        "library_id": "2109942171345240065",
+        "language": "en",
+        "original_title": "Forbidden Crush on My Mafia Guardian",
+        "episodes": 60,
+        "tags": [],
+        "synopsis": "Samantha falls for “Uncle Victor,” her father’s best friend and lifelong protector. Though he loves her too, loyalty forces him to leave. After he secretly donates a kidney to save her, Samantha uncovers the truth and fights to reclaim their forbidden love.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 7,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 7
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/forbidden-crush-on-my-mafia-guardian-2109943328314634241",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2109943328314634241"
+      },
+      "entry": {
+        "work_id": "2109943328314634241",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "Forbidden Crush on My Mafia Guardian",
+        "url": "https://netshort.com/episode/forbidden-crush-on-my-mafia-guardian-2109943328314634241",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/forbidden-crush-on-my-mafia-guardian-2109943328314634241",
+        "evidence_title": "Forbidden Crush on My Mafia Guardian EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T12:21:33.398Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2109945051020152834",
+        "library_id": "2109944228445827073",
+        "language": "en",
+        "original_title": "The Medusa of The Fishing Viliage",
+        "episodes": 35,
+        "tags": [],
+        "synopsis": "Cursed by Athena, Medusa's gaze petrifies men—yet pure Helena survives and befriends her. Helena elopes and dies; her kids bury her at sea. Wearing Helena's skin, she finds the husband is an abuser who killed her. Feigning submission, she petrifies him—the children's fierce guardian mother.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 3,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 3
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/the-medusa-of-the-fishing-viliage-2109945051020152834",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2109945051020152834"
+      },
+      "entry": {
+        "work_id": "2109945051020152834",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "The Medusa of The Fishing Viliage",
+        "url": "https://netshort.com/episode/the-medusa-of-the-fishing-viliage-2109945051020152834",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/the-medusa-of-the-fishing-viliage-2109945051020152834",
+        "evidence_title": "The Medusa of The Fishing Viliage EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T12:21:32.442Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2109945784788467714",
+        "library_id": "2109945334773198849",
+        "language": "en",
+        "original_title": "Don't Mess with the 200-Pound Girl",
+        "episodes": 34,
+        "tags": [],
+        "synopsis": "Framed to death by fake friend Chloe, obese Mika is reborn with a succubus system: draining high-quality men's money or adoration becomes beauty points. This time, she plays it smart—school quarterback, mysterious family heir, and aloof painter all fall for her. Mika: \"I want much money and much love!\"",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 10,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 10
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/dont-mess-with-the-200-pound-girl-2109945784788467714",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2109945784788467714"
+      },
+      "entry": {
+        "work_id": "2109945784788467714",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "Don't Mess with the 200-Pound Girl",
+        "url": "https://netshort.com/episode/dont-mess-with-the-200-pound-girl-2109945784788467714",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/dont-mess-with-the-200-pound-girl-2109945784788467714",
+        "evidence_title": "Don't Mess with the 200-Pound Girl EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T11:55:52.086Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2110181809515282434",
+        "library_id": "2110181191576858625",
+        "language": "en",
+        "original_title": "THE BILLIONAIRE FISHERMAN:My Little Lucky Charm",
+        "episodes": 30,
+        "tags": [],
+        "synopsis": "Ruined and blacklisted by a ruthless mafia boss in 1946, poor fisherman Logan rescues 3-year-old Nova from a giant sea shell—only to find she can command the ocean! Guided by his little lucky charm, Logan hauls in priceless pearls, legendary tuna, and exposes the boss’s toxic crimes at a VIP Governor's banquet. Watch him crush the monopoly and rise as the new billionaire port tycoon!",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 11,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 11
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/the-billionaire-fishermanmy-little-lucky-charm-2110181809515282434",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110181809515282434"
+      },
+      "entry": {
+        "work_id": "2110181809515282434",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "THE BILLIONAIRE FISHERMAN:My Little Lucky Charm",
+        "url": "https://netshort.com/episode/the-billionaire-fishermanmy-little-lucky-charm-2110181809515282434",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/the-billionaire-fishermanmy-little-lucky-charm-2110181809515282434",
+        "evidence_title": "THE BILLIONAIRE FISHERMAN:My Little Lucky Charm EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T12:21:34.395Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2110190979232706561",
+        "library_id": "2110190248568176642",
+        "language": "en",
+        "original_title": "After Becoming Cinderella's Wicked Stepsister",
+        "episodes": 40,
+        "tags": [],
+        "synopsis": "A modern woman, killed by her cousin over an inheritance, wakes as Anastasia—the wicked stepsister of Cinderella. Refusing the script, she dumps the sleazy prince, builds a trade empire as the richest woman, and sees through Cinderella's sweet act. She falls for Gwyn, the cursed duke—her the only cure to his curse, him her strongest shield.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 1,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 1
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/after-becoming-cinderellas-wicked-stepsister-2110190979232706561",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110190979232706561"
+      },
+      "entry": {
+        "work_id": "2110190979232706561",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "After Becoming Cinderella's Wicked Stepsister",
+        "url": "https://netshort.com/episode/after-becoming-cinderellas-wicked-stepsister-2110190979232706561",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/after-becoming-cinderellas-wicked-stepsister-2110190979232706561",
+        "evidence_title": "After Becoming Cinderella's Wicked Stepsister EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T11:55:52.029Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2110192667595264002",
+        "library_id": "2110191820459102210",
+        "language": "en",
+        "original_title": "I Married My One-Night Stand",
+        "episodes": 38,
+        "tags": [],
+        "synopsis": "Five years after a Halloween one-night stand vanished from her memory, jewelry designer Claire impulsively marries William, unaware he is the billionaire CEO from her past. As love grows behind his poor-programmer disguise, a stolen design, buried memories, and a hidden pregnancy put their marriage to the test.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 8,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 8
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/i-married-my-one-night-stand-2110192667595264002",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110192667595264002"
+      },
+      "entry": {
+        "work_id": "2110192667595264002",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "I Married My One-Night Stand",
+        "url": "https://netshort.com/episode/i-married-my-one-night-stand-2110192667595264002",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/i-married-my-one-night-stand-2110192667595264002",
+        "evidence_title": "I Married My One-Night Stand EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T12:21:33.670Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2110194726885277697",
+        "library_id": "2110193876766969858",
+        "language": "en",
+        "original_title": "The Grim Reaper's Trick or Treat",
+        "episodes": 34,
+        "tags": [],
+        "synopsis": "I'm the Grim Reaper. My best friend Eleanor was beaten to death by her husband. That night, I took over her body. By day, I learn to cook and sew, playing the \"normal mom.\" By night, I put on my black robe and roam the town—teaching every abusive husband a lesson. Every woman here thinks I'm their guardian angel. They bring me candy every day. But they have no clue the angel they're worshipping is actually the Reaper who comes for the dead.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 18,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 18
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/the-grim-reapers-trick-or-treat-2110194726885277697",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110194726885277697"
+      },
+      "entry": {
+        "work_id": "2110194726885277697",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "The Grim Reaper's Trick or Treat",
+        "url": "https://netshort.com/episode/the-grim-reapers-trick-or-treat-2110194726885277697",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/the-grim-reapers-trick-or-treat-2110194726885277697",
+        "evidence_title": "The Grim Reaper's Trick or Treat EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T12:21:35.378Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2110198345512665090",
+        "library_id": "2110197741566443522",
+        "language": "en",
+        "original_title": "Don't Mess With the Benchwarmer",
+        "episodes": 30,
+        "tags": [],
+        "synopsis": "Drugged into obesity and bullied, basketball prodigy Mark uses a magical Wishing Willow to reclaim the court—only to discover he's heir to a billion-dollar fortune.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 14,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 14
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/dont-mess-with-the-benchwarmer-2110198345512665090",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110198345512665090"
+      },
+      "entry": {
+        "work_id": "2110198345512665090",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "Don't Mess With the Benchwarmer",
+        "url": "https://netshort.com/episode/dont-mess-with-the-benchwarmer-2110198345512665090",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/dont-mess-with-the-benchwarmer-2110198345512665090",
+        "evidence_title": "Don't Mess With the Benchwarmer EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T12:21:34.165Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2110200206311444482",
+        "library_id": "2110199473126129666",
+        "language": "en",
+        "original_title": "Back to 2005 The Fat Husband Strikes Back",
+        "episodes": 35,
+        "tags": [],
+        "synopsis": "Retired NFL star Elias wakes up in 2005, trapped in the body of a 280-pound loser who blew his wife Vera's wages on his mistress—and owed loan sharks. To win Vera back, he uses future fashion know-how to launch a sportswear line, pay off every debt, and rebuild his body from zero. Three months later, a brand-new Elias makes his stunning debut.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 17,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 17
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/back-to-2005-the-fat-husband-strikes-back-2110200206311444482",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110200206311444482"
+      },
+      "entry": {
+        "work_id": "2110200206311444482",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "Back to 2005 The Fat Husband Strikes Back",
+        "url": "https://netshort.com/episode/back-to-2005-the-fat-husband-strikes-back-2110200206311444482",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/back-to-2005-the-fat-husband-strikes-back-2110200206311444482",
+        "evidence_title": "Back to 2005 The Fat Husband Strikes Back EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T12:21:34.846Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2110202596968251394",
+        "library_id": "2110202082650112002",
+        "language": "en",
+        "original_title": "Raising Baby Beasts, I won everyone over",
+        "episodes": 32,
+        "tags": [],
+        "synopsis": "Chloe, a kindergarten teacher, gets teleported to an orc kingdom, where she can hear the inner thoughts of beast‑infant cubs. Drawing on modern childcare skills, she saves Prince Orion, who was nearly killed by harmful orc traditional customs. She relieves his hidden illness, allergies and life‑threatening suffocation risks. She gains the Flying‑Lion King’s trust, defeats a veteran orc nanny, and rises from a trial maid to a chief childcare specialist fought over by six orc clans.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 4,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 4
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/raising-baby-beasts-i-won-everyone-over-2110202596968251394",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110202596968251394"
+      },
+      "entry": {
+        "work_id": "2110202596968251394",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "Raising Baby Beasts, I won everyone over",
+        "url": "https://netshort.com/episode/raising-baby-beasts-i-won-everyone-over-2110202596968251394",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/raising-baby-beasts-i-won-everyone-over-2110202596968251394",
+        "evidence_title": "Raising Baby Beasts, I won everyone over EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T11:55:50.161Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2110206002110525442",
+        "library_id": "2110205360742715394",
+        "language": "en",
+        "original_title": "My Shifter Mate Thought I’d Never Leave",
+        "episodes": 25,
+        "tags": [],
+        "synopsis": "Lena, a foster-care girl, is matched with snow-leopard brothers Adrian and Chase for a one-year trial bond. She gives her all, but Chase scorns her as a lapdog; only Adrian protects her. She learns that those who treat you better deserve more. She stops giving to Chase and chooses Adrian. Too late, Chase clings and begs. Lena walks away, clear-eyed.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 13,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 13
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/my-shifter-mate-thought-id-never-leave-2110206002110525442",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110206002110525442"
+      },
+      "entry": {
+        "work_id": "2110206002110525442",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "My Shifter Mate Thought I’d Never Leave",
+        "url": "https://netshort.com/episode/my-shifter-mate-thought-id-never-leave-2110206002110525442",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/my-shifter-mate-thought-id-never-leave-2110206002110525442",
+        "evidence_title": "My Shifter Mate Thought I’d Never Leave EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T12:21:34.107Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2110213459050418178",
+        "library_id": "2110212866252648449",
+        "language": "en",
+        "original_title": "The Dragon King’s Hired Son",
+        "episodes": 35,
+        "tags": [],
+        "synopsis": "Six years after a night with a wounded black dragon, human slave Elia is raising their son Theo alone. When Prince Drake, threatened with losing the throne because he has no heir, hires Theo to pose as his son, mother and child enter a palace where his scheming uncle will stop at nothing to expose them.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 9,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 9
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/the-dragon-kings-hired-son-2110213459050418178",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110213459050418178"
+      },
+      "entry": {
+        "work_id": "2110213459050418178",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "The Dragon King’s Hired Son",
+        "url": "https://netshort.com/episode/the-dragon-kings-hired-son-2110213459050418178",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/the-dragon-kings-hired-son-2110213459050418178",
+        "evidence_title": "The Dragon King’s Hired Son EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T12:21:33.393Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2110214361006125058",
+        "library_id": "2110213648444215298",
+        "language": "en",
+        "original_title": "My Succubus Glow Up",
+        "episodes": 36,
+        "tags": [],
+        "synopsis": "Max was once an overweight college outcast betrayed by his best friend Seth and crush Jessica. After rebirth, he makes a deal with a succubus, gaining cash-back powers and a stunning transformation. Now rich and attractive, Max exposes their lies, defeats his enemies, and wins the heart of heiress Ruby.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 6,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 6
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/my-succubus-glow-up-2110214361006125058",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110214361006125058"
+      },
+      "entry": {
+        "work_id": "2110214361006125058",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "My Succubus Glow Up",
+        "url": "https://netshort.com/episode/my-succubus-glow-up-2110214361006125058",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/my-succubus-glow-up-2110214361006125058",
+        "evidence_title": "My Succubus Glow Up EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T12:21:32.529Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2110216668112412674",
+        "library_id": "2110216220483702786",
+        "language": "en",
+        "original_title": "The Billionaire Wife Reborn as the Ice Queen",
+        "episodes": 30,
+        "tags": [],
+        "synopsis": "Sienna Vance, heir to a vast fortune, was tricked into a fake marriage with Julian. He drugged her, left her infertile, and made her raise his lover's son. After taking her trust, he pushed her from a helicopter. Reborn on the day of the transfer, Sienna tears up the papers, gathers proof, and exposes them at a gala. Then she takes his empire apart.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 15,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 15
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/the-billionaire-wife-reborn-as-the-ice-queen-2110216668112412674",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110216668112412674"
+      },
+      "entry": {
+        "work_id": "2110216668112412674",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "The Billionaire Wife Reborn as the Ice Queen",
+        "url": "https://netshort.com/episode/the-billionaire-wife-reborn-as-the-ice-queen-2110216668112412674",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/the-billionaire-wife-reborn-as-the-ice-queen-2110216668112412674",
+        "evidence_title": "The Billionaire Wife Reborn as the Ice Queen EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T12:21:34.866Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2110218417774714881",
+        "library_id": "2110217837064933377",
+        "language": "en",
+        "original_title": "My Baby Said Run",
+        "episodes": 35,
+        "tags": [],
+        "synopsis": "At her wedding, Chloe Sterling awakens thanks to her unborn baby's warning, exposes her cheating fiancé Brandon Voss and stepsister Ashley Sterling, and learns mafia boss Damon Brooks is her baby's real father. She calls off the wedding, slaps the scumbag in the face, and ends up with Damon.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 2,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 2
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/my-baby-said-run-2110218417774714881",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110218417774714881"
+      },
+      "entry": {
+        "work_id": "2110218417774714881",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "My Baby Said Run",
+        "url": "https://netshort.com/episode/my-baby-said-run-2110218417774714881",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/my-baby-said-run-2110218417774714881",
+        "evidence_title": "My Baby Said Run EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T12:21:32.958Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    },
+    {
+      "row": {
+        "platform": "netshort",
+        "work_id": "2110253039317340161",
+        "library_id": "2110253015711797249",
+        "language": "en",
+        "original_title": "Mistress of Thunder",
+        "episodes": 42,
+        "tags": [],
+        "synopsis": "The Thunder Goddess is reborn as Astrid, a scorned daughter in a male-ruled duchy. Her father and half-brother steal her lightning and claim the victory. At the tournament, she reveals her divinity, reclaims the hammer, and slays the serpent. She saves her foster mother, exposes the plot, and rules the duchy as its Thunder Goddess.",
+        "content_kind": "series",
+        "counter": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown",
+          "growth_supported": false,
+          "semantic_version": "netshort.hotseries.marketing-order-v2"
+        },
+        "collection": {
+          "field": "not_published",
+          "value": null,
+          "precision": "unknown"
+        },
+        "native_rank": 16,
+        "native_positions": [
+          {
+            "section": "官方热门主目录",
+            "position": 16
+          }
+        ],
+        "source_url": "https://netshort.com/hotseries",
+        "candidate_url": "https://netshort.com/episode/mistress-of-thunder-2110253039317340161",
+        "candidate_method": "official_ssr_first_episode_href",
+        "id": "netshort:en:2110253039317340161"
+      },
+      "entry": {
+        "work_id": "2110253039317340161",
+        "platform": "netshort",
+        "language": "en",
+        "original_title": "Mistress of Thunder",
+        "url": "https://netshort.com/episode/mistress-of-thunder-2110253039317340161",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-entry-v5",
+        "evidence_url": "https://netshort.com/episode/mistress-of-thunder-2110253039317340161",
+        "evidence_title": "Mistress of Thunder EP 1",
+        "method": "official_first_episode_href_identity_checked",
+        "checked_at": "2026-10-14T12:21:34.808Z",
+        "playback_verified": false,
+        "episode_number": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "frozen_input": "review-r3-input",
+  "manifest_entries": 53,
+  "sha256_passed": 53,
+  "missing_or_mismatched": [],
+  "changed_from_r2": [
+    "app/lib/owned-engine.mjs",
+    "app/lib/owned-store.mjs",
+    "scripts/verify-platforms.mjs"
+  ],
+  "evidence": "Independent filesystem SHA256 verification and comparison with review-r2-input manifest; no source writes."
+}

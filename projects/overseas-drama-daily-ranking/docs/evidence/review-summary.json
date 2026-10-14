@@ -1,0 +1,45 @@
+{
+  "reviewed_on": "2026-10-14",
+  "frozen_input": "D:/ai/chatgpt/开发/海外短剧每日榜单/work/v5_多平台_20261014/review-r3-input",
+  "decision": "PASS_SCOPED_DELTA",
+  "scope": ["r2 remaining queue ownership and resumption boundary", "withdrawn source snapshots excluded from recent success counts and growth baselines"],
+  "remaining_p1_p2_in_reviewed_delta": [],
+  "independent_current_evidence": {
+    "manifest_sha256": "53/53",
+    "targeted_checks": "12/12",
+    "test_database": "SQLite :memory:",
+    "fixture_fetches_only": true,
+    "external_network_requests": 0,
+    "production_database_writes": 0,
+    "browser_used": false,
+    "playback_verified": false,
+    "full_r3_builtin_suite_rerun": false
+  },
+  "inherited_independent_evidence": {
+    "frozen_input": "review-r2-input",
+    "verify_owned": "26/26",
+    "verify_platforms": "22/22",
+    "inheritance_basis": "Only owned-engine.mjs, owned-store.mjs and verify-platforms.mjs changed in r3; this review exercised the changed queue and retraction behavior. Other source adapters, frontend and documentation are manifest-identical."
+  },
+  "main_agent_reported_evidence": {
+    "r3_builtin_suite": "26+24=50 passed; not independently rerun in this scoped review",
+    "real_candidates": 296,
+    "real_candidates_by_platform": {"reelshort":120,"dramabox":45,"goodshort":24,"netshort":20,"shortmax":87},
+    "official_entry_identity_checks": 100,
+    "evidence_limit": "The real collection and official page identity checks are main-agent evidence. This reviewer did not access live sources or verify playback."
+  },
+  "known_source_gaps": [
+    "DramaWave, FreeReels and TikTok remain pending official source capability; not complete live boards.",
+    "Known candidate sets describe the collected public page range, not all works on a platform or the whole web.",
+    "GoodShort and DramaBox public abbreviated displays are approximate rankings and cannot supply genuine hourly/daily count differences.",
+    "NetShort is official hot-directory order without a comparable public count; no growth inferred from order.",
+    "A verified official entry page is not evidence of actual playback or a free full series."
+  ],
+  "delivery_boundary": "Eligible as a reviewed candidate for the parent agent's remaining authorized packaging and source upload. No deployment, mobile work, old radar restart or production change performed or approved by this review.",
+  "future_priorities": [
+    "Make accepted cache freshness, last attempt status/error and each source's candidate boundary easy to inspect together.",
+    "Validate portable local start, backup/export and restore on an isolated host with no Codex dependency.",
+    "Measure indexed history and baseline-query performance using a realistic long-running archive before changing persistence.",
+    "Enable the remaining three sources only after official catalogue, stable identity, entry and metric evidence is sufficient."
+  ]
+}
