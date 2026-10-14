@@ -1,0 +1,816 @@
+{
+  "fixture_type": "anonymous official HTML extracted business fields only; no publisher scripts, media URLs, signatures or accounts",
+  "platform": "dramabox",
+  "directory_pages": [
+    {
+      "source_url": "https://www.dramabox.com/browse/0/3",
+      "request_started_at": "2026-10-14T20:37:25.513Z",
+      "read_at": "2026-10-14T20:37:25.794Z",
+      "response_sha256": "ccfe8fb23f3fd791c6c9d2827a31706f5dc759eeba5b8c0463718a2bc9d401a8",
+      "source_reported_meta": {
+        "pageNo": 3,
+        "pages": 250,
+        "locale": "en",
+        "typeTwoId": 0
+      },
+      "primary_path": "$.bookList",
+      "books": [
+        {
+          "bookId": "42000030502",
+          "bookName": "My Husband Is Not You",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000030502/My-Husband-Is-Not-You"
+        },
+        {
+          "bookId": "42000029981",
+          "bookName": "Addicted to My Ruthless First Love",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000029981/Addicted-to-My-Ruthless-First-Love"
+        },
+        {
+          "bookId": "42000029967",
+          "bookName": "Move Aside, I'm the True Dragon Awakener",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000029967/Move-Aside-Im-the-True-Dragon-Awakener"
+        },
+        {
+          "bookId": "42000030257",
+          "bookName": "Refuse to Be My Thieving Sister's Scapegoat Anymore",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000030257/Refuse-to-Be-My-Thieving-Sisters-Scapegoat-Anymore"
+        },
+        {
+          "bookId": "42000030634",
+          "bookName": "Addicted to Touching Him ",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000030634/Addicted-to-Touching-Him-"
+        },
+        {
+          "bookId": "42000030255",
+          "bookName": "Abandoned Queen Becomes Lucifer's Bride",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000030255/Abandoned-Queen-Becomes-Lucifers-Bride"
+        },
+        {
+          "bookId": "42000030254",
+          "bookName": "They Mocked My Zero Mana—Then I Built a Railgun",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000030254/They-Mocked-My-Zero-Mana%E2%80%94Then-I-Built-a-Railgun"
+        },
+        {
+          "bookId": "42000030249",
+          "bookName": "Paternity Wheel: I Flipped Their Gamble Table",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000030249/Paternity-Wheel-I-Flipped-Their-Gamble-Table"
+        },
+        {
+          "bookId": "42000030412",
+          "bookName": "The Exiled Prince Is the First Dragon",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000030412/The-Exiled-Prince-Is-the-First-Dragon"
+        },
+        {
+          "bookId": "42000029788",
+          "bookName": "The Last Woman: Seven Titans Go Crazy for Me",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000029788/The-Last-Woman-Seven-Titans-Go-Crazy-for-Me"
+        },
+        {
+          "bookId": "42000029648",
+          "bookName": "He Slept With My Brother—I Made Him Pay",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000029648/He-Slept-With-My-Brother%E2%80%94I-Made-Him-Pay"
+        },
+        {
+          "bookId": "42000029822",
+          "bookName": "Lost Everything—Now He Owns the Casino",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000029822/Lost-Everything%E2%80%94Now-He-Owns-the-Casino"
+        }
+      ],
+      "actual_pagination_hrefs": [
+        "https://www.dramabox.com/browse/0/2",
+        "https://www.dramabox.com/browse/0/4",
+        "https://www.dramabox.com/browse/0/3",
+        "https://www.dramabox.com/browse/0/5",
+        "https://www.dramabox.com/browse/0/250"
+      ]
+    },
+    {
+      "source_url": "https://www.dramabox.com/browse/0/2",
+      "request_started_at": "2026-10-14T20:37:25.513Z",
+      "read_at": "2026-10-14T20:37:25.796Z",
+      "response_sha256": "e8963d8d3a27671405da8a5b8504902b241e8c07847499a9d8b360e34901cf38",
+      "source_reported_meta": {
+        "pageNo": 2,
+        "pages": 250,
+        "locale": "en",
+        "typeTwoId": 0
+      },
+      "primary_path": "$.bookList",
+      "books": [
+        {
+          "bookId": "42000030444",
+          "bookName": "Reborn at 10：The World's Greatest Magician",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000030444/Reborn-at-10%EF%BC%9AThe-Worlds-Greatest-Magician"
+        },
+        {
+          "bookId": "42000029892",
+          "bookName": "The Rise of the Tidal Queen",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000029892/The-Rise-of-the-Tidal-Queen"
+        },
+        {
+          "bookId": "42000029769",
+          "bookName": "My Swapped Rogue Husband is the Lycan King",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000029769/My-Swapped-Rogue-Husband-is-the-Lycan-King"
+        },
+        {
+          "bookId": "42000027595",
+          "bookName": "Breaking My Mafia Bodyguard",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000027595/Breaking-My-Mafia-Bodyguard"
+        },
+        {
+          "bookId": "42000030304",
+          "bookName": "Island Game: My CEO's Obsession",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000030304/Island-Game-My-CEOs-Obsession"
+        },
+        {
+          "bookId": "42000029957",
+          "bookName": "Deadliest Prison: The Female Warden Is My Plaything",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000029957/Deadliest-Prison-The-Female-Warden-Is-My-Plaything"
+        },
+        {
+          "bookId": "42000030252",
+          "bookName": "Ex Faked My Fertility Shots, Now He Begs While I Carry Twins",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000030252/Ex-Faked-My-Fertility-Shots-Now-He-Begs-While-I-Carry-Twins"
+        },
+        {
+          "bookId": "42000030250",
+          "bookName": "Reborn: Swapping Back My Son from His Mistress",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000030250/Reborn-Swapping-Back-My-Son-from-His-Mistress"
+        },
+        {
+          "bookId": "42000030258",
+          "bookName": "My Fierce General Dad Is Obsessed with Pink",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000030258/My-Fierce-General-Dad-Is-Obsessed-with-Pink"
+        },
+        {
+          "bookId": "42000030503",
+          "bookName": "The Father-In-Law's Forbidden Commands",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000030503/TheFather-In-LawsForbiddenCommands"
+        },
+        {
+          "bookId": "42000030259",
+          "bookName": "My Parents Stole My Life's Work for Sister, So I Severed Ties",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000030259/My-Parents-Stole-My-Lifes-Work-for-Sister-So-I-Severed-Ties"
+        },
+        {
+          "bookId": "42000030040",
+          "bookName": "I Unmarked My Cheating Alpha",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.dramabox.com/drama/42000030040/I-Unmarked-My-Cheating-Alpha"
+        }
+      ],
+      "actual_pagination_hrefs": [
+        "https://www.dramabox.com/browse/0/3",
+        "https://www.dramabox.com/browse/0/2",
+        "https://www.dramabox.com/browse/0/4",
+        "https://www.dramabox.com/browse/0/5",
+        "https://www.dramabox.com/browse/0/250"
+      ]
+    }
+  ],
+  "detail_samples": [
+    {
+      "id": "dramabox:en:42000030444",
+      "work_id": "42000030444",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000030444/Reborn-at-10%EF%BC%9AThe-Worlds-Greatest-Magician",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/2",
+      "catalogue_read_at": "2026-10-14T20:37:25.796Z",
+      "read_at": "2026-10-14T20:38:33.923Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:56 GMT",
+      "response_sha256": "463418432f44f10e717a36318d7451c6e07622929361e5b70407205d25f4d756",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000030444",
+        "bookName": "Reborn at 10：The World's Greatest Magician",
+        "language": "ENGLISH",
+        "chapterCount": 40,
+        "viewCount": 46193,
+        "followCount": 5209
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701751406"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000030444_Reborn-at-10-The-World-s-Greatest-Magician/701751406_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000029892",
+      "work_id": "42000029892",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000029892/The-Rise-of-the-Tidal-Queen",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/2",
+      "catalogue_read_at": "2026-10-14T20:37:25.796Z",
+      "read_at": "2026-10-14T20:38:34.232Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:56 GMT",
+      "response_sha256": "f12edad644581c31686d4c98dc76c87926937817e9111d0b0d5a134fdd8a2d18",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000029892",
+        "bookName": "The Rise of the Tidal Queen",
+        "language": "ENGLISH",
+        "chapterCount": 50,
+        "viewCount": 21478,
+        "followCount": 4127
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701728086"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000029892_The-Rise-of-the-Tidal-Queen/701728086_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000029769",
+      "work_id": "42000029769",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000029769/My-Swapped-Rogue-Husband-is-the-Lycan-King",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/2",
+      "catalogue_read_at": "2026-10-14T20:37:25.796Z",
+      "read_at": "2026-10-14T20:38:34.450Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:56 GMT",
+      "response_sha256": "54db8c3de3a06dce4570d9fa3ae7e47f29fe537def3bce096c0b6d6820f4a643",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000029769",
+        "bookName": "My Swapped Rogue Husband is the Lycan King",
+        "language": "ENGLISH",
+        "chapterCount": 51,
+        "viewCount": 68057,
+        "followCount": 8001
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701720725"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000029769_My-Swapped-Rogue-Husband-is-the-Lycan-King/701720725_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000027595",
+      "work_id": "42000027595",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000027595/Breaking-My-Mafia-Bodyguard",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/2",
+      "catalogue_read_at": "2026-10-14T20:37:25.796Z",
+      "read_at": "2026-10-14T20:38:34.625Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:56 GMT",
+      "response_sha256": "87ad1b36eb30fefcb5ccff992630c2b0037b4f6a51378e4671b16c3a374e2d65",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000027595",
+        "bookName": "Breaking My Mafia Bodyguard",
+        "language": "ENGLISH",
+        "chapterCount": 51,
+        "viewCount": 342065,
+        "followCount": 17067
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701617213"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000027595_Breaking-My-Mafia-Bodyguard/701617213_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000030304",
+      "work_id": "42000030304",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000030304/Island-Game-My-CEOs-Obsession",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/2",
+      "catalogue_read_at": "2026-10-14T20:37:25.796Z",
+      "read_at": "2026-10-14T20:38:34.883Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:57 GMT",
+      "response_sha256": "28d3c3f8bf2aadf328a55cdfd06bf4dfe5d8785bfae8c20ffdea6208003fdcb5",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000030304",
+        "bookName": "Island Game: My CEO's Obsession",
+        "language": "ENGLISH",
+        "chapterCount": 50,
+        "viewCount": 491246,
+        "followCount": 18280
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701759752"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000030304_Island-Game-My-CEO-s-Obsession/701759752_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000029957",
+      "work_id": "42000029957",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000029957/Deadliest-Prison-The-Female-Warden-Is-My-Plaything",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/2",
+      "catalogue_read_at": "2026-10-14T20:37:25.796Z",
+      "read_at": "2026-10-14T20:38:35.132Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:57 GMT",
+      "response_sha256": "e50d533057f17926861c3bdeea252d60f8b4b273e0e04c02575105b8d6795600",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000029957",
+        "bookName": "Deadliest Prison: The Female Warden Is My Plaything",
+        "language": "ENGLISH",
+        "chapterCount": 45,
+        "viewCount": 95101,
+        "followCount": 8141
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701763748"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000029957_Deadliest-Prison-The-Female-Warden-Is-My-Plaything/701763748_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000030252",
+      "work_id": "42000030252",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000030252/Ex-Faked-My-Fertility-Shots-Now-He-Begs-While-I-Carry-Twins",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/2",
+      "catalogue_read_at": "2026-10-14T20:37:25.796Z",
+      "read_at": "2026-10-14T20:38:35.413Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:57 GMT",
+      "response_sha256": "121e75292df69c6da1b79b758da122285507a467624c242092413537d20af6f1",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000030252",
+        "bookName": "Ex Faked My Fertility Shots, Now He Begs While I Carry Twins",
+        "language": "ENGLISH",
+        "chapterCount": 30,
+        "viewCount": 53025,
+        "followCount": 4870
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701760962"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000030252_Ex-Faked-My-Fertility-Shots-Now-He-Begs-While-I-Carry-Twins/701760962_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000030250",
+      "work_id": "42000030250",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000030250/Reborn-Swapping-Back-My-Son-from-His-Mistress",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/2",
+      "catalogue_read_at": "2026-10-14T20:37:25.796Z",
+      "read_at": "2026-10-14T20:38:35.658Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:57 GMT",
+      "response_sha256": "481b3656b428579f51af0eeb29f0dc7ce4aa477c386d250833d47d34f898a20d",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000030250",
+        "bookName": "Reborn: Swapping Back My Son from His Mistress",
+        "language": "ENGLISH",
+        "chapterCount": 30,
+        "viewCount": 94726,
+        "followCount": 5561
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701760932"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000030250_Reborn-Swapping-Back-My-Son-from-His-Mistress/701760932_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000030258",
+      "work_id": "42000030258",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000030258/My-Fierce-General-Dad-Is-Obsessed-with-Pink",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/2",
+      "catalogue_read_at": "2026-10-14T20:37:25.796Z",
+      "read_at": "2026-10-14T20:38:35.843Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:58 GMT",
+      "response_sha256": "4c454848e33aa7481236587c7d97da48a7b198d5d879a1a9c6b18bee6259b408",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000030258",
+        "bookName": "My Fierce General Dad Is Obsessed with Pink",
+        "language": "ENGLISH",
+        "chapterCount": 30,
+        "viewCount": 37775,
+        "followCount": 5984
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701764030"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000030258_My-Fierce-General-Dad-Is-Obsessed-with-Pink/701764030_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000030503",
+      "work_id": "42000030503",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000030503/TheFather-In-LawsForbiddenCommands",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/2",
+      "catalogue_read_at": "2026-10-14T20:37:25.796Z",
+      "read_at": "2026-10-14T20:38:36.122Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:58 GMT",
+      "response_sha256": "ccfaa42f5d4726b778b3ca9109b2a08db6488524463e574cad0b5f034142e15d",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000030503",
+        "bookName": "The Father-In-Law's Forbidden Commands",
+        "language": "ENGLISH",
+        "chapterCount": 42,
+        "viewCount": 429558,
+        "followCount": 16816
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701765512"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000030503_The-Father-In-Law-s-Forbidden-Commands/701765512_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000030259",
+      "work_id": "42000030259",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000030259/My-Parents-Stole-My-Lifes-Work-for-Sister-So-I-Severed-Ties",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/2",
+      "catalogue_read_at": "2026-10-14T20:37:25.796Z",
+      "read_at": "2026-10-14T20:38:36.394Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:58 GMT",
+      "response_sha256": "ae256daa2bf6dea9c8f67a9daa9af0a3044df3292d04450f85950ef37ce612d9",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000030259",
+        "bookName": "My Parents Stole My Life's Work for Sister, So I Severed Ties",
+        "language": "ENGLISH",
+        "chapterCount": 30,
+        "viewCount": 85699,
+        "followCount": 7903
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701764270"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000030259_My-Parents-Stole-My-Life-s-Work-for-Sister-So-I-Severed-Ties/701764270_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000030040",
+      "work_id": "42000030040",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000030040/I-Unmarked-My-Cheating-Alpha",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/2",
+      "catalogue_read_at": "2026-10-14T20:37:25.796Z",
+      "read_at": "2026-10-14T20:38:36.551Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:58 GMT",
+      "response_sha256": "c8dd1ad49a79f7c16757e406478dceec0114f6fc32f4fdb583292ef2c30cd74d",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000030040",
+        "bookName": "I Unmarked My Cheating Alpha",
+        "language": "ENGLISH",
+        "chapterCount": 40,
+        "viewCount": 62789,
+        "followCount": 4137
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701755540"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000030040_I-Unmarked-My-Cheating-Alpha/701755540_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000030502",
+      "work_id": "42000030502",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000030502/My-Husband-Is-Not-You",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/3",
+      "catalogue_read_at": "2026-10-14T20:37:25.794Z",
+      "read_at": "2026-10-14T20:38:36.807Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:59 GMT",
+      "response_sha256": "fb323067442df4e719ae98688669ec61d3d254dbf3ca76e993a55657ad6857e8",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000030502",
+        "bookName": "My Husband Is Not You",
+        "language": "ENGLISH",
+        "chapterCount": 50,
+        "viewCount": 143578,
+        "followCount": 6611
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701765084"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000030502_My-Husband-Is-Not-You/701765084_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000029981",
+      "work_id": "42000029981",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000029981/Addicted-to-My-Ruthless-First-Love",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/3",
+      "catalogue_read_at": "2026-10-14T20:37:25.794Z",
+      "read_at": "2026-10-14T20:38:37.157Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:59 GMT",
+      "response_sha256": "47aa9542c8a22beb8b4210a359e1112b4f78c30cfa572b3cc9ce7d7d7688f20a",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000029981",
+        "bookName": "Addicted to My Ruthless First Love",
+        "language": "ENGLISH",
+        "chapterCount": 52,
+        "viewCount": 210937,
+        "followCount": 9092
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701762998"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000029981_Addicted-to-My-Ruthless-First-Love/701762998_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000029967",
+      "work_id": "42000029967",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000029967/Move-Aside-Im-the-True-Dragon-Awakener",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/3",
+      "catalogue_read_at": "2026-10-14T20:37:25.794Z",
+      "read_at": "2026-10-14T20:38:37.393Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:59 GMT",
+      "response_sha256": "d789a945bbf3ff366fd2d81753e5c813f270136b0b542a70d7a048ad4267682e",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000029967",
+        "bookName": "Move Aside, I'm the True Dragon Awakener",
+        "language": "ENGLISH",
+        "chapterCount": 50,
+        "viewCount": 94189,
+        "followCount": 7671
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701760586"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000029967_Move-Aside-I-m-the-True-Dragon-Awakener/701760586_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000030257",
+      "work_id": "42000030257",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000030257/Refuse-to-Be-My-Thieving-Sisters-Scapegoat-Anymore",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/3",
+      "catalogue_read_at": "2026-10-14T20:37:25.794Z",
+      "read_at": "2026-10-14T20:38:37.639Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:59 GMT",
+      "response_sha256": "c7cebf666d0672d6b2d250c7cf494456b095bbc1cdca8980d57f29ff3c3705e1",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000030257",
+        "bookName": "Refuse to Be My Thieving Sister's Scapegoat Anymore",
+        "language": "ENGLISH",
+        "chapterCount": 30,
+        "viewCount": 46171,
+        "followCount": 6031
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701764060"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000030257_Refuse-to-Be-My-Thieving-Sister-s-Scapegoat-Anymore/701764060_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000030634",
+      "work_id": "42000030634",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000030634/Addicted-to-Touching-Him-",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/3",
+      "catalogue_read_at": "2026-10-14T20:37:25.794Z",
+      "read_at": "2026-10-14T20:38:37.951Z",
+      "http_date": "Wed, 14 Oct 2026 20:39:00 GMT",
+      "response_sha256": "29dc7a4cb2d667f6fa0715353206921256a0ec87ce3eec3294802b61006150d7",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000030634",
+        "bookName": "Addicted to Touching Him ",
+        "language": "ENGLISH",
+        "chapterCount": 35,
+        "viewCount": 40901,
+        "followCount": 6161
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701763085"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000030634_Addicted-to-Touching-Him/701763085_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000030255",
+      "work_id": "42000030255",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000030255/Abandoned-Queen-Becomes-Lucifers-Bride",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/3",
+      "catalogue_read_at": "2026-10-14T20:37:25.794Z",
+      "read_at": "2026-10-14T20:38:39.053Z",
+      "http_date": "Wed, 14 Oct 2026 20:39:00 GMT",
+      "response_sha256": "55247779df22c498173f222fd5671d3d17b5407012f3a1a2fda311e1274a4121",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000030255",
+        "bookName": "Abandoned Queen Becomes Lucifer's Bride",
+        "language": "ENGLISH",
+        "chapterCount": 30,
+        "viewCount": 56237,
+        "followCount": 6080
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701762394"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000030255_Abandoned-Queen-Becomes-Lucifer-s-Bride/701762394_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000030254",
+      "work_id": "42000030254",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000030254/They-Mocked-My-Zero-Mana%E2%80%94Then-I-Built-a-Railgun",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/3",
+      "catalogue_read_at": "2026-10-14T20:37:25.794Z",
+      "read_at": "2026-10-14T20:38:40.152Z",
+      "http_date": "Wed, 14 Oct 2026 20:39:01 GMT",
+      "response_sha256": "191ad13bbf01954161c9fb7c68828fcd611a97ce0b9da77837cb6f4ade44e132",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000030254",
+        "bookName": "They Mocked My Zero Mana—Then I Built a Railgun",
+        "language": "ENGLISH",
+        "chapterCount": 30,
+        "viewCount": 24387,
+        "followCount": 4410
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701761857"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000030254_They-Mocked-My-Zero-Mana%E2%80%94Then-I-Built-a-Railgun/701761857_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "dramabox:en:42000030249",
+      "work_id": "42000030249",
+      "language": "en",
+      "source_url": "https://www.dramabox.com/drama/42000030249/Paternity-Wheel-I-Flipped-Their-Gamble-Table",
+      "catalogue_source_url": "https://www.dramabox.com/browse/0/3",
+      "catalogue_read_at": "2026-10-14T20:37:25.794Z",
+      "read_at": "2026-10-14T20:38:40.359Z",
+      "http_date": "Wed, 14 Oct 2026 20:39:02 GMT",
+      "response_sha256": "05494915d71014019151c14d208b106f14f93677ad08b2b0a51aa9c9d0fca2ee",
+      "primary_path": "__NEXT_DATA__.props.pageProps.bookInfo",
+      "book": {
+        "bookId": "42000030249",
+        "bookName": "Paternity Wheel: I Flipped Their Gamble Table",
+        "language": "ENGLISH",
+        "chapterCount": 30,
+        "viewCount": 28799,
+        "followCount": 6176
+      },
+      "first_episode_chapter": {
+        "index": 0,
+        "indexStr": "001",
+        "id": "701760992"
+      },
+      "first_episode_url": "https://www.dramabox.com/video/42000030249_Paternity-Wheel-I-Flipped-Their-Gamble-Table/701760992_Episode-1",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "dramabox.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    }
+  ]
+}

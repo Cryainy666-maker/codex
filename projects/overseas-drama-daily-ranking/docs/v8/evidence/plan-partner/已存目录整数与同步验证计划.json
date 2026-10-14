@@ -1,0 +1,145 @@
+{
+  "generated_at": "2026-10-14T21:45:44.021Z",
+  "offline_only": true,
+  "goodshort": {
+    "primary_path": "initialState(html).Browse.bookList[].viewCount",
+    "observed_primary_rows": 24,
+    "safe_integer_rows": 24,
+    "matching_detail_pairs": 20,
+    "all_detail_values_not_less_than_earlier_catalogue_values": true,
+    "min_numerical_difference_for_consistency_only": 58,
+    "max_numerical_difference_for_consistency_only": 2104,
+    "min_clock_gap_seconds": 68.274,
+    "max_clock_gap_seconds": 75.514,
+    "equivalence_validated": false,
+    "reason": "已有20对是约一分钟以上的先目录后详情，不能当同步证明。Good同一详情对象raw整数与viewCountDisplay明显不同；无固定倍率可用。",
+    "latest_main_root": {
+      "platform": "goodshort",
+      "url": "https://www.goodshort.com/dramas/playlets",
+      "started_at": "2026-10-14T21:37:51.918Z",
+      "headers_at": "2026-10-14T21:37:52.328Z",
+      "completed_at": "2026-10-14T21:37:52.332Z",
+      "http_date": "Wed, 14 Oct 2026 21:38:14 GMT",
+      "hash": "35c23d529dcf3c1376ff66c6108004d8aec47444e89d77b4b4a03f0656c7d200",
+      "primary_keys": [
+        "filterTag",
+        "bookTypes",
+        "bookList",
+        "totalPage",
+        "total",
+        "popular",
+        "browsePath",
+        "browsePathLang",
+        "typeTwoResourceUrl",
+        "bookTypeParam",
+        "nullPage",
+        "typeNewBookList",
+        "typeRecommendBookList",
+        "hotSearchesList",
+        "tagList",
+        "bookTypeTwo",
+        "selectedFilters",
+        "novelSubType",
+        "_pendingTagIds",
+        "_pendingTagNewResourceUrls"
+      ],
+      "meta": {
+        "popular": "POPULAR",
+        "total": 0,
+        "totalPage": 1
+      },
+      "count": 0,
+      "books": [],
+      "pagination": [
+        "https://www.goodshort.com/dramas/playlets",
+        "/dramas/playlets"
+      ]
+    }
+  },
+  "dramabox": {
+    "primary_path": "__NEXT_DATA__.props.pageProps.bookList",
+    "observed_primary_rows": 24,
+    "raw_viewCount_present": 0,
+    "safe_followCount_rows": 24,
+    "viewCount_bulk_candidate": false,
+    "followCount_note": "followCount是不同字段/指标，不能替代当前播放计数字段目标。display串0/K/M也不能替代整数。",
+    "latest_main_root": {
+      "platform": "dramabox",
+      "url": "https://www.dramabox.com/browse/0",
+      "started_at": "2026-10-14T21:37:51.950Z",
+      "headers_at": "2026-10-14T21:37:52.308Z",
+      "completed_at": "2026-10-14T21:37:52.312Z",
+      "http_date": "Wed, 14 Oct 2026 21:38:14 GMT",
+      "hash": "58de7cd7a0d402e70734939377ce7f61be2ee7a9baecb85760a83774accde056",
+      "primary_keys": [
+        "types",
+        "bookList",
+        "pageNo",
+        "pages",
+        "typeTwoId",
+        "typeTwoName",
+        "locale",
+        "_nextI18Next"
+      ],
+      "meta": {
+        "pageNo": 1,
+        "pages": 250,
+        "locale": "en",
+        "typeTwoId": 0
+      },
+      "count": 12,
+      "books": [
+        {
+          "bookId": "42000030036",
+          "bookName": "Reborn: I Chose a Homeless Godfather",
+          "language": "ENGLISH",
+          "viewCountDisplay": "0"
+        },
+        {
+          "bookId": "42000030038",
+          "bookName": "Loving in my step-uncle's bed",
+          "language": "ENGLISH",
+          "viewCountDisplay": "0"
+        },
+        {
+          "bookId": "42000030565",
+          "bookName": "Prosecutor Sir: The Obedience Game Between My Sister‑in‑Law and Me",
+          "language": "ENGLISH",
+          "viewCountDisplay": "0"
+        }
+      ],
+      "pagination": [
+        "https://www.dramabox.com/browse/0",
+        "/browse",
+        "/browse/534",
+        "/browse/271",
+        "/browse/189",
+        "/browse/253",
+        "/browse/260",
+        "/browse/273",
+        "/browse/287",
+        "/browse/566",
+        "/browse/288",
+        "/browse/184",
+        "/browse/185",
+        "/browse/252",
+        "/browse/567",
+        "/browse/250",
+        "/browse/563",
+        "/browse/583"
+      ]
+    }
+  },
+  "synchronous_validation_plan": [
+    "首先正常根恢复且确为ALL主列表，bookId/原名/语种/实际href和整数字段齐全；当前Good空根不允许启动“已接通”状态。",
+    "未来主侧在有界样本上做真实detail-before → 同一个正常目录页 → detail-after夹持。优先12部一页，跨第二页及变化/不变样本；请求量按2N+P另核预算，此评审未发请求。",
+    "对详情前后不变者，目录raw应相同；对正常单调变化者，目录raw应落在前后详情整数区间。缓存滞后、回退、身份/语言差、字段缺失和差异均保留，不猜比例或“修正”。",
+    "在后续真实近1h再次核同页/身份/字段，证明目录自身可重复且变化口径没有明显矛盾；不得把两段研究时钟平移或以页面HTTP Date替统计更新时间。",
+    "即使一致性验证通过，目录raw也用新的goodshort.viewCount.all-directory-public-v1及其首次生产真实目录读建立基线；不继承work-detail-public-v1或旧约值。详情仅补身份/简介/首集，不覆写目录计数。",
+    "Good失败或验证未过时保留全量详情后备路径与未完成原因；Drama当前没有主目录raw viewCount批量依据，只能先推进实际详情全范围。"
+  ],
+  "potential_request_reduction": {
+    "goodshort": "若未来完整目录约3440作品/287页且raw验证通过，一次数量采集可由约3440详情请求降为287主目录页请求（另计目录核对、变化作品详情/首集），约12倍只是源报规模算术，不是已完成全量实测。",
+    "dramabox": "250页仅为源报告量，不能据此编成3000实际作品；每已发现作品仍需正常详情整数观测。无已证公共批量viewCount入口。"
+  }
+}

@@ -1,0 +1,522 @@
+- complementary:
+  - link "DramaPulse 海外短剧观察台":
+    - /url: /
+    - text: DramaPulse
+    - generic: 海外短剧观察台
+  - generic: 工作空间
+  - button "每日增长榜 20":
+    - text: 每日增长榜
+    - generic: "20"
+  - button "每周爆火榜 20":
+    - text: 每周爆火榜
+    - generic: "20"
+  - button "观测记录":
+    - text: 观测记录
+  - link "历史参考榜":
+    - /url: /archive
+    - text: 历史参考榜
+  - text: 官方直接采集
+  - generic: 本机与托管站各自保存历史
+  - link "使用指南":
+    - /url: /guide
+    - text: 使用指南
+- banner:
+  - text: 工作空间
+  - text: 独立榜单
+  - text: 独立本机后台
+  - link "帮助":
+    - /url: /guide
+- main:
+  - text: DISCOVER THE NEXT STORY
+  - heading "发现值得关注的短剧" [level=1]
+  - paragraph: 官方数据，自己的榜单。找到作品，直接进入官方观看入口。
+  - button "抓取最近一小时":
+    - text: 抓取最近一小时
+  - button "更新当前平台":
+    - text: 更新当前平台
+  - button "更新全部已接入平台"
+  - tablist "选择平台":
+    - tab "ReelShort 已采集":
+      - generic: ReelShort
+      - generic: 已采集
+    - tab "DramaBox 上次失败" [selected]:
+      - generic: DramaBox
+      - generic: 上次失败
+    - tab "GoodShort 已采集":
+      - generic: GoodShort
+      - generic: 已采集
+    - tab "NetShort 已采集":
+      - generic: NetShort
+      - generic: 已采集
+    - tab "ShortMax 已采集":
+      - generic: ShortMax
+      - generic: 已采集
+    - tab "DramaWave 待接入":
+      - generic: DramaWave
+      - generic: 待接入
+    - tab "FreeReels 待接入":
+      - generic: FreeReels
+      - generic: 待接入
+    - tab "TikTok 待接入":
+      - generic: TikTok
+      - generic: 待接入
+  - text: 当前候选
+  - strong: 57部
+  - paragraph: 官网书架及目录前3页
+  - text: 累计发现
+  - strong: 57部
+  - paragraph: 本平台独立保存历史
+  - text: 当前榜单直达
+  - strong: 20 / 20
+  - paragraph: 核对作品身份与页面地址
+  - text: 最近一小时采集
+  - strong: 0次
+  - paragraph: 最近成功 01:13:15
+  - generic: 有效数据 2026/10/15 01:13:15
+  - generic: 最近尝试 2026/10/15 06:26:51 · 等待官网
+  - generic "查看采集范围与状态"
+  - generic: 最近一次采集未成功：官网读取失败（HTTP 403）。当前展示上次成功记录。
+  - generic: DRAMABOX / PUBLIC OBSERVATION
+  - heading "独立累计榜TOP 20" [level=2]
+  - tablist "排名口径":
+    - tab "每日" [disabled]
+    - tab "近1小时" [disabled]
+    - tab "每周" [disabled]
+    - tab "累计" [active] [selected]
+  - button "01 THE LEADING STORY 他们嘲笑我毫无法力，直到我造出电磁炮 They Mocked My Zero Mana—Then I Built a Railgun 19.5K（约） 官网展示量（约）":
+    - generic: "01"
+    - generic: THE LEADING STORY
+    - generic: 他们嘲笑我毫无法力，直到我造出电磁炮
+    - emphasis: They Mocked My Zero Mana—Then I Built a Railgun
+    - strong:
+      - text: 19.5K（约）
+      - generic: 官网展示量（约）
+  - 'button "02 TRENDING STORY 孤岛游戏：总裁对我的痴迷 Island Game: My CEO''s Obsession 19.2K（约） 官网展示量（约）"':
+    - generic: "02"
+    - generic: TRENDING STORY
+    - generic: 孤岛游戏：总裁对我的痴迷
+    - emphasis: "Island Game: My CEO's Obsession"
+    - strong:
+      - text: 19.2K（约）
+      - generic: 官网展示量（约）
+  - button "03 TRENDING STORY 财富预言 Profit Prophecy 18.9K（约） 官网展示量（约）":
+    - generic: "03"
+    - generic: TRENDING STORY
+    - generic: 财富预言
+    - emphasis: Profit Prophecy
+    - strong:
+      - text: 18.9K（约）
+      - generic: 官网展示量（约）
+  - status:
+    - text: 目录发现
+    - generic: 250 / 250 页
+    - text: 已发现
+    - generic: 2997 部
+    - text: 本轮计数
+    - generic: 0 / 2997 部
+    - generic "查看采集进度"
+  - textbox "搜索当前榜单候选":
+    - /placeholder: 搜索中文名、原名或题材
+  - combobox "独立观测历史":
+    - option "最新观测" [selected]
+    - option "2026/10/15 01:13:15"
+  - button "导出当前榜单CSV":
+    - generic: 导出
+  - table:
+    - rowgroup:
+      - row "排名 短剧 · 中文参考译名 官网展示量（约） 近1小时变化 24小时变化 七天变化 官方入口":
+        - columnheader "排名"
+        - columnheader "短剧 · 中文参考译名"
+        - columnheader "官网展示量（约）"
+        - columnheader "近1小时变化"
+        - columnheader "24小时变化"
+        - columnheader "七天变化"
+        - columnheader "官方入口"
+    - rowgroup:
+      - row "01 他们嘲笑我毫无法力，直到我造出电磁炮 分析依据 They Mocked My Zero Mana—Then I Built a Railgun 英语 · 30集 Level-Up / Playing Dumb 19.5K（约） — — — 看第一集":
+        - cell "01":
+          - generic: "01"
+        - cell "他们嘲笑我毫无法力，直到我造出电磁炮 分析依据 They Mocked My Zero Mana—Then I Built a Railgun 英语 · 30集 Level-Up / Playing Dumb":
+          - button "他们嘲笑我毫无法力，直到我造出电磁炮"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: They Mocked My Zero Mana—Then I Built a Railgun
+          - generic: 英语 · 30集
+          - generic: Level-Up / Playing Dumb
+        - cell "19.5K（约）"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/42000030254_They-Mocked-My-Zero-Mana%E2%80%94Then-I-Built-a-Railgun/701761857_Episode-1
+            - text: 看第一集
+      - 'row "02 孤岛游戏：总裁对我的痴迷 分析依据 Island Game: My CEO''s Obsession 英语 · 50集 Love After Marriage / Billionaire 19.2K（约） — — — 看第一集"':
+        - cell "02":
+          - generic: "02"
+        - 'cell "孤岛游戏：总裁对我的痴迷 分析依据 Island Game: My CEO''s Obsession 英语 · 50集 Love After Marriage / Billionaire"':
+          - button "孤岛游戏：总裁对我的痴迷"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: "Island Game: My CEO's Obsession"
+          - generic: 英语 · 50集
+          - generic: Love After Marriage / Billionaire
+        - cell "19.2K（约）"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/42000030304_Island-Game-My-CEO-s-Obsession/701759752_Episode-1
+            - text: 看第一集
+      - row "03 财富预言 分析依据 Profit Prophecy 英语 · 60集 The Chosen One 18.9K（约） 约值并列 — — — 看第一集":
+        - cell "03":
+          - generic: "03"
+        - cell "财富预言 分析依据 Profit Prophecy 英语 · 60集 The Chosen One":
+          - button "财富预言"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: Profit Prophecy
+          - generic: 英语 · 60集
+          - generic: The Chosen One
+        - cell "18.9K（约） 约值并列":
+          - text: 18.9K（约）
+          - generic: 约值并列
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/41000100714_Profit-Prophecy/552044747_Episode-1
+            - text: 看第一集
+      - row "04 如何与亿万富翁离婚 分析依据 How to Divorce a Billionaire 英语 · 60集 Second Chance / Love After Marriage 18.9K（约） 约值并列 — — — 看第一集":
+        - cell "04":
+          - generic: "04"
+        - cell "如何与亿万富翁离婚 分析依据 How to Divorce a Billionaire 英语 · 60集 Second Chance / Love After Marriage":
+          - button "如何与亿万富翁离婚"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: How to Divorce a Billionaire
+          - generic: 英语 · 60集
+          - generic: Second Chance / Love After Marriage
+        - cell "18.9K（约） 约值并列":
+          - text: 18.9K（约）
+          - generic: 约值并列
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/41000107757_How-to-Divorce-a-Billionaire/582468611_Episode-1
+            - text: 看第一集
+      - row "05 我解除与出轨阿尔法的印记 分析依据 I Unmarked My Cheating Alpha 英语 · 40集 Strong Female Lead / Revenge 18.9K（约） 约值并列 — — — 看第一集":
+        - cell "05":
+          - generic: "05"
+        - cell "我解除与出轨阿尔法的印记 分析依据 I Unmarked My Cheating Alpha 英语 · 40集 Strong Female Lead / Revenge":
+          - button "我解除与出轨阿尔法的印记"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: I Unmarked My Cheating Alpha
+          - generic: 英语 · 40集
+          - generic: Strong Female Lead / Revenge
+        - cell "18.9K（约） 约值并列":
+          - text: 18.9K（约）
+          - generic: 约值并列
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/42000030040_I-Unmarked-My-Cheating-Alpha/701755540_Episode-1
+            - text: 看第一集
+      - row "06 他与我的兄弟同床，我让他付出代价 分析依据 He Slept With My Brother—I Made Him Pay 英语 · 30集 Revenge / Contract Lover 18.8K（约） — — — 看第一集":
+        - cell "06":
+          - generic: "06"
+        - cell "他与我的兄弟同床，我让他付出代价 分析依据 He Slept With My Brother—I Made Him Pay 英语 · 30集 Revenge / Contract Lover":
+          - button "他与我的兄弟同床，我让他付出代价"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: He Slept With My Brother—I Made Him Pay
+          - generic: 英语 · 30集
+          - generic: Revenge / Contract Lover
+        - cell "18.8K（约）"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/42000029648_He-Slept-With-My-Brother%E2%80%94I-Made-Him-Pay/701714130_Episode-1
+            - text: 看第一集
+      - row "07 最美好的意外 分析依据 The Best Mistake Ever 英语 · 57集 Billionaire / Love Triangle 18.5K（约） 约值并列 — — — 看第一集":
+        - cell "07":
+          - generic: "07"
+        - cell "最美好的意外 分析依据 The Best Mistake Ever 英语 · 57集 Billionaire / Love Triangle":
+          - button "最美好的意外"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: The Best Mistake Ever
+          - generic: 英语 · 57集
+          - generic: Billionaire / Love Triangle
+        - cell "18.5K（约） 约值并列":
+          - text: 18.5K（约）
+          - generic: 约值并列
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/41000107542_The-Best-Mistake-Ever/582167869_Episode-1
+            - text: 看第一集
+      - row "08 许嫁乞丐，竟被加冕为龙族王后 分析依据 Betrothed to a Beggar, Crowned a Dragon Queen 英语 · 45集 Revenge / Forbidden Love 18.5K（约） 约值并列 — — — 看第一集":
+        - cell "08":
+          - generic: "08"
+        - cell "许嫁乞丐，竟被加冕为龙族王后 分析依据 Betrothed to a Beggar, Crowned a Dragon Queen 英语 · 45集 Revenge / Forbidden Love":
+          - button "许嫁乞丐，竟被加冕为龙族王后"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: Betrothed to a Beggar, Crowned a Dragon Queen
+          - generic: 英语 · 45集
+          - generic: Revenge / Forbidden Love
+        - cell "18.5K（约） 约值并列":
+          - text: 18.5K（约）
+          - generic: 约值并列
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/42000025248_Betrothed-to-a-Beggar-Crowned-a-Dragon-Queen/701528680_Episode-1
+            - text: 看第一集
+      - row "09 盲婚：我的亿万富翁丈夫 分析依据 Blind Marriage Billionaire Husband 英语 · 36集 Family Bonds / Love After Marriage 18.5K（约） 约值并列 — — — 看第一集":
+        - cell "09":
+          - generic: "09"
+        - cell "盲婚：我的亿万富翁丈夫 分析依据 Blind Marriage Billionaire Husband 英语 · 36集 Family Bonds / Love After Marriage":
+          - button "盲婚：我的亿万富翁丈夫"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: Blind Marriage Billionaire Husband
+          - generic: 英语 · 36集
+          - generic: Family Bonds / Love After Marriage
+        - cell "18.5K（约） 约值并列":
+          - text: 18.5K（约）
+          - generic: 约值并列
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/42000030459_Blind-Marriage-Billionaire-Husband/701752269_Episode-1
+            - text: 看第一集
+      - 'row "10 重生婚约：揭穿骗局走向成功 分析依据 Reborn Vows: Beyond Deception to Success 英语 · 79集 Military / Love After Marriage 18.4K（约） — — — 看第一集"':
+        - cell "10":
+          - generic: "10"
+        - 'cell "重生婚约：揭穿骗局走向成功 分析依据 Reborn Vows: Beyond Deception to Success 英语 · 79集 Military / Love After Marriage"':
+          - button "重生婚约：揭穿骗局走向成功"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: "Reborn Vows: Beyond Deception to Success"
+          - generic: 英语 · 79集
+          - generic: Military / Love After Marriage
+        - cell "18.4K（约）"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/42000030763_Reborn-Vows-Beyond-Deception-to-Success/701770115_Episode-1
+            - text: 看第一集
+      - 'row "11 亲子转盘：我掀翻了他们的赌桌 分析依据 Paternity Wheel: I Flipped Their Gamble Table 英语 · 30集 Revenge / Toxic Love 18.3K（约） — — — 看第一集"':
+        - cell "11":
+          - generic: "11"
+        - 'cell "亲子转盘：我掀翻了他们的赌桌 分析依据 Paternity Wheel: I Flipped Their Gamble Table 英语 · 30集 Revenge / Toxic Love"':
+          - button "亲子转盘：我掀翻了他们的赌桌"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: "Paternity Wheel: I Flipped Their Gamble Table"
+          - generic: 英语 · 30集
+          - generic: Revenge / Toxic Love
+        - cell "18.3K（约）"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/42000030249_Paternity-Wheel-I-Flipped-Their-Gamble-Table/701760992_Episode-1
+            - text: 看第一集
+      - row "12 爱上你的谎言 分析依据 Love The Way You Lie 英语 · 59集 Love After Marriage / Revenge 18.2K（约） — — — 看第一集":
+        - cell "12":
+          - generic: "12"
+        - cell "爱上你的谎言 分析依据 Love The Way You Lie 英语 · 59集 Love After Marriage / Revenge":
+          - button "爱上你的谎言"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: Love The Way You Lie
+          - generic: 英语 · 59集
+          - generic: Love After Marriage / Revenge
+        - cell "18.2K（约）"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/41000105764_Love-The-Way-You-Lie/578668219_Episode-1
+            - text: 看第一集
+      - row "13 退后，我才是真正觉醒的龙 分析依据 Move Aside, I'm the True Dragon Awakener 英语 · 50集 Strong Female Lead / Revenge 17.4K（约） — — — 看第一集":
+        - cell "13":
+          - generic: "13"
+        - cell "退后，我才是真正觉醒的龙 分析依据 Move Aside, I'm the True Dragon Awakener 英语 · 50集 Strong Female Lead / Revenge":
+          - button "退后，我才是真正觉醒的龙"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: Move Aside, I'm the True Dragon Awakener
+          - generic: 英语 · 50集
+          - generic: Strong Female Lead / Revenge
+        - cell "17.4K（约）"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/42000029967_Move-Aside-I-m-the-True-Dragon-Awakener/701760586_Episode-1
+            - text: 看第一集
+      - row "14 被四位亿万富翁宠上天 分析依据 Spoiled by Four Billionaires 英语 · 54集 Family Bonds / Strong Female Lead 17.2K（约） — — — 看第一集":
+        - cell "14":
+          - generic: "14"
+        - cell "被四位亿万富翁宠上天 分析依据 Spoiled by Four Billionaires 英语 · 54集 Family Bonds / Strong Female Lead":
+          - button "被四位亿万富翁宠上天"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: Spoiled by Four Billionaires
+          - generic: 英语 · 54集
+          - generic: Family Bonds / Strong Female Lead
+        - cell "17.2K（约）"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/41000106089_Spoiled-by-Four-Billionaires/579445393_Episode-1
+            - text: 看第一集
+      - row "15 沉迷冷酷初恋 分析依据 Addicted to My Ruthless First Love 英语 · 52集 Second Chance / Forced Love 16.8K（约） — — — 看第一集":
+        - cell "15":
+          - generic: "15"
+        - cell "沉迷冷酷初恋 分析依据 Addicted to My Ruthless First Love 英语 · 52集 Second Chance / Forced Love":
+          - button "沉迷冷酷初恋"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: Addicted to My Ruthless First Love
+          - generic: 英语 · 52集
+          - generic: Second Chance / Forced Love
+        - cell "16.8K（约）"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/42000029981_Addicted-to-My-Ruthless-First-Love/701762998_Episode-1
+            - text: 看第一集
+      - row "16 带着老板的孩子逃跑 分析依据 Escape With Boss's Baby 英语 · 53集 Billionaire / Hidden Identity 16.7K（约） — — — 看第一集":
+        - cell "16":
+          - generic: "16"
+        - cell "带着老板的孩子逃跑 分析依据 Escape With Boss's Baby 英语 · 53集 Billionaire / Hidden Identity":
+          - button "带着老板的孩子逃跑"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: Escape With Boss's Baby
+          - generic: 英语 · 53集
+          - generic: Billionaire / Hidden Identity
+        - cell "16.7K（约）"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/41000110515_Escape-With-Boss-s-Baby/585509625_Episode-1
+            - text: 看第一集
+      - 'row "17 战场女王：荣耀归来 分析依据 Queen of the Battlefield: Her Return to Glory 英语 · 91集 Family Bonds / Strong Female Lead 15.7K（约） — — — 看第一集"':
+        - cell "17":
+          - generic: "17"
+        - 'cell "战场女王：荣耀归来 分析依据 Queen of the Battlefield: Her Return to Glory 英语 · 91集 Family Bonds / Strong Female Lead"':
+          - button "战场女王：荣耀归来"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: "Queen of the Battlefield: Her Return to Glory"
+          - generic: 英语 · 91集
+          - generic: Family Bonds / Strong Female Lead
+        - cell "15.7K（约）"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/41000105758_Queen-of-the-Battlefield-Her-Return-to-Glory/578625142_Episode-1
+            - text: 看第一集
+      - row "18 十岁重生：世界最强魔法师 分析依据 Reborn at 10：The World's Greatest Magician 英语 · 40集 Rebirth / The Chosen One 15.6K（约） — — — 看第一集":
+        - cell "18":
+          - generic: "18"
+        - cell "十岁重生：世界最强魔法师 分析依据 Reborn at 10：The World's Greatest Magician 英语 · 40集 Rebirth / The Chosen One":
+          - button "十岁重生：世界最强魔法师"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: Reborn at 10：The World's Greatest Magician
+          - generic: 英语 · 40集
+          - generic: Rebirth / The Chosen One
+        - cell "15.6K（约）"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/42000030444_Reborn-at-10-The-World-s-Greatest-Magician/701751406_Episode-1
+            - text: 看第一集
+      - row "19 被弃王后成为路西法的新娘 分析依据 Abandoned Queen Becomes Lucifer's Bride 英语 · 30集 Second Chance / Revenge 15.4K（约） — — — 看第一集":
+        - cell "19":
+          - generic: "19"
+        - cell "被弃王后成为路西法的新娘 分析依据 Abandoned Queen Becomes Lucifer's Bride 英语 · 30集 Second Chance / Revenge":
+          - button "被弃王后成为路西法的新娘"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: Abandoned Queen Becomes Lucifer's Bride
+          - generic: 英语 · 30集
+          - generic: Second Chance / Revenge
+        - cell "15.4K（约）"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/42000030255_Abandoned-Queen-Becomes-Lucifer-s-Bride/701762394_Episode-1
+            - text: 看第一集
+      - row "20 我的丈夫不是你 分析依据 My Husband Is Not You 英语 · 50集 Revenge / Hidden Identity 14.8K（约） — — — 看第一集":
+        - cell "20":
+          - generic: "20"
+        - cell "我的丈夫不是你 分析依据 My Husband Is Not You 英语 · 50集 Revenge / Hidden Identity":
+          - button "我的丈夫不是你"
+          - button "分析依据":
+            - text: 分析依据
+          - generic: My Husband Is Not You
+          - generic: 英语 · 50集
+          - generic: Revenge / Hidden Identity
+        - cell "14.8K（约）"
+        - cell "—"
+        - cell "—"
+        - cell "—"
+        - cell "看第一集":
+          - link "看第一集":
+            - /url: https://www.dramabox.com/video/42000030502_My-Husband-Is-Not-You/701765084_Episode-1
+            - text: 看第一集
+  - generic: 20 条 · 按官网展示量（约）排序
+  - generic: 观测于 2026/10/15 01:13:15 · 北京时间
+  - heading "看得见来源，也看得见范围" [level=3]
+  - paragraph: 按官网原始展示量约值排序，并列按作品ID；不将原始字段换算成播放或小时变化。
+  - generic "查看范围与口径"
+  - generic: 采集控制
+  - strong: 当前为手动采集
+  - paragraph: ReelShort、ShortMax每10分钟；GoodShort、DramaBox每小时推进。目录每日重新发现，停止运行时保留真实缺测。
+  - button "开启官方计划":
+    - text: 开启官方计划
+  - generic "历史与备份"
+  - generic: DRAMAPULSE · OWN YOUR OBSERVATIONS
+  - link "使用指南":
+    - /url: /guide
+    - text: 使用指南

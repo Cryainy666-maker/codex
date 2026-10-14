@@ -90,19 +90,23 @@ function assertOfficialUrl(value){
  if(url.protocol!=='https:'||url.username||url.password||url.port||!SOURCES.filter(s=>s.enabled).some(s=>s.hosts.includes(url.hostname)))throw new Error('只读取已接入平台官网');
  return url.href;
 }
-export async function readOfficialDocument(value,{fetcher=fetch,timeout=10000}={}){
- const url=assertOfficialUrl(value),controller=new AbortController(),timer=setTimeout(()=>controller.abort(),timeout);
+export async function readOfficialRecord(value,{fetcher=fetch,timeout=10000,clock=Date.now}={}){
+ const url=assertOfficialUrl(value),request_started_at=new Date(clock()).toISOString(),controller=new AbortController(),timer=setTimeout(()=>controller.abort(),timeout);
  try{
   const response=await fetcher(url,{redirect:'manual',headers:{Accept:'text/html,application/xhtml+xml','Accept-Language':'en-US,en;q=0.8'},signal:controller.signal});
-  if(response.status!==200)throw new Error('官网读取失败（HTTP '+response.status+'）');
+  const response_headers_received_at=new Date(clock()).toISOString();
+  if(response.status!==200){const error=new Error('官网读取失败（HTTP '+response.status+'）');error.http_status=response.status;error.retry_after=response.headers.get('retry-after');await response.body?.cancel().catch(()=>{});throw error;}
   const reader=response.body.getReader(),chunks=[];let size=0;
   while(true){const chunk=await reader.read();if(chunk.done)break;size+=chunk.value.byteLength;if(size>MAX_BYTES){await reader.cancel();throw new Error('官网文档超过采集上限');}chunks.push(chunk.value);}
   const bytes=new Uint8Array(size);let offset=0;for(const chunk of chunks){bytes.set(chunk,offset);offset+=chunk.length;}
-  return new TextDecoder().decode(bytes);
+  const response_completed_at=new Date(clock()).toISOString(),response_sha256=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))).map(v=>v.toString(16).padStart(2,'0')).join('');
+  return {html:new TextDecoder().decode(bytes),trace:{source_url:url,request_started_at,response_headers_received_at,response_completed_at,response_sha256,http_date:response.headers.get('date'),statistics_updated_at:null,bytes:size}};
  }finally{clearTimeout(timer);}
 }
+export async function readOfficialDocument(value,options={}){return (await readOfficialRecord(value,options)).html;}
 export async function collectOfficialCatalog(platform,options={}){
  if(platform!=='reelshort'){
+  if(SOURCES.find(s=>s.id===platform)?.durable_catalog)return collectPlatformCatalog(platform,options);
   const clock=options.clock||Date.now,start=clock();
   for(let attempt=0;attempt<2;attempt++){try{return await collectPlatformCatalog(platform,{...options,catalogBudgetMs:options.catalogBudgetMs?Math.max(1000,options.catalogBudgetMs-(clock()-start)):undefined});}catch(error){if(attempt===1||error.catalog_checkpoint||!(error.name==='AbortError'||/HTTP (502|503|504)/.test(error.message))||options.catalogBudgetMs&&clock()-start+9000>options.catalogBudgetMs)throw error;}}
  }

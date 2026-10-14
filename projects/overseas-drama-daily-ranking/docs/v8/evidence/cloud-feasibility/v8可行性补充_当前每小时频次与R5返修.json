@@ -1,0 +1,141 @@
+{
+  "kind": "Append-only correction and R5 status supplement; supersedes frequency/current-status interpretations, not immutable prior evidence",
+  "date": "2026-10-15",
+  "correction": "R3 registry already overrides DramaBox/GoodShort to 3600 seconds, and scheduleSlot consumes that override. The original 3000-per-10min numbers describe a hypothetical high-frequency scenario, not the current configured durable-platform cadence.",
+  "original_evidence_sha256": {
+    "v8免费云端可行性_只读核查.json": "9a47f0cd1a8ec2d61c9550054c977c95fa8bccea79e2a2b72fb31bbf87f0e1c6",
+    "v8-3000作品SQL与大小模型.json": "4fa5ccf9abb22ac0b3c9c85ab59cf2661303424046539bd7b90be3b61eb2c08b"
+  },
+  "schedule_code_verification": {
+    "read_only_frozen_source": true,
+    "schedules": [
+      {
+        "platform": "dramabox",
+        "registry_schedule_interval_seconds": 3600,
+        "computed_slot_interval_seconds": 3600
+      },
+      {
+        "platform": "goodshort",
+        "registry_schedule_interval_seconds": 3600,
+        "computed_slot_interval_seconds": 3600
+      }
+    ],
+    "source_registry_sha256": "4149bf5dd087e0701aac2f4dc8874998fa32230c4e9178639346d34297d3e070",
+    "scheduler_sha256": "12e97976ae2b04c994d4b76f4526c76007ebfa4482802537e4ea060a99a689e4",
+    "schedule_enabled_or_actual_execution_verified": false
+  },
+  "current_hourly_3000_model": {
+    "scenario": "Current configured cadence scenario, not proof that 24 successful real runs occur every day",
+    "platforms": "One large durable platform with N=3000; GoodShort real catalogue count is not asserted to be 3000",
+    "works_per_full_measurement": 3000,
+    "seconds_between_scheduled_slots": 3600,
+    "ideal_complete_measurements_per_day": 24,
+    "detail_source_requests_per_hour": 3000,
+    "detail_source_requests_per_day": 72000,
+    "directory_source_requests_per_day": "Add actual newly discovered directory page count P; discovery normally refreshes about daily, not every hourly measurement",
+    "all_source_requests_formula": "72000 + P + episode/link reads L + retries R + explicitly triggered manual work M",
+    "current_code_source_budget": {
+      "per_platform_per_hour": 5000,
+      "per_platform_per_day": 90000,
+      "hour_detail_only_headroom": 2000,
+      "day_detail_only_headroom": 18000,
+      "detail_only_current_hourly_scenario_fits": true,
+      "entire_actual_workload_fit_not_proven": true
+    },
+    "simple_daily_logical_write_lower_bound": {
+      "source_budget_row_updates": 72000,
+      "temporary_detail_row_inserts": 72000,
+      "temporary_detail_row_deletes_after_archive": 72000,
+      "total": 216000,
+      "excludes": [
+        "writer renewals",
+        "parent renewals",
+        "pass/job writes",
+        "directory discovery",
+        "resumes/retries",
+        "snapshot/observation capture",
+        "links",
+        "indexes"
+      ]
+    },
+    "expanded_control_flow_daily_logical_changes_lower_bound": {
+      "base_source_budget_temp_insert_delete": 216000,
+      "child_writer_renewals_at_least_one_per_detail": 72000,
+      "pass_pointer_updates_at_least_one_per_four_details": 18000,
+      "job_updates_after_each_pass_save": 18000,
+      "total_single_source_job": 324000,
+      "additional_parent_writer_renewals_when_executed_as_all_platform_batch": 72000,
+      "total_with_parent_batch": 396000,
+      "assumptions": "Every planned measurement completes 3000 new temporary detail rows, batches of four, no retries/resumes; routine administrative calls excluded. Rows affected rather than SQL statement counts. Parent renewal applies only when options.parentJob is present."
+    },
+    "two_platform_equal_size_hypothesis": {
+      "both_N_3000_not_observed": true,
+      "detail_source_requests_across_both_per_day": 144000,
+      "simple_logical_writes_across_both_per_day": 432000
+    },
+    "billing": {
+      "official_Free_D1_daily_rows_written": 100000,
+      "comparison": "216000 base changed rows/day already exceeds 100000 if all these writes run on standard Free D1, without assuming an index multiplier. Expanded control-flow lower bounds are 324000 single-source or 396000 when parent heartbeat applies.",
+      "SQL_statements_not_billed_rows": true,
+      "original_capture_model": "6008-member batch uses many INSERT OR IGNORE statements; the second capture in the original permissive model changes only 6 logical records. That is separate from temporary staging/budget/lease traffic.",
+      "real_D1_rows_written_meta_measured": false,
+      "actual_indexes_provider_internal_work_and_other_projects_not_measured": true,
+      "exact_billed_total": null
+    }
+  },
+  "hypothetical_10min_scenario": {
+    "is_current_DramaBox_GoodShort_schedule": false,
+    "ideal_measurements_per_day": 144,
+    "detail_source_requests_per_hour": 18000,
+    "detail_source_requests_per_day": 432000,
+    "simple_logical_write_lower_bound_per_day": 1296000,
+    "interpretation": "Stress/alternative-design scenario only; earlier 1112-call mature-board estimate assumes dense 10-minute histories and is not the default hourly-history estimate."
+  },
+  "hourly_history_call_estimate": {
+    "kind": "Analytical estimate derived from original measured cold169 / extra41 per distinct baseline, not D1 benchmark",
+    "assumptions": "Uniform successful hourly measurements, stable per-work read offsets, no manual extra observations, distinct changed count snapshots, archived windows at inclusive tolerance boundaries",
+    "retrieved_baseline_snapshots": {
+      "hour1": 1,
+      "hour24": 1,
+      "hour168": 3
+    },
+    "total_distinct_baseline_snapshots": 5,
+    "estimated_one_board_binding_calls": 374,
+    "estimated_four_post_capture_boards_binding_calls": 1496,
+    "note": "Jitter, missing runs, deduplicated snapshots and manual samples change these counts. The independent 3000 direct final materialization reads remain a current-code issue. No equivalence of SQL statements, binding calls or provider subrequest accounting is assumed."
+  },
+  "R5_long_LIKE_status": {
+    "original_finding": "C2 correctly describes frozen R3 and remains historical evidence",
+    "current_source_status": "Repaired in frozen R5 code: both archive and abandoned-pass deletion use key range predicates",
+    "static_diff_verified": true,
+    "range_delete_sites": 2,
+    "R3_store_sha256": "266cd262f526e046fbe32972fe0382b3a552b58b9da717aaec626f0764700f49",
+    "R5_store_sha256": "13585461555cf5b267ae728d8beebd7e4ebc1c1d55347c376300bb79285ae24d",
+    "old_long_LIKE_sites_remaining": 0,
+    "D1_deployment_execution_verified": false,
+    "not_an_open_R5_source_defect": true
+  },
+  "remaining_constraints": {
+    "modeled_catalog_and_observation_over_standard_D1_single_row_limit": true,
+    "full_materialization_3000_individual_reads": true,
+    "Free_daily_write_feasibility_not_passed_at_hourly_N3000_under_current_staging_design": true,
+    "full_storage_and_long_term_baselines_not_passed": true,
+    "Sites_actual_plan_or_quota_verified": false,
+    "final_core_acceptance_passed": false,
+    "publication": false
+  },
+  "official_sources": {
+    "D1_limits": "https://developers.cloudflare.com/d1/platform/limits/",
+    "D1_row_metering": "https://developers.cloudflare.com/d1/platform/pricing/",
+    "Workers_limits": "https://developers.cloudflare.com/workers/platform/limits/"
+  },
+  "actions": {
+    "source_modified": false,
+    "original_report_or_model_modified": false,
+    "source_network_calls": 0,
+    "cloud_resources_or_credentials": false,
+    "production_database": false,
+    "browser_or_task_modified": false,
+    "old_test_suites_rerun": false
+  }
+}

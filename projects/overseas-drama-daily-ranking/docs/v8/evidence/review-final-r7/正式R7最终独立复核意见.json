@@ -1,0 +1,258 @@
+{
+  "reviewer": "ranking_final_review",
+  "date": "2026-10-15",
+  "phase": "v8 R7最终冻结工程实施收口；真实成品与发布条件另列",
+  "input": {
+    "path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\review-r7",
+    "files": 199,
+    "sha_verified": 199,
+    "mismatches": [],
+    "manifest_sha256": "8c489718be5de98e95a967b0cd3dc60d1f8fdf8502aae0666e4752eb4ea97048",
+    "evidence": "manifest-verification.json",
+    "changed_since_r6": [
+      "app/OwnedDashboard.tsx",
+      "app/lib/owned-store.mjs"
+    ]
+  },
+  "conclusion": {
+    "agree": 9,
+    "conditional": 1,
+    "disagree": 0,
+    "unknown": 0,
+    "agreement_rate": 0.9,
+    "engineering_round_can_close": true,
+    "remaining_p1_p2_in_reviewed_scope": [],
+    "whole_user_goal_complete": false,
+    "publication_approved": false,
+    "critical_source_gate_overridden": false,
+    "text": "最终工程票绑定R7 manifest：1至9同意，第10真实全量/时窗/持续运行条件，合计9/10。R7仅精确核过三处说明文案变更，原R6及有效历史检查继承。本轮可按既有授权保存/打包/私有GitHub，完整目标未完成且不发布。"
+  },
+  "r6_actual_runs": {
+    "builtin": {
+      "suite": "verify-durable",
+      "checks": 26,
+      "passed": 26
+    },
+    "r5_restriction_rechecks": {
+      "checks": 7,
+      "passed": 7
+    },
+    "new_order_writer_cache": {
+      "checks": 3,
+      "passed": 3
+    },
+    "summary": "本轮实际26项内置+10项独立，全部通过。",
+    "evidence": [
+      "affected-results.json",
+      "targeted-restrictions.json",
+      "late-order-and-cache.json"
+    ],
+    "note": "R6实际26项内置+10项独立均通过；R7仅说明文案差异，按精确diff继承，没有重跑或把静态核验当新增业务测试。"
+  },
+  "inherited_evidence": {
+    "builtin_100": {
+      "checks": 100,
+      "passed": 100,
+      "groups": [
+        {
+          "suite": "verify-owned",
+          "checks": 26,
+          "revision": "R3"
+        },
+        {
+          "suite": "verify-platforms",
+          "checks": 24,
+          "revision": "R3"
+        },
+        {
+          "suite": "verify-source-depth",
+          "checks": 8,
+          "revision": "R3"
+        },
+        {
+          "suite": "verify-depth",
+          "checks": 19,
+          "revision": "R5"
+        },
+        {
+          "suite": "verify-goal-core",
+          "checks": 23,
+          "revision": "R5"
+        }
+      ],
+      "effective_builtin_including_r6": 126,
+      "not_all_rerun_on_r6": true
+    },
+    "r4_independent_25": {
+      "checks": 25,
+      "passed": 25,
+      "basis": "R3原18业务场景及R4七项索引/metadata边界按有界影响保留；不重复相加旧返修轮次。",
+      "evidence": "../review-final-r4/正式R4最终独立复核意见.json"
+    },
+    "r5_backup_range_4": {
+      "checks": 4,
+      "passed": 4,
+      "basis": "R6备份工具、版本格式、区间删除代码与R5 SHA未变，保留四项实际结果。",
+      "evidence": "../review-final-r5/backup-and-range.json"
+    },
+    "note": "source-depth的40个字段样本属于8项检查内的回放，不另加检查数，不作为生产基线。这里的计数只是运行与继承登记，不是成功概率或认同率。",
+    "r6_report": "../review-final-r6/正式R6最终独立复核意见.json"
+  },
+  "verified_r6_boundaries": [
+    "非200取消body，http_status与retry_after保留；403/429最短30/15min及长数字/HTTP-date等待仍正确。",
+    "详情批第0项503、第1项429 RetryAfter7200时，后续429被fetch边界记录，不会因firstFailure游标选择而丢失，不promote未完成计数。",
+    "双限制两种响应顺序均保留2h；后到短403及engine catch再次处理不能缩短既有长等待。",
+    "失权旧writer不能延长或缩短新writer的source restriction。",
+    "首集403后最多处理当前三项在途批，保存本批结果后终止；完整计数观测仍保留。",
+    "全cohort首集href已变但核页受限时，当前verified_link_count为0，不继承其它未重核行的旧verified URL；同计数snapshot仍复用，两个观测保留。",
+    "terminal job.catalog_done来自实际pass，重复手动无新源请求，官方计划排除受限源；旧403迁移与waiting_source/waiting_budget计数正例通过。"
+  ],
+  "closed_r5_findings": [
+    {
+      "id": "R5-F1",
+      "status": "verified_fixed",
+      "result": "verifyPlatformEntry传出限制信息，advanceLinks保存当前批后终止，fetch边界持久限制；未核新href不显示旧verified缓存。"
+    },
+    {
+      "id": "R5-F2",
+      "status": "verified_fixed",
+      "result": "预算预留与每个403/429限制写入同序列，previous.blocked_until参与最大值；普通首失败和返回顺序不吞掉后续限制。"
+    }
+  ],
+  "ui_static_review": {
+    "status": "source_logic_checked_not_browser_e2e",
+    "facts": [
+      "canCollectGrowth使用当前source.enabled/growth_supported，旧历史的display metric不禁用新采集入口。",
+      "历史榜自身增长tabs仍按所选metric决定支持，未把旧约值变成精确增长。",
+      "同平台运行job进度仅在queued/running/partial时采用；终态进度回读overview.catalog_progress。",
+      "waiting_source和waiting_budget有独立文案，all job显示waiting_sources。"
+    ],
+    "browser_operations": 0
+  },
+  "checkpoints": [
+    {
+      "id": 1,
+      "topic": "完整目标与范围闭包",
+      "engineering_vote": "agree",
+      "basis": "has20、声明范围、窗口全可比、公开目录与平台全集分开，过滤不消除全源缺测。"
+    },
+    {
+      "id": 2,
+      "topic": "动态目录pass",
+      "engineering_vote": "agree",
+      "basis": "沿实际href逐页，缺页失败，跨页重复及元数据变化留证据且不标稳定完整。"
+    },
+    {
+      "id": 3,
+      "topic": "全候选measurement cohort",
+      "engineering_vote": "agree",
+      "basis": "固定完整声明身份集合；所有详情完成才capture，不删除未读或缺基线身份。"
+    },
+    {
+      "id": 4,
+      "topic": "持久pass与短writer lease",
+      "engineering_vote": "agree",
+      "basis": "owner/lease/active/generation守护，partial续跑和暂停/迟包边界；旧writer不能改新源限制。"
+    },
+    {
+      "id": 5,
+      "topic": "新通道及真实clock",
+      "engineering_vote": "agree",
+      "basis": "Good/Drama新详情整数语义与旧约值隔离，逐文档trace和原始时钟保存；研究时钟不进生产。"
+    },
+    {
+      "id": 6,
+      "topic": "观测证据与持久恢复",
+      "engineering_vote": "agree",
+      "basis": "coverage/trace/首集metadata绑定观测，指纹复用不继承旧href；app8备份隔离旧v7工具，v8兼容6/7/8、范围引用和历史保留。"
+    },
+    {
+      "id": 7,
+      "topic": "归档基线与读取成本",
+      "engineering_vote": "agree",
+      "basis": "规范独立索引粗筛、错ref/缺索引/矛盾bounds明确拒绝，旧记录兼容且业务容差不扩大。"
+    },
+    {
+      "id": 8,
+      "topic": "完整性四项与跨度",
+      "engineering_vote": "agree",
+      "basis": "完整标志不等于20行，20min全量详情跨度保护与真实N/M、缺测null保持。"
+    },
+    {
+      "id": 9,
+      "topic": "源不稳定/分片/入口预算",
+      "engineering_vote": "agree",
+      "basis": "新详情渠道在fetch边界统一保存限制、最长等待、终态真实进度，手动/计划不立即发新请求；入口拒绝停止后批并保计数，区间清理与等待类型通过。"
+    },
+    {
+      "id": 10,
+      "topic": "真实全量预算与任意手动真小时",
+      "engineering_vote": "conditional",
+      "counted_as_agree": false,
+      "condition": "真实完整候选详情成功、可接受20min跨度、官网限制和全量吞吐、任意手动时点1h充分采样、真实24h/168h及持续生产运行仍须实际验收。每小时一遍不保证任意点击都有1h±10min完整基线；源码/样本/测试或9票不得替代这些关键门禁。"
+    }
+  ],
+  "real_source_status": {
+    "origin": "主侧消息，独立搭档没有访问源站或真实库",
+    "dramabox": "目录250页/2997身份，详情448暂存后HTTP403中止；无新全量观测promote，旧57约值保留。",
+    "goodshort": "根请求8秒timeout，未取得本次完整新计数。",
+    "accepted_meaning": "这是已发生的实源限制与失败保旧证据；目录发现完成不等于全部详情、完整增长Top20或核心目标完成。",
+    "cloud_verified": false,
+    "playback_verified_by_reviewer": false,
+    "main_side_desktop_followup": {
+      "source": "主侧本轮消息，非本搭档浏览器操作或独立真实库回读",
+      "manual_hour_click": "来源限制期间0新请求，预算702前后不变",
+      "retained": "旧57成功作品保留，waiting_source显示截止北京时间06:37:45，按钮恢复",
+      "expired_stage": "原448部分详情超过20min正确弃存，discard审计保留，目录2997身份保留",
+      "meaning": "这是限制/失败保旧/过期暂存策略的主侧实际流程证据，不是新全量整数观测或真实小时榜通过"
+    }
+  },
+  "operations": {
+    "main_source_edits": 0,
+    "frozen_source_edits": 0,
+    "production_database_writes": 0,
+    "source_network_requests": 0,
+    "browser_operations": 0,
+    "deployment": false,
+    "recursive_agents": false,
+    "writes": "仅review-final-r7静态核验脚本和报告；R7未运行业务测试、未创建测试SQLite"
+  },
+  "next_bounded_steps": [
+    "保存当前冻结、失败历史和最终工程票，按已授权范围打包与私有GitHub。",
+    "遵守真实403/429等待，不以扩大并发、绕签名或旧样本补齐全量；继续明确真实来源限制及完整候选目标。",
+    "真实全量与1h/24h/168h基线、持续运行/生产触发权限和全榜原片入口核心验收完成后再讨论发布。"
+  ],
+  "r7_static_delta": {
+    "input": "R6 to R7",
+    "files": 2,
+    "changes": [
+      {
+        "file": "app/lib/owned-store.mjs",
+        "expected_replacements_only": true,
+        "changes": [
+          [
+            "该来源未公开可比计数，暂不提供变化榜",
+            "这次观测没有可比整数，暂不提供变化榜"
+          ]
+        ]
+      },
+      {
+        "file": "app/OwnedDashboard.tsx",
+        "expected_replacements_only": true,
+        "changes": [
+          [
+            "官网未公开可比精确计数",
+            "这次观测没有可比整数"
+          ],
+          [
+            "!growthSupported?\"官网约值和目录顺序无法计算可靠增量。\"",
+            "!growthSupported?(canCollectGrowth?\"这份历史观测仅有约值；完成新一轮整数采集后再计算增长。\":\"官网约值和目录顺序无法计算可靠增量。\")"
+          ]
+        ]
+      }
+    ],
+    "text_only_for_user_explanations": true,
+    "collector_counter_clock_authorization_unchanged": true,
+    "r7_test_reexecution": 0
+  }
+}

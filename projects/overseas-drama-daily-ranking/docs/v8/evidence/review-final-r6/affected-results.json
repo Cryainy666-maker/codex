@@ -1,0 +1,41 @@
+{
+  "input": "v8 R6",
+  "manifest_sha256": "afe9be234bd7c371c7a92743af65883816257d3b3f21da93b74b5dc731fe298b",
+  "results": [
+    {
+      "suite": "verify-durable",
+      "exit_code": 0,
+      "checks": 26,
+      "passed": 26,
+      "failures": [],
+      "network": {
+        "default_fetch_attempts_blocked": 0,
+        "external_requests": 0
+      }
+    },
+    {
+      "suite": "targeted-restrictions",
+      "exit_code": 0,
+      "checks": 7,
+      "passed": 7,
+      "failures": [],
+      "network": {
+        "default_fetch_attempts_blocked": 0,
+        "external_requests": 0
+      }
+    },
+    {
+      "suite": "late-order-and-cache",
+      "exit_code": 0,
+      "checks": 3,
+      "passed": 3,
+      "failures": [],
+      "network": {
+        "default_fetch_attempts_blocked": 0,
+        "external_requests": 0
+      }
+    }
+  ],
+  "source_requests": 0,
+  "production_database_writes": 0
+}

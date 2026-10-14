@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-10-14T21:45:44.021Z",
+  "goal": "full Top20 growth of each platform public candidate range remains the final goal; no fixed20/40 or monitoring-subset completion",
+  "source_now": {
+    "goodshort": "主侧21:37:52Z正常根POPULAR/total0/list0，当前发现不可用；旧20:37:25Z ALL/3440/3441只是已存研究成功证据。必须区分两个时点。",
+    "dramabox": "主侧21:37:52Z正常/browse/0为page1/pages250/list12；可作为全目录正常起点继续。",
+    "unread_other_sources": "本轮不接触真实采样进程或Reel/Short运行状态；根状态来自主侧保存报告。"
+  },
+  "architecture": [
+    {
+      "stage": "directory_pass",
+      "persistent_fields": [
+        "id",
+        "platform",
+        "locale",
+        "generation",
+        "seed_url",
+        "actual_next_href",
+        "read_pages",
+        "unique_candidate_ids",
+        "reported_total_min_max",
+        "reported_pages",
+        "first_last_page_ids",
+        "scope_hash",
+        "terminal_evidence",
+        "closure_status",
+        "last_progress_at"
+      ],
+      "contract": "沿实际相邻href读至正常终页。预算只结束chunk，不能结束范围；保留页变/重复/缺页和源报量波动。闭包不成立则platform_catalogue_complete=false，不采用旧固定样本补足。"
+    },
+    {
+      "stage": "measurement_pass",
+      "persistent_fields": [
+        "id",
+        "directory_generation_ref",
+        "expected_ids_ref",
+        "expected_count_M",
+        "expected_identity_hash",
+        "counter_semantics",
+        "generation",
+        "pending_ids_or_cursor",
+        "per_row_results_refs",
+        "last_progress_at",
+        "count_read_min_max",
+        "failed_ids"
+      ],
+      "contract": "cohort包含所封存范围全部M，逐片实际读取详情。所有成功row_times完整、无缺/重复/错身份后才capture；不默默删除难读身份。目录新generation不就地重写此pass，后续完整性按当次范围新旧状态说明。"
+    },
+    {
+      "stage": "chunk_writer",
+      "contract": "每段在120秒writer lease内；请求有硬截止，返包后写前核当前owner/lease/active/pass generation。renew在长段前后并检查成功，旧generation、暂停、恢复、迟回包均不得写新pass或清退避。持久pass可跨多段而不持有永久租约。"
+    },
+    {
+      "stage": "capture",
+      "contract": "完成cohort才一次写成功snapshot+独立observation，保留逐作品真实row_times；partial仅展示pass进度/临时数据，不能进入成功历史/基线。任意最终失败保留旧成功。coverage证明绑定本次observation/pass，不能仅放在可能因指纹复用而沿用旧值的snapshot。"
+    },
+    {
+      "stage": "comparison",
+      "contract": "复用snapshot归档和row_times，按读时范围相交查候选并用identityMap，逐行严格执行1h±10m/24h±30m/168h±60m以及字段/语义/精度/epoch。候选粗筛扩大不等于业务容差扩大。"
+    },
+    {
+      "stage": "ranking_and_links",
+      "contract": "has20只说明数量；declared_scope_complete、platform_catalogue_complete、window_all_eligible及窗口采集跨度均独立。计数来源/身份已封存后再用独立预算补原片入口；首集checked_at不改变计数row_times或fingerprint。"
+    }
+  ],
+  "source_routes": {
+    "goodshort_preferred": "先恢复当前正常ALL根→实际href全目录遍历→同步验证主目录raw viewCount→若通过，以独立目录整数语义做全目录数量pass；源报287页可提供批量优势，但此路径尚未实测全量。只对新增/变化/Top20缺入口作品补正常详情，不混其整数到目录基线。",
+    "goodshort_fallback": "目录raw未过验证时，封存完整已发现M并对全M正常详情读数；当前根空无法建立新的完整scope，必须先记录失败。不是旧20固定回退。",
+    "dramabox": "已核正常/browse/0起点→沿实际页链到终页→封存全M→逐作品bookInfo.viewCount全量详情pass。已存主目录24行没有viewCount整数，followCount不替换播放指标。"
+  },
+  "full_scope_hour_capacity": {
+    "maintain_scope": "不通过缩小M来降低预算或达到has20；超预算就继续pass/标不完整并保留能力缺口。",
+    "scheduled_hourly": "每小时一遍按稳定身份次序和实际row clock推进，可以积累定点1h、日、周窗口；每段renew与持久进度使长于120秒可运行。整次数量采集span超过20分钟，小时完整为false。",
+    "arbitrary_manual": "若要任意点击都有1h±10m基线，每部历史实际观测最大gap需不超过20分钟（取最近真实时点的条件）。60分钟采样间隔不能保证这个条件；手动时不合格则实报等待/启动一次实际全量采集，不放宽容差、不移钟。",
+    "waiting_option": "没有历史基线时，可明确开始全范围真实观测并在真实目标间隔后做下一全范围pass；不得在点击时称已经得到过去一小时完整榜。",
+    "required_rate_formula": "详情全量且M作品，若要求gap≤20m，理论至少3M详情GET/小时或72M/天，另加目录/入口/失败。M=3000仅举例为150GET/分钟、216000/天；Drama实际M尚未全遍历，不把这个例子当实采规模。",
+    "bulk_good_formula": "若287目录页raw被验证，20分钟一全量pass至少861目录GET/小时、20664/天，另加重叠/闭包/入口；每10分钟为41328/天。均为算术，不是源允许频率或已通过预算。",
+    "blockers": [
+      "Good正常目录当前失效及批量raw未同步验证",
+      "Drama全量详情吞吐、限频、网络/运行和免费资源预算未实测",
+      "实际相邻观测gap、数量采集跨度和每作品窗口尚未全范围验证",
+      "持续新增且无历史/可信上架零点的作品可能使window_all_eligible长期不等于M；需要真实积累/官方历史能力，不能假0或缩M以称完成"
+    ]
+  },
+  "minimum_implementation_order": [
+    "先做通用持久pass/严格writer generation/进度与覆盖标志，不启用虚假完整榜。",
+    "Drama用真实正常页链推进到终页，封存所有实际候选，先实际测全范围数量pass的耗时/错误/页变，保留逐作品clock。",
+    "Good当前根失败先保旧；恢复后开展已列同步验证，有条件才启用目录整数独立版本，再做全目录完整采样。",
+    "完成scope闭包、全M读数与真实窗口，覆盖标志达到才输出完整Top20；达不到就继续解决源/预算能力，目标不缩为样本池。",
+    "按真实数据进行E2E与冻结独立复核；设计9/10不等于来源接通、运行通过或成品目标完成。"
+  ],
+  "minimum_acceptance": [
+    "真实全目录终页/源报告量/去重/断点及页变证据",
+    "全M首末读数与row_times完整，缺/错/回退拒绝完整成功",
+    "跨120秒分片、暂停/恢复/迟包/抢租约无越权提交",
+    "归档有合法row baseline但batch-time偏移时仍能查到，精确容差不变",
+    "有20行但目录/基线/窗口不全时complete_top20=false",
+    "统计span>20m时小时完整=false；任意手动缺基线明确待积累",
+    "Good空根不读旧样本/推荐作为新完整scope；未同步验证不切目录raw",
+    "真实日/周窗口尚未到时保持未知，不采用合成或移钟数值"
+  ],
+  "no_network_or_db_activity_this_review": true
+}

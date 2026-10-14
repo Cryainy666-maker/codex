@@ -1,0 +1,227 @@
+{
+  "checked_on": "2026-10-15",
+  "scope": "Read-only feasibility on immutable v8 review-r3; no implementation/publication/paid resource",
+  "verdict": "Current modeled 3000-work path is not ready for standard free D1/Workers deployment. Specific row and SQL-pattern limits are incompatible, with independent call-count/quota risks. This is not an assertion that the current Sites project has a confirmed Free plan.",
+  "frozen_input": {
+    "directory": "work/v8_新增整数渠道_20261015/review-r3",
+    "manifest_files": 199,
+    "manifest_sha256": "d6c797436def85b7f5e9c9ecbb25bc8ae4c2c9caa6bce31ad7ca348de282c0b8",
+    "source_hashes": {
+      "app/lib/owned-store.mjs": "266cd262f526e046fbe32972fe0382b3a552b58b9da717aaec626f0764700f49",
+      "app/lib/durable-catalog.mjs": "14fb36ffde0652af394e8d4c3b7acebf7ec1582e7b9cc7e88346fec537cc2454",
+      "app/lib/owned-engine.mjs": "4d52f1ef33fe19833b8adf706bb5116408b160904cc40b0b1fa911e8d0147191"
+    }
+  },
+  "official_sources": {
+    "d1_limits": {
+      "url": "https://developers.cloudflare.com/d1/platform/limits/",
+      "page_updated": "2026-04-21",
+      "verified_on": "2026-10-15"
+    },
+    "worker_limits": {
+      "url": "https://developers.cloudflare.com/workers/platform/limits/",
+      "page_updated": "2026-10-12",
+      "verified_on": "2026-10-15"
+    },
+    "d1_pricing": {
+      "url": "https://developers.cloudflare.com/d1/platform/pricing/",
+      "page_updated": "2026-04-21",
+      "verified_on": "2026-10-15"
+    },
+    "d1_batch": {
+      "url": "https://developers.cloudflare.com/d1/worker-api/d1-database/#batch",
+      "verified_on": "2026-10-15"
+    },
+    "d1_json": {
+      "url": "https://developers.cloudflare.com/d1/sql-api/query-json/",
+      "verified_on": "2026-10-15"
+    }
+  },
+  "official_limits": {
+    "D1": {
+      "row_or_string_or_BLOB_max_bytes": 2000000,
+      "query_max_bound_parameters": 100,
+      "SQL_max_bytes": 100000,
+      "LIKE_GLOB_pattern_max_bytes": 50,
+      "query_and_whole_batch_duration_seconds": 30,
+      "Free_database_max_MB": 500,
+      "Free_account_storage_GB": 5,
+      "Free_daily_rows_read": 5000000,
+      "Free_daily_rows_written": 100000,
+      "Free_queries_per_invocation_as_D1_page": 50
+    },
+    "Workers_Free": {
+      "HTTP_and_Cron_CPU_ms": 10,
+      "isolate_memory_MB": 128,
+      "external_subrequests_per_invocation": 50,
+      "internal_service_subrequests_per_invocation_as_Workers_page": 1000,
+      "daily_requests": 100000,
+      "after_response_waitUntil_wall_extension_seconds": 30,
+      "response_body_enforced_size_limit": false
+    },
+    "batch_semantics": "A batch is a single DB binding call containing sequential transactional SQL statements. Individual statement/row/bound-parameter limits still apply. The official pages do not justify equating 6008 statements with 6008 Worker subrequests.",
+    "quota_scope": "These are standard public Cloudflare plan docs, not a verified quota for this Sites-hosted project."
+  },
+  "code_and_model_facts": [
+    {
+      "id": "C1",
+      "classification": "confirmed incompatibility of modeled 3000-row payload with standard D1",
+      "priority": 1,
+      "code": "app/lib/owned-store.mjs:135",
+      "finding": "The entire latest catalogue and all per-work reading traces/episode metadata are each serialized into one TEXT value.",
+      "model": {
+        "catalog_bytes": 5879605,
+        "observation_bytes": 2403116,
+        "D1_row_limit": 2000000
+      },
+      "implication": "Adding batching or using a paid Worker cannot remove the standard per-row limit. The fixture omits synopsis, so this is not an inflated long-plot scenario.",
+      "source": "https://developers.cloudflare.com/d1/platform/limits/"
+    },
+    {
+      "id": "C2",
+      "classification": "confirmed standard D1 SQL pattern incompatibility",
+      "priority": 1,
+      "code": [
+        "app/lib/owned-store.mjs:54",
+        "app/lib/owned-store.mjs:65"
+      ],
+      "finding": "Discard/archive uses LIKE own:catalog-pass-row:<platform>:<36-char UUID>:%",
+      "model": {
+        "dramabox_pattern_bytes": 68,
+        "goodshort_pattern_bytes": 69,
+        "D1_limit": 50
+      },
+      "implication": "Even a small pass can hit this D1-specific pattern limit during archive/cleanup; local SQLite accepts it.",
+      "source": "https://developers.cloudflare.com/d1/platform/limits/"
+    },
+    {
+      "id": "C3",
+      "classification": "binding-call overflow and read amplification; policy-specific ceiling requires provider confirmation",
+      "priority": 1,
+      "code": [
+        "app/lib/durable-catalog.mjs:109",
+        "app/lib/owned-store.mjs:164",
+        "app/lib/owned-engine.mjs:63"
+      ],
+      "finding": "Final durable assembly performs one awaited DB read per work. Board reconstructs all candidates and baseline snapshots before slicing 20, and the engine calls four boards.",
+      "model": {
+        "durable_final_direct_reads": 3000,
+        "cold_board_calls": 169,
+        "one_baseline_board_calls": 210,
+        "one_baseline_four_board_calls": 840,
+        "mature_23_baseline_board_calls_estimated": 1112
+      },
+      "implication": "The 3000 final reads exceed both the D1 page advertised 50 and the Workers page wider 1000 internal-subrequest number. The 1112 mature-board estimate assumes changed snapshots across 3/7/13 tolerance samples and can be lower with deduplication; it is not a measured cloud request.",
+      "source": [
+        "https://developers.cloudflare.com/d1/platform/limits/",
+        "https://developers.cloudflare.com/workers/platform/limits/"
+      ]
+    },
+    {
+      "id": "C4",
+      "classification": "confirmed current-code policy mismatch and conditional Free daily-write lower bound",
+      "priority": 1,
+      "code": [
+        "app/lib/durable-catalog.mjs:7",
+        "app/lib/durable-catalog.mjs:54"
+      ],
+      "finding": "A 3000-work full detail read every 10 minutes requires 18,000 official requests/hour and 432,000/day. Existing source budgets permit 5000/hour and 90,000/day per platform, so this requested frequency would wait for budget before being achieved.",
+      "model": {
+        "source_budget_row_writes_alone_per_ideal_day": 432000,
+        "staged_row_insert_plus_delete_per_ideal_day": 864000,
+        "logical_write_lower_bound": 1296000,
+        "Free_daily_written_rows": 100000
+      },
+      "implication": "This lower bound precedes indexes, leases, jobs and directory work. A batch reduces round trips but does not turn thousands of written rows into one billed row. Do not claim 6008 writes per warm capture: the separate warm capture model changes only 6 logical rows because immutable inserts are ignored.",
+      "source": "https://developers.cloudflare.com/d1/platform/pricing/"
+    },
+    {
+      "id": "C5",
+      "classification": "CPU/memory/storage risk, not cloud benchmark",
+      "priority": 2,
+      "code": "app/lib/owned-store.mjs:164",
+      "finding": "Only ~72–83KB final Top20 JSON is returned, but cold/one-baseline boards move ~15.0/23.0MB of query result JSON and repeat parsing/hash validation. A newly saved source also runs four such boards.",
+      "implication": "Local success and Node CPU figures cannot prove a 10ms/128MB Worker passes. Current full reading trace observation alone is ~2.40MB; 1008 ten-minute samples would append ~2.42GB before counter snapshots and other sources, beyond a standard Free 500MB database. In practice existing source budgets stop this cadence earlier.",
+      "source": [
+        "https://developers.cloudflare.com/workers/platform/limits/",
+        "https://developers.cloudflare.com/d1/platform/limits/"
+      ]
+    }
+  ],
+  "measurements": {
+    "file": "v8-3000作品SQL与大小模型.json",
+    "sha256": "4fa5ccf9abb22ac0b3c9c85ab59cf2661303424046539bd7b90be3b61eb2c08b",
+    "separate_SQL_and_binding_calls": true,
+    "N": 3000,
+    "synthetic_distinct_IDs_and_clocks": true,
+    "read_only_sources": true,
+    "in_memory_SQL_only": true,
+    "no_user_database": true,
+    "no_official_source_fetch": true,
+    "whole_db_payload_is_not_D1_wire_size": true,
+    "Node_timing_not_Workers_timing": true
+  },
+  "implementation_route_for_next_discussion": [
+    {
+      "order": 1,
+      "change": "Replace pass-row wildcard deletion with an indexed key range or dedicated platform/pass_id columns.",
+      "how": "For the ASCII prefix ending in colon, bind lower=prefix and upper=prefix.slice(0,-1)+semicolon, preserve writer/generation conditions; do not use substr over the full table or merely shorten the query SQL.",
+      "acceptance": "No LIKE/GLOB pattern above 50B; targeted old-pass deletion cannot touch current/archive records; key-range query uses primary-key index."
+    },
+    {
+      "order": 2,
+      "change": "Shard catalogue registry, dynamic snapshots, row clocks/read traces and entry metadata into immutable bounded chunks.",
+      "how": "Keep only small versioned headers and ordered chunk hashes in current pointers. Choose a conservative UTF-8 byte cap, e.g. 256KiB per stored chunk, and preserve official field semantics, trace linkage, raw values and counter key order. Declare a new storage encoding and retain v6/v7 readers.",
+      "acceptance": "Worst-case real titles/synopses/traces fit every D1 row with margin; missing/duplicated/reordered/corrupted chunks reject the whole new generation; interrupted staging never changes the old current pointer."
+    },
+    {
+      "order": 3,
+      "change": "Bulk stage/lookup using json_each-bound arrays, then resume validation/promote across bounded invocations.",
+      "how": "Use one JSON parameter for a bounded array of {key,value_json}; json_extract of value_json preserves the serialized value text. Keep the ownership/generation predicate inside each statement. Validate count, identities, hashes and clock ranges chunk by chunk, then atomically CAS-promote only after all chunks pass.",
+      "acceptance": "At most 100 parameters and 100KB SQL per statement; avoid a 3000-read tail and a 6008-member transaction. Initially target <=40 binding calls and <=256KiB per chunk, then verify actual hosting enforcement. Closing/pause/replaced writer cannot promote stale data.",
+      "source": "https://developers.cloudflare.com/d1/sql-api/query-json/"
+    },
+    {
+      "order": 4,
+      "change": "Materialize four ranking views during ingestion rather than reconstructing all baselines on every GET.",
+      "how": "Persist current/1h/24h/168h Top20 plus exact baseline observation/snapshot/value and evidence references under the committed generation; compute and merge per-chunk Top20 candidates and explicit completeness counts. Fetch full work evidence lazily. Index platform/time/field identity instead of repeatedly scanning a key/value JSON history table.",
+      "acceptance": "A routine board GET reads a small constant number of bounded rows; stale views and partial scopes remain labeled; materialized deltas must reproduce from committed baseline values, including null and counter-reset cases."
+    },
+    {
+      "order": 5,
+      "change": "Reconcile no-cost schedule, source budget, daily D1 writes and permanent-history requirement before cloud collection.",
+      "how": "Reserve official-request budget in guarded blocks with an audit trail rather than rewriting it for every work. Model global rows_written/storage including indexes and all sources. Bulk writes alone do not remove D1 billing. Discuss a reduced/full-refresh cadence or local full-data collector with a small cloud materialized-view feed; do not silently narrow the ranking scope or revive old tasks.",
+      "acceptance": "Actual allowed plan metrics stay within daily quotas with margin; 168h baseline storage fits; explicit behavior at quota/PC shutdown is shown. Unlimited permanent cloud history cannot be promised on finite Free storage."
+    }
+  ],
+  "architecture_options": [
+    {
+      "name": "Local full collector + minimal cloud reading service",
+      "recommendation": "Most practical no-paid-route candidate, for discussion only",
+      "tradeoff": "The Node process/PC must run for fresh collection; publication would include only agreed views and their required refs. Full arbitrary historical search remains local unless a separate measured sync/storage design is approved. No sync or resource was created."
+    },
+    {
+      "name": "Fully cloud Free collector",
+      "recommendation": "Requires the structural rewrite and real runtime acceptance above",
+      "tradeoff": "Not certified by present Node/local tests; the full 3000/10min proposal also conflicts with current source policy. Unknown Sites quotas must be confirmed without assuming they equal a personal Workers Free account."
+    }
+  ],
+  "unverified_hosting": {
+    "Sites_binding": "hosting.json declares d1 binding DB; does not identify account plan or limits",
+    "account_plan_and_real_quota": null,
+    "other_projects_daily_usage": null,
+    "D1_batch_statement_to_invocation_limit_enforcement": null,
+    "actual_cloud_CPU_memory_duration_rows_read_written": null,
+    "resource_or_credentials_accessed": false
+  },
+  "actions_performed": {
+    "source_modified": false,
+    "production_DB": false,
+    "browser_or_schedule": false,
+    "cloud_resource_created": false,
+    "paid_service": false,
+    "published": false,
+    "existing_119_tests_rerun": false
+  },
+  "final_acceptance_not_claimed": true
+}

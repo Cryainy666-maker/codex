@@ -1,0 +1,33 @@
+{
+  "input": "R6 to R7",
+  "files": 2,
+  "changes": [
+    {
+      "file": "app/lib/owned-store.mjs",
+      "expected_replacements_only": true,
+      "changes": [
+        [
+          "该来源未公开可比计数，暂不提供变化榜",
+          "这次观测没有可比整数，暂不提供变化榜"
+        ]
+      ]
+    },
+    {
+      "file": "app/OwnedDashboard.tsx",
+      "expected_replacements_only": true,
+      "changes": [
+        [
+          "官网未公开可比精确计数",
+          "这次观测没有可比整数"
+        ],
+        [
+          "!growthSupported?\"官网约值和目录顺序无法计算可靠增量。\"",
+          "!growthSupported?(canCollectGrowth?\"这份历史观测仅有约值；完成新一轮整数采集后再计算增长。\":\"官网约值和目录顺序无法计算可靠增量。\")"
+        ]
+      ]
+    }
+  ],
+  "text_only_for_user_explanations": true,
+  "collector_counter_clock_authorization_unchanged": true,
+  "r7_test_reexecution": 0
+}

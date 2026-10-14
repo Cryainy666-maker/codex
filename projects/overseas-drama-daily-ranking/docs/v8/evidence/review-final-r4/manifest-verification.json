@@ -1,0 +1,12 @@
+{
+  "version": "v8 R4",
+  "files": 199,
+  "mismatch": [],
+  "changed_since_r3": [
+    "AGENTS.md",
+    "app/lib/owned-store.mjs",
+    "scripts/verify-durable.mjs"
+  ],
+  "manifest_sha256": "efe63a7b0a2298847d35746a71e6cbfff87d7eabb538605559a3e5111fa849eb",
+  "verified_at": "2026-10-14T22:07:47.3370103Z"
+}

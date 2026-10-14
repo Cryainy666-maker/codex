@@ -1,0 +1,32 @@
+{
+  "input": "v8 R4",
+  "manifest_sha256": "efe63a7b0a2298847d35746a71e6cbfff87d7eabb538605559a3e5111fa849eb",
+  "results": [
+    {
+      "suite": "verify-durable",
+      "exit_code": 0,
+      "checks": 20,
+      "passed": 20,
+      "failures": [],
+      "network": {
+        "default_fetch_attempts_blocked": 0,
+        "external_requests": 0
+      }
+    },
+    {
+      "suite": "index-and-entries",
+      "exit_code": 0,
+      "checks": 7,
+      "passed": 7,
+      "failures": [],
+      "network": {
+        "default_fetch_attempts_blocked": 0,
+        "external_requests": 0
+      }
+    }
+  ],
+  "source_requests": 0,
+  "production_database_writes": 0,
+  "uses_synthetic_clocks": true,
+  "whole_goal_proven": false
+}

@@ -1,0 +1,43 @@
+{
+  "input": "v8 R6",
+  "checks": 7,
+  "passed": 7,
+  "results": [
+    {
+      "name": "all non-200 responses cancel their bodies and expose exact HTTP status and Retry-After",
+      "passed": true
+    },
+    {
+      "name": "source restrictions enforce 403/429 minimums and honor numeric, HTTP-date and invalid Retry-After",
+      "passed": true
+    },
+    {
+      "name": "terminal 403 refreshes the full pass cursor and manual or scheduled retry eligibility performs no source fetch",
+      "passed": true,
+      "detail": {
+        "terminal_cursor": 20,
+        "previous_chunk_cursor": 4,
+        "repeat_source_requests": 0
+      }
+    },
+    {
+      "name": "old 403 metadata migrates once to an explicit restriction before a first new request",
+      "passed": true
+    },
+    {
+      "name": "all-source result distinguishes source restrictions from budgets and counts both as waiting rather than fresh observations",
+      "passed": true
+    },
+    {
+      "name": "a source refusal during first-episode verification stops subsequent batches and persists the restriction",
+      "passed": true
+    },
+    {
+      "name": "a later 429 in a parallel failed detail batch is not discarded behind an earlier 503 error",
+      "passed": true
+    }
+  ],
+  "source_requests": 0,
+  "production_database_writes": 0,
+  "synthetic_clocks": true
+}

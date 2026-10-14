@@ -1,0 +1,110 @@
+[
+  {
+    "platform": "goodshort",
+    "url": "https://www.goodshort.com/dramas/playlets",
+    "started_at": "2026-10-14T21:37:51.918Z",
+    "headers_at": "2026-10-14T21:37:52.328Z",
+    "completed_at": "2026-10-14T21:37:52.332Z",
+    "http_date": "Wed, 14 Oct 2026 21:38:14 GMT",
+    "hash": "35c23d529dcf3c1376ff66c6108004d8aec47444e89d77b4b4a03f0656c7d200",
+    "primary_keys": [
+      "filterTag",
+      "bookTypes",
+      "bookList",
+      "totalPage",
+      "total",
+      "popular",
+      "browsePath",
+      "browsePathLang",
+      "typeTwoResourceUrl",
+      "bookTypeParam",
+      "nullPage",
+      "typeNewBookList",
+      "typeRecommendBookList",
+      "hotSearchesList",
+      "tagList",
+      "bookTypeTwo",
+      "selectedFilters",
+      "novelSubType",
+      "_pendingTagIds",
+      "_pendingTagNewResourceUrls"
+    ],
+    "meta": {
+      "popular": "POPULAR",
+      "total": 0,
+      "totalPage": 1
+    },
+    "count": 0,
+    "books": [],
+    "pagination": [
+      "https://www.goodshort.com/dramas/playlets",
+      "/dramas/playlets"
+    ]
+  },
+  {
+    "platform": "dramabox",
+    "url": "https://www.dramabox.com/browse/0",
+    "started_at": "2026-10-14T21:37:51.950Z",
+    "headers_at": "2026-10-14T21:37:52.308Z",
+    "completed_at": "2026-10-14T21:37:52.312Z",
+    "http_date": "Wed, 14 Oct 2026 21:38:14 GMT",
+    "hash": "58de7cd7a0d402e70734939377ce7f61be2ee7a9baecb85760a83774accde056",
+    "primary_keys": [
+      "types",
+      "bookList",
+      "pageNo",
+      "pages",
+      "typeTwoId",
+      "typeTwoName",
+      "locale",
+      "_nextI18Next"
+    ],
+    "meta": {
+      "pageNo": 1,
+      "pages": 250,
+      "locale": "en",
+      "typeTwoId": 0
+    },
+    "count": 12,
+    "books": [
+      {
+        "bookId": "42000030036",
+        "bookName": "Reborn: I Chose a Homeless Godfather",
+        "language": "ENGLISH",
+        "viewCountDisplay": "0"
+      },
+      {
+        "bookId": "42000030038",
+        "bookName": "Loving in my step-uncle's bed",
+        "language": "ENGLISH",
+        "viewCountDisplay": "0"
+      },
+      {
+        "bookId": "42000030565",
+        "bookName": "Prosecutor Sir: The Obedience Game Between My Sister‑in‑Law and Me",
+        "language": "ENGLISH",
+        "viewCountDisplay": "0"
+      }
+    ],
+    "pagination": [
+      "https://www.dramabox.com/browse/0",
+      "/browse",
+      "/browse/534",
+      "/browse/271",
+      "/browse/189",
+      "/browse/253",
+      "/browse/260",
+      "/browse/273",
+      "/browse/287",
+      "/browse/566",
+      "/browse/288",
+      "/browse/184",
+      "/browse/185",
+      "/browse/252",
+      "/browse/567",
+      "/browse/250",
+      "/browse/563",
+      "/browse/583"
+    ]
+  }
+]

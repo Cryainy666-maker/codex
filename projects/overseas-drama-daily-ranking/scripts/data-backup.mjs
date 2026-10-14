@@ -7,6 +7,7 @@ import {fileURLToPath} from 'node:url';
 import {acquireDataLock,resetInterrupted} from './local-data.mjs';
 import {stableCounter,savedContentCore,restoreIndexedRow,validateObservationClocks} from '../app/lib/owned-store.mjs';
 import {identity} from '../app/lib/source-adapters.mjs';
+import {validatePassRow} from '../app/lib/durable-catalog.mjs';
 
 const hash=data=>createHash('sha256').update(data).digest('hex'),hashJson=value=>hash(JSON.stringify(value));
 export const MAX_BACKUP_BYTES=2*1024*1024*1024;
@@ -31,10 +32,22 @@ export function validateDatabase(file){
    if(value?.storage_version!==undefined){if(value.storage_version!==7)throw new Error('备份含未知存储版本');storageVersion=7;}
    if(/^own:meta:(reelshort|dramabox|goodshort|netshort|shortmax)$/.test(item.key)){hasMeta=true;if(value.current_snapshot_id)snapshot(value.current_snapshot_id);if(value.current_observation_id)get('own:observation:'+value.platform+':'+value.current_observation_id);}
    if(item.key.startsWith('own:snapshot:'))snapshot(item.key.slice('own:snapshot:'.length));
+   if(item.key.startsWith('own:observation-range:')){const {hash:stored,...body}=value,o=get('own:observation:'+value.platform+':'+value.observation_id);if(value.version!==8||item.key!==o.range_ref||stored!==hashJson(body)||value.row_times_hash!==hashJson(o.row_times)||value.min_ms!==o.row_time_min_ms||value.max_ms!==o.row_time_max_ms)throw new Error('备份观测时间索引无效');validateObservationClocks(o,o.row_times);}
+   if(item.key.startsWith('own:discovery-pass:')){const {hash:stored,...body}=value;if(value.version!==8||item.key!=='own:discovery-pass:'+value.platform+':'+value.id||stored!==hashJson(body)||!value.discovery.complete||new Set(value.discovery.seen_ids).size!==value.discovery.seen_ids.length)throw new Error('备份发现范围证据无效');}
+   if(item.key.startsWith('own:catalog-pass-row:')){const row=validatePassRow(value,{platform:value.row?.platform,measurement:{id:value.pass_id}},value.row?.id);if(item.key!=='own:catalog-pass-row:'+row.platform+':'+value.pass_id+':'+row.id||value.hash!==hashJson(row))throw new Error('备份持久采集行内容无效');}
+   if(item.key.startsWith('own:catalog-pass:')){
+    if(value.version!==8||item.key!=='own:catalog-pass:'+value.platform||!value.registry||!value.discovery||typeof value.generation!=='string')throw new Error('备份持久游标格式无效');
+    const m=value.measurement;if(m){if(!Array.isArray(m.ids)||new Set(m.ids).size!==m.ids.length||m.scope_hash!==hashJson(m.ids)||!Number.isSafeInteger(m.cursor)||m.cursor<0||m.cursor>m.ids.length)throw new Error('备份持久采集范围无效');
+     if(m.archive_observation_id){const observation=get('own:observation:'+value.platform+':'+m.archive_observation_id),ids=snapshot(m.archive_snapshot_id).rows.map(r=>r.id).sort(),scope=hashJson(ids);if(observation.snapshot_id!==m.archive_snapshot_id||m.scope_hash!==scope||JSON.stringify(m.ids)!==JSON.stringify(ids)||observation.coverage?.scope_version!==scope||observation.coverage?.measurement_pass_id!==m.id||observation.coverage?.discovery_pass_id!==value.discovery.id||JSON.stringify(value.discovery.seen_ids.slice().sort())!==JSON.stringify(ids))throw new Error('备份持久采集封存身份集合或引用无效');}
+     else for(const id of m.ids.slice(0,m.cursor)){const row=get('own:catalog-pass-row:'+value.platform+':'+m.id+':'+id);validatePassRow(row,value,id);if(row.hash!==hashJson(row.row))throw new Error('备份持久采集引用内容无效');}
+    }
+   }
    if(item.key.startsWith('own:evidence-set:')){if(value.storage_version!==7||value.evidence_set_hash!==hashJson(value.refs)||!item.key.endsWith(':'+value.evidence_set_hash))throw new Error('备份原文集合哈希不一致');for(const [id,ref]of Object.entries(value.refs))evidence(ref,id);}
    if(item.key.startsWith('own:observation:')&&value.storage_version===7){
     const snap=snapshot(value.snapshot_id),set=get(value.evidence_set_ref);if(snap.platform!==value.platform||set.evidence_set_hash!==hashJson(set.refs)||value.evidence_set_ref!=='own:evidence-set:'+value.platform+':'+set.evidence_set_hash)throw new Error('备份观测引用范围不一致');
     validateObservationClocks(value,set.refs);
+    if(value.range_ref){const r=get(value.range_ref),{hash:stored,...body}=r;if(value.range_ref!=='own:observation-range:'+value.platform+':'+value.id||r.platform!==value.platform||r.observation_id!==value.id||stored!==hashJson(body)||r.row_times_hash!==hashJson(value.row_times)||r.min_ms!==value.row_time_min_ms||r.max_ms!==value.row_time_max_ms)throw new Error('备份观测时间索引引用无效');}
+    if(value.coverage?.kind==='durable_public_directory'){const d=get('own:discovery-pass:'+value.platform+':'+value.coverage.discovery_pass_id),ids=snap.rows.map(r=>r.id).sort();if(d.id!==value.coverage.discovery_pass_id||value.coverage.declared_scope_count!==ids.length||value.coverage.scope_version!==hashJson(ids)||JSON.stringify(d.discovery.seen_ids.slice().sort())!==JSON.stringify(ids))throw new Error('备份观测发现范围身份集合或引用无效');}
     for(const row of snap.rows){const e=evidence(set.refs[row.id],row.id);if(e.platform!==row.platform||e.work_id!==row.work_id||e.original_title!==row.original_title||e.language!==row.language)throw new Error('备份观测证据与作品身份不一致');const time=value.row_times?.[row.id];if(time!==undefined&&!Number.isFinite(Date.parse(time)))throw new Error('备份字段读取时间无效');}
    }
    if(item.key.startsWith('own:observations:')&&Array.isArray(value))for(const index of value)if(index.index_only)get('own:observation:'+item.key.slice('own:observations:'.length)+':'+index.id);
@@ -49,7 +62,7 @@ export async function backupData(dataDir,output){
   if(file===lock.file||!await absent(file)||!await absent(file+'.manifest.json'))throw new Error('备份目标已存在或与数据库相同');await fs.mkdir(path.dirname(file),{recursive:true});validateDatabase(lock.file);
   tmp=file+'.pending-'+randomUUID();const handle=await fs.open(tmp,'wx');await handle.close();db=new DatabaseSync(lock.file,{readOnly:true});await backup(db,tmp);db.close();db=null;
   const size=(await fs.stat(tmp)).size;if(size>MAX_BACKUP_BYTES)throw new Error('当前备份和恢复上限为2GiB；未生成不可恢复备份');
-  const checks=validateDatabase(tmp),manifest={format:'dramapulse-sqlite-backup-v1',application_version:7,storage_version:checks.storage_version,created_at:new Date().toISOString(),bytes:size,sha256:await hashFile(tmp),records:checks.records};
+  const checks=validateDatabase(tmp),manifest={format:'dramapulse-sqlite-backup-v1',application_version:8,storage_version:checks.storage_version,created_at:new Date().toISOString(),bytes:size,sha256:await hashFile(tmp),records:checks.records};
   manifestHandle=await fs.open(file+'.manifest.json','wx');reservedManifest=file+'.manifest.json';await fs.copyFile(tmp,file,constants.COPYFILE_EXCL);createdOutput=true;
   await manifestHandle.writeFile(JSON.stringify(manifest,null,2));await manifestHandle.sync();await manifestHandle.close();manifestHandle=null;completed=true;return {file,manifest:reservedManifest,...manifest};
  }finally{db?.close();await manifestHandle?.close();if(!completed){if(createdOutput)await fs.unlink(file).catch(()=>{});if(reservedManifest)await fs.unlink(reservedManifest).catch(()=>{});}if(tmp)for(const tempFile of [tmp,tmp+'-wal',tmp+'-shm'])await fs.unlink(tempFile).catch(()=>{});await lock.release();}
@@ -59,11 +72,11 @@ export async function restoreData(dataDir,input){
  try{
   const from=path.resolve(input);if((await fs.realpath(from))===lock.file)throw new Error('恢复来源不能是当前数据库');if((await fs.stat(from)).size>MAX_BACKUP_BYTES)throw new Error('当前备份和恢复上限为2GiB');
   const m=JSON.parse(await fs.readFile(from+'.manifest.json','utf8'));
-  if(m.format!=='dramapulse-sqlite-backup-v1'||![6,7].includes(m.application_version)||!Number.isSafeInteger(m.bytes)||m.bytes<1||m.bytes>MAX_BACKUP_BYTES||!Number.isSafeInteger(m.records)||!/^[a-f0-9]{64}$/.test(m.sha256))throw new Error('备份版本、长度或哈希格式校验失败');
+  if(m.format!=='dramapulse-sqlite-backup-v1'||![6,7,8].includes(m.application_version)||!Number.isSafeInteger(m.bytes)||m.bytes<1||m.bytes>MAX_BACKUP_BYTES||!Number.isSafeInteger(m.records)||!/^[a-f0-9]{64}$/.test(m.sha256))throw new Error('备份版本、长度或哈希格式校验失败');
   if(!await absent(lock.file))validateDatabase(lock.file);
   stagedBase=staged=path.join(lock.dir,'restore-pending-'+randomUUID()+'.sqlite');await fs.copyFile(from,staged,constants.COPYFILE_EXCL);
   if((await fs.stat(staged)).size!==m.bytes||await hashFile(staged)!==m.sha256)throw new Error('备份长度或哈希校验失败');
-  const checks=validateDatabase(staged);if(m.records!==checks.records||m.application_version===6&&checks.storage_version!==6||m.application_version===7&&m.storage_version!==checks.storage_version)throw new Error('备份记录数量或存储版本校验失败');
+  const checks=validateDatabase(staged);if(m.records!==checks.records||m.application_version===6&&checks.storage_version!==6||m.application_version>=7&&m.storage_version!==checks.storage_version)throw new Error('备份记录数量或存储版本校验失败');
   const prepared=new DatabaseSync(staged);try{resetInterrupted(prepared);prepared.exec('PRAGMA wal_checkpoint(TRUNCATE)');}finally{prepared.close();}validateDatabase(staged);
   if(!await absent(lock.file)){
    validateDatabase(lock.file);const original=new DatabaseSync(lock.file,{timeout:1000});try{original.exec('PRAGMA wal_checkpoint(TRUNCATE);BEGIN EXCLUSIVE;ROLLBACK');}finally{original.close();}

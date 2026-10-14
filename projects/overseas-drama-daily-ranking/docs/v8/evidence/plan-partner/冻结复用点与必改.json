@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-10-14T21:45:44.021Z",
+  "frozen_commit": "c6959",
+  "base": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\v7-base",
+  "read_only": true,
+  "findings": [
+    {
+      "file": "app/lib/owned-engine.mjs",
+      "line": 76,
+      "evidence": "active reuse gated by at-Date.parse(job.started_at)<120000",
+      "change": "持久pass年龄不作为writer可复用/完成的判断；按pass generation、last_progress、chunk claim重入，120秒仅writer lease。"
+    },
+    {
+      "file": "app/lib/owned-engine.mjs",
+      "line": 49,
+      "evidence": "collectOfficialCatalog carries one catalogCheckpoint and captures after return",
+      "change": "以独立directory pass / measurement pass / chunk checkpoint推进全量；不把本次budget结束当目录终页。"
+    },
+    {
+      "file": "app/lib/owned-store.mjs",
+      "line": 110,
+      "evidence": "capture requires read_complete and rows>=20;row_times generated from source_read_at",
+      "change": "复用内容/证据/观测格式与row_times；v8按expected cohort identity hash和完整实读判capture。has20作为榜面状态，不能替代范围完成；若源本来少于20仍可保存真实完整观测并报告不足。"
+    },
+    {
+      "file": "app/lib/owned-store.mjs",
+      "line": 150,
+      "evidence": "archive fetch centered at current.at_ms-target with tolerance+10min",
+      "change": "新增obs.read_min_ms/read_max_ms，基于目标row-time范围相交检索；候选内仍用原row_times和业务容差。若暂用粗筛，20m批次需要至少tol+20m，不是tol+10m。"
+    },
+    {
+      "file": "app/lib/owned-store.mjs",
+      "line": 23,
+      "evidence": "per-row lookup snapshots.get(...).rows.find(...)",
+      "change": "每个候选snapshot建立Map<identity,row>一次，小时/日/周复用；保持多key查询已有80项分批，不增巨型参数列表。"
+    },
+    {
+      "file": "app/lib/owned-store.mjs",
+      "line": 169,
+      "evidence": "comparison.complete_top20:rows.length>=20",
+      "change": "改为四项完整性+采集跨度+窗口状态的合取。搜索/语言筛选后有20行不意味着平台全范围已完成。"
+    },
+    {
+      "file": "app/lib/owned-scheduler.mjs",
+      "line": 3,
+      "evidence": "all growth_supported sources use600000ms interval",
+      "change": "保留现有两源采样；v8源单独配置完整pass推进/实际gap/预算，不能按true就无条件每10min全量重开，更不能排队无限积压。"
+    },
+    {
+      "file": "app/lib/platform-adapters.mjs",
+      "line": 46,
+      "evidence": "legacy checkpoint dropped after5min",
+      "change": "旧来源5m限制保持其上下文，新全目录pass有单独生命周期。小时完整span20m是新质量门槛，超过仍可记录原时钟并实报不完整，不重写或移动时钟。"
+    }
+  ],
+  "can_reuse": [
+    "OwnedStore内容/证据引用与不可变snapshot",
+    "每次成功独立observation与row_times",
+    "归档/基线严格字段和精度比较",
+    "owner条件事务、部分任务状态与失败保旧",
+    "现有80项一批multi读取"
+  ],
+  "no_new_per_work_time_series_table_required": true,
+  "extra_metadata_required": [
+    "persistent directory/measurement pass and generation",
+    "sealed declared cohort IDs/hash",
+    "row clock min/max bounds and count acquisition span",
+    "observation-level coverage/pass reference",
+    "per-source budget and actual gap metrics"
+  ]
+}

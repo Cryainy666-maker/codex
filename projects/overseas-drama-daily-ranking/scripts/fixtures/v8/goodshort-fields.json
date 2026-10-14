@@ -1,0 +1,854 @@
+{
+  "fixture_type": "anonymous official HTML extracted business fields only; no publisher scripts, media URLs, signatures or accounts",
+  "platform": "goodshort",
+  "directory_pages": [
+    {
+      "source_url": "https://www.goodshort.com/dramas/playlets",
+      "request_started_at": "2026-10-14T20:37:25.482Z",
+      "read_at": "2026-10-14T20:37:25.767Z",
+      "response_sha256": "b60af890fe2fc0889f1f366f373d0dcd3389744c86b84598fd012251becdfb93",
+      "source_reported_meta": {
+        "total": 3440,
+        "totalPage": 287
+      },
+      "primary_path": "$.Browse.bookList",
+      "books": [
+        {
+          "bookId": "31001113972",
+          "bookName": "Blood and Bones of the Disowned Daughter",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/blood-and-bones-of-the-disowned-daughter-31001113972"
+        },
+        {
+          "bookId": "31000881454",
+          "bookName": "A Mistaken Surrogate for the Ruthless Billionaire",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/a-mistaken-surrogate-for-the-ruthless-billionaire-31000881454"
+        },
+        {
+          "bookId": "31000835181",
+          "bookName": "Don't Challenge the Lady Billionaire",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/don-t-challenge-the-lady-billionaire-31000835181"
+        },
+        {
+          "bookId": "31000991502",
+          "bookName": "A Blind Date with my Mr. Meant-to-Be",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/a-blind-date-with-my-mr-meant-to-be-31000991502"
+        },
+        {
+          "bookId": "31001045490",
+          "bookName": "Kidnapped by the Mafia",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/kidnapped-by-the-mafia-31001045490"
+        },
+        {
+          "bookId": "31000942861",
+          "bookName": "Mistaken for a Gold Digger",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/mistaken-for-a-gold-digger-31000942861"
+        },
+        {
+          "bookId": "31000584793",
+          "bookName": "Billionaire CEO’s Obsession",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/billionaire-ceo-s-obsession-31000584793"
+        },
+        {
+          "bookId": "31000840274",
+          "bookName": "Fated Deal with the Mafia King",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/fated-deal-with-the-mafia-king-31000840274"
+        },
+        {
+          "bookId": "31000865838",
+          "bookName": "The Lady Boss is Done Pretending",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/the-lady-boss-is-done-pretending-31000865838"
+        },
+        {
+          "bookId": "31001190038",
+          "bookName": "Baby Daddy That's Not Your Kid!",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/baby-daddy-that-s-not-your-kid-31001190038"
+        },
+        {
+          "bookId": "31001099700",
+          "bookName": "Trapped and Redeemed By His Love",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/trapped-and-redeemed-by-his-love-31001099700"
+        },
+        {
+          "bookId": "31000810138",
+          "bookName": "Will You Be My Love Again?",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/will-you-be-my-love-again-31000810138"
+        }
+      ],
+      "actual_pagination_hrefs": [
+        "https://www.goodshort.com/dramas/playlets?page=2",
+        "https://www.goodshort.com/dramas/playlets?page=3",
+        "https://www.goodshort.com/dramas/playlets?page=4",
+        "https://www.goodshort.com/dramas/playlets?page=5",
+        "https://www.goodshort.com/dramas/playlets?page=6",
+        "https://www.goodshort.com/dramas/playlets?page=287"
+      ]
+    },
+    {
+      "source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+      "request_started_at": "2026-10-14T20:37:25.512Z",
+      "read_at": "2026-10-14T20:37:25.780Z",
+      "response_sha256": "8a3a4844fda913c903cc35806a6d92bd098d6e60a37adf5d92c5808876478ab5",
+      "source_reported_meta": {
+        "total": 3441,
+        "totalPage": 287
+      },
+      "primary_path": "$.Browse.bookList",
+      "books": [
+        {
+          "bookId": "31000979640",
+          "bookName": "Uncle Richard is My Baby Daddy",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/uncle-richard-is-my-baby-daddy-31000979640"
+        },
+        {
+          "bookId": "31000843365",
+          "bookName": "My Second Husband’s A Prince Charming!",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/my-second-husband-s-a-prince-charming-31000843365"
+        },
+        {
+          "bookId": "31000636867",
+          "bookName": "The Alpha's Rejected Mate",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/the-alpha-s-rejected-mate-31000636867"
+        },
+        {
+          "bookId": "31000688865",
+          "bookName": "Love by Contract",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/love-by-contract-31000688865"
+        },
+        {
+          "bookId": "31000673472",
+          "bookName": "[ENG DUB] Flash Marriage CEO Spoils Me a Lot",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/eng-dub-flash-marriage-ceo-spoils-me-a-lot-31000673472"
+        },
+        {
+          "bookId": "31000915837",
+          "bookName": "My Gangster Baby Daddy Pampers Me to Paradise",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/my-gangster-baby-daddy-pampers-me-to-paradise-31000915837"
+        },
+        {
+          "bookId": "31000848316",
+          "bookName": "Leashed to My Demanding Boss 24/7",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/leashed-to-my-demanding-boss-24-7-31000848316"
+        },
+        {
+          "bookId": "31000662271",
+          "bookName": "Perfect Love",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/perfect-love-31000662271"
+        },
+        {
+          "bookId": "31000889702",
+          "bookName": "The Lady Boss from Betrayed to Beloved",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/the-lady-boss-from-betrayed-to-beloved-31000889702"
+        },
+        {
+          "bookId": "31001165456",
+          "bookName": "This Time I Choose Mr. Mafia",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/this-time-i-choose-mr-mafia-31001165456"
+        },
+        {
+          "bookId": "31000938056",
+          "bookName": "I'm a Queen Not a Mistress",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/i-m-queen-not-a-mistress-31000938056"
+        },
+        {
+          "bookId": "31001127159",
+          "bookName": "Big Bad Daddy You Are Busted",
+          "language": "ENGLISH",
+          "observed_work_href": "https://www.goodshort.com/drama/big-bad-daddy-you-are-busted-31001127159"
+        }
+      ],
+      "actual_pagination_hrefs": [
+        "https://www.goodshort.com/dramas/playlets?page=2",
+        "https://www.goodshort.com/dramas/playlets?page=3",
+        "https://www.goodshort.com/dramas/playlets?page=4",
+        "https://www.goodshort.com/dramas/playlets?page=5",
+        "https://www.goodshort.com/dramas/playlets?page=6",
+        "https://www.goodshort.com/dramas/playlets?page=287"
+      ]
+    }
+  ],
+  "detail_samples": [
+    {
+      "id": "goodshort:en:31001113972",
+      "work_id": "31001113972",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/blood-and-bones-of-the-disowned-daughter-31001113972",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets",
+      "catalogue_read_at": "2026-10-14T20:37:25.767Z",
+      "read_at": "2026-10-14T20:38:34.041Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:56 GMT",
+      "response_sha256": "e1959d7b7fd6fb32ddd3cc782d9c425d023aa0c5daf74704130206a8ed03258e",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31001113972",
+        "bookName": "Blood and Bones of the Disowned Daughter",
+        "language": "ENGLISH",
+        "chapterCount": 64,
+        "viewCount": 12361577,
+        "viewCountDisplay": "38.8M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31001113972",
+        "chapterName": "001",
+        "index": 0,
+        "id": 14268808
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/blood-and-bones-of-the-disowned-daughter-31001113972/001-14268808",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31000881454",
+      "work_id": "31000881454",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/a-mistaken-surrogate-for-the-ruthless-billionaire-31000881454",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets",
+      "catalogue_read_at": "2026-10-14T20:37:25.767Z",
+      "read_at": "2026-10-14T20:38:34.288Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:56 GMT",
+      "response_sha256": "6894a98028be74c9da4e4d383bd0aa409d25f804d7def0ca4240cd49ef46d54c",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31000881454",
+        "bookName": "A Mistaken Surrogate for the Ruthless Billionaire",
+        "language": "ENGLISH",
+        "chapterCount": 75,
+        "viewCount": 10534875,
+        "viewCountDisplay": "33.0M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31000881454",
+        "chapterName": "001",
+        "index": 0,
+        "id": 10552229
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/a-mistaken-surrogate-for-the-ruthless-billionaire-31000881454/001-10552229",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31000835181",
+      "work_id": "31000835181",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/don-t-challenge-the-lady-billionaire-31000835181",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets",
+      "catalogue_read_at": "2026-10-14T20:37:25.767Z",
+      "read_at": "2026-10-14T20:38:34.402Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:56 GMT",
+      "response_sha256": "cc64e92aa8b182780c0237f1b628346e3159811a8055df24e6039729eabdd77f",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31000835181",
+        "bookName": "Don't Challenge the Lady Billionaire",
+        "language": "ENGLISH",
+        "chapterCount": 83,
+        "viewCount": 8250207,
+        "viewCountDisplay": "25.9M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31000835181",
+        "chapterName": "001",
+        "index": 0,
+        "id": 9775693
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/don-t-challenge-the-lady-billionaire-31000835181/001-9775693",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31000991502",
+      "work_id": "31000991502",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/a-blind-date-with-my-mr-meant-to-be-31000991502",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets",
+      "catalogue_read_at": "2026-10-14T20:37:25.767Z",
+      "read_at": "2026-10-14T20:38:34.711Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:56 GMT",
+      "response_sha256": "dddc1cab35904d3f6e28e73949a3252980f4dac469c9997016143b3c1babd167",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31000991502",
+        "bookName": "A Blind Date with my Mr. Meant-to-Be",
+        "language": "ENGLISH",
+        "chapterCount": 72,
+        "viewCount": 7570812,
+        "viewCountDisplay": "23.7M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31000991502",
+        "chapterName": "001",
+        "index": 0,
+        "id": 12373380
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/a-blind-date-with-my-mr-meant-to-be-31000991502/001-12373380",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31001045490",
+      "work_id": "31001045490",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/kidnapped-by-the-mafia-31001045490",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets",
+      "catalogue_read_at": "2026-10-14T20:37:25.767Z",
+      "read_at": "2026-10-14T20:38:34.958Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:57 GMT",
+      "response_sha256": "b1c56bfe9df95a4d062be8487db0ebca4ab5cd7618aa864c36e72eefb906afbd",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31001045490",
+        "bookName": "Kidnapped by the Mafia",
+        "language": "ENGLISH",
+        "chapterCount": 87,
+        "viewCount": 5851882,
+        "viewCountDisplay": "18.3M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31001045490",
+        "chapterName": "001",
+        "index": 0,
+        "id": 13174683
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/kidnapped-by-the-mafia-31001045490/001-13174683",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31000942861",
+      "work_id": "31000942861",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/mistaken-for-a-gold-digger-31000942861",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets",
+      "catalogue_read_at": "2026-10-14T20:37:25.767Z",
+      "read_at": "2026-10-14T20:38:35.242Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:57 GMT",
+      "response_sha256": "f779c21414040aea93b12996da224392cfd7b69f8b5d26b61150975b06d01f3a",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31000942861",
+        "bookName": "Mistaken for a Gold Digger",
+        "language": "ENGLISH",
+        "chapterCount": 68,
+        "viewCount": 4796951,
+        "viewCountDisplay": "15.0M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31000942861",
+        "chapterName": "001",
+        "index": 0,
+        "id": 11612599
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/mistaken-for-a-gold-digger-31000942861/001-11612599",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31000584793",
+      "work_id": "31000584793",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/billionaire-ceo-s-obsession-31000584793",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets",
+      "catalogue_read_at": "2026-10-14T20:37:25.767Z",
+      "read_at": "2026-10-14T20:38:35.482Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:57 GMT",
+      "response_sha256": "15880cad2080943e791d4358d5f0f6aa69210d385da42f4f19e970ca19eb0e77",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31000584793",
+        "bookName": "Billionaire CEO’s Obsession",
+        "language": "ENGLISH",
+        "chapterCount": 87,
+        "viewCount": 4503586,
+        "viewCountDisplay": "14.1M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31000584793",
+        "chapterName": "001",
+        "index": 0,
+        "id": 5337573
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/billionaire-ceo-s-obsession-31000584793/001-5337573",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31000840274",
+      "work_id": "31000840274",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/fated-deal-with-the-mafia-king-31000840274",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets",
+      "catalogue_read_at": "2026-10-14T20:37:25.767Z",
+      "read_at": "2026-10-14T20:38:35.610Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:57 GMT",
+      "response_sha256": "4f1f075280cc651c81b23107f3e6fc4c1b621686b8d2649f3598ac695e5caddf",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31000840274",
+        "bookName": "Fated Deal with the Mafia King",
+        "language": "ENGLISH",
+        "chapterCount": 89,
+        "viewCount": 4308658,
+        "viewCountDisplay": "13.5M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31000840274",
+        "chapterName": "001",
+        "index": 0,
+        "id": 9849973
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/fated-deal-with-the-mafia-king-31000840274/001-9849973",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31000865838",
+      "work_id": "31000865838",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/the-lady-boss-is-done-pretending-31000865838",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets",
+      "catalogue_read_at": "2026-10-14T20:37:25.767Z",
+      "read_at": "2026-10-14T20:38:35.949Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:58 GMT",
+      "response_sha256": "401831675fac1f892051e9b0c115fc0b269bd9accba6a0ffa05eb994c6b0c0ba",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31000865838",
+        "bookName": "The Lady Boss is Done Pretending",
+        "language": "ENGLISH",
+        "chapterCount": 72,
+        "viewCount": 4089384,
+        "viewCountDisplay": "12.8M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31000865838",
+        "chapterName": "001",
+        "index": 0,
+        "id": 10276261
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/the-lady-boss-is-done-pretending-31000865838/001-10276261",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31001190038",
+      "work_id": "31001190038",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/baby-daddy-that-s-not-your-kid-31001190038",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets",
+      "catalogue_read_at": "2026-10-14T20:37:25.767Z",
+      "read_at": "2026-10-14T20:38:36.187Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:58 GMT",
+      "response_sha256": "3751f9162c176d606b9a1dac574550aa4fa5d7cfb62505bcd16a38a97994fa8d",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31001190038",
+        "bookName": "Baby Daddy That's Not Your Kid!",
+        "language": "ENGLISH",
+        "chapterCount": 73,
+        "viewCount": 4052294,
+        "viewCountDisplay": "12.7M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31001190038",
+        "chapterName": "001",
+        "index": 0,
+        "id": 15613825
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/baby-daddy-that-s-not-your-kid-31001190038/001-15613825",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31001099700",
+      "work_id": "31001099700",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/trapped-and-redeemed-by-his-love-31001099700",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets",
+      "catalogue_read_at": "2026-10-14T20:37:25.767Z",
+      "read_at": "2026-10-14T20:38:36.320Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:58 GMT",
+      "response_sha256": "13d8b6f66d3d40877f2034fa835c5a819f15c93f7a43d407c4e5ecc09c21e65a",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31001099700",
+        "bookName": "Trapped and Redeemed By His Love",
+        "language": "ENGLISH",
+        "chapterCount": 73,
+        "viewCount": 3991895,
+        "viewCountDisplay": "12.5M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31001099700",
+        "chapterName": "001",
+        "index": 0,
+        "id": 14114578
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/trapped-and-redeemed-by-his-love-31001099700/001-14114578",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31000810138",
+      "work_id": "31000810138",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/will-you-be-my-love-again-31000810138",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets",
+      "catalogue_read_at": "2026-10-14T20:37:25.767Z",
+      "read_at": "2026-10-14T20:38:36.629Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:58 GMT",
+      "response_sha256": "2b30f490e5b6dbb527c941c134e59e8ddbaaa2cdc780235e17cecefdcd177497",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31000810138",
+        "bookName": "Will You Be My Love Again?",
+        "language": "ENGLISH",
+        "chapterCount": 72,
+        "viewCount": 3435289,
+        "viewCountDisplay": "10.7M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31000810138",
+        "chapterName": "001",
+        "index": 0,
+        "id": 9294909
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/will-you-be-my-love-again-31000810138/001-9294909",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31000979640",
+      "work_id": "31000979640",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/uncle-richard-is-my-baby-daddy-31000979640",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+      "catalogue_read_at": "2026-10-14T20:37:25.780Z",
+      "read_at": "2026-10-14T20:38:36.976Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:59 GMT",
+      "response_sha256": "ae01b5954eb1c10e6acf1261981e13fda6695f45b80f36873a3b536baaf2cf15",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31000979640",
+        "bookName": "Uncle Richard is My Baby Daddy",
+        "language": "ENGLISH",
+        "chapterCount": 77,
+        "viewCount": 3362141,
+        "viewCountDisplay": "10.5M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31000979640",
+        "chapterName": "001",
+        "index": 0,
+        "id": 12069102
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/uncle-richard-is-my-baby-daddy-31000979640/001-12069102",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31000843365",
+      "work_id": "31000843365",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/my-second-husband-s-a-prince-charming-31000843365",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+      "catalogue_read_at": "2026-10-14T20:37:25.780Z",
+      "read_at": "2026-10-14T20:38:37.238Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:59 GMT",
+      "response_sha256": "5dfccac9b40ce16f4888e73b9cc5bef31e6e2046fc7ab8ebd57d746f347d611c",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31000843365",
+        "bookName": "My Second Husband’s A Prince Charming!",
+        "language": "ENGLISH",
+        "chapterCount": 86,
+        "viewCount": 3124182,
+        "viewCountDisplay": "9.8M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31000843365",
+        "chapterName": "001",
+        "index": 0,
+        "id": 9901655
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/my-second-husband-s-a-prince-charming-31000843365/001-9901655",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31000636867",
+      "work_id": "31000636867",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/the-alpha-s-rejected-mate-31000636867",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+      "catalogue_read_at": "2026-10-14T20:37:25.780Z",
+      "read_at": "2026-10-14T20:38:37.438Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:59 GMT",
+      "response_sha256": "65e87fa6c676616051fb717f3a3238d3a4ca92e7fcad0935cd565877c16ec2ff",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31000636867",
+        "bookName": "The Alpha's Rejected Mate",
+        "language": "ENGLISH",
+        "chapterCount": 75,
+        "viewCount": 3013582,
+        "viewCountDisplay": "9.4M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31000636867",
+        "chapterName": "001",
+        "index": 0,
+        "id": 5923812
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/the-alpha-s-rejected-mate-31000636867/001-5923812",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31000688865",
+      "work_id": "31000688865",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/love-by-contract-31000688865",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+      "catalogue_read_at": "2026-10-14T20:37:25.780Z",
+      "read_at": "2026-10-14T20:38:37.697Z",
+      "http_date": "Wed, 14 Oct 2026 20:38:59 GMT",
+      "response_sha256": "463d4158e968ecef58c27073ec4926f80d749461999cfd3d1376b1185611232d",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31000688865",
+        "bookName": "Love by Contract",
+        "language": "ENGLISH",
+        "chapterCount": 65,
+        "viewCount": 2869014,
+        "viewCountDisplay": "9.0M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31000688865",
+        "chapterName": "001",
+        "index": 0,
+        "id": 7072828
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/love-by-contract-31000688865/001-7072828",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31000673472",
+      "work_id": "31000673472",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/eng-dub-flash-marriage-ceo-spoils-me-a-lot-31000673472",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+      "catalogue_read_at": "2026-10-14T20:37:25.780Z",
+      "read_at": "2026-10-14T20:38:37.937Z",
+      "http_date": "Wed, 14 Oct 2026 20:39:00 GMT",
+      "response_sha256": "355a654555461ba3e65a036c2928d9abe2e2e8d668e2c71ce3582376f35b3a0a",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31000673472",
+        "bookName": "[ENG DUB] Flash Marriage CEO Spoils Me a Lot",
+        "language": "ENGLISH",
+        "chapterCount": 100,
+        "viewCount": 2818742,
+        "viewCountDisplay": "8.8M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31000673472",
+        "chapterName": "001",
+        "index": 0,
+        "id": 6691495
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/eng-dub-flash-marriage-ceo-spoils-me-a-lot-31000673472/001-6691495",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31000915837",
+      "work_id": "31000915837",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/my-gangster-baby-daddy-pampers-me-to-paradise-31000915837",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+      "catalogue_read_at": "2026-10-14T20:37:25.780Z",
+      "read_at": "2026-10-14T20:38:39.049Z",
+      "http_date": "Wed, 14 Oct 2026 20:39:00 GMT",
+      "response_sha256": "83c40c85e74a02560a54774080c20ca0e4e825055877462aae9b1849608cd043",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31000915837",
+        "bookName": "My Gangster Baby Daddy Pampers Me to Paradise",
+        "language": "ENGLISH",
+        "chapterCount": 67,
+        "viewCount": 2809419,
+        "viewCountDisplay": "8.8M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31000915837",
+        "chapterName": "001",
+        "index": 0,
+        "id": 11187764
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/my-gangster-baby-daddy-pampers-me-to-paradise-31000915837/001-11187764",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31000848316",
+      "work_id": "31000848316",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/leashed-to-my-demanding-boss-24-7-31000848316",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+      "catalogue_read_at": "2026-10-14T20:37:25.780Z",
+      "read_at": "2026-10-14T20:38:40.159Z",
+      "http_date": "Wed, 14 Oct 2026 20:39:01 GMT",
+      "response_sha256": "436f0745c5ab068ace228b01965eda4bba25aa6ab7689e0ee9e6517d4844ad94",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31000848316",
+        "bookName": "Leashed to My Demanding Boss 24/7",
+        "language": "ENGLISH",
+        "chapterCount": 77,
+        "viewCount": 2797398,
+        "viewCountDisplay": "8.7M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31000848316",
+        "chapterName": "001",
+        "index": 0,
+        "id": 9999437
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/leashed-to-my-demanding-boss-24-7-31000848316/001-9999437",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    },
+    {
+      "id": "goodshort:en:31000662271",
+      "work_id": "31000662271",
+      "language": "en",
+      "source_url": "https://www.goodshort.com/drama/perfect-love-31000662271",
+      "catalogue_source_url": "https://www.goodshort.com/dramas/playlets?page=2",
+      "catalogue_read_at": "2026-10-14T20:37:25.780Z",
+      "read_at": "2026-10-14T20:38:41.294Z",
+      "http_date": "Wed, 14 Oct 2026 20:39:02 GMT",
+      "response_sha256": "5b563e4628431baaa8c22981f50bd5c2dd4aee4b0d1aff93130f5578db7a4f45",
+      "primary_path": "initialState(html).BookInfoModule.book",
+      "book": {
+        "bookId": "31000662271",
+        "bookName": "Perfect Love",
+        "language": "ENGLISH",
+        "chapterCount": 56,
+        "viewCount": 2747857,
+        "viewCountDisplay": "8.6M",
+        "followCount": 0
+      },
+      "first_episode_chapter": {
+        "bookId": "31000662271",
+        "chapterName": "001",
+        "index": 0,
+        "id": 6439092
+      },
+      "first_episode_url": "https://www.goodshort.com/episode/perfect-love-31000662271/001-6439092",
+      "first_episode_href_in_returned_html": true,
+      "proposed_semantic_version": "goodshort.viewCount.work-detail-public-v1",
+      "statistics_updated_at": null,
+      "episode_page_opened": false,
+      "playback_verified": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "source_commit": "3d0030e5e45808c5ec1f01c255b011e8226350b6",
+  "files": [
+    {
+      "path": "DramaPulse_v8_Node24独立运行包.zip",
+      "bytes": 5108387,
+      "sha256": "4b3abf139fb875d065adb54d5e7d44709d16f1169ce4a1c5b6a273f415e2f3ca"
+    },
+    {
+      "path": "DramaPulse_v8_完整源码.zip",
+      "bytes": 5415530,
+      "sha256": "c074c3e0e7f7371804e833faeece1ee9cb632bc3f87992acccd1d479c656453e"
+    },
+    {
+      "path": "v8_待发布.tar",
+      "bytes": 5356946,
+      "sha256": "3af1c58eaa597ce3a2c240882964250ae79f8a1e1a8af4c0eecfb335ef426c49"
+    }
+  ],
+  "contains_real_database": false,
+  "contains_credentials": false,
+  "archive_times_before_1980_clamped": true
+}

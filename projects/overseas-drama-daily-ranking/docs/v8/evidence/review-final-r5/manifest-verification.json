@@ -1,0 +1,20 @@
+{
+  "version": "v8 R5",
+  "files": 199,
+  "mismatch": [],
+  "changed_since_r4": [
+    "README.md",
+    "app/OwnedDashboard.tsx",
+    "app/lib/durable-catalog.mjs",
+    "app/lib/owned-engine.mjs",
+    "app/lib/owned-scheduler.mjs",
+    "app/lib/owned-store.mjs",
+    "app/lib/source-adapters.mjs",
+    "public/guide.html",
+    "scripts/data-backup.mjs",
+    "scripts/verify-durable.mjs",
+    "scripts/verify-goal-core.mjs"
+  ],
+  "manifest_sha256": "289b3a370873d00fa3f30d242d549c07f060c8459c3cdeeb64a5b1789e03f3d7",
+  "verified_at": "2026-10-14T22:16:10.9598476Z"
+}

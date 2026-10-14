@@ -1,0 +1,43 @@
+{
+  "input": "v8 review-r4",
+  "checks": 7,
+  "passed": 7,
+  "results": [
+    {
+      "name": "a missing referenced range index becomes an explicit read and backup error",
+      "passed": true
+    },
+    {
+      "name": "an in-window range index with a bad hash is refused before it can supply a baseline",
+      "passed": true
+    },
+    {
+      "name": "a corrupt primary range_ref cannot alias a valid out-of-window index and silently hide all baselines",
+      "passed": true
+    },
+    {
+      "name": "explicit legacy observations without an index retain valid row-time comparison and backup compatibility",
+      "passed": true
+    },
+    {
+      "name": "changed first-episode href is verified from the new observation while old metadata and count fingerprint remain intact",
+      "passed": true,
+      "detail": {
+        "snapshot_reused": true,
+        "old_observation_metadata_preserved": true,
+        "new_actual_href_requested": true
+      }
+    },
+    {
+      "name": "independently modified canonical bounds are loaded and refused rather than hiding an otherwise valid baseline",
+      "passed": true
+    },
+    {
+      "name": "removing only a modern primary index ref is rejected while its canonical index still exists",
+      "passed": true
+    }
+  ],
+  "synthetic_clocks": true,
+  "source_requests": 0,
+  "production_database_writes": 0
+}

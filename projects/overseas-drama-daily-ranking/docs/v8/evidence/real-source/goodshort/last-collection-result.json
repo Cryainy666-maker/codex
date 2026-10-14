@@ -1,0 +1,32 @@
+{
+  "job": {
+    "id": "f912d3ae-4fa4-4ce7-b6b6-1bdc72367a89",
+    "platform": "goodshort",
+    "status": "failed",
+    "stage": "catalog",
+    "started_at": "2026-10-14T22:03:50.141Z",
+    "updated_at": "2026-10-14T22:03:50.145Z",
+    "cursor": 0,
+    "candidate_count": 0,
+    "verified_links": 0,
+    "pending_links": 0,
+    "mode": "local",
+    "pass_generation": "082c4164-8c6a-4bce-af3f-287515ab9b60",
+    "error": "官网读取超时",
+    "completed_at": "2026-10-14T22:03:58.159Z"
+  },
+  "platforms": [
+    {
+      "platform": "goodshort",
+      "observed_at": "2026-10-14T11:55:38.576Z",
+      "candidate_count": 24,
+      "top_records": 20,
+      "top_verified_links": 20,
+      "ranking_mode": "counter",
+      "metric_precision": "display_rounded",
+      "first_episode_pages": 20,
+      "official_work_pages": 0
+    }
+  ],
+  "data_dir": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\actual-e2e\\goodshort"
+}

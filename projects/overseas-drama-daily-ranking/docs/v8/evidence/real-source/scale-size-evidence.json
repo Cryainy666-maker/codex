@@ -1,0 +1,21 @@
+{
+  "at": "2026-10-14T22:09:01.333Z",
+  "sizes": [
+    {
+      "key": "own:catalog-pass:dramabox",
+      "bytes": 1832717
+    },
+    {
+      "key": "own:catalog:dramabox",
+      "bytes": 91097
+    }
+  ],
+  "rows": {
+    "records": 448,
+    "average_bytes": 2404.691964285714,
+    "total_bytes": 1077302
+  },
+  "observed_source_count": 2997,
+  "scope_stage": "actual isolated measurement ongoing",
+  "cloud_free_acceptance": false
+}

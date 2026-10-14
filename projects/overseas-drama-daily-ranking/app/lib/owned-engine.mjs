@@ -5,6 +5,7 @@ import ownedMultiInitial from './owned-multi-initial.mjs';
 import {sourceById,entryVersion} from './source-registry.mjs';
 import {authorizedWriter} from './rankings.mjs';
 import {officialSchedule,configureOfficialSchedule,scheduleStatus,dueScheduleSlots,reserveScheduleSlots,recordScheduledRun,clearSourceBackoff,failSourceBackoff} from './owned-scheduler.mjs';
+import {reserveSourceRequest,restrictSource,passSummary} from './durable-catalog.mjs';
 const json=(value,status=200)=>new Response(JSON.stringify(value),{status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'}});
 const cleanError=error=>error?.name==='AbortError'?'官网读取超时':String(error?.message||'官网暂时无法读取').slice(0,200);
 export async function seedOwned(store){
@@ -22,7 +23,8 @@ async function advanceLinks(store,job,options={}){
  const clock=options.clock||Date.now,start=options.startedAt??clock(),budget=options.budgetMs||24000;
  const snapshot=await store.get('own:snapshot:'+job.snapshot_id);
  if(!snapshot)throw new Error('候选快照缺失');
- const byId=new Map(snapshot.rows.map(row=>[row.id,row]));
+ const observation=job.observation_id?await store.get('own:observation:'+job.platform+':'+job.observation_id):null;
+ const byId=new Map(snapshot.rows.map(row=>[row.id,{...row,...(observation?.entry_metadata?{episode_metadata:observation.entry_metadata[row.id]??null}:{}),source_read_at:observation?.row_times?.[row.id]||row.source_read_at}]));
  for(;job.cursor<job.link_ids.length;){
   if(clock()-start+12000>budget)break;
   if(!await store.renew(job.platform,job.token,clock()))throw new Error('任务写入权已过期，请重新采集');
@@ -32,6 +34,8 @@ async function advanceLinks(store,job,options={}){
   job.cursor+=slice.length;job.verified_links+=entries.filter(e=>e.entry.status==='verified').length;job.pending_links+=entries.filter(e=>e.entry.status!=='verified').length;
   job.updated_at=new Date(clock()).toISOString();
   await store.updateJob(job,clock());
+  const refusal=entries.find(e=>[403,429].includes(e.entry.http_status))?.entry||entries.find(e=>e.entry.budget_until)?.entry;
+  if(refusal){const error=new Error(refusal.reason);for(const field of ['http_status','retry_after','budget_until','wait_reason'])if(refusal[field]!==undefined)error[field]=refusal[field];throw error;}
  }
  job.status=job.cursor<job.link_ids.length?'partial':'completed';job.stage=job.status==='completed'?'done':'links';job.completed_at=job.status==='completed'?new Date(clock()).toISOString():null;
  await store.updateJob(job,clock());
@@ -42,6 +46,12 @@ async function advanceLinks(store,job,options={}){
 export async function executeOwnedJob(store,job,options={}){
  const clock=options.clock||Date.now,startedAt=clock();
  if(!options.alreadyClaimed&&!await store.claimJob(job,clock()))return await store.get('own:job:'+job.id)||job;
+ if(sourceById(job.platform)?.durable_catalog){
+  const baseFetch=options.fetcher||fetch,sourceBudget=options.sourceBudget;let reservation=Promise.resolve();
+  const sourceWrite=operation=>{const turn=reservation.then(operation);reservation=turn.catch(()=>{});return turn;};
+  options={...options,fetcher:async(...args)=>{await sourceWrite(()=>reserveSourceRequest(store,job,clock(),sourceBudget));const response=await baseFetch(...args);if([403,429].includes(response.status)){try{await sourceWrite(()=>restrictSource(store,job,{http_status:response.status,retry_after:response.headers.get('retry-after')},clock()));}catch(error){await response.body?.cancel().catch(()=>{});throw error;}}return response;},
+   passIO:{read:key=>store.get(key),save:(pass,records,expected)=>store.saveCatalogPass(job,pass,records,expected,clock()),heartbeat:async()=>{if(!await store.claimedWriter(job,clock())||!await store.renew(job.platform,job.token,clock()))throw new Error('持久采集写入权已失效');if(options.parentJob&&!await store.renew('all',options.parentJob.token,clock()))throw new Error('总任务写入权已失效');}}};
+ }
  try{
   await store.attempt(job,clock());
   if(job.stage==='catalog'){
@@ -50,17 +60,21 @@ export async function executeOwnedJob(store,job,options={}){
    if(!await store.renew(job.platform,job.token,clock()))throw new Error('任务写入权已过期，请重新采集');
    const {entries:sourceEntries,...catalogData}=catalog;
    const capture=await store.capture(catalogData,clock(),job);job.observed_at=capture.observation.observed_at;await clearSourceBackoff(store,job,clock());
+   if(sourceById(job.platform).durable_catalog)await store.archiveCatalogPass(job,capture.observation,clock());
    if(sourceEntries?.length)await store.saveLinksOwned(job,sourceEntries,clock());
    const meta=await store.get('own:meta:'+job.platform);
    const [current,hour,day,week]=await Promise.all([store.board(job.platform,{limit:20}),store.board(job.platform,{sort:'1h',limit:20}),store.board(job.platform,{sort:'24h',limit:20}),store.board(job.platform,{sort:'168h',limit:20})]);
    const top=[...new Map([...current.rows,...hour.rows,...day.rows,...week.rows].map(r=>[r.id,r])).values()],cached=await store.links(top);
    const now=clock();
-   job.snapshot_id=capture.snapshot.id;job.observed_at=capture.observation.observed_at;job.candidate_count=catalog.rows.length;job.known_work_count=meta.known_work_count;job.content_unchanged=capture.observation.unchanged;
-   job.link_ids=top.filter(row=>{const link=cached.get('own:link:'+row.id);return link?.status!=='verified'||link.verification_version!==entryVersion(row.platform)||link.original_title!==row.original_title||link.language!==row.language||now-Date.parse(link.checked_at)>7*86400000;}).map(row=>row.id);
+   job.snapshot_id=capture.snapshot.id;job.observation_id=capture.observation.id;job.observed_at=capture.observation.observed_at;job.candidate_count=catalog.rows.length;job.known_work_count=meta.known_work_count;job.content_unchanged=capture.observation.unchanged;
+   job.link_ids=top.filter(row=>{const link=cached.get('own:link:'+row.id);return link?.status!=='verified'||link.verification_version!==entryVersion(row.platform)||link.original_title!==row.original_title||link.language!==row.language||sourceById(row.platform)?.durable_catalog&&link.url!==row.episode_metadata?.actual_href||now-Date.parse(link.checked_at)>7*86400000;}).map(row=>row.id);
    delete job.catalog_checkpoint;job.cached_verified_links=top.length-job.link_ids.length;job.stage='links';job.cursor=0;job.verified_links=0;job.pending_links=0;job.status='running';await store.updateJob(job,clock());
   }
   const result=await advanceLinks(store,job,{...options,startedAt});await store.attempt(result,clock());return result;
  }catch(error){
+  if(sourceById(job.platform)?.durable_catalog){const progress=passSummary(await store.get('own:catalog-pass:'+job.platform));if(progress){job.catalog_progress=progress;job.catalog_done=progress.measured_count;job.catalog_total=progress.measure_target||progress.source_reported_total||0;}await restrictSource(store,job,error,clock());}
+  if(error.durable_checkpoint){const progress=error.durable_checkpoint;job.catalog_progress=progress;job.catalog_done=progress.measured_count;job.catalog_total=progress.measure_target||progress.source_reported_total||0;job.status='partial';job.updated_at=new Date(clock()).toISOString();await store.updateJob(job,clock());await store.attempt(job,clock());return job;}
+  if(error.budget_until){job.status='completed';job.stage=error.wait_reason==='source_restricted'?'waiting_source':'waiting_budget';job.budget_until=error.budget_until;job.fresh_read_pending=true;job.error=cleanError(error);job.completed_at=new Date(clock()).toISOString();await store.updateJob(job,clock());await store.attempt(job,clock());await store.finish(job,clock());return job;}
   if(error.catalog_checkpoint){job.catalog_checkpoint=error.catalog_checkpoint;job.catalog_done=error.catalog_checkpoint.cursor;job.catalog_total=error.catalog_checkpoint.candidates.length;job.status='partial';job.updated_at=new Date(clock()).toISOString();await store.updateJob(job,clock());await store.attempt(job,clock());return job;}
   job.status='failed';job.error=cleanError(error);job.completed_at=new Date(clock()).toISOString();
   await failSourceBackoff(store,job,clock());
@@ -73,7 +87,7 @@ export async function createOwnedJob(store,platform,options={}){
  const clock=options.clock||Date.now,at=clock();
  if(!options.batchChild){const parent=await store.get('own:active:all'),lease=await store.get('own:lease:all');if(parent&&lease?.until>at)return {job:null,retry_after:20};}
  const active=await store.get('own:active:'+platform);
- if(active){const job=await store.get('own:job:'+active);if(job&&['queued','running','partial'].includes(job.status)&&at-Date.parse(job.started_at)<120000)return {job,reused:true};}
+ if(active){const job=await store.get('own:job:'+active),lease=await store.get('own:lease:'+platform);if(job&&['queued','running','partial'].includes(job.status)&&lease?.token===job.token&&lease.until>at)return {job,reused:true};}
  const token=await store.acquire(platform,at,120000,{scheduled:options.mode==='scheduled'});if(!token)return {job:null,retry_after:20};
  const job={id:crypto.randomUUID(),platform,token,status:'queued',stage:'catalog',started_at:new Date(at).toISOString(),updated_at:new Date(at).toISOString(),cursor:0,link_ids:[],candidate_count:0,verified_links:0,pending_links:0,mode:options.mode||'manual'};
  if(!await store.startJob(job,at))return {job:null,retry_after:20};
@@ -88,7 +102,7 @@ export async function collectOwnedOnce(binding,options={}){
  while(job.status==='partial')job=await executeOwnedJob(store,job,{...options,budgetMs:options.budgetMs||120000});
  return job;
 }
-function publicJob(job){if(!job)return null;const view={...job};delete view.token;delete view.link_ids;delete view.catalog_checkpoint;delete view.scheduled_slots;return {...view,source_name:job.platform==='all'?'全部已接入平台':sourceById(job.platform)?.name,links_total:job.link_ids?.length||0};}
+function publicJob(job){if(!job)return null;const view={...job};delete view.token;delete view.pass_generation;delete view.link_ids;delete view.catalog_checkpoint;delete view.scheduled_slots;return {...view,source_name:job.platform==='all'?'全部已接入平台':sourceById(job.platform)?.name,links_total:job.link_ids?.length||0};}
 export async function createOwnedBatch(store,options={}){
  const clock=options.clock||Date.now,at=clock(),active=await store.get('own:active:all');
  if(active){const job=await store.get('own:job:'+active),lease=await store.get('own:lease:all');if(job&&['queued','running','partial'].includes(job.status)&&lease?.until>at)return {job,reused:true};}
@@ -108,14 +122,14 @@ export async function executeOwnedBatch(store,job,options={}){
    let child=job.child_id?await store.get('own:job:'+job.child_id):null;
    if(!child){const created=await createOwnedJob(store,platform,{...options,batchChild:true,mode:job.mode});if(!created.job){job.waiting_source=platform;break;}child=created.job;job.child_id=child.id;await store.updateJob(job,clock());}
    if(['queued','running','partial'].includes(child.status))child=await store.retireInactiveJob(child,clock());
-   if(['queued','partial'].includes(child.status))child=await executeOwnedJob(store,child,{...options,alreadyClaimed:false,budgetMs:Math.max(1000,budget-(clock()-start))});
+   if(['queued','partial'].includes(child.status))child=await executeOwnedJob(store,child,{...options,parentJob:job,alreadyClaimed:false,budgetMs:Math.max(1000,budget-(clock()-start))});
    job.current_stage=child.stage;job.catalog_done=child.catalog_done;job.catalog_total=child.catalog_total;job.current_cursor=child.cursor;job.current_links_total=child.link_ids?.length||0;
    if(!['completed','failed'].includes(child.status)){job.waiting_child=child.status==='running';break;}delete job.waiting_child;
-   job.results.push({platform,name:sourceById(platform)?.name,job_id:child.id,status:child.status,candidate_count:child.candidate_count,verified_links:(child.cached_verified_links||0)+child.verified_links,pending_links:child.pending_links,error:child.error||null,observed_at:child.observed_at||null});
+   job.results.push({platform,name:sourceById(platform)?.name,job_id:child.id,status:child.stage.startsWith('waiting_')?child.stage:child.status,candidate_count:child.candidate_count,verified_links:(child.cached_verified_links||0)+child.verified_links,pending_links:child.pending_links,error:child.error||null,observed_at:child.observed_at||null,budget_until:child.budget_until||null});
    job.candidate_count+=child.candidate_count;job.verified_links+=(child.cached_verified_links||0)+child.verified_links;job.pending_links+=child.pending_links;job.cursor++;job.child_id=null;delete job.waiting_source;
    await store.updateJob(job,clock());
   }
-  job.status=job.cursor===job.platforms.length?'completed':'partial';job.stage=job.status==='completed'?'done':'sources';job.updated_at=new Date(clock()).toISOString();job.failed_sources=job.results.filter(r=>r.status==='failed').length;
+  job.status=job.cursor===job.platforms.length?'completed':'partial';job.stage=job.status==='completed'?'done':'sources';job.updated_at=new Date(clock()).toISOString();job.failed_sources=job.results.filter(r=>r.status==='failed').length;job.waiting_sources=job.results.filter(r=>r.status.startsWith('waiting_')).length;
   if(job.status==='completed')job.completed_at=job.updated_at;await store.updateJob(job,clock());await recordScheduledRun(store,job,clock());if(job.status==='completed')await store.finish(job,clock());return job;
  }catch(error){job.status='failed';job.error=cleanError(error);await store.updateJob(job,clock());await store.finish(job,clock());return job;}
 }
@@ -179,8 +193,8 @@ export async function handleOwnedRequest(request,binding,options={}){
   if(path==='/api/owned/overview'){
    const platform=url.searchParams.get('platform')||'reelshort';if(!sourceById(platform))return json({detail:'平台不存在'},400);
    const meta=await store.get('own:meta:'+platform),active=await store.get('own:active:all')||await store.get('own:active:'+platform),values=await store.multi(SOURCES.map(s=>'own:meta:'+s.id));
-   const health=await store.sourceHealth(platform,clock());
-   return json({sources:SOURCES.map(s=>({...s,meta:values.get('own:meta:'+s.id)||null})),meta,health,active_job:active?publicJob(await store.get('own:job:'+active)):null,can_update:await authorizedWriter(request,options.access),third_party_updates:false,operating_mode:options.localRuntime?'独立本机后台':'托管独立采集',scheduler:await scheduleStatus(store,options.localRuntime?'local':'cloud',clock()),recent:await store.recent(platform,clock())});
+   const health=await store.sourceHealth(platform,clock()),catalog_progress=sourceById(platform).durable_catalog?passSummary(await store.get('own:catalog-pass:'+platform)):null;
+   return json({sources:SOURCES.map(s=>({...s,meta:values.get('own:meta:'+s.id)||null})),meta,health,catalog_progress,active_job:active?publicJob(await store.get('own:job:'+active)):null,can_update:await authorizedWriter(request,options.access),third_party_updates:false,operating_mode:options.localRuntime?'独立本机后台':'托管独立采集',scheduler:await scheduleStatus(store,options.localRuntime?'local':'cloud',clock()),recent:await store.recent(platform,clock())});
   }
   if(path==='/api/owned/board'){
    const platform=url.searchParams.get('platform')||'reelshort',sort=url.searchParams.get('sort')||'24h';
@@ -204,7 +218,7 @@ export async function handleOwnedRequest(request,binding,options={}){
    const summary=await store.db.prepare('SELECT COUNT(*) AS records,COALESCE(SUM(length(CAST(value AS BLOB))),0) AS stored_json_bytes FROM ranking_state').bind().first(),local=await options.storageStatus?.();
    return json({...summary,...local,backup_limit_bytes:2147483648,storage_version:7,retention:'保留历史；不自动删除，容量有限。定期离线备份。',capacity_attention:Math.max(summary.stored_json_bytes,local?.database_file_bytes||0)>1610612736});
   }
-  if(path==='/api/owned/contract')return json({version:7,sources:SOURCES,source_policy:'官方直接采集，第三方榜不参与更新',create_job:{path:'/api/owned/jobs',method:'POST',body:{platform:'all',mode:'manual'},platform_values:['all',...SOURCES.filter(s=>s.enabled).map(s=>s.id)]},read_job:'/api/owned/job?id={job.id}',resume_job:{path:'/api/owned/resume',method:'POST',body:{job_id:'返回的准确任务ID'}},read_board:'/api/owned/board?platform={source.id}&sort=24h',sorts:['24h','1h','168h','cumulative'],service_header:'X-Ranking-Service-Authorization',native_legacy_schedule_retired:true,writer_access:'平台站长或单独服务写入授权；本机仅127.0.0.1',interval_baselines:'1h±10分钟/24h±30分钟/168h±60分钟分别按同来源同字段同语义版本与实际字段读取时点；缩写和未公开指标均禁增量；缺失为null',catalogue_checkpoint_max_seconds:300,analysis_version:'official-evidence-rules-v2',analysis_basis:'所选观测绑定的官方简介或摘要；不代表逐集观片',source_health:'最近成功数据时间与最近尝试状态分别返回',ranking_scope:'rank_eligible=false仅发现，不进入榜单或增长基线',storage:{version:7,legacy_full_snapshots_readable:true,immutable_content_refs:true,immutable_evidence_sets:true,public_history:'metadata_only',recent_index_limit:80},local_backup:{mode:'offline_sqlite_backup',max_bytes:2147483648,manifest_required:true,active_writer_refused:true,previous_database_preserved:true}});
+  if(path==='/api/owned/contract')return json({version:8,durable_detail_pass_max_seconds:1200,source_request_budget:{hour:5000,day:90000},durable_catalog_sources:['goodshort','dramabox'],sources:SOURCES,source_policy:'官方直接采集，第三方榜不参与更新',create_job:{path:'/api/owned/jobs',method:'POST',body:{platform:'all',mode:'manual'},platform_values:['all',...SOURCES.filter(s=>s.enabled).map(s=>s.id)]},read_job:'/api/owned/job?id={job.id}',resume_job:{path:'/api/owned/resume',method:'POST',body:{job_id:'返回的准确任务ID'}},read_board:'/api/owned/board?platform={source.id}&sort=24h',sorts:['24h','1h','168h','cumulative'],service_header:'X-Ranking-Service-Authorization',native_legacy_schedule_retired:true,writer_access:'平台站长或单独服务写入授权；本机仅127.0.0.1',interval_baselines:'1h±10分钟/24h±30分钟/168h±60分钟分别按同来源同字段同语义版本与实际字段读取时点；缩写和未公开指标均禁增量；缺失为null',catalogue_checkpoint_max_seconds:300,analysis_version:'official-evidence-rules-v2',analysis_basis:'所选观测绑定的官方简介或摘要；不代表逐集观片',source_health:'最近成功数据时间与最近尝试状态分别返回',ranking_scope:'rank_eligible=false仅发现，不进入榜单或增长基线',storage:{version:7,legacy_full_snapshots_readable:true,immutable_content_refs:true,immutable_evidence_sets:true,public_history:'metadata_only',recent_index_limit:80},local_backup:{mode:'offline_sqlite_backup',max_bytes:2147483648,manifest_required:true,active_writer_refused:true,previous_database_preserved:true}});
   return json({detail:'接口不存在'},404);
  }catch(error){console.error('Owned ranking:',cleanError(error));return json({detail:'独立榜单暂时无法读取，成功历史已保留'},503);}
 }

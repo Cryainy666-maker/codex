@@ -1,0 +1,70 @@
+{
+  "reviewer":"ranking_final_review",
+  "date":"2026-10-15",
+  "input":"D:/ai/chatgpt/开发/海外短剧每日榜单/work/v8_新增整数渠道_20261015/review-r5",
+  "files_verified":199,
+  "manifest_sha256":"289b3a370873d00fa3f30d242d549c07f060c8459c3cdeeb64a5b1789e03f3d7",
+  "hash_mismatches":[],
+  "conclusion":"R5本次受影响检查发现2个P2，暂不收九成实施票。原R4已过范围保留；新增失败进度、退避和备份兼容的正例已实际通过。网站与完整用户目标仍未通过，不发布。",
+  "actual_runs":{
+    "builtin":{"checks":64,"passed":64,"suites":{"verify-durable":22,"verify-goal-core":23,"verify-depth":19},"evidence":"affected-checks.json"},
+    "source_restrictions":{"checks":7,"passed":5,"failed":2,"evidence":"targeted-restrictions.json"},
+    "backup_and_range":{"checks":4,"passed":4,"evidence":"backup-and-range.json"},
+    "note":"本轮仅跑受影响模块，不宣称重跑全部122项内置或先前25项独立场景。旧v7工具只在本独占目录中用于实际版本兼容实验，不改旧工具或生产数据。"
+  },
+  "findings":[
+    {
+      "id":"R5-F1",
+      "priority":"P2",
+      "title":"首集核页的403/429被转换为pending后未限制来源，继续发后续核页批次",
+      "file":"app/lib/platform-adapters.mjs",
+      "related":"app/lib/owned-engine.mjs advanceLinks/HTTP限制传播",
+      "reproduction":"24个计数字段完整成功，Top20核页第一个返回HTTP403及Retry-After3600；其它页面按正常业务字段响应。",
+      "actual":"首集错误被verifyPlatformEntry吞为pending，blocked_until仍null，同轮共发20个E1请求，job completed。",
+      "expected":"已完成计数观测保留；任一403/429都记录源限制，停止当前已在途批次后的新HTTP读取。等待状态准确反映入口尚未完成，不能把typed status/header吞掉。",
+      "required_recheck":"首集403与429、最多允许已在途批次、计数观测保留、后续手动/计划无源请求、到期可再核。",
+      "evidence":"targeted-restrictions.json result6"
+    },
+    {
+      "id":"R5-F2",
+      "priority":"P2",
+      "title":"并发详情的后续限制响应会被首个普通失败覆盖",
+      "file":"app/lib/durable-catalog.mjs",
+      "related":"Promise.allSettled选择firstFailure与owned-engine仅处理最终抛出的error",
+      "reproduction":"同一4详情并发批次，第0项HTTP503，第1项HTTP429并带Retry-After7200，余项正常。",
+      "actual":"只抛第0项503，429被丢弃，source-budget.blocked_until仍null；之后手动可提前重发。",
+      "expected":"游标可保留首失败位置，但任何实际收到的403/429必须持久限制，不依赖它恰为首失败；多个限制响应应保留最长合法等待期。",
+      "required_recheck":"普通错误在前/429在后、403短等待在前/429长RetryAfter在后、结果返回顺序不同、旧writer不能更新新限制。",
+      "evidence":"targeted-restrictions.json result7"
+    }
+  ],
+  "positive_evidence":[
+    "非200的301/403/429/500响应均取消body并带准确http_status与retry_after。",
+    "403最少30min、429最少15min，较长数字/HTTP-date RetryAfter有效，短/非法/负值不降低最短等待。",
+    "先前chunk4行、后续HTTP403时terminal job.catalog_done刷新为pass真实20行/目标24；重复手动没有新源请求，计划due排除受限源。",
+    "旧403失败元数据在第一次真正请求前迁移为明确no-request等待，保留原失败时点计算限制。",
+    "全队列能分别返回waiting_source和waiting_budget，waiting_sources=2/failed_sources=0，不产生新观测。UI代码有对应独立文案；没有进行浏览器视觉验收。",
+    "69字节stage前缀在50字节LIKE模拟限制下仍能完成超时/成功清理，使用key区间；邻接sentinel未被删除，正式观测保留。不是原生D1云端验收。",
+    "application8新备份可用v8恢复，未修改的冻结v7工具实际拒绝且不安装目标数据库。",
+    "真实冻结v7工具生成application7备份，经v8恢复后历史观测时间不变；legacy full存储6及合成application6 manifest也可恢复。"
+  ],
+  "implementation_votes":[
+    {"id":1,"status":"agree","topic":"完整目标与范围闭包"},
+    {"id":2,"status":"agree","topic":"动态目录pass"},
+    {"id":3,"status":"agree","topic":"全候选measurement cohort"},
+    {"id":4,"status":"agree","topic":"持久pass与短writer lease"},
+    {"id":5,"status":"agree","topic":"新通道及真实clock"},
+    {"id":6,"status":"agree","topic":"每观测证据/历史与备份兼容"},
+    {"id":7,"status":"agree","topic":"归档基线与读取成本"},
+    {"id":8,"status":"agree","topic":"完整性四项与跨度"},
+    {"id":9,"status":"conditional","topic":"源不稳定/分片/入口预算","condition":"修复R5-F1/F2，所有限制响应不能因核页pending转换或并发首失败选择而丢失。"},
+    {"id":10,"status":"conditional","topic":"真实全量预算与任意手动真小时","condition":"真实全候选计数、20min跨度、任意时点1h充分基线、24h/168h及全天/云端实际运行仍待验。"}
+  ],
+  "vote_counts":{"agree":8,"conditional":2,"disagree":0,"unknown":0},
+  "engineering_round_approved":false,
+  "whole_goal_complete":false,
+  "publication_approved":false,
+  "main_side_real_status":{"source":"主侧消息，独立搭档未访问实源/真实库","dramabox":"250目录页/2997身份，448详情暂存后403中止，未promote，旧57约值保留。","goodshort":"根请求8秒超时。","interpretation":"目录发现与计数全量成功分开；没有完整新增通道增长榜成功结论，也没有云端通过或视频播放结论。"},
+  "operations":{"frozen_source_edits":0,"main_source_edits":0,"production_database_writes":0,"source_network_requests":0,"browser_operations":0,"deployment":false,"recursive_agents":false,"writes":"仅review-final-r5独占脚本、报告和临时SQLite"},
+  "next":"主侧返修后给新冻结，仅复查两个限制传播边界及必要正例；不重复全部核心检查。"
+}

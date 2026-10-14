@@ -1,0 +1,33 @@
+{
+  "at": "2026-10-14T22:26:57.550Z",
+  "platform": "goodshort",
+  "active_job": null,
+  "pass": {
+    "id": "74db23fd-b7da-4c8e-8db5-c532dbaf1fbc",
+    "pages_read": 0,
+    "total_pages": null,
+    "registry": 0,
+    "stage": "discovery",
+    "cursor": 0,
+    "targets": 0,
+    "last_error": "This operation was aborted",
+    "source_movement": false
+  },
+  "meta": {
+    "last_success_at": "2026-10-14T11:55:38.576Z",
+    "candidate_count": 24,
+    "last_status": "failed",
+    "last_error": "官网读取超时"
+  },
+  "budget": {
+    "version": 8,
+    "platform": "goodshort",
+    "hour": 497782,
+    "day": 20741,
+    "hour_count": 1,
+    "day_count": 1,
+    "hour_limit": 5000,
+    "day_limit": 90000,
+    "updated_at": "2026-10-14T22:03:50.148Z"
+  }
+}

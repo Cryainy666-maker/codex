@@ -1,0 +1,53 @@
+{
+  "reviewer":"ranking_final_review",
+  "date":"2026-10-15",
+  "phase":"v8有界工程实施最终复核；真实全量成品与发布另列",
+  "input":{"path":"D:/ai/chatgpt/开发/海外短剧每日榜单/work/v8_新增整数渠道_20261015/review-r4","files":199,"sha_verified":199,"mismatches":[],"manifest_sha256":"efe63a7b0a2298847d35746a71e6cbfff87d7eabb538605559a3e5111fa849eb","changed_since_r3":["AGENTS.md","app/lib/owned-store.mjs","scripts/verify-durable.mjs"],"evidence":"manifest-verification.json"},
+  "conclusion":{"engineering_agree":9,"conditional":1,"disagree":0,"unknown":0,"agreement_rate":0.9,"engineering_round_can_close":true,"remaining_p1_p2_in_reviewed_scope":[],"whole_user_goal_complete":false,"publication_approved":false,"critical_gate_overridden":false,"text":"R1五个缺口及R3新增索引引用缺口均已独立关闭。1至9项工程同意，第10真实全量/任意手动时窗/持续本机或云端仍为关键条件，不计同意。本轮工程可保存归档和按既有授权打包/私有GitHub；不代表完成完整用户目标或批准发布。"},
+  "independent_results":{
+    "r4_actual_builtin":{"suite":"verify-durable","checks":20,"passed":20,"evidence":"affected-results.json"},
+    "r4_actual_extra":{"checks":7,"passed":7,"evidence":"index-and-entries.json"},
+    "r3_inherited_builtin":{"checks":100,"passed":100,"suites":{"verify-owned":26,"verify-platforms":24,"verify-depth":19,"verify-goal-core":23,"verify-source-depth":8},"evidence":"../review-final-r3/shared-core-checks.json","basis":"R3六套已实际119/119；本轮仅归档索引查询/校验和新增回归改变，按要求不重复其余100项。原durable19由R4实际20替代，不累加。"},
+    "r3_inherited_extra":{"checks":18,"passed":18,"evidence":"../review-final-r3/targeted-durable.json","basis":"原R1十八项在R3已全部实跑通过；本轮只改索引，相关错误bounds/ref/legacy兼容由R4七项覆盖。"},
+    "effective_unique_builtin":120,
+    "effective_unique_extra":25,
+    "all_145_rerun_together_on_r4":false,
+    "source_depth_samples":"8项检查中含2项共40个清理后的真实业务字段样本回放；不把40加作额外检查、不作生产基线。",
+    "source_network_requests":0,
+    "production_database_writes":0,
+    "uses_synthetic_clocks":true,
+    "actual_24h_168h_proven":false
+  },
+  "closed_findings":[
+    {"id":"R1-F1","result":"全cohort24仅20可比时，搜索不将pending4变0或把完整标志改true，过滤仅影响视图。","verified_revision":"R3"},
+    {"id":"R1-F2","result":"DramaBox无total且跨页重叠的身份明确记录，source_movement=true/public_directory_complete=false。","verified_revision":"R3"},
+    {"id":"R1-F3","result":"measurement/discovery/observation/snapshot按准确身份集合及scope hash闭包；同数量替换身份也拒绝备份验证。","verified_revision":"R3"},
+    {"id":"R1-F4","result":"原row_time bounds矛盾明确拒绝，规范独立range index供粗筛，不静默隐藏合法基线。","verified_revision":"R3及R4相关边界"},
+    {"id":"R1-F5","result":"超时measurement保留discard审计并清无引用暂存，新成功与正式历史保留。","verified_revision":"R3"},
+    {"id":"R3-F1","result":"归档JOIN按observation key导出规范range key；decode也只读规范index，错ref/缺规范index/primary与canonical边界矛盾进入候选并明确拒绝。","verified_revision":"R4"}
+  ],
+  "r4_extra_boundaries":[
+    "缺被引用规范index，读取与备份均明确报错。",
+    "窗内index哈希损坏，在使用基线前拒绝。",
+    "旧primary.range_ref别名到同源当前合法窗外index，拒绝而不返回静默0行。",
+    "真正旧格式同时没有range_ref和index，仍可比较并通过备份验证。",
+    "首集href改变实际请求并核新地址，选旧观测仍取旧metadata，计数snapshot fingerprint和静态内容复用。",
+    "只改canonical index自身min/max，保持primary和row_times不变，仍进入候选并拒绝矛盾。",
+    "只删除现代primary.range_ref而保留index时明确拒绝，不冒充旧记录。"
+  ],
+  "checkpoints":[
+    {"id":1,"topic":"完整目标与范围闭包","engineering_vote":"agree","evidence":"has20与cohort/window/public-directory/platform分别返回，全源完整性不因过滤而变。","real_goal_limit":"实际平台全集未证实；当前scope仍须按真实目录证据说明。"},
+    {"id":2,"topic":"动态目录pass","engineering_vote":"agree","evidence":"按实际相邻href到终页；缺页失败，页数/总数/跨页重复标变动，留具体证据。","real_goal_limit":"动态目录全部稳定闭包不由合成场景保证，主侧真实遍历须继续。"},
+    {"id":3,"topic":"全候选measurement cohort","engineering_vote":"agree","evidence":"目录generation冻结M，所有身份全部详情成功才capture；新增/缺基线不删，30/36候选贯通及partial复用均已测。","real_goal_limit":"真实上千候选吞吐、跨度及全窗口可比仍待验。"},
+    {"id":4,"topic":"持久pass与短writer lease","engineering_vote":"agree","evidence":"pass独立持久；chunk owner/lease/active/generation守护，短lease外续跑、替代代际和暂停迟包拒绝通过。","real_goal_limit":"不承诺跨所有崩溃点原游标无损，实源中断后恢复须以真实状态回读。"},
+    {"id":5,"topic":"新通道及真实clock","engineering_vote":"agree","evidence":"Good/Drama work-detail公共整数新semantic，与旧display不同；逐文档request/header/body/hash与source_read_at、统计更新时间未知各自记录。","real_goal_limit":"公开原始viewCount与缩写关系未推断，也不称全网观看事件；研究计数/时钟不导入生产基线。"},
+    {"id":6,"topic":"snapshot与row_times复用","engineering_vote":"agree","evidence":"coverage/trace/首集元数据按observation绑定；不变count复用snapshot，错误scope引用和超时stage清理闭包通过。","real_goal_limit":"暂存不是成功观测，官方入口核页不等于实际播放或免费全集。"},
+    {"id":7,"topic":"归档基线与读取成本","engineering_vote":"agree","evidence":"规范不可变range index粗筛，错alias/缺index/矛盾bounds明确拒绝；旧无index兼容；逐行精确容差及identityMap保留。","real_goal_limit":"真实大库、云环境SQL/每值/内存/事务限额与端到端延迟未因本机fixture通过而完成。"},
+    {"id":8,"topic":"完整性四项与跨度","engineering_vote":"agree","evidence":"has20、声明集合、窗口全可比、公开目录和平台全集分开；源级条件不随搜索变；>20min不promote。","real_goal_limit":"20min是计数字段采集跨度上限，1h/24h/168h业务容差没有扩大。实际所有M同时可比未证实。"},
+    {"id":9,"topic":"源不稳定/分片/入口预算","engineering_vote":"agree","evidence":"空目录/缺href/坏详情失败保旧；成功stage复用和哈希核验；engine4并发预算预留不超限，等待资格不造新观测；入口独立核验。","real_goal_limit":"请求上限与节奏是保护配置，不是官网授权吞吐或连续稳定成功的证明。"},
+    {"id":10,"topic":"真实全量预算与任意手动真小时","engineering_vote":"conditional","counted_as_agree":false,"condition":"真实主目录全部闭包、每个候选两时点计数/20min跨度、源限制/全量速率、任意点击足够1h基线、真实24h/168h、持续本机或云端可靠运行与核心来源集合均须实际验收。每小时一遍不保证任意时点1h±10分钟全候选可比，不能靠得票或mock跳过。"}
+  ],
+  "main_side_real_progress":{"source":"主侧本轮消息，独立搭档未访问实源或真实库","claim":"R3实源目录进度228/250、2700+发现，已实际触发跨页重复movement。","interpretation":"这是主侧实际采集进度陈述，非全量计数完成、完整Top20、日/周或播放验收；R4只改查询/校验，不修改该collector，后续仍由主侧回读真实结果。"},
+  "operations":{"main_source_edits":0,"frozen_input_edits":0,"production_database_writes":0,"source_network_requests":0,"browser_operations":0,"deployment":false,"recursive_agents":false,"writes":"仅review-final-r4独占脚本/报告/临时SQLite"},
+  "next_bounded_steps":["保留R1/R3失败与R4修复证据，归档当前工程轮。","由主侧完成真实目录闭包及全部候选实读，核计数字段跨度/成功指针/原片入口并集，不以进度数认成品。","真实积累同语义的1h/24h/168h并逐行复算；量测请求预算及持续运行、生产权威库/触发权限，达到核心后才发布。"]
+}

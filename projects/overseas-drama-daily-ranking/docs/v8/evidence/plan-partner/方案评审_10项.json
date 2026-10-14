@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-10-14T21:45:44.021Z",
+  "scope": "v8 full-public-catalogue growth design, not runtime/deployment/goal completion",
+  "reviewer": "ranking_partner",
+  "counts": {
+    "agree": 9,
+    "conditional": 1,
+    "disagree": 0,
+    "unknown": 0
+  },
+  "design_agreement_percent": 90,
+  "main_response": "Main explicitly accepted the three corrections and9agree/1conditional in current collaboration message; this file records independent opinions and does not assert implementation acceptance.",
+  "checks": [
+    {
+      "id": 1,
+      "topic": "完整目标与范围闭包",
+      "opinion": "agree",
+      "decision": "目标保留每平台完整公开候选范围的Top20增长；20详情样本、固定页数、热点池或局部榜均不能当完成。实际声明的locale、公开目录与平台未可见范围分别记录。"
+    },
+    {
+      "id": 2,
+      "topic": "动态目录pass",
+      "opinion": "agree",
+      "decision": "从正常根入口沿实际相邻href推进终页，记录源报告量/页数、已读页、去重身份、终页证据与闭包状态；页变动有重叠核对和断点，不假定分页是固定快照。"
+    },
+    {
+      "id": 3,
+      "topic": "全候选measurement cohort",
+      "opinion": "agree",
+      "decision": "冻结已完成目录generation的全部候选身份M，每段详情仅推进此cohort；目录新增/换位进入下一generation及真实基线，不能靠删未读身份达到完整。"
+    },
+    {
+      "id": 4,
+      "topic": "持久pass与短writer lease",
+      "opinion": "agree",
+      "decision": "120秒只约束chunk writer租约；pass独立持久。每段写入核owner、lease、active job和pass generation；续接按当前进度和generation，不能按started_at小于120秒判长任务可复用。"
+    },
+    {
+      "id": 5,
+      "topic": "新通道及真实clock",
+      "opinion": "agree",
+      "decision": "Good/Drama新详情字段与旧display隔离；若改用Good目录raw则另立目录整数语义，不能混入详情版本。生产首次实际读取建立基线，不借研究时钟。"
+    },
+    {
+      "id": 6,
+      "topic": "复用snapshot与row_times",
+      "opinion": "agree",
+      "decision": "各段暂存持久pass；仅cohort全部实读成功后一次capture真实row_times。无需新增逐作品时序表；partial不是成功snapshot，失败保留旧成功。coverage/pass证明应绑定本次observation。"
+    },
+    {
+      "id": 7,
+      "topic": "归档基线与读取成本",
+      "opinion": "agree",
+      "decision": "按row_time范围与目标窗口相交选归档，候选内逐作品严格校验；snapshot预建identityMap，避免每作品rows.find导致平方级查找。不扩大1h/24h/7d业务容差。"
+    },
+    {
+      "id": 8,
+      "topic": "完整性四项与跨度",
+      "opinion": "agree",
+      "decision": "拆has20、declared_scope_complete、platform_catalogue_complete、window_all_eligible。小时完整必须四项满足且全量计数采集跨度不超过20分钟；窗口仍为1h±10分钟。其他窗口按各自明确策略，不机械继承旧5分钟或默认放宽。"
+    },
+    {
+      "id": 9,
+      "topic": "源不稳定/分片/入口预算",
+      "opinion": "agree",
+      "decision": "Good新根返回total0/bookList空必须失败，不拿旧24或推荐列表补成新观测。记录partial进度、限频与全量未读；计数和首集页面验证分预算，段失败/迟回包不推进成功指针。"
+    },
+    {
+      "id": 10,
+      "topic": "真实全量预算与任意手动真小时",
+      "opinion": "conditional",
+      "decision": "每小时推进全已发现集合可以实施；尚不能保证任意点击都有完整1h基线或所有源全覆盖。Good批量raw同步验证、Drama全量速率与源限制、本机/云端预算仍需真实实测。",
+      "conditions": [
+        "Good当前正常根为空，必须先恢复并核到实际主目录，不能启用旧样本回退。",
+        "任意点击最近1h、容差±10分钟的充分采样条件是每作品实际观测gap不超过20分钟；一小时一遍仅能保证部分时段或定点对比。",
+        "全部目录闭包、每作品有效首末读数、跨度与运行预算达到后才称完整；任意缺口不缩目标，继续保留能力缺口。"
+      ]
+    }
+  ],
+  "critical_unresolved": [
+    10
+  ],
+  "implementation_may_proceed": "generic persistent full-scope mechanism may proceed; source enablement and complete Top20 publication remain gated by actual source/data/window evidence"
+}

@@ -1,0 +1,134 @@
+- complementary:
+  - link "DramaPulse 海外短剧观察台":
+    - /url: /
+    - text: DramaPulse
+    - generic: 海外短剧观察台
+  - generic: 工作空间
+  - button "每日增长榜 20":
+    - text: 每日增长榜
+    - generic: "20"
+  - button "每周爆火榜 20":
+    - text: 每周爆火榜
+    - generic: "20"
+  - button "观测记录":
+    - text: 观测记录
+  - link "历史参考榜":
+    - /url: /archive
+    - text: 历史参考榜
+  - text: 官方直接采集
+  - generic: 本机与托管站各自保存历史
+  - link "使用指南":
+    - /url: /guide
+    - text: 使用指南
+- banner:
+  - text: 工作空间
+  - text: 独立榜单
+  - text: 独立本机后台
+  - link "帮助":
+    - /url: /guide
+- main:
+  - text: DISCOVER THE NEXT STORY
+  - heading "发现值得关注的短剧" [level=1]
+  - paragraph: 官方数据，自己的榜单。找到作品，直接进入官方观看入口。
+  - button "抓取最近一小时":
+    - text: 抓取最近一小时
+  - button "更新当前平台":
+    - text: 更新当前平台
+  - button "更新全部已接入平台"
+  - tablist "选择平台":
+    - tab "ReelShort 已采集":
+      - generic: ReelShort
+      - generic: 已采集
+    - tab "DramaBox 上次失败" [active] [selected]:
+      - generic: DramaBox
+      - generic: 上次失败
+    - tab "GoodShort 已采集":
+      - generic: GoodShort
+      - generic: 已采集
+    - tab "NetShort 已采集":
+      - generic: NetShort
+      - generic: 已采集
+    - tab "ShortMax 已采集":
+      - generic: ShortMax
+      - generic: 已采集
+    - tab "DramaWave 待接入":
+      - generic: DramaWave
+      - generic: 待接入
+    - tab "FreeReels 待接入":
+      - generic: FreeReels
+      - generic: 待接入
+    - tab "TikTok 待接入":
+      - generic: TikTok
+      - generic: 待接入
+  - text: 当前候选
+  - strong: 57部
+  - paragraph: 官网书架及目录前3页
+  - text: 累计发现
+  - strong: 57部
+  - paragraph: 本平台独立保存历史
+  - text: 当前榜单直达
+  - strong: 0 / 20
+  - paragraph: 核对作品身份与页面地址
+  - text: 最近一小时采集
+  - strong: 0次
+  - paragraph: 最近成功 01:13:15
+  - generic: 有效数据 2026/10/15 01:13:15
+  - generic: 最近尝试 2026/10/15 06:26:51 · 等待官网
+  - generic "查看采集范围与状态"
+  - generic: 最近一次采集未成功：官网读取失败（HTTP 403）。当前展示上次成功记录。
+  - generic: DRAMABOX / PUBLIC OBSERVATION
+  - heading "每日增长榜TOP 20" [level=2]
+  - tablist "排名口径":
+    - tab "每日" [disabled] [selected]
+    - tab "近1小时" [disabled]
+    - tab "每周" [disabled]
+    - tab "累计"
+  - status:
+    - text: 目录发现
+    - generic: 250 / 250 页
+    - text: 已发现
+    - generic: 2997 部
+    - text: 本轮计数
+    - generic: 0 / 2997 部
+    - generic "查看采集进度"
+  - strong: 0/20 条
+  - generic: 0/57 部有可比基线 · 24小时 · 容差±30分钟
+  - generic: 历史正在积累，按实际数量展示
+  - generic "缺测原因"
+  - textbox "搜索当前榜单候选":
+    - /placeholder: 搜索中文名、原名或题材
+  - combobox "独立观测历史":
+    - option "最新观测" [selected]
+    - option "2026/10/15 01:13:15"
+  - button "导出当前榜单CSV" [disabled]:
+    - generic: 导出
+  - table:
+    - rowgroup:
+      - row "排名 短剧 · 中文参考译名 官网展示量（约） 近1小时变化 24小时变化 七天变化 官方入口":
+        - columnheader "排名"
+        - columnheader "短剧 · 中文参考译名"
+        - columnheader "官网展示量（约）"
+        - columnheader "近1小时变化"
+        - columnheader "24小时变化"
+        - columnheader "七天变化"
+        - columnheader "官方入口"
+    - rowgroup
+  - heading "这次观测没有可比整数，暂不提供变化榜" [level=3]
+  - paragraph: 这份历史观测仅有约值；完成新一轮整数采集后再计算增长。
+  - button "先看作品前20":
+    - text: 先看作品前20
+  - generic: 0 条 · 按可比观测变化排序
+  - generic: 观测于 2026/10/15 01:13:15 · 北京时间
+  - heading "看得见来源，也看得见范围" [level=3]
+  - paragraph: 按官网原始展示量约值排序，并列按作品ID；不将原始字段换算成播放或小时变化。
+  - generic "查看范围与口径"
+  - generic: 采集控制
+  - strong: 当前为手动采集
+  - paragraph: ReelShort、ShortMax每10分钟；GoodShort、DramaBox每小时推进。目录每日重新发现，停止运行时保留真实缺测。
+  - button "开启官方计划":
+    - text: 开启官方计划
+  - generic "历史与备份"
+  - generic: DRAMAPULSE · OWN YOUR OBSERVATIONS
+  - link "使用指南":
+    - /url: /guide
+    - text: 使用指南

@@ -1,0 +1,11 @@
+{
+  "version": "v8 R7",
+  "files": 199,
+  "mismatch": [],
+  "changed_since_r6": [
+    "app/OwnedDashboard.tsx",
+    "app/lib/owned-store.mjs"
+  ],
+  "manifest_sha256": "8c489718be5de98e95a967b0cd3dc60d1f8fdf8502aae0666e4752eb4ea97048",
+  "verified_at": "2026-10-14T22:28:08.2701087Z"
+}

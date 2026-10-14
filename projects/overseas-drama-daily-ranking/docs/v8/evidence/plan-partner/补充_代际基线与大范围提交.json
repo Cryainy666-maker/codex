@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-10-14T21:45:44.021Z",
+  "supersedes": "早期v8研究草案将approved_monitoring_scope_version列入每作品baseline_key，可能产生歧义；本补充明确目录正常增删不重置已有同字段基线。",
+  "directory_generation_not_counter_epoch": {
+    "directory_generation": "封存当前目标身份集合和完整性证明；不自动改变某一作品的计数口径。",
+    "comparison": "交集作品可使用不同正常目录generation中的真实历史，只要同平台/语种/作品ID/字段/semantic_version/precision/counter_epoch均可比。来源从home换TOP或字段改义仍必须隔离，不能借本条跨真正出处语义。",
+    "new_identity": "新增身份只将自身标待基线；保留它在当前M及未合格数中，不因追求完整而删除。",
+    "window_all_eligible_caveat": "持续新增且缺历史/可信起点，特别是7天窗口，可能长期不等于M。现阶段保持不完整并列为剩余能力，不能全体重基线、假设上架前0或缩小cohort。"
+  },
+  "large_commit": {
+    "staging": "每chunk写有界结果/内容/evidence引用及真实clock，header只存cursor、expected身份ref和结果refs。不要每段重写含M个完整作品的巨型JSON。stage不是成功snapshot或基线。",
+    "finalize": "全部cohort已读后，校验身份hash、引用闭包、逐行时钟和span；以当前owner/lease/pass generation一次原子promote snapshot+observation+成功指针。可预存不可变引用以缩短finalize，capture前若需多个事务不得提前发布成功。",
+    "environment_limits": "复用现有snapshot编码与80项multi分批；实际测试全量JSON大小、SQL batch/每值/内存/事务执行及租约更新。既有本地SQLite容量验证不能替代原生云环境限额验收。"
+  },
+  "coverage_and_query": {
+    "per_observation": "本次pass闭包和覆盖证明绑定observation，避免计数fingerprint未变复用旧snapshot时误继承旧coverage。source row clocks不进入计数内容指纹。",
+    "filtering": "全源coverage和window_all_eligible在完整cohort上判断。用户搜索/语种筛选可另给view_scope和实际显示数量，不通过筛出20行制造全平台完整，也不因搜索只剩1行删除原始来源完整性事实。",
+    "endpoint": "计数采集结束时刻与首集核验/任务最终结束时刻分开；链接checked_at不替换row_times。"
+  },
+  "no_extra_network_or_runtime_verification": true
+}

@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-10-14T21:45:44.021Z",
+  "source_commit": "c6959",
+  "output_files": {
+    "输入证据清单.json": {
+      "sha256": "c84a438f24658835b1179fa675e8527428eda36331ab3310cd68ccdb285ebdcd",
+      "bytes": 4008
+    },
+    "方案评审_10项.json": {
+      "sha256": "11145833519b3dcf469749be9521514b0ea19da24a7d8b853cc5d7f0a66660d7",
+      "bytes": 4582
+    },
+    "已存目录整数与同步验证计划.json": {
+      "sha256": "432ec0cb3d5eb1ecc7f0d9b0f6b4f441d7651111ae7c5719eb428b5c989ef371",
+      "bytes": 5843
+    },
+    "冻结复用点与必改.json": {
+      "sha256": "a134e7ede2a7870eeb2fed9931c68d6e2cf272057df92a56367c33c3023f8564",
+      "bytes": 3515
+    },
+    "完整范围最低落地路径.json": {
+      "sha256": "63a371cfa0c447d7264b1c40b39e74c53dabc40bc0cf88d1e21452fc5573c6dd",
+      "bytes": 7488
+    },
+    "主侧根目录复核_输入冻结.json": {
+      "sha256": "1310024a627b10a5a880564099ed78ac2f3e51160baadf405286ce6cbd149702",
+      "bytes": 2697
+    },
+    "补充_代际基线与大范围提交.json": {
+      "sha256": "00ab8ea950aff154d28ee75cf7f685bfcb45642a9641c38f22344bec7b014288",
+      "bytes": 2499
+    }
+  },
+  "new_http_requests": 0,
+  "database_opens": 0,
+  "browser_calls": 0,
+  "source_changes": 0,
+  "design": {
+    "agree": 9,
+    "conditional": 1
+  },
+  "goal_complete": false
+}

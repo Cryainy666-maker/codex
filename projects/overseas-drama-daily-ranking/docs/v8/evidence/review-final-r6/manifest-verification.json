@@ -1,0 +1,15 @@
+{
+  "version": "v8 R6",
+  "files": 199,
+  "mismatch": [],
+  "changed_since_r5": [
+    "app/OwnedDashboard.tsx",
+    "app/lib/durable-catalog.mjs",
+    "app/lib/owned-engine.mjs",
+    "app/lib/owned-store.mjs",
+    "app/lib/platform-adapters.mjs",
+    "scripts/verify-durable.mjs"
+  ],
+  "manifest_sha256": "afe9be234bd7c371c7a92743af65883816257d3b3f21da93b74b5dc731fe298b",
+  "verified_at": "2026-10-14T22:24:51.8065348Z"
+}

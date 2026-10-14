@@ -1,0 +1,46 @@
+{
+  "input": "v8 R5",
+  "checks": 4,
+  "passed": 4,
+  "results": [
+    {
+      "name": "long measurement prefixes use bounded key ranges for expired and successful stage cleanup",
+      "passed": true,
+      "detail": {
+        "old_prefix_bytes": 69,
+        "remaining_matching_old_rows": 0,
+        "neighbor_preserved": true
+      }
+    },
+    {
+      "name": "a new application8 backup restores with v8 and is explicitly rejected by the unchanged v7 tool",
+      "passed": true,
+      "detail": {
+        "application_version": 8,
+        "legacy_v7_tool_rejected": true,
+        "observation_preserved": true
+      }
+    },
+    {
+      "name": "a genuine frozen v7 backup imports through the v8 tool without replacing its historical observation time",
+      "passed": true,
+      "detail": {
+        "source_tool_version": 7,
+        "target_tool_version": 8,
+        "historical_time_preserved": true
+      }
+    },
+    {
+      "name": "a legacy full storage6 file and application6 manifest remain accepted by v8",
+      "passed": true,
+      "detail": {
+        "synthetic_legacy_full_fixture": true,
+        "application_version": 6,
+        "storage_version": 6
+      }
+    }
+  ],
+  "source_requests": 0,
+  "production_database_writes": 0,
+  "legacy_seed_usage": "frozen v7 historical fixture copied only into this review isolation, not production or a current growth baseline"
+}

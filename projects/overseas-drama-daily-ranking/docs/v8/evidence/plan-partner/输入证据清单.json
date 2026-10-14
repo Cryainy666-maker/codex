@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-10-14T21:45:44.021Z",
+  "declared_frozen_commit": "c6959 (main supplied git archive, no current checkout read)",
+  "frozen_root": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\v7-base",
+  "source_network_calls_this_review": 0,
+  "browser_calls": 0,
+  "database_opens": 0,
+  "main_source_writes": 0,
+  "files": {
+    "AGENTS.md": {
+      "path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\v7-base\\AGENTS.md",
+      "sha256": "101921b404d9ff615ae88982497b5bcce11c7096c7707a81a9d5147f26b34b22"
+    },
+    "app/lib/owned-engine.mjs": {
+      "path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\v7-base\\app\\lib\\owned-engine.mjs",
+      "sha256": "5947be287320bfda799585c0a436be3da6e3f79288291bc244a16bd38bd428bc"
+    },
+    "app/lib/owned-store.mjs": {
+      "path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\v7-base\\app\\lib\\owned-store.mjs",
+      "sha256": "c3c1019a942d134077182c3d28452530e38b68e6ad0798bc4fcf1f019377d1af"
+    },
+    "app/lib/owned-scheduler.mjs": {
+      "path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\v7-base\\app\\lib\\owned-scheduler.mjs",
+      "sha256": "18f5e84dc86c2367e1947f119bf258ada21fbd84f6a18d56b5dc97d99c132999"
+    },
+    "app/lib/source-adapters.mjs": {
+      "path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\v7-base\\app\\lib\\source-adapters.mjs",
+      "sha256": "3fad1689cadc8c30b436696c29ef51dd6655b0c5c01e934a78656f8b8ad3d10b"
+    },
+    "app/lib/platform-adapters.mjs": {
+      "path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\v7-base\\app\\lib\\platform-adapters.mjs",
+      "sha256": "6d1b4906a161c2e51a53ee5898905d7604b9d2f50866e179f4a426dba527f90b"
+    },
+    "app/lib/shortmax-adapter.mjs": {
+      "path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\v7-base\\app\\lib\\shortmax-adapter.mjs",
+      "sha256": "dc77932cd12bc4ef12980cdaa6a34364860f89f1edb481771af0dc0abdc616a7"
+    }
+  },
+  "research_inputs": {
+    "catalogue-evidence.json": {
+      "path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\source-research\\catalogue-evidence.json",
+      "original_path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\source-research\\catalogue-evidence.json",
+      "sha256": "8bceea355551a40c502cc4bd5429b221fd29a6f745baa9a8a54a1800e66df245"
+    },
+    "detail-evidence.json": {
+      "path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\source-research\\detail-evidence.json",
+      "original_path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\source-research\\detail-evidence.json",
+      "sha256": "6d102427fc3576eedae03de9c18eebc991ccc94277c605d224b6b2772d81e21e"
+    },
+    "counter-display-evidence.json": {
+      "path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\source-research\\counter-display-evidence.json",
+      "original_path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\source-research\\counter-display-evidence.json",
+      "sha256": "06e418087ede211d44b16647f5e9e6d884b9583a3e06c40282c0b12c1d0cb24d"
+    },
+    "current-catalogue-check.json": {
+      "path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\plan-partner\\主侧根目录复核_输入冻结.json",
+      "original_path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\source-research\\current-catalogue-check.json",
+      "sha256": "1310024a627b10a5a880564099ed78ac2f3e51160baadf405286ce6cbd149702"
+    }
+  }
+}

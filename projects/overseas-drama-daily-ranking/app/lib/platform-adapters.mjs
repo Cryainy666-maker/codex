@@ -2,6 +2,7 @@ import {sourceById,entryVersion} from './source-registry.mjs';
 import {readOfficialDocument,extractNextData,titleIdentity,identity} from './source-adapters.mjs';
 import {initialState,flightData,findObjects,hrefs,text,safeInteger,displayedCounter} from './public-page-data.mjs';
 import {collectShortmaxCatalog,readShortmaxWork} from './shortmax-adapter.mjs';
+import {collectDurableCatalog} from './durable-catalog.mjs';
 export const languageCode=value=>({ENGLISH:'en',SPANISH:'es',PORTUGUESE:'pt',THAI:'th',INDONESIAN:'id',JAPANESE:'ja',VIETNAMESE:'vi',CHINESE:'zh',KOREAN:'ko',GERMAN:'de',FRENCH:'fr'}[value]||(/^[a-z]{2}(?:[_-][A-Z]{2})?$/.test(value||'')?value.split(/[_-]/)[0]:null));
 export function officialUrl(platform,value,kind,workId){
  try{const source=sourceById(platform),u=new URL(value,source.url);if(u.protocol!=='https:'||u.username||u.password||u.port||!source.hosts.includes(u.hostname))return null;
@@ -70,6 +71,7 @@ export function parseNetshortHot(html){
 }
 export async function collectPlatformCatalog(platform,options={}){
  const source=sourceById(platform);if(!source?.enabled)throw new Error(source?.reason||'来源未接入');
+ if(source.durable_catalog)return collectDurableCatalog(platform,options);
  const clock=options.clock||Date.now,readTimes=new Map(),read=async url=>{const html=await readOfficialDocument(url,{...options,timeout:8000});readTimes.set(url,new Date(clock()).toISOString());return html;};
  if(platform==='shortmax')return collectShortmaxCatalog(options);
  if(platform==='netshort')return withReadClocks(parseNetshortHot(await read(source.url)),readTimes);
@@ -81,6 +83,15 @@ function checked(row,url,kind,heading,extras={}){return {work_id:row.work_id,pla
 function assertBook(row,book){if(String(book.bookId)!==row.work_id||titleIdentity(book.bookName)!==titleIdentity(row.original_title)||languageCode(book.language)!==row.language)throw new Error('官方页面与作品ID、原名或语种不符');}
 export async function verifyPlatformEntry(row,options={}){
  try{
+  if(row.counter?.semantic_version===row.platform+'.viewCount.work-detail-public-v1'&&row.episode_metadata){
+   const m=row.episode_metadata,url=officialUrl(row.platform,m.actual_href,'episode',row.work_id);
+   if(!url||m.work_id!==row.work_id||m.language!==row.language||m.episode_number!==1)throw new Error('已采详情的首集元数据身份不符');
+   const html=await readOfficialDocument(url,{...options,timeout:8000}),heading=text(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]);
+   if(!titleIdentity(heading).includes(titleIdentity(row.original_title)))throw new Error('第一集页面标题不符');
+   if(row.platform==='goodshort'){const s=initialState(html),book=s.BookRead?.bookInfo||s.BookInfoModule?.book,c=s.BookRead?.chapterInfo;assertBook(row,book||{});if(String(c?.bookId)!==row.work_id||Number(c.chapterName)!==1||String(c.id??c.chapterId)!==m.chapter_id)throw new Error('第一集页面章节身份不符');}
+   else{const s=extractNextData(html).props?.pageProps;assertBook(row,s?.bookInfo||{});if(!/episode.?1\b/i.test(heading))throw new Error('第一集页面章节标题不符');}
+   return checked(row,url,'platform_episode',heading,{episode_number:1,method:'captured_work_metadata_then_first_episode_page_identity_checked'});
+  }
   const direct=['netshort','shortmax'].includes(row.platform),url=officialUrl(row.platform,row.candidate_url,direct?'episode':'work',row.work_id);if(!url)throw new Error('官网入口缺失或地址身份不符');
   const html=await readOfficialDocument(url,{...options,timeout:8000}),heading=text(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]);
   if(!titleIdentity(heading).includes(titleIdentity(row.original_title)))throw new Error('官方页面标题与作品不符');
@@ -106,5 +117,5 @@ export async function verifyPlatformEntry(row,options={}){
   if(row.platform==='goodshort'){const s=initialState(episodeHtml),book=s.BookRead?.bookInfo||s.BookInfoModule?.book,c=s.BookRead?.chapterInfo;assertBook(row,book||{});if(String(c?.bookId)!==row.work_id||Number(c.chapterName)!==1)throw new Error('第一集页面章节身份不符');}
   else{const s=extractNextData(episodeHtml).props?.pageProps;assertBook(row,s.bookInfo||{});if(!/episode.?1\b/i.test(episodeHeading))throw new Error('第一集页面章节标题不符');}
   return checked(row,firstUrl,'platform_episode',episodeHeading,{episode_number:1});
- }catch(error){return {work_id:row.work_id,platform:row.platform,language:row.language,original_title:row.original_title,status:'pending',url:null,reason:error.name==='AbortError'?'官方核对超时':String(error.message).slice(0,160),checked_at:new Date().toISOString(),playback_verified:false};}
+ }catch(error){return {work_id:row.work_id,platform:row.platform,language:row.language,original_title:row.original_title,status:'pending',url:null,reason:error.name==='AbortError'?'官方核对超时':String(error.message).slice(0,160),checked_at:new Date().toISOString(),playback_verified:false,...([403,429].includes(error.http_status)?{http_status:error.http_status,retry_after:error.retry_after}:{}),...(error.budget_until?{budget_until:error.budget_until,wait_reason:error.wait_reason}: {})};}
 }

@@ -1,0 +1,53 @@
+{
+  "job": {
+    "id": "4285f2b5-4922-4dc0-be74-69fc711006fd",
+    "platform": "dramabox",
+    "status": "failed",
+    "stage": "catalog",
+    "started_at": "2026-10-14T22:02:28.957Z",
+    "updated_at": "2026-10-14T22:06:10.057Z",
+    "cursor": 0,
+    "candidate_count": 0,
+    "verified_links": 0,
+    "pending_links": 0,
+    "mode": "local",
+    "pass_generation": "fa8ca4e4-018a-426e-ab24-ef96224fb407",
+    "catalog_progress": {
+      "pass_id": "be6dbf42-4513-430b-9e5f-83c4f85a8e6d",
+      "platform": "dramabox",
+      "stage": "measuring",
+      "pages_read": 250,
+      "total_pages": 250,
+      "source_reported_total": null,
+      "discovered_registry_count": 2997,
+      "current_scope_count": 2997,
+      "measured_count": 124,
+      "measure_target": 2997,
+      "discovery_complete": true,
+      "source_movement": true,
+      "next_url": null,
+      "started_at": "2026-10-14T22:02:28.962Z",
+      "measurement_started_at": "2026-10-14T22:05:23.970Z",
+      "last_error": null,
+      "budget_until": null
+    },
+    "catalog_done": 124,
+    "catalog_total": 2997,
+    "error": "官网读取失败（HTTP 403）",
+    "completed_at": "2026-10-14T22:07:45.795Z"
+  },
+  "platforms": [
+    {
+      "platform": "dramabox",
+      "observed_at": "2026-10-14T17:13:15.952Z",
+      "candidate_count": 57,
+      "top_records": 20,
+      "top_verified_links": 20,
+      "ranking_mode": "counter",
+      "metric_precision": "display_rounded",
+      "first_episode_pages": 20,
+      "official_work_pages": 0
+    }
+  ],
+  "data_dir": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\actual-e2e\\dramabox"
+}
