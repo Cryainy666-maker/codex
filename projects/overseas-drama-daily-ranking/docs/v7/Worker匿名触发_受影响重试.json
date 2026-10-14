@@ -1,0 +1,8 @@
+{
+  "status": 403,
+  "passed": true,
+  "body": "{\"detail\":\"只有站长或本机采集器能启动更新\"}",
+  "source_state": "v7-r4",
+  "attempt_at": "2026-10-14T21:04:21.489Z",
+  "reason_for_retry": "第一次明确返回local Worker restarted mid-request；仅重试受影响POST。"
+}

@@ -1,0 +1,72 @@
+{
+  "model": true,
+  "actual_source_growth_proven": false,
+  "source_shapes": [
+    {
+      "platform": "reelshort",
+      "rows": 299,
+      "rankable": 200
+    },
+    {
+      "platform": "shortmax",
+      "rows": 87,
+      "rankable": 87
+    }
+  ],
+  "observations": 2018,
+  "ten_minute_slots": 1009,
+  "week_baseline_interval_hours": 168,
+  "each_counter_changed": true,
+  "main_file_before_checkpoint": 72155136,
+  "wal_bytes_before_checkpoint": 4635032,
+  "database_bytes": 72323072,
+  "stored_values": [
+    {
+      "kind": "content",
+      "records": 386,
+      "bytes": 488839
+    },
+    {
+      "kind": "evidence_set",
+      "records": 2,
+      "bytes": 38140
+    },
+    {
+      "kind": "observation",
+      "records": 2018,
+      "bytes": 27053308
+    },
+    {
+      "kind": "other",
+      "records": 394,
+      "bytes": 798495
+    },
+    {
+      "kind": "recent_index",
+      "records": 2,
+      "bytes": 38162
+    },
+    {
+      "kind": "snapshot",
+      "records": 2018,
+      "bytes": 42001643
+    }
+  ],
+  "public_board_bytes": 115594,
+  "board_ms": 498.6286,
+  "top_rows": 20,
+  "history_rows": 80,
+  "history_bytes": 17761,
+  "execution_ms": 31440.9161,
+  "backup": {
+    "bytes": 72323072,
+    "records": 4820,
+    "storage_version": 7
+  },
+  "restore": {
+    "records": 4820,
+    "week_top_rows": 20,
+    "exact_rows_equal": true,
+    "automation_disabled": true
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "reviewer": "ranking_final_review",
+  "date": "2026-10-15",
+  "phase": "v7冻结实现工程复核收口；完整成品与发布验收另列",
+  "frozen_input": {
+    "path": "D:/ai/chatgpt/开发/海外短剧每日榜单/work/v7_成品核心_20261015/review-freeze",
+    "source_base": "bfe11ee3b1773e0d2b83ab0ab1c5f24eed777f97",
+    "files": 195,
+    "sha256_verified": 195,
+    "manifest_sha256": "5a514b134b8ad3cb7a926b281146ad5414dd7b11b1576fa03d9c2e378b9584ad",
+    "manifest_evidence": "manifest-verification-final.json",
+    "manifest_copy": "冻结清单最终_只读核验依据.json",
+    "r5_runtime_manifest_sha256": "6c73a87b218dc92c18c3d0c73907604b136e586204b3a21b165eb856c9eb11a0",
+    "final_delta": "最终清单较R5只改README.md，运行逻辑与独立R5采集器实跑相同。R5较R4只改platform-adapters.mjs及verify-source-depth.mjs。"
+  },
+  "conclusion": {
+    "engineering_vote": {"agree": 9, "conditional": 1, "disagree": 0, "unknown": 0, "agreement_rate": 0.9},
+    "vote_scope": "对方案及本轮有界工程实现的逐项意见。真实来源时间窗、持久生产运行和首版来源集合是独立验收门禁；不将尚未实跑的成品验收记为通过。",
+    "remaining_code_findings_in_reviewed_scope": [],
+    "engineering_round_can_close": true,
+    "whole_user_goal_achieved": false,
+    "publication_approved": false,
+    "critical_gate_overridden_by_votes": false,
+    "text": "本轮冻结受影响范围未发现遗留需返修的P1/P2。原10点中9项工程同意，第5条件继续保留。可以归档本轮工程证据并进入真实积累与下一轮验收；不得宣布全部核心完成或据此发布。"
+  },
+  "independent_builtin_checks": {
+    "effective_unique_checks": 100,
+    "effective_passed": 100,
+    "all_one_run_on_final_revision": false,
+    "suites": [
+      {"suite": "verify-owned", "checks": 26, "passed": 26, "run_revision": "R2", "basis": "冻结相关实现未变，继承独立R2实际运行", "evidence": "independent-suite-summary-r2.json"},
+      {"suite": "verify-platforms", "checks": 24, "passed": 24, "run_revision": "R5", "basis": "采集器变更后独立重跑", "evidence": "verify-platforms.r5.stdout.json"},
+      {"suite": "verify-depth", "checks": 19, "passed": 19, "run_revision": "R2", "basis": "冻结相关备份/恢复/深度实现未变，继承独立R2实际运行", "evidence": "independent-suite-summary-r2.json"},
+      {"suite": "verify-source-depth", "checks": 8, "passed": 8, "run_revision": "R5", "basis": "新增collector→严格capture边界后独立重跑", "evidence": "verify-source-depth.r5.stdout.json"},
+      {"suite": "verify-goal-core", "checks": 23, "passed": 23, "run_revision": "R3", "basis": "基线refs增量后独立重跑，之后API/算法/调度/存储未变", "evidence": "final-incremental-results.json"}
+    ],
+    "r5_reexecuted": 32,
+    "unchanged_inherited": 68,
+    "note": "不累加不同返修轮次的重复检查。合成时间与冻结HTML仅证明程序行为，不证明真实24h/168h或长期来源稳定性。"
+  },
+  "independent_extra_checks": {
+    "effective_checks": 22,
+    "passed": 22,
+    "groups": [
+      {"checks": 10, "passed": 10, "run_revision": "R2", "evidence": "targeted-rechecks.json", "scope": "旧full/首轮thin/新index混读、合法states交换拒绝、逐行时钟、80目录外recent、周API授权、退避/迟到writer、暂停撤权、缺clock拒绝、baseline null拒绝、坏引用restore拒绝"},
+      {"checks": 4, "passed": 4, "run_revision": "R2", "evidence": "pause-extra-rechecks.json", "scope": "暂停再开不复活旧token、创建竞态、人工不受影响、坏clock备份不替换目标"},
+      {"checks": 3, "passed": 3, "run_revision": "R3", "evidence": "final-incremental-results.json", "scope": "分别回读1h/24h/168h真实档案结构的baseline refs并逐行复算20行；数据与时钟为隔离合成"},
+      {"checks": 5, "passed": 5, "run_revision": "R5", "evidence": "collector-clocks-r5.json", "scope": "直接调用collectPlatformCatalog，不先给capture补时间：Net严格保存；Good3个主页面时钟；Dr resume保旧counter/new identity；缺旧clock重读；不变count新clock复用snapshot并保留两个观测"}
+    ],
+    "r5_reexecuted": 5,
+    "unchanged_inherited": 17
+  },
+  "closed_findings": [
+    {"severity": "P1", "finding": "暂停后旧scheduled child仍能提交观测", "resolution": "同一SQL batch撤销自动parent/child active与lease，进度写入守owner；startJob/acquire检查enabled，人工writer保留", "independent_verified": true},
+    {"severity": "P2", "finding": "新v7缺row_times会回退保存时钟产生小时比较且备份验证漏检", "resolution": "v7 refs对应的全部行时钟必填并在读取/打包/备份闭包验证；旧full/旧thin按显式兼容分支保留", "independent_verified": true},
+    {"severity": "P2", "finding": "null基线计数被数值运算当0", "resolution": "两端均要求safe nonnegative integer及growth_supported；无效基线null", "independent_verified": true},
+    {"finding": "增长缺直接可复算的baseline refs及精确CSV值", "resolution": "API返回当前/基线观测和快照ID、基线值；CSV精确源导出整数且原始缩写另列。API独立3窗复算通过，CSV行静态确认；真实CSV下载是主侧证据", "independent_verified": true},
+    {"finding": "真实Net/Good/Dr collector遗漏primary source clocks，严格v7 capture失败", "found_by": "主侧真实E2E", "resolution": "normalHTML读完记录时点并按主来源URL贴回行；Dr checkpoint保存首页计数时钟并与详情identity_read_at分开；缺旧clock重读", "independent_verified": true, "note": "独立5项collector直调通过；主侧真实Net重试成功，不能据此声称Good/Dr现场更新均成功。"}
+  ],
+  "capacity_evidence": {
+    "producer": "主侧合成容量模型",
+    "model_source_reads": 0,
+    "observations": 2018,
+    "sqlite_and_backup_bytes": 72323072,
+    "backup_sha256": "30b534a5e163c21f0dda79938c391b78c94251a0d951be61ad73f7b0e8264a42",
+    "independent_action": "以只读方式验证已完成备份的长度/hash/SQLite完整性/4820记录/所有引用闭包；不是独立新造模型或一周实采",
+    "independent_validation_passed": true,
+    "evidence": "model-artifact-independent-validation.json",
+    "measured_public_history_80_bytes_main": 17761,
+    "measured_public_board_bytes_main": 115594,
+    "measured_public_board_ms_main": 499,
+    "limit_bytes": 2147483648,
+    "note": "本次候选和合成变化形状约69MiB/周；不承诺长期固定增长率或无限存储。2GiB上限及磁盘容量仍有限，不自动删除永久历史；没有独立浏览器绘制性能测量。"
+  },
+  "main_side_real_evidence_read_only": [
+    {
+      "file": "D:/ai/chatgpt/开发/海外短剧每日榜单/outputs/v7_成品核心_20261015/NetShort真实重试回执.json",
+      "scope": "修正后通过UI更新官方目录，20候选和20缓存已核对第一集入口；全部source_read_at=2026-10-14T21:05:34.198Z早于observed_at=21:05:34.202Z；unknown counter/growth为null；非生产",
+      "independent_live_operation": false,
+      "playback_claimed": false
+    },
+    {
+      "file": "D:/ai/chatgpt/开发/海外短剧每日榜单/outputs/v7_成品核心_20261015/真实历史CSV验收.json",
+      "scope": "主侧实际下载所选02:14:35历史1h榜CSV，20行24列，真实两时点间隔0.8732880555555556h，refs存在且整数差复算通过；不是当前新读数小时榜",
+      "independent_download_operation": false,
+      "playback_claimed": false
+    },
+    {
+      "source": "主侧本轮消息",
+      "scope": "新官方计划两轮Reel299发现身份+Short88候选成功；独立搭档未操作该运行过程，未据此认定长期无人值守、真实24h或168h完成",
+      "independent_live_operation": false
+    }
+  ],
+  "checkpoints": [
+    {"id": 1, "topic": "真实基线与覆盖", "engineering_vote": "agree", "evidence": "1/24/168h逐行容差、永久档案、baseline refs、20行重算及空/不足/回退/口径异常隔离通过", "product_acceptance": "pending_real_24h_168h", "remaining": "须以实际官方观测积累真实24h/168h，并核当前范围N/M及逐行时点，不能改时钟补验收"},
+    {"id": 2, "topic": "串行任务与恢复", "engineering_vote": "agree", "evidence": "独立lease/槽幂等/失败隔离/正常重启保开关/restore关自动，旧writer与partial恢复边界通过", "product_acceptance": "pending_sustained_schedule", "remaining": "新官方计划有主侧短流程成功；持续在线与错过槽真实缺测、生产触发链仍待验"},
+    {"id": 3, "topic": "手动最近1h入口", "engineering_vote": "agree", "evidence": "空闲手动创建真实catalog读取，UI.scope/时间及API区分读缓存与采集，所选1h refs与整数CSV可复算", "product_acceptance": "partially_observed", "remaining": "只剩links阶段时复用旧job会明确fresh_read_pending=false并提示再次点击；这次操作不算新计数。成品验收须分别覆盖空闲、目录读取中、只余入口核对的点击语义，不能把旧count算新的手动采样。"},
+    {"id": 4, "topic": "默认增长与不足", "engineering_vote": "agree", "evidence": "默认24h、累计/目录独立入口、19/20与0条真实不足、null/0区分、API sort与CSV模式一致", "product_acceptance": "engineering_pass_real_daily_pending", "remaining": "真实24h榜待积累；空榜与不足不是失败，也不能自动用累计榜填充"},
+    {"id": 5, "topic": "同口径与第一版来源范围", "engineering_vote": "conditional", "counted_as_agree": false, "evidence": "同字段/精度/semantic/资格保护已实现；Reel TOP200与首页发现隔离；约值和目录不产精确增长", "product_acceptance": "critical_unresolved", "condition": "首版精确增长核心是否只接受ReelShort/ShortMax须结合用户偏好明确；若要求八源，其他源真实数据能力仍缺，不能靠9票宣布完成。"},
+    {"id": 6, "topic": "每周入口与含义", "engineering_vote": "agree", "evidence": "168h按两端公开整数差和stable ID，永久档案80目录外仍命中，refs能复算，不拼日榜/不外推/不推收入", "product_acceptance": "pending_real_168h", "remaining": "真实滚动168h未通过，合成2018观测与旧口径历史不能替代本口径7日证据"},
+    {"id": 7, "topic": "官方原片直达", "engineering_vote": "agree", "evidence": "四榜入口并集及稳定身份核对沿用，预告/待核对保留且不重排；主侧Net20缓存E1和历史CSV20入口有回执", "product_acceptance": "pending_real_day_week_link_union", "remaining": "真实日/周Top20产生后逐项核其入口；本独立复核未打开或播放官网视频，页面身份与实际播放不能互代"},
+    {"id": 8, "topic": "独立日观测与细采", "engineering_vote": "agree", "evidence": "独立Node计划、每源退避、不可变content-index/evidence-set与原row_times、轻量80目录、2GiB流式备份/restore闭包均有检查；模型只读验证通过", "product_acceptance": "pending_sustained_sampling_and_request_budget", "remaining": "10分钟细采短流程不是全天稳定性，Short候选已增至88须用当前范围量测实际请求预算；持续运行、磁盘增长及来源失败/限频仍需实测"},
+    {"id": 9, "topic": "权限、暂停与权威库", "engineering_vote": "agree", "evidence": "viewer/伪造头/跨Origin拒绝，暂停撤销自动batch/child writer，迟到返回不能保存、再开不复活旧token、人工保持独立", "product_acceptance": "pending_production_authority", "remaining": "生产权威存储和稳定触发链尚待确认；本地SQLite与托管D1不自动同步，旧任务维持关闭"},
+    {"id": 10, "topic": "一次端到端和发布门禁", "engineering_vote": "agree", "evidence": "冻结195 SHA、有效100内置+22独立检查，主侧真实新计划/Net返工重试/历史CSV与API refs、失败保旧证据分列；公共payload不再传全历史大映射", "product_acceptance": "not_complete_no_publication", "remaining": "完整定时→真实24h/手动1h/168h→桌面/CSV/原片→暂停/重启/restore流程仍未全部验收；用户全核心目标未完成，继续不发布。性能没有独立桌面绘制验收，不用SQL或Node计时代替。"}
+  ],
+  "next_bounded_steps": [
+    "先维持真实官方观测，按当前来源口径积累24h/168h；任何官网超时/空目录明确保旧并记缺测，不改变旧时钟。",
+    "明确第一版精确核心源和生产权威库；选可持续在线的Node受管理进程或真实可靠托管触发，新官方任务保持与旧第三方任务分离。",
+    "对手动入口三种job阶段、实际日/周新Top20入口并集和CSV refs做一次真实流程，时钟与计数从档案逐行复算。",
+    "按实际88+候选测10分钟请求成本、连续失败/退避与磁盘容量，再量测公共JSON传输/解析/桌面绘制；不预先做无依据的大改。"
+  ],
+  "operations": {
+    "main_source_edits": 0,
+    "frozen_input_edits": 0,
+    "production_database_writes": 0,
+    "official_source_requests": 0,
+    "browser_operations": 0,
+    "deployment": false,
+    "recursive_agents": false,
+    "own_report_writes_only": true
+  }
+}

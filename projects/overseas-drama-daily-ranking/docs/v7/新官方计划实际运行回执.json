@@ -1,0 +1,114 @@
+{
+  "read_at": "2026-10-14T21:10:52.652Z",
+  "source_scope": "本机真实官方采集；不代表云端计划",
+  "scheduler": {
+    "kind": "local",
+    "enabled": true,
+    "interval_seconds": 600,
+    "integer_interval_seconds": 600,
+    "directory_daily_time": "13:10",
+    "timezone": "Asia/Shanghai",
+    "next_at": "2026-10-14T21:20:00.000Z",
+    "sources": [
+      {
+        "platform": "reelshort",
+        "slot": 2986687,
+        "interval_seconds": 600,
+        "planned_at": "2026-10-14T21:10:00.000Z",
+        "next_at": "2026-10-14T21:20:00.000Z",
+        "next_due_at": "2026-10-14T21:20:00.000Z",
+        "next_retry_at": null,
+        "consecutive_failures": 0,
+        "name": "ReelShort",
+        "kind": "exact_counter"
+      },
+      {
+        "platform": "dramabox",
+        "slot": 20740,
+        "interval_seconds": 86400,
+        "planned_at": "2026-10-14T05:10:00.000Z",
+        "next_at": "2026-10-15T05:10:00.000Z",
+        "next_due_at": "2026-10-15T05:10:00.000Z",
+        "next_retry_at": "2026-10-14T21:06:18.549Z",
+        "consecutive_failures": 1,
+        "name": "DramaBox",
+        "kind": "directory"
+      },
+      {
+        "platform": "goodshort",
+        "slot": 20740,
+        "interval_seconds": 86400,
+        "planned_at": "2026-10-14T05:10:00.000Z",
+        "next_at": "2026-10-15T05:10:00.000Z",
+        "next_due_at": "2026-10-15T05:10:00.000Z",
+        "next_retry_at": "2026-10-14T21:06:22.308Z",
+        "consecutive_failures": 1,
+        "name": "GoodShort",
+        "kind": "directory"
+      },
+      {
+        "platform": "netshort",
+        "slot": 20740,
+        "interval_seconds": 86400,
+        "planned_at": "2026-10-14T05:10:00.000Z",
+        "next_at": "2026-10-15T05:10:00.000Z",
+        "next_due_at": "2026-10-15T05:10:00.000Z",
+        "next_retry_at": null,
+        "consecutive_failures": 0,
+        "name": "NetShort",
+        "kind": "directory"
+      },
+      {
+        "platform": "shortmax",
+        "slot": 2986687,
+        "interval_seconds": 600,
+        "planned_at": "2026-10-14T21:10:00.000Z",
+        "next_at": "2026-10-14T21:20:00.000Z",
+        "next_due_at": "2026-10-14T21:20:00.000Z",
+        "next_retry_at": null,
+        "consecutive_failures": 0,
+        "name": "ShortMax",
+        "kind": "exact_counter"
+      }
+    ],
+    "last_run": {
+      "job_id": "8bd37575-8681-43bb-bd3d-dffdc0aa038e",
+      "status": "completed",
+      "started_at": "2026-10-14T21:10:00.113Z",
+      "completed_at": "2026-10-14T21:10:18.034Z",
+      "platforms": [
+        "reelshort",
+        "shortmax"
+      ],
+      "results": [
+        {
+          "platform": "reelshort",
+          "name": "ReelShort",
+          "job_id": "e487781e-dc69-4999-acb9-92637556b9ed",
+          "status": "completed",
+          "candidate_count": 299,
+          "verified_links": 20,
+          "pending_links": 0,
+          "error": null,
+          "observed_at": "2026-10-14T21:10:01.564Z"
+        },
+        {
+          "platform": "shortmax",
+          "name": "ShortMax",
+          "job_id": "a55e4b00-1df5-4e39-9087-81203453f0c1",
+          "status": "completed",
+          "candidate_count": 88,
+          "verified_links": 20,
+          "pending_links": 0,
+          "error": null,
+          "observed_at": "2026-10-14T21:10:17.975Z"
+        }
+      ],
+      "failed_sources": 0,
+      "mode": "official_schedule"
+    },
+    "trigger": "本机进程运行时自动执行",
+    "persistent_across_restart": true,
+    "third_party_updates": false
+  }
+}

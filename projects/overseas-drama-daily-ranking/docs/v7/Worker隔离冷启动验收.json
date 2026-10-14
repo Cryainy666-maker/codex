@@ -1,0 +1,168 @@
+{
+  "frozen_source": "v7-r4",
+  "checks": 14,
+  "passed": 13,
+  "results": [
+    {
+      "name": "daily",
+      "path": "/api/owned/board?platform=reelshort&sort=24h",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "ms": 271,
+      "bytes": 5350,
+      "rows": 0,
+      "links": 0,
+      "baseline_status": "24小时基线正在积累",
+      "snapshot_id": "reelshort:3f331abc01991c985bdd76a3"
+    },
+    {
+      "name": "weekly",
+      "path": "/api/owned/board?platform=reelshort&sort=168h",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "ms": 107,
+      "bytes": 5348,
+      "rows": 0,
+      "links": 0,
+      "baseline_status": "七天基线正在积累",
+      "snapshot_id": "reelshort:3f331abc01991c985bdd76a3"
+    },
+    {
+      "name": "scheduler",
+      "path": "/api/owned/scheduler",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "ms": 30,
+      "bytes": 1627
+    },
+    {
+      "name": "contract",
+      "path": "/api/owned/contract",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "ms": 12,
+      "bytes": 3657,
+      "version": 7
+    },
+    {
+      "name": "guide",
+      "path": "/guide",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "ms": 15,
+      "bytes": 7765
+    },
+    {
+      "name": "main",
+      "path": "/",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "ms": 48,
+      "bytes": 18727
+    },
+    {
+      "name": "catalogue-reelshort",
+      "path": "/api/owned/board?platform=reelshort&sort=cumulative",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "ms": 105,
+      "bytes": 94963,
+      "rows": 20,
+      "links": 20,
+      "baseline_status": null,
+      "snapshot_id": "reelshort:3f331abc01991c985bdd76a3"
+    },
+    {
+      "name": "catalogue-dramabox",
+      "path": "/api/owned/board?platform=dramabox&sort=cumulative",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "ms": 46,
+      "bytes": 100133,
+      "rows": 20,
+      "links": 20,
+      "baseline_status": null,
+      "snapshot_id": "dramabox:14606bbbb881e70a41235f39"
+    },
+    {
+      "name": "catalogue-goodshort",
+      "path": "/api/owned/board?platform=goodshort&sort=cumulative",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "ms": 50,
+      "bytes": 102037,
+      "rows": 20,
+      "links": 20,
+      "baseline_status": null,
+      "snapshot_id": "goodshort:a1457817c1c0cd909c1a2bb6"
+    },
+    {
+      "name": "catalogue-netshort",
+      "path": "/api/owned/board?platform=netshort&sort=cumulative",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "ms": 46,
+      "bytes": 83542,
+      "rows": 20,
+      "links": 20,
+      "baseline_status": null,
+      "snapshot_id": "netshort:f5e8018f6acf3e04abc9ef08"
+    },
+    {
+      "name": "catalogue-shortmax",
+      "path": "/api/owned/board?platform=shortmax&sort=cumulative",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "ms": 63,
+      "bytes": 74642,
+      "rows": 20,
+      "links": 20,
+      "baseline_status": null,
+      "snapshot_id": "shortmax:2147475f867f9325ce1e1a17"
+    },
+    {
+      "name": "anonymous-write-refused",
+      "path": "/api/owned/scheduler",
+      "status": 403,
+      "expected": 403,
+      "passed": true,
+      "ms": 45,
+      "bytes": 58
+    },
+    {
+      "name": "anonymous-write-refused",
+      "path": "/api/owned/scheduler/tick",
+      "status": 503,
+      "expected": 403,
+      "passed": false,
+      "ms": 17,
+      "bytes": 125,
+      "detail": "Your worker restarted mid-request. Please try sending the request again. Only GET or HEAD requests are retried automatically."
+    },
+    {
+      "name": "old-update-retired",
+      "path": "/api/update",
+      "status": 410,
+      "expected": 410,
+      "passed": true,
+      "ms": 4,
+      "bytes": 82
+    }
+  ],
+  "isolated_local_worker": true,
+  "production_database": false,
+  "cloud_deployment": false,
+  "real_daily_weekly_growth": false,
+  "checked_at": "2026-10-14T20:59:16.842Z"
+}

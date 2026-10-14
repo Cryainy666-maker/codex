@@ -1,0 +1,155 @@
+{
+  "version": 7,
+  "note": "Actual read-only local API measurement; selected real observation remains 2026-10-14T18:14:35.195Z. No collection was triggered.",
+  "results": [
+    {
+      "path": "/api/owned/board",
+      "status": 200,
+      "bytes": 101158,
+      "ms": 64.8393,
+      "history": [
+        {
+          "id": "352381de-8f67-4ac9-b97a-7faac885e71a",
+          "bytes": 222,
+          "fields": [
+            "id",
+            "platform",
+            "snapshot_id",
+            "observed_at",
+            "at_ms",
+            "candidate_count",
+            "unchanged"
+          ]
+        },
+        {
+          "id": "08eb6066-aea4-45cf-a64b-0c64ecc56337",
+          "bytes": 222,
+          "fields": [
+            "id",
+            "platform",
+            "snapshot_id",
+            "observed_at",
+            "at_ms",
+            "candidate_count",
+            "unchanged"
+          ]
+        },
+        {
+          "id": "853847d8-beda-458f-8a87-495f4a6f9008",
+          "bytes": 335,
+          "fields": [
+            "id",
+            "platform",
+            "snapshot_id",
+            "observed_at",
+            "at_ms",
+            "candidate_count",
+            "unchanged",
+            "invalid_reason"
+          ]
+        },
+        {
+          "id": "d1521b00-e37d-41aa-b0df-c53ae0d4369d",
+          "bytes": 222,
+          "fields": [
+            "id",
+            "platform",
+            "snapshot_id",
+            "observed_at",
+            "at_ms",
+            "candidate_count",
+            "unchanged"
+          ]
+        },
+        {
+          "id": "seed:reelshort:ca5f7d9efb8c3840d37c2df1",
+          "bytes": 225,
+          "fields": [
+            "id",
+            "platform",
+            "snapshot_id",
+            "observed_at",
+            "at_ms",
+            "candidate_count",
+            "unchanged"
+          ]
+        }
+      ],
+      "rows": 20
+    },
+    {
+      "path": "/api/owned/history",
+      "status": 200,
+      "bytes": 1249,
+      "ms": 4.304600000000008,
+      "history": [
+        {
+          "id": "352381de-8f67-4ac9-b97a-7faac885e71a",
+          "bytes": 222,
+          "fields": [
+            "id",
+            "platform",
+            "snapshot_id",
+            "observed_at",
+            "at_ms",
+            "candidate_count",
+            "unchanged"
+          ]
+        },
+        {
+          "id": "08eb6066-aea4-45cf-a64b-0c64ecc56337",
+          "bytes": 222,
+          "fields": [
+            "id",
+            "platform",
+            "snapshot_id",
+            "observed_at",
+            "at_ms",
+            "candidate_count",
+            "unchanged"
+          ]
+        },
+        {
+          "id": "853847d8-beda-458f-8a87-495f4a6f9008",
+          "bytes": 335,
+          "fields": [
+            "id",
+            "platform",
+            "snapshot_id",
+            "observed_at",
+            "at_ms",
+            "candidate_count",
+            "unchanged",
+            "invalid_reason"
+          ]
+        },
+        {
+          "id": "d1521b00-e37d-41aa-b0df-c53ae0d4369d",
+          "bytes": 222,
+          "fields": [
+            "id",
+            "platform",
+            "snapshot_id",
+            "observed_at",
+            "at_ms",
+            "candidate_count",
+            "unchanged"
+          ]
+        },
+        {
+          "id": "seed:reelshort:ca5f7d9efb8c3840d37c2df1",
+          "bytes": 225,
+          "fields": [
+            "id",
+            "platform",
+            "snapshot_id",
+            "observed_at",
+            "at_ms",
+            "candidate_count",
+            "unchanged"
+          ]
+        }
+      ]
+    }
+  ]
+}

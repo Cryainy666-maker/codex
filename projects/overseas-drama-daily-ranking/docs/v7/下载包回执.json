@@ -1,0 +1,23 @@
+{
+  "source_commit": "c6959fcaef9bca582b7319341a9a94c52af5854c",
+  "canonical_source_files": 195,
+  "runtime_mapped_files": 49,
+  "runtime_physical_files_with_manifest": 50,
+  "runtime_rebuild_required": false,
+  "codex_required": false,
+  "node24_required": true,
+  "official_schedule_default": false,
+  "real_database_included": false,
+  "files": [
+    {
+      "path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\outputs\\v7_成品核心_20261015\\DramaPulse_v7_完整源码.zip",
+      "bytes": 5393815,
+      "sha256": "813b0a178336fb49def0c0c7d80cec0232bdc0c911a845296e4411fe0103bf72"
+    },
+    {
+      "path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\outputs\\v7_成品核心_20261015\\DramaPulse_v7_本地运行包.zip",
+      "bytes": 5099131,
+      "sha256": "8c4ba1e119a36db41d74ef1ecab9bb8ad36c39a4dcabc4f7b68d97f14218680e"
+    }
+  ]
+}

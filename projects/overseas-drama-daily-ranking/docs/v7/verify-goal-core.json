@@ -1,0 +1,100 @@
+{
+  "checks": 23,
+  "passed": 23,
+  "results": [
+    {
+      "name": "daily/hourly/weekly use distinct same-channel windows and true zero remains eligible",
+      "passed": true
+    },
+    {
+      "name": "weekly rejects out-of-window, reset and changed-source counts without cumulative fallback",
+      "passed": true
+    },
+    {
+      "name": "19 comparable weekly works produce 19 rows and an explicit 19/20 status",
+      "passed": true
+    },
+    {
+      "name": "recent metadata cap does not truncate actual hourly successful-read count",
+      "passed": true
+    },
+    {
+      "name": "per-work clocks survive compact content and permanent weekly baseline hydration",
+      "passed": true
+    },
+    {
+      "name": "static bodies and evidence sets deduplicate while dynamic source fields and identity clocks remain current",
+      "passed": true
+    },
+    {
+      "name": "broken content references fail the read without changing last-success pointers",
+      "passed": true
+    },
+    {
+      "name": "counter key order is retained and swapping valid count states is rejected",
+      "passed": true
+    },
+    {
+      "name": "legacy full snapshots and observations remain readable without clock changes",
+      "passed": true
+    },
+    {
+      "name": "new official schedule is opt-in, slots are idempotent and source failures stay independent",
+      "passed": true
+    },
+    {
+      "name": "ordinary restart preserves explicit new official plan while restore/import reset disables it",
+      "passed": true
+    },
+    {
+      "name": "catalog backoff is per-source, capped and cannot be cleared by an old writer",
+      "passed": true
+    },
+    {
+      "name": "pause atomically revokes scheduled parent and child while retaining manual ownership",
+      "passed": true
+    },
+    {
+      "name": "a schedule paused between lease acquisition and job creation cannot enqueue new work",
+      "passed": true
+    },
+    {
+      "name": "new compact observations require every per-row field read clock instead of falling back to save time",
+      "passed": true
+    },
+    {
+      "name": "null, noninteger, negative or disabled baseline counters never become apparent growth",
+      "passed": true
+    },
+    {
+      "name": "each reported growth exposes the exact baseline observation and snapshot for recomputation",
+      "passed": true
+    },
+    {
+      "name": "a writer replaced during snapshot preparation cannot create a late observation",
+      "passed": true
+    },
+    {
+      "name": "scheduler writer rejects anonymous, cross-site and supplied fake clock/source fields",
+      "passed": true
+    },
+    {
+      "name": "weekly and default daily API return honest empty cold baselines with lightweight recent payload",
+      "passed": true
+    },
+    {
+      "name": "manual reuse after capture explicitly distinguishes old counts from a new read",
+      "passed": true
+    },
+    {
+      "name": "v7 consistent backup streams and restores the entire reference closure with automation disabled",
+      "passed": true
+    },
+    {
+      "name": "a source changed between manifest and stage copy cannot replace an existing database",
+      "passed": true
+    }
+  ],
+  "uses_synthetic_clocks": true,
+  "actual_daily_weekly_source_growth_proven": false
+}

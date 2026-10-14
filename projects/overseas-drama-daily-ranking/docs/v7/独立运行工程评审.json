@@ -1,0 +1,137 @@
+{
+  "scope": "Independent engineering implementation and recoverability review; not end-to-end public product acceptance",
+  "engineering_agreement": {
+    "agree": 10,
+    "total": 10,
+    "percent": 100
+  },
+  "checkpoint_votes": [
+    {
+      "id": 1,
+      "point": "纯 Node24 成品运行，不需 Codex、npm 或 node_modules",
+      "vote": "agree",
+      "evidence": "初版 V7 的正式 CMD 在中文空格目录实际启动；独立 PATH 只含复制的 Node.exe 和 Windows。最终启动器/server SHA 未改。",
+      "condition": "Node24 来自本机已有官方运行组件；未验证另一台实体电脑和全量 npm 首次安装。"
+    },
+    {
+      "id": 2,
+      "point": "同一规范 DB 的服务、采集和备份恢复互斥",
+      "vote": "agree",
+      "evidence": "初版 V7 实际 ready 服务及 CLI 互斥，大小写路径别名拒绝；规范锁/SQLite binding 代码与最终包相同。",
+      "condition": "本机锁范围；没有把它当云端 D1 锁证明。"
+    },
+    {
+      "id": 3,
+      "point": "计划开关普通重启保留，恢复必须关闭",
+      "vote": "agree",
+      "evidence": "初版 V7 真进程 enable→kill→restart→pause，启用窗口均不足一秒；最终 CLI 备份恢复再次确认 enabled=false。",
+      "condition": "真实 24 小时计划执行和云端新计划尚待主侧阶段验收。"
+    },
+    {
+      "id": 4,
+      "point": "暂停能原子取消 scheduled 总任务和子任务",
+      "vote": "agree",
+      "evidence": "R3 有效 Top20 mock 在第二页网络返回前被暂停；lease/active 撤销，job/slot 标记失败，旧有效响应返回后各状态及历史计数原样。",
+      "condition": "使用完整有效 HTML mock 与内存 SQLite；未访问外网官网。"
+    },
+    {
+      "id": 5,
+      "point": "手动采集保持可用，暂停及重开不复活旧 writer",
+      "vote": "agree",
+      "evidence": "R3 暂停后 manual ShortMax writer 仍 renew 并成功 capture；重新开启后旧 ReelShort token 不能 capture。三种 scheduled 创建入口及 acquire→start 暂停竞态均拒绝新任务。",
+      "condition": "纯模块定向实跑；客户端操作回读由主侧独占。"
+    },
+    {
+      "id": 6,
+      "point": "新观测必须有每行读取时间，非法基线不产生假增长",
+      "vote": "agree",
+      "evidence": "R3 capture 四类非法时钟不改变旧库，board/backup validator/实际 backup CLI 拒绝缺时钟；15 类非法 baseline 排除，合法零增长和零基线正例通过。",
+      "condition": "旧未标记存储版本的时钟兼容保留，不把现代缺字段默认为保存时间。"
+    },
+    {
+      "id": 7,
+      "point": "小时增长能用引用重新计算并识别所选当前快照",
+      "vote": "agree",
+      "evidence": "R3 20/20 使用字段读取时间选择正确基线，暴露 baseline observation/snapshot/value 与 current snapshot；API、复制 Node24 的最终 runtime 只读 CLI、备份恢复后全部重算一致。",
+      "condition": "所有基线时钟与变化计数为显式合成样本；不证明真实 24h/168h 已积累。"
+    },
+    {
+      "id": 8,
+      "point": "SQLite 一致备份、流式 hash 与旧 V6 实际文件兼容",
+      "vote": "agree",
+      "evidence": "初版 V7 真 backup/restore CLI 仪器记录最大 1MiB chunk、无整库 readFile；真实 V6 隔离备份恢复通过。R3 只新增时钟 validator，其他 hash/stage/copy 代码只读 diff 相同。",
+      "condition": "2GiB 是上限契约；独立库为约 2.46MB，不宣称独立运行了满 2GiB。主侧 72.32MB 容量模型只作其自身模型证据。"
+    },
+    {
+      "id": 9,
+      "point": "恢复拒绝外来目标、校验复制后的 stage 并保留回退库",
+      "vote": "agree",
+      "evidence": "初版 V7 manifest 后源文件篡改拒绝，外来库哈希不变，最终 install 故障回滚原库、backup 并发 sentinel 不覆盖，pending/WAL/SHM 清理；R3 正常实际 CLI 再通过。",
+      "condition": "离线恢复，服务先停；不把运行中替换 SQLite 当支持功能。"
+    },
+    {
+      "id": 10,
+      "point": "源码和运行包可追溯，工程通过与发布条件分开",
+      "vote": "agree",
+      "evidence": "最终 R4 195 源文件和 48 映射文件逐个 SHA/bytes 核对；与实测 R3 仅客户端 CSV 变化，全部 backend/scripts/CMD 相同。",
+      "condition": "最终 CSV 下载/UI 由主侧验收；真实来源完整度、长时间增长和云端计划仍未通过，不授权发布。"
+    }
+  ],
+  "unresolved_P1_P2_in_assigned_backend_scope": [],
+  "evidence": [
+    {
+      "file": "v7-模块备份与状态实际验收.json",
+      "sha256": "bc733a4e8fefcb05589cdd9a78ac1e8f5cce292581766243835af46c70fc342e",
+      "passed": 11,
+      "failed": 0
+    },
+    {
+      "file": "v7-server1实际启停与计划状态.json",
+      "sha256": "29b2c29c59ea75c1bf875da9334c825182e0b606557ea7749799762dea9d8a7c",
+      "passed": 7,
+      "failed": 0
+    },
+    {
+      "file": "v7-r3定向独立实际验收.json",
+      "sha256": "5aea8c909fd97347fc92fa36bb2a9e28e3145d88ec72ded4acb0cd76eb2c065b",
+      "passed": 9,
+      "failed": 0
+    },
+    {
+      "file": "v7-r4最终包SHA定向核对.json",
+      "sha256": "d0ca21ee43559043c805ba547132bb32cce93837584f741007adcdae8939544c",
+      "status": "pass"
+    }
+  ],
+  "final_package": {
+    "source_manifest_sha256": "2df45c805207a7f6fc890dead202f92712d5c367ddef3f53246f90b63911e54d",
+    "runtime_manifest_sha256": "2a3a14bfa12e48c0ce90cd012d7b553f7925c589f26f0adc5f00dd5f9ba1918e",
+    "source_files": 195,
+    "mapped_files": 48,
+    "mapped_bytes": 7050529,
+    "physical_files_including_manifest": 49,
+    "physical_bytes_including_manifest": 7058568
+  },
+  "verification_boundaries": {
+    "same_machine_isolation": true,
+    "another_physical_PC": false,
+    "full_npm_first_install": false,
+    "real_official_source_fetches": 0,
+    "production_database": false,
+    "cloud_schedule": false,
+    "real_24h": false,
+    "real_168h": false,
+    "UI_or_CSV_download_by_this_agent": false,
+    "production_72MB_model_rebuilt": false
+  },
+  "release_acceptance": {
+    "passed": false,
+    "pending": [
+      "来源范围和各平台可比精确计数的实际条件",
+      "连续真实 24h/168h 基线与每日/每周成品榜单",
+      "新云端计划及最终 UI/CSV 实回读，均由主侧负责"
+    ],
+    "publication_or_GitHub_write_performed": false
+  },
+  "harness_errata": "v7-R3测试器纠正说明.json"
+}

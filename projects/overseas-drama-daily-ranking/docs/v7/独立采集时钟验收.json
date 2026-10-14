@@ -1,0 +1,135 @@
+{
+  "scope": "R5 collector clocks and final package only, before-valid 11 module / 7 service / 9 R3 tests inherited under unchanged SHA boundary",
+  "package": {
+    "source_manifest_sha256": "6c73a87b218dc92c18c3d0c73907604b136e586204b3a21b165eb856c9eb11a0",
+    "source_files": 195,
+    "runtime_manifest_sha256": "357d9485e3376c877c0a456fde95dad60294f28947e1ee3c0e071dc8f8c56572",
+    "mapped_files": 48,
+    "mapped_bytes": 7051463,
+    "manifest_bytes": 8039,
+    "physical_files_including_manifest": 49,
+    "physical_bytes_including_manifest": 7059502,
+    "changed_source_paths": [
+      "app/lib/platform-adapters.mjs",
+      "scripts/verify-source-depth.mjs"
+    ],
+    "changed_runtime_paths": [
+      "app/lib/platform-adapters.mjs"
+    ],
+    "store_scheduler_engine_backup_launchers_unchanged": true
+  },
+  "checks": [
+    {
+      "name": "R5 source/runtime SHA identity and exact incremental inheritance",
+      "status": "pass",
+      "detail": {
+        "source_manifest_sha256": "6c73a87b218dc92c18c3d0c73907604b136e586204b3a21b165eb856c9eb11a0",
+        "source_files": 195,
+        "runtime_manifest_sha256": "357d9485e3376c877c0a456fde95dad60294f28947e1ee3c0e071dc8f8c56572",
+        "mapped_files": 48,
+        "mapped_bytes": 7051463,
+        "manifest_bytes": 8039,
+        "physical_files_including_manifest": 49,
+        "physical_bytes_including_manifest": 7059502,
+        "changed_source_paths": [
+          "app/lib/platform-adapters.mjs",
+          "scripts/verify-source-depth.mjs"
+        ],
+        "changed_runtime_paths": [
+          "app/lib/platform-adapters.mjs"
+        ],
+        "store_scheduler_engine_backup_launchers_unchanged": true
+      }
+    },
+    {
+      "name": "NetShort pre-repair missing-clock negative control and actual engine capture with post-body completion clock",
+      "status": "pass",
+      "detail": {
+        "before_R5_missing_clock_reproduced": true,
+        "before_R5_capture_refused_and_old_meta_retained": true,
+        "R5_engine_capture_succeeded": true,
+        "top_rows": 20,
+        "header_at": "2026-10-15T12:00:00.000Z",
+        "body_finished_at": "2026-10-15T12:00:02.345Z",
+        "document_clock_applied_to_all_rows": true,
+        "real_source_fetches": 0
+      }
+    },
+    {
+      "name": "GoodShort page-primary and alternate clocks survive strict capture and current evidence refs",
+      "status": "pass",
+      "detail": {
+        "replayed_sanitized_pages": 3,
+        "unique_candidates": 36,
+        "distinct_primary_clocks": 3,
+        "save_delay_seconds": 90,
+        "all_primary_row_times_saved": true,
+        "alternate_page_clocks_preserved": true,
+        "top_rows": 20,
+        "rounded_metric_not_fake_growth": true
+      }
+    },
+    {
+      "name": "DramaBox checkpoint after partial identity work preserves old counter clocks on resume",
+      "status": "pass",
+      "detail": {
+        "checkpoint_cursor_before_resume": 4,
+        "checkpoint_candidates": 21,
+        "resume_no_catalogue_reread": true,
+        "unique_home_rows": 21,
+        "old_home_counter_clock": "2026-10-15T12:00:03.000Z",
+        "detail_identity_clock_is_separate": true,
+        "all_primary_and_identity_clocks_saved": true,
+        "unique_candidates": 52,
+        "top_rows": 20,
+        "synthetic_detail_language": "ENGLISH test identity control; not a live-source claim"
+      }
+    },
+    {
+      "name": "DramaBox old checkpoints without either homepage or per-row counter clock force safe fresh collection",
+      "status": "pass",
+      "detail": {
+        "incompatible_checkpoint_variants": 2,
+        "new_catalogue_and_homepage_reads": 2,
+        "old_missing_clocks_not_used": true,
+        "primary_row_clocks_complete": true,
+        "source_calls_all_mocked": true
+      }
+    },
+    {
+      "name": "Three saved catalogs pass final database reference and clock validation",
+      "status": "pass",
+      "detail": {
+        "records": 1386,
+        "storage_version": 7,
+        "netshort_goodshort_dramabox_metadata_present": true,
+        "reference_closure_and_required_clocks_valid": true
+      }
+    },
+    {
+      "name": "Final R5 pure Node24 read-only CLI resolves current evidence clocks for all three Top20s",
+      "status": "pass",
+      "detail": {
+        "Node": "24.19.0",
+        "Codex_or_npm_in_PATH": false,
+        "final_runtime_module_read": true,
+        "platforms": 3,
+        "top_rows_with_evidence_refs": 60,
+        "source_fetches": 0,
+        "global_fallback_fetch_attempts": 0,
+        "report": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v7_成品核心_20261015\\runtime-review\\r5data 采集时钟隔离\\R5采集时钟与引用CLI实回读.json"
+      }
+    }
+  ],
+  "passed": 7,
+  "failed": 0,
+  "synthetic_document_completion_clocks": true,
+  "sanitized_frozen_source_documents_replayed": true,
+  "real_source_network_requests": 0,
+  "production_database_used": false,
+  "shared_config_modified": false,
+  "source_modified": false,
+  "UI_used": false,
+  "actual_NetShort_live_retry_not_verified_by_this_agent": true,
+  "real_24h_168h_growth_not_verified": true
+}

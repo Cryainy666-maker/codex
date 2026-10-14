@@ -1,0 +1,28 @@
+{
+  "version": 6,
+  "evidence_note": "Original scalar results restored from the actual tool receipt in this same turn after a measurement filename collision. This is not a rerun. The original endpoint observations and source clocks were unchanged by these GET requests.",
+  "results": [
+    {
+      "path": "/api/owned/board",
+      "status": 200,
+      "bytes": 304999,
+      "ms": 65.3785,
+      "history_records": 5,
+      "rows": 20
+    },
+    {
+      "path": "/api/owned/history",
+      "status": 200,
+      "bytes": 155629,
+      "ms": 6.866900000000001,
+      "history_records": 5
+    }
+  ],
+  "full_observation_bytes": [
+    51682,
+    51682,
+    51795,
+    222,
+    225
+  ]
+}

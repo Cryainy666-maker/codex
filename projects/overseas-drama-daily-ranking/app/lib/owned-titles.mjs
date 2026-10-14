@@ -43,8 +43,11 @@ const titles={
  '6a63772975b2eafae30ae379':["My Sex Robot Has My Enemy's Face",'我的亲密机器人长着仇人的脸']
 };
 export function referenceTitle(row){
+ const goal=goalTitles[row.id];
+ if(goal&&goal.platform===row.platform&&goal.language===row.language&&goal.work_id===row.work_id&&titleIdentity(goal.original_title)===titleIdentity(row.original_title))return {title_zh:goal.title_zh,translation_status:'reference',translation_label:goal.needs_context_review?'中文参考译名（暂译待核对）':'中文参考译名'};
  const alias=multiTitles[row.id];
  if(alias&&alias.language===row.language&&titleIdentity(alias.original_title)===titleIdentity(row.original_title))return {title_zh:alias.title_zh,translation_status:'reference',translation_label:'中文参考译名'};
  const value=titles[row.work_id];
  return value&&row.language==='en'&&titleIdentity(value[0])===titleIdentity(row.original_title)?{title_zh:value[1],translation_status:'reference',translation_label:'中文参考译名'}:{title_zh:null,translation_status:'pending',translation_label:'中文名待核对'};
 }
+import goalTitles from './goal-titles.mjs';

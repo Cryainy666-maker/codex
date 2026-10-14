@@ -1,0 +1,105 @@
+{
+  "date": "2026-10-14T21:14:41.384Z",
+  "phase": "v7工程收口，整体目标active且暂不发布",
+  "main_votes": [
+    {
+      "id": 1,
+      "topic": "真实基线与覆盖",
+      "vote": "agree",
+      "independent_vote": "agree"
+    },
+    {
+      "id": 2,
+      "topic": "串行任务与恢复",
+      "vote": "agree",
+      "independent_vote": "agree"
+    },
+    {
+      "id": 3,
+      "topic": "手动最近1h入口",
+      "vote": "agree",
+      "independent_vote": "agree"
+    },
+    {
+      "id": 4,
+      "topic": "默认增长与不足",
+      "vote": "agree",
+      "independent_vote": "agree"
+    },
+    {
+      "id": 5,
+      "topic": "同口径与第一版来源范围",
+      "vote": "conditional",
+      "independent_vote": "conditional"
+    },
+    {
+      "id": 6,
+      "topic": "每周入口与含义",
+      "vote": "agree",
+      "independent_vote": "agree"
+    },
+    {
+      "id": 7,
+      "topic": "官方原片直达",
+      "vote": "agree",
+      "independent_vote": "agree"
+    },
+    {
+      "id": 8,
+      "topic": "独立日观测与细采",
+      "vote": "agree",
+      "independent_vote": "agree"
+    },
+    {
+      "id": 9,
+      "topic": "权限、暂停与权威库",
+      "vote": "agree",
+      "independent_vote": "agree"
+    },
+    {
+      "id": 10,
+      "topic": "一次端到端和发布门禁",
+      "vote": "agree",
+      "independent_vote": "agree"
+    }
+  ],
+  "joint_agreed": 9,
+  "total": 10,
+  "joint_rate": 0.9,
+  "release_ready": false,
+  "gate_skipped": false,
+  "builtin_effective_pass": 100,
+  "peer_extra_unique_pass": 22,
+  "independent_runtime_pass": [
+    11,
+    7,
+    9,
+    7
+  ],
+  "actual_new_manual_source": {
+    "source": "reelshort",
+    "candidates_discovered": 299,
+    "rankable": 200,
+    "links": 20,
+    "at": "2026-10-14T20:46:55.012Z"
+  },
+  "actual_net_rework": {
+    "candidates": 20,
+    "links": 20,
+    "at": "2026-10-14T21:05:34.202Z"
+  },
+  "historical_hour": {
+    "top": 20,
+    "zh_titles": 20,
+    "links": 20,
+    "at": "2026-10-14T18:14:35.195Z",
+    "csv_columns": 24,
+    "ref_and_counter_recomputed": 20
+  },
+  "pending": [
+    "首版可比整数来源集合与每源完整排名范围",
+    "真实连续24h/168h基线与桌面/CSV/链接联合验收",
+    "云端权威存储、新官方自动计划与持续无人值守"
+  ],
+  "next_iteration": "v8动态目录发现与GoodShort/DramaBox独立整数详情新通道，不跨旧约值基线"
+}

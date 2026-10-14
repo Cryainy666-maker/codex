@@ -8,7 +8,7 @@ import {OwnedStore} from '../app/lib/owned-store.mjs';
 import {acquireDataLock,resetInterrupted} from './local-data.mjs';
 const root=process.cwd(),dataDir=path.resolve(root,process.env.DRAMAPULSE_DATA_DIR||'data');
 await fs.mkdir(dataDir,{recursive:true});
-const dataLock=await acquireDataLock(dataDir),database=new DatabaseSync(dataLock.file);database.exec('PRAGMA journal_mode=WAL; CREATE TABLE IF NOT EXISTS ranking_state(key text PRIMARY KEY NOT NULL,value text NOT NULL)');resetInterrupted(database);
+const dataLock=await acquireDataLock(dataDir),database=new DatabaseSync(dataLock.file);database.exec('PRAGMA journal_mode=WAL; CREATE TABLE IF NOT EXISTS ranking_state(key text PRIMARY KEY NOT NULL,value text NOT NULL)');resetInterrupted(database,Date.now(),{preserveOfficialSchedule:true});
 const binding=sqliteBinding(database),store=new OwnedStore(binding);
 const platform=process.argv[2]||'all';if(platform!=='all'&&!SOURCES.some(s=>s.id===platform&&s.enabled))throw new Error('平台未接入');
 const job=await (platform==='all'?collectAllOwnedOnce(binding,{mode:'local'}):collectOwnedOnce(binding,{mode:'local',platform}));

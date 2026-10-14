@@ -1,0 +1,104 @@
+{
+  "checks": 24,
+  "passed": 24,
+  "results": [
+    {
+      "name": "official public paging produces 24 candidates with source display precision intact",
+      "passed": true
+    },
+    {
+      "name": "missing page or repeated first page cannot masquerade as a complete catalogue",
+      "passed": true
+    },
+    {
+      "name": "rounded display parsing records its original string and display step",
+      "passed": true
+    },
+    {
+      "name": "approximate or absent metrics never generate a numeric zero or synthetic hourly rate",
+      "passed": true
+    },
+    {
+      "name": "native popular-directory order survives snapshots sorted by identity",
+      "passed": true
+    },
+    {
+      "name": "NetShort rejects a recommendation list and a main-directory DOM mismatch",
+      "passed": true
+    },
+    {
+      "name": "same rounded values use deterministic stable identities and carry a tie flag",
+      "passed": true
+    },
+    {
+      "name": "ShortMax uses real DOM identity and only the matching public SSR data branch",
+      "passed": true
+    },
+    {
+      "name": "official first-episode URLs reject foreign hosts, later episodes and identity changes",
+      "passed": true
+    },
+    {
+      "name": "each cold seed is a real immutable platform capture and imports exactly once under concurrent reads",
+      "passed": true
+    },
+    {
+      "name": "all-source queue records independent failures and preserves each successful pointer",
+      "passed": true
+    },
+    {
+      "name": "all queue and single source APIs enforce the same writer and source boundaries",
+      "passed": true
+    },
+    {
+      "name": "ShortMax partial catalogue checkpoints do not publish an incomplete successful range",
+      "passed": true
+    },
+    {
+      "name": "initial imports do not create another observation when a real catalogue already exists",
+      "passed": true
+    },
+    {
+      "name": "per-work read times survive content reuse and determine the actual hourly interval",
+      "passed": true
+    },
+    {
+      "name": "a retracted test snapshot stays in audit history and cannot render or count as an accepted read",
+      "passed": true
+    },
+    {
+      "name": "a missing ShortMax first-episode href cannot silently shrink a complete homepage",
+      "passed": true
+    },
+    {
+      "name": "ReelShort existing real observations are not reseeded when the marker is missing",
+      "passed": true
+    },
+    {
+      "name": "an expired running child is retired atomically and the all-source queue continues",
+      "passed": true
+    },
+    {
+      "name": "a healthy child and a newer platform writer cannot be retired by an older parent",
+      "passed": true
+    },
+    {
+      "name": "opaque source counters and alternate display provenance get a new immutable content version",
+      "passed": true
+    },
+    {
+      "name": "identity verification clock alone does not alter the metric content version",
+      "passed": true
+    },
+    {
+      "name": "superseded partial or queued children cannot indefinitely block all-source updates",
+      "passed": true
+    },
+    {
+      "name": "an owned idle partial checkpoint can renew and continue even after its old lease expires",
+      "passed": true
+    }
+  ],
+  "synthetic_data": "isolated in-memory algorithm checks only",
+  "live_playback_claimed": false
+}

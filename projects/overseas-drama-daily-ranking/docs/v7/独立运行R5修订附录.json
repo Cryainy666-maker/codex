@@ -1,0 +1,91 @@
+{
+  "kind": "Appendix to v7最终十点独立工程评审.json; previous scoped evidence kept immutable",
+  "engineering_agreement": {
+    "agree": 10,
+    "total": 10,
+    "percent": 100
+  },
+  "scope_expansion": "Real main-side collection found an adapter clock wiring gap after previous store/runtime review. This appendix adds adapter-to-store verification; earlier synthetic store tests never proved live per-platform collection.",
+  "R5_actual_independent_evidence": {
+    "file": "v7-R5采集时钟独立增量验收.json",
+    "sha256": "8cc8ede4172fea5753f09fd601b76b8257deac31fb6e5cf4a8caa76268d75091",
+    "passed": 7,
+    "failed": 0,
+    "negative_control": "Frozen R4 NetShort adapter produces missing clocks, strict store rejects and retains old meta; same replay with R5 actual engine succeeds."
+  },
+  "affected_point_updates": [
+    {
+      "id": 6,
+      "point": "时钟严格性及采集器接线",
+      "status": "agree",
+      "details": "NetShort body-completion time is preserved through actual engine capture; GoodShort three primary/alternate page times map by source URL; DramaBox a persisted checkpoint with already-read four details retains old homepage count time and separate identity time; two missing-clock checkpoint shapes restart fresh collection."
+    },
+    {
+      "id": 7,
+      "point": "来源时钟及原文引用可回读",
+      "status": "agree",
+      "details": "Final R5 runtime with copied Node24 resolves all 60 current Top20 evidence refs for Net/Good/Drama from isolated SQLite; row/evidence/source clocks agree. Unknown and rounded sources retain null growth; R3 exact-growth baseline proof is inherited unchanged."
+    },
+    {
+      "id": 10,
+      "point": "R5成品包与文档增量可追溯",
+      "status": "agree",
+      "details": "Before final documentation adjustment: 195 source SHA and 48 mapped runtime SHA exact. Only platform-adapters plus verify-source-depth changed from R4; store/scheduler/engine/backup/CMD/client unchanged. Later frozen manifest changes README only, content SHA matches; 194 other sources match tested R5."
+    }
+  ],
+  "inherited_reports": [
+    "v7-模块备份与状态实际验收.json",
+    "v7-server1实际启停与计划状态.json",
+    "v7-r3定向独立实际验收.json",
+    "v7-r4最终包SHA定向核对.json"
+  ],
+  "runtime_R5_before_final_doc_reassembly": {
+    "source_manifest_sha256": "6c73a87b218dc92c18c3d0c73907604b136e586204b3a21b165eb856c9eb11a0",
+    "source_files": 195,
+    "runtime_manifest_sha256": "357d9485e3376c877c0a456fde95dad60294f28947e1ee3c0e071dc8f8c56572",
+    "mapped_files": 48,
+    "mapped_bytes": 7051463,
+    "manifest_bytes": 8039,
+    "physical_files_including_manifest": 49,
+    "physical_bytes_including_manifest": 7059502,
+    "changed_source_paths": [
+      "app/lib/platform-adapters.mjs",
+      "scripts/verify-source-depth.mjs"
+    ],
+    "changed_runtime_paths": [
+      "app/lib/platform-adapters.mjs"
+    ],
+    "store_scheduler_engine_backup_launchers_unchanged": true
+  },
+  "documentation_only_update": {
+    "final_source_manifest_sha256": "5a514b134b8ad3cb7a926b281146ad5414dd7b11b1576fa03d9c2e378b9584ad",
+    "source_files": 195,
+    "changed_paths": [
+      "README.md"
+    ],
+    "README_bytes": 8622,
+    "README_sha256": "98f87857200adf61a4665ff6714764bff23b6066335eaae9296f75fb4bd42990",
+    "other_194_source_entries_identical_to_tested_R5": true,
+    "final_canonical_text_CMD_reassembled_package_owned_by_main": true,
+    "final_reassembled_artifact_not_independently_hashed_by_this_agent": true
+  },
+  "unresolved_P1_P2_in_assigned_R5_scope": [],
+  "release_acceptance": {
+    "passed": false,
+    "production_24h_168h_baselines": false,
+    "full_platform_catalogue_completeness": false,
+    "cloud_schedule_or_deployment_by_this_agent": false,
+    "NetShort_live_retry_receipt": "Main reported OUT7/NetShort真实重试回执.json; exact absolute path not resolved or read by this agent, so no independent live verification is counted",
+    "source_live_status_not_inferred_from_offline_fixture": true,
+    "publication_or_GitHub_write_by_this_agent": false
+  },
+  "boundaries": {
+    "same_machine_isolation": true,
+    "real_source_fetches": 0,
+    "production_DB": false,
+    "shared_PATH_or_account_config_modified": false,
+    "source_modified": false,
+    "UI_or_browser": false,
+    "another_PC_or_full_npm_install": false
+  }
+}
