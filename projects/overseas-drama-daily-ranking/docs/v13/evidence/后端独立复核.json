@@ -1,0 +1,34 @@
+{
+  "review_scope": "Manju Top5 backend independent component review, through frozen R3 only",
+  "R2_sha256": "3675b3b64efd0128500fb817dc6045a2fec36a81c154bdb5220e80af1dc7e003",
+  "R3_sha256": "0a1ebf548027dc71771d4016786c4b24f0d45629a15d58665c265f8b148c93af",
+  "raw_fixture_sha256": "5931c588596ef0844333c7af6f76a6cc7cc9729e27d0ebe53956fdfceefee188",
+  "interface_r2_contract_sha256": "f735708428e5260ade9beea5f06127f91b19b323fb880294f3f15531992aed4e",
+  "actual_scope": {"source_HTTP":0,"shared_source_writes":0,"real_DB_access":0,"browser_or_account_operations":0,"actual_Sites_or_local_server_integration":false,"test_binding":"independently written Node SQLite D1-style wrapper with batch/stop/token fault injection"},
+  "evidence": {
+    "R2_inputs":"R2-INPUT-MANIFEST.json",
+    "R2_independent_results":"independent-r2-results.json",
+    "R2_actual_failure":"retry-after-overflow-reproduction.json",
+    "R3_targeted_results":"independent-r3-cooldown-results.json",
+    "R2_unaffected_evidence":"19 independent core scenarios passed; does not include failed overflow scenario or author13 tests",
+    "R3_evidence":"12 actual targeted independent scenarios passed: numeric/date overflow boundaries, normal429,403, provider-wide repeat suppression, normal successful publication and read-only GET",
+    "inheritance_boundary":"R2/R3 full file diff inspected: added bounded retry-delay/deadline helpers and their clock arithmetic calls only. Four imported dependencies exact R2 SHA. R3 does not alter normalization, raw evidence validation, authorization, source route, links, or other storage contracts."
+  },
+  "finding_resolution": {
+    "priority":"P2",
+    "original":"Safe-integer seconds overflowed after *1000; stored unsafe until ignored, yielding a second source request after21s",
+    "R3_result":"Huge supported numeric value safely clamps to24h; unsafe/non-numeric overflow keeps10min; all until values safe and Date-representable. At+21s cross-board request remains429 and mock source calls stay1.",
+    "state":"closed_on_R3"
+  },
+  "per_item_review_conclusions": [
+    {"item":"Authorized manual-only source access","reviewer":"Agree with the contract at least90% in substance: default/invalid-service/missing owner ID blocked; cross/null Origin blocked; no schedule/page/size/URL override. Owner oai headers depend on a trusted upstream and localPreview must remain explicit.","state":"component_passed_upstream_identity_condition_remains"},
+    {"item":"Exact Top5 public route and evidence","reviewer":"Agree at least90% in substance: one anonymous public rank GET page1size5, zero detail requests; real saved five rows/counters exactly retained, no old screenshot fallback. Raw evidence and integrity hashes independently recomputed; corrupted raw/rows rejected.","state":"passed"},
+    {"item":"Date, period and missing history","reviewer":"Agree at least90% in substance: NY30-day date-string window is a request boundary, publisher source day is not relabeled NY, unknown statistics timezone staysnull, hourly and weekly results not fabricated; an unsaved date stays empty.","state":"passed"},
+    {"item":"Failure preservation and provider cooldown","reviewer":"Agree at least90% in substance after R3: same-date rollback/reduction/bad scope keeps previous raw success.403=1h,429 valid Retry-After bounded10min–24h, global provider limit cannot be bypassed by switching boards; original overflow P2 closed by actual replay.","state":"passed_after_repair"},
+    {"item":"Writer ownership and cancellation","reviewer":"Agree at least90% in substance: changed token/expired lease cannot commit; stop at pre-batch or mid-batch refuses late writes and rolls back snapshot/status mutations. Root integration with actual cancellable fetcher remains outside this component scope.","state":"component_passed_integration_pending"},
+    {"item":"GET read-only and separate link decoration","reviewer":"Agree at least90% in substance: cold/warm GET zero SQL writes and zero source reads; optional mapping/cache errors make links pending, not source failure. Source ID is not guessed/decoded; exact saved identity+E1 cache yields official entry, membership/search/wrong-version alternatives staynull.","state":"passed"},
+    {"item":"Remaining integration boundaries","reviewer":"Agree at least90% in substance that real eight-board acceptance, UI/router, backup/restore schema validation, physical30day cleanup and R4 are not established by this review. This is an agreed gap, not a passed feature.","state":"explicitly_not_tested"}
+  ],
+  "consensus_rule":"Each substantive conclusion requires root/buddy agreement independently; test counts or pass percentage are not the90% consensus criterion. The reviewer has stated their conclusions; root confirmation is separate.",
+  "next_boundary":"Author is preparing R4 sync backup Core independently. No R4 or product integration approval is implied. Retention prototype remains frozen and paused."
+}

@@ -1,5 +1,6 @@
 import {calendarPeriod,calendarDate,shiftCalendarDate,calendarMidnight,weekMonday,calendarWeek,observationReadingBounds,boundaryObservationEligible,pickCalendarObservations,calendarGrowth,CALENDAR_POLICY,CALENDAR_TIMEZONE,BOUNDARY_TOLERANCE_MS} from './calendar-period.mjs';
 import {renderBoardModel} from './owned-store.mjs';
+import {retentionWindow,retentionSelection} from './retention-window.mjs';
 const MAX_METADATA=20000,PAGE=256,MAX_CANDIDATES=128;
 const summary=o=>o?{id:o.id,snapshot_id:o.snapshot_id,observed_at:o.observed_at,at_ms:o.at_ms,field_start_at:new Date(observationReadingBounds(o).min_ms).toISOString(),field_end_at:new Date(observationReadingBounds(o).max_ms).toISOString()}:null;
 const stable=map=>JSON.stringify([...map].sort(([a],[b])=>a.localeCompare(b)));
@@ -71,7 +72,7 @@ async function nearest(store,platform,boundary){
 }
 export async function calendarBoard(store,platform,{kind='day',date,weekStart,timezone=CALENDAR_TIMEZONE,at=Date.now(),search='',language='all',content='all',limit=20}={}){
  if(kind==='week'&&weekStart!==undefined&&weekMonday(weekStart)!==weekStart)throw new Error('week_start必须为周一');
- const period=calendarPeriod({kind,date:kind==='week'?weekStart:date,timezone,at}),revision=await store.raw('own:projection-revision:'+platform),metadata=await calendarMetadata(store,platform,period.start_ms,period.end_ms+BOUNDARY_TOLERANCE_MS);
+ const retention=retentionSelection({kind,date:kind==='week'?weekStart:date,at}),period=calendarPeriod({kind,date:kind==='week'?weekStart:date,timezone,at}),revision=await store.raw('own:projection-revision:'+platform),metadata=retention.rank_allowed?await calendarMetadata(store,platform,period.start_ms,period.end_ms+BOUNDARY_TOLERANCE_MS):[];
  const start=period.future?null:await firstValidated(store,metadata.filter(o=>metaBoundary(o,period.start_ms,at)),period.start_ms,at);
  const end=period.future?null:period.ongoing?await latestValidated(store,metadata.filter(o=>!o.invalid_reason&&Number.isFinite(o.min_ms)&&Number.isFinite(o.max_ms)&&o.min_ms>=period.start_ms&&o.max_ms<period.end_ms&&o.at_ms<=at),period,at):await firstValidated(store,metadata.filter(o=>metaBoundary(o,period.end_ms,at)),period.end_ms,at);
  const picked=pickCalendarObservations([start,end].filter((o,i,a)=>o&&a.findIndex(v=>v?.id===o.id)===i),period,at),meta=await store.get('own:meta:'+platform);
@@ -83,10 +84,12 @@ export async function calendarBoard(store,platform,{kind='day',date,weekStart,ti
  const model=endpointModel?{...endpointModel,decorated}:empty;
  const result=renderBoardModel(model,{sort:kind,search,language,content,limit,history:await store.history(platform)});
  const missing_boundaries=[...(!start?['start']:[]),...(!end?['end']:[])],nearest_samples={};
- for(const side of missing_boundaries)nearest_samples[side]=await nearest(store,platform,side==='start'?period.start_ms:period.end_ms);
+ for(const side of missing_boundaries)if(retention.rank_allowed)nearest_samples[side]=await nearest(store,platform,side==='start'?period.start_ms:period.end_ms);
  const calendar={...period,policy:CALENDAR_POLICY,measurement_label:'日历边界采样增长',official_calendar_exact:false,state:period.future?'future':period.ongoing?'in_progress':'completed',boundary_samples_complete:!!start&&!!end&&start.id!==end.id,missing_boundaries,reasons:picked.reasons,start:summary(start),end:summary(end),nearest_samples,cohort:{basis:'end_observation_snapshot',observation_id:end?.id||null,snapshot_id:end?.snapshot_id||null,scope_version:end?.coverage?.scope_version||null,candidate_count:endpointModel?.snapshot.rows.length||0,sampled_at:end?.observed_at||null},latest_age_seconds:picked.latest_age_seconds,needs_update:picked.needs_update,classification_basis:'current_verified_registry',source_statistics_updated_at:null};
  if(!end)result.baseline_status=period.future?'所选纽约日历周期尚未开始':period.ongoing?'本周期尚无完整结束观测；当前采集不能补回过去零点':'缺少美东结束零点后10分钟内的完整观测';
  else if(!start)result.baseline_status='缺少美东起始零点后10分钟内的完整观测';
+ calendar.retention={state:retention.state,policy:retention.window.policy,from_date:retention.window.from_date,to_date:retention.window.to_date,rank_allowed:retention.rank_allowed,full_period_retained:retention.full_period_retained};
+ if(!retention.rank_allowed){calendar.reasons=[...retention.reasons];result.baseline_status=retention.reasons.join('；');}
  result.calendar=calendar;result.ranking_completeness={...result.ranking_completeness,period_ended:period.complete,boundary_samples_complete:calendar.boundary_samples_complete,complete_sampled_scope_top20:calendar.boundary_samples_complete&&result.ranking_completeness.complete_captured_scope_top20,official_calendar_exact:false};
  result.comparison={...result.comparison,kind:'calendar',hours:period.hours,policy:CALENDAR_POLICY,tolerance_minutes:10,complete_top20:result.ranking_completeness.complete_sampled_scope_top20};result.coverage=end?.coverage||null;
  if(await store.raw('own:projection-revision:'+platform)!==revision)throw new Error('观测在读取中变化，请刷新日历榜');
@@ -95,15 +98,15 @@ export async function calendarBoard(store,platform,{kind='day',date,weekStart,ti
 }
 export async function calendarAvailability(store,platform,{from,to,timezone=CALENDAR_TIMEZONE,at=Date.now()}={}){
  if(timezone!==CALENDAR_TIMEZONE)throw new Error('日历时区无效');
- const today=calendarDate(at);from=from||today.slice(0,8)+'01';to=to||shiftCalendarDate(shiftCalendarDate(from,32).slice(0,8)+'01',-1);
+ const window=retentionWindow(at);from=from||window.from_date;to=to||window.to_date;
  const start=calendarMidnight(from),end=calendarMidnight(shiftCalendarDate(to,1)),days=Math.round((Date.parse(to+'T00:00Z')-Date.parse(from+'T00:00Z'))/86400000)+1;
  if(!Number.isSafeInteger(days)||days<1||days>62)throw new Error('日历索引每次最多查询62天');
- const revision=await store.raw('own:projection-revision:'+platform),metadata=await calendarMetadata(store,platform,start,end+BOUNDARY_TOLERANCE_MS),dates=[],weeks=new Set();
+ const revision=await store.raw('own:projection-revision:'+platform),retainedStart=Math.max(start,window.from_ms),retainedEnd=Math.min(end,window.until_ms),metadata=retainedStart<retainedEnd?await calendarMetadata(store,platform,retainedStart,retainedEnd+BOUNDARY_TOLERANCE_MS):[],dates=[],weeks=new Set();
  for(let i=0;i<days;i++){
   const date=shiftCalendarDate(from,i),period=calendarPeriod({date,at}),count=metadata.filter(o=>o.max_ms>=period.start_ms&&o.max_ms<period.end_ms&&o.at_ms<=at&&!o.invalid_reason).length;
-  dates.push({date,state:period.future?'future':period.ongoing?'in_progress':'completed',saved_observation_count:count,start_boundary_candidate_count:metadata.filter(o=>metaBoundary(o,period.start_ms,at)).length,end_boundary_candidate_count:metadata.filter(o=>metaBoundary(o,period.end_ms,at)).length,verification:'metadata_candidates_only',complete_ranking_verified:false});weeks.add(weekMonday(date));
+  const retained=retentionSelection({date,at});dates.push({date,state:retained.state==='available'?(period.ongoing?'in_progress':'completed'):retained.state,saved_observation_count:retained.rank_allowed?count:0,start_boundary_candidate_count:retained.rank_allowed?metadata.filter(o=>metaBoundary(o,period.start_ms,at)).length:0,end_boundary_candidate_count:retained.rank_allowed?metadata.filter(o=>metaBoundary(o,period.end_ms,at)).length:0,verification:'metadata_candidates_only',complete_ranking_verified:false});weeks.add(weekMonday(date));
  }
  if(await store.raw('own:projection-revision:'+platform)!==revision)throw new Error('日历索引在读取中变化，请重试');
- return {timezone,policy:CALENDAR_POLICY,from,to,max_range_days:62,uses_all_formal_history:true,recent_limit_applied:false,dates,weeks:[...weeks].map(date=>({week_start:date,week:calendarWeek(date)})),candidate_notice:'仅提示保存的观测及边界候选；选择日榜/周榜后再完整校验，不保证可排名。'};
+ return {timezone,policy:CALENDAR_POLICY,from,to,max_range_days:62,retention:window,uses_all_formal_history:true,recent_limit_applied:false,dates,weeks:[...weeks].map(date=>({week_start:date,week:calendarWeek(date),retention_state:retentionSelection({kind:'week',date,at}).state})),candidate_notice:'仅提示最近30个美东自然日内保存的观测及边界候选；过期与未采集分开。选择日榜/周榜后再完整校验，不保证可排名。'};
 }
 

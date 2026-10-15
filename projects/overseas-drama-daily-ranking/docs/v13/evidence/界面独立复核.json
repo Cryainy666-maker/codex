@@ -1,0 +1,147 @@
+{
+  "reviewer": "/root/v13_media_review",
+  "created_at": "2026-10-15T12:55:32.729Z",
+  "freeze_manifest_sha256": "750e3678c2cd1602aa642886d803fc596623c6614f4832b06aee2632f0fdb6c5",
+  "verified_files": 251,
+  "tested_topfive_sha256": "9472a92ee19c5b7ae7ef65c950a2457c89c2c4d856e0eafe92253222d11665b8",
+  "changes_from_r4": [
+    "app/TopFiveDashboard.tsx"
+  ],
+  "source_network_requests": 0,
+  "browser_used": false,
+  "real_database_opened": false,
+  "SOURCE_modified": false,
+  "method": "Actual frozen handlers/effects transpiled with TypeScript into a deterministic hook-state model. Requests, timers, Blob download and anchor are mocked. This is source-control-flow evidence, not rendered React DOM/browser timing evidence.",
+  "results": [
+    {
+      "name": "Signed same-selection fix preserves loaded rows and pending-load completion",
+      "passed": true,
+      "evidence": {
+        "same_board_no_op": true,
+        "same_date_no_op": true,
+        "pending_request_not_invalidated": true
+      }
+    },
+    {
+      "name": "Slow prior board cannot replace a faster newly selected board or metric",
+      "passed": true,
+      "evidence": {
+        "no_cross_board_results": true,
+        "current_metric": "collection"
+      }
+    },
+    {
+      "name": "Slow prior date cannot replace currently selected date",
+      "passed": true,
+      "evidence": {
+        "no_cross_date_results": true
+      }
+    },
+    {
+      "name": "Mount, second timer and date selection issue only saved-data GETs; writer POST requires explicit refresh",
+      "passed": true,
+      "evidence": {
+        "automatic_source_POSTs": 0,
+        "explicit_writer_POSTs": 1
+      }
+    },
+    {
+      "name": "Read-only user refresh performs a GET and no source POST",
+      "passed": true,
+      "evidence": {
+        "source_POSTs": 0
+      }
+    },
+    {
+      "name": "Search export uses current filtered rows, current metric/date and safe CSV quoting",
+      "passed": true,
+      "evidence": {
+        "filtered_rows": 1,
+        "export_matches_selected_metric": true,
+        "formula_prefix_escaped": true,
+        "quoted_text_escaped": true
+      }
+    },
+    {
+      "name": "New York midnight independently updates 30-day controls and clamps expired selection with only saved-data GET",
+      "passed": true,
+      "evidence": {
+        "new_york_midnight_rolls": true,
+        "no_automatic_source_capture": true,
+        "intermediate_mixed_render_observed": false
+      }
+    },
+    {
+      "name": "Hosted/local page and API dispatch stay separated and direct-link rendering uses verified outward field",
+      "passed": true,
+      "evidence": {
+        "routes": [
+          "app/page.tsx",
+          "app/radar/page.tsx",
+          "app/publisher/page.tsx",
+          "standalone/main.tsx",
+          "scripts/local-server.mjs",
+          "app/api/[...slug]/route.ts"
+        ],
+        "static_dispatch_verified": true,
+        "no_source_HTTP_or_browser_run": true
+      }
+    },
+    {
+      "name": "Failed bootstrap is recoverable by an explicit overview GET and board reads cannot erase connection error",
+      "passed": true,
+      "evidence": {
+        "manual_GET_recovery": true,
+        "board_does_not_swallow_connection_error": true,
+        "no_source_POST": true
+      }
+    },
+    {
+      "name": "Slow obsolete connection result or error cannot replace the latest permissions/connection state",
+      "passed": true,
+      "evidence": {
+        "latest_connection_wins": true,
+        "obsolete_error_ignored": true
+      }
+    },
+    {
+      "name": "Connection cleanup revokes an in-flight connection ticket before completion",
+      "passed": true,
+      "evidence": {
+        "unmounted_connection_ignored": true
+      }
+    },
+    {
+      "name": "Same New York day timer checks do not cause rerenders or reads",
+      "passed": true,
+      "evidence": {
+        "same_day_rerenders": 0,
+        "same_day_extra_reads": 0
+      }
+    }
+  ],
+  "findings": [],
+  "resolved_findings": [
+    "Same active platform/date clicks are no-ops; pending GET is not invalidated without replacement.",
+    "Initial overview failure has an explicit GET reconnect entry; separate connection error is retained until successful reconnect.",
+    "Selection result key hides previous-date snapshot in every modeled intermediate midnight-clamp render; export derives from matching snapshot."
+  ],
+  "contracts_reviewed": {
+    "routes_home_publisher_topfive_radar_growth": true,
+    "local_and_hosted_API_dispatch_separate": true,
+    "automatic_requests_GET_only": true,
+    "source_capture_explicit_POST_only": true,
+    "read_only_refresh_GET_only": true,
+    "stale_board_date_and_connection_responses_guarded": true,
+    "date_window_new_york_30_days": true,
+    "CSV_current_filtered_view_and_metric": true,
+    "verified_entry_field_only_and_pending_links_honest": true
+  },
+  "substantive_agreement": "At least 90 percent per independently stated scoped conclusion, based on exact code and executed flow challenges; not a count-based pass ratio.",
+  "limitations": [
+    "Backend extraction/storage/permissions and actual official links are independently reviewed elsewhere; UI review relies on its outward contract.",
+    "Primary must verify the built UI in a real browser; no browser use is claimed here.",
+    "No physical retention cleanup or full-goal completion/publication claim."
+  ],
+  "verdict": "PASS for exact r5 TopFive source flows and specified routing delta, with browser execution remaining separate."
+}

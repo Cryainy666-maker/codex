@@ -43,8 +43,10 @@ function validatePlayback(e,subject){
  if(!sampled&&e.review_method!==undefined&&e.review_method!=='reviewed_interval')fail('旧区间证据不能伪装新抽样格式');
  const orientations=[],visuals=[],narratives=[];
  for(const sample of e.playback.samples){const validTime=sampled?finite(sample.at_seconds)&&sample.at_seconds>=0&&sample.at_seconds<e.playback.duration_seconds&&sample.start_seconds===undefined&&sample.end_seconds===undefined:finite(sample.start_seconds)&&finite(sample.end_seconds)&&sample.start_seconds>=0&&sample.end_seconds>sample.start_seconds;
-  if(!object(sample)||!validTime||!HASH.test(sample.frame_sha256||'')||!HASH.test(sample.review_sha256||'')||!['photoreal_human_style','animation','mixed_or_unclear'].includes(sample.visual_medium)||!['narrative_drama','non_narrative'].includes(sample.narrative_kind)||!nonempty(sample.visual_basis)||!nonempty(sample.narrative_basis))fail('播放样本缺少真实点位/区间、帧/审阅记录或叙事形态依据');orientations.push(geometryOrientation(sample.geometry,time(e.verified_at)));visuals.push(sample.visual_medium);narratives.push(sample.narrative_kind);}
- const orientation=orientations.includes('unknown')?'unknown':new Set(orientations).size>1?'mixed':orientations[0],visual_medium=new Set(visuals).size>1?'mixed_or_unclear':visuals[0],narrative_kind=narratives.every(v=>v==='narrative_drama')?'narrative_drama':'non_narrative';
+  if(!object(sample)||!validTime||!HASH.test(sample.frame_sha256||'')||!HASH.test(sample.review_sha256||'')||!['photoreal_human_style','animation','mixed_or_unclear'].includes(sample.visual_medium)||!(sampled?['narrative_drama','non_narrative','unknown']:['narrative_drama','non_narrative']).includes(sample.narrative_kind)||!nonempty(sample.visual_basis)||!nonempty(sample.narrative_basis))fail('播放样本缺少真实点位/区间、帧/审阅记录或叙事形态依据');orientations.push(geometryOrientation(sample.geometry,time(e.verified_at)));visuals.push(sample.visual_medium);narratives.push(sample.narrative_kind);}
+ // A sampled frame can establish visual style and geometry without establishing a story.
+ // Unknown never becomes a positive narrative decision; explicit negative evidence stays negative.
+ const orientation=orientations.includes('unknown')?'unknown':new Set(orientations).size>1?'mixed':orientations[0],visual_medium=new Set(visuals).size>1?'mixed_or_unclear':visuals[0],narrative_kind=narratives.includes('non_narrative')?'non_narrative':narratives.includes('unknown')?'unknown':'narrative_drama';
  return {orientation,visual_medium,narrative_kind};
 }
 function validateEvidence(e,subject,verifiedAt){

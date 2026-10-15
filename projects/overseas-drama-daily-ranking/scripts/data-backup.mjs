@@ -12,6 +12,7 @@ import {decodeBoundedSync} from '../app/lib/bounded-json-node.mjs';
 import {inspectChunk} from '../app/lib/bounded-json-core.mjs';
 import {chunkOwnerKey,protectedLogicalKey,logicalPlatform} from '../app/lib/projection-integrity.mjs';
 import {CHANNEL as GOODSHORT_API_CHANNEL,apiPageKey,validateGoodshortApiGroupCore} from '../app/lib/goodshort-api-schema.mjs';
+import {validateManjuSnapshotCore} from '../app/lib/manju-top5.mjs';
 import {SOURCES} from '../app/lib/source-registry.mjs';
 import {assertSavedSchedule} from '../app/lib/schedule-policy.mjs';
 import {SCENE_KIND,deriveSceneArchiveCore,validateSceneArchiveCore,sceneReferenceIdentity,validateSceneReferencePair} from '../app/lib/sceneweaver-schema.mjs';
@@ -38,12 +39,13 @@ export function validateDatabase(file){
    if(value.count_index_ref){const index=get(value.count_index_ref),{hash:stored,...core}=index;if(index.version!==9||index.kind!=='count-index-v1'||index.snapshot_id!==id||index.platform!==value.platform||index.fingerprint!==value.fingerprint||index.row_identity_hash!==value.row_identity_hash||stored!==hashJson(core)||value.count_index_ref!=='own:count-index:'+value.platform+':'+stored||hashJson(index.rows)!==hashJson(rows.map(row=>({id:row.id,rank_eligible:row.rank_eligible!==false,counter:row.counter}))))throw new Error('备份计数索引与快照内容不一致');}
    return {...value,rows};
   }
-  let records=0,hasMeta=false,hasProjectProgress=false,storageVersion=6,scheduleConfigVersion=null;
+  let records=0,hasMeta=false,hasProjectProgress=false,hasPublisher=false,storageVersion=6,scheduleConfigVersion=null;
   for(const item of db.prepare('SELECT key,value FROM ranking_state').iterate()){
    let physicalValue;try{physicalValue=JSON.parse(item.value);}catch{throw new Error('备份记录不是有效JSON');}records++;
    if(item.key.startsWith('own:chunk9:')){const match=item.key.match(/^(own:chunk9:[a-f0-9]{64}:)(leaf|concat):([a-f0-9]{64})$/);if(!match)throw new Error('备份物理分块键无效');const checked=inspectChunk(physicalValue,{key:item.key,hash:physicalValue?.hash,bytes:physicalValue?.bytes,logical_bytes:physicalValue?.logical_bytes},match[1]);if(hash(checked.bytes)!==physicalValue.hash)throw new Error('备份物理分块哈希无效');storageVersion=9;continue;}
    if(physicalValue?.storage_version===9)storageVersion=9;
    const value=logical(item.key,physicalValue);
+   if(item.key.startsWith('manju5:snapshot:')){validateManjuSnapshotCore(value,item.key,{hashJSON:hashJson,hashBytes:hash});hasPublisher=true;}
    if(item.key==='own:official:schedule')scheduleConfigVersion=assertSavedSchedule(value).version;
    if(value?.storage_version!==undefined){if(value.storage_version!==7)throw new Error('备份含未知存储版本');storageVersion=Math.max(storageVersion,7);}
    if(SOURCES.some(source=>item.key==='own:meta:'+source.id)){if(item.key!=='own:meta:'+value.platform)throw new Error('备份来源meta身份不一致');hasMeta=true;if(value.platform==='sceneweaver'){const identity=sceneReferenceIdentity(value);if(identity)validateSceneReferencePair(identity,get('own:observation:sceneweaver:'+identity.observation_id),snapshot(identity.snapshot_id));}else{if(value.current_snapshot_id)snapshot(value.current_snapshot_id);if(value.current_observation_id)get('own:observation:'+value.platform+':'+value.current_observation_id);}}
@@ -88,7 +90,7 @@ export function validateDatabase(file){
    }
    if(item.key.startsWith('own:observations:')&&Array.isArray(value))for(const index of value)if(index.index_only)get('own:observation:'+item.key.slice('own:observations:'.length)+':'+index.id);
   }
-  if(!hasMeta&&!hasProjectProgress)throw new Error('数据库尚无本项目独立记录');return {records,storage_version:storageVersion,schedule_config_version:scheduleConfigVersion,application_version:scheduleConfigVersion===8?12:11};
+  if(!hasMeta&&!hasProjectProgress&&!hasPublisher)throw new Error('数据库尚无本项目独立记录');return {records,storage_version:storageVersion,schedule_config_version:scheduleConfigVersion,application_version:hasPublisher?13:scheduleConfigVersion===8?12:11};
  }finally{db.close();}
 }
 async function absent(file){try{await fs.lstat(file);return false;}catch(e){if(e.code==='ENOENT')return true;throw e;}}
@@ -108,11 +110,11 @@ export async function restoreData(dataDir,input){
  try{
   const from=path.resolve(input);if((await fs.realpath(from))===lock.file)throw new Error('恢复来源不能是当前数据库');if((await fs.stat(from)).size>MAX_BACKUP_BYTES)throw new Error('当前备份和恢复上限为2GiB');
   const m=JSON.parse(await fs.readFile(from+'.manifest.json','utf8'));
-  if(m.format!=='dramapulse-sqlite-backup-v1'||![6,7,8,9,11,12].includes(m.application_version)||m.minimum_reader_version!==undefined&&(!Number.isInteger(m.minimum_reader_version)||m.minimum_reader_version>12)||m.application_version===12&&(m.minimum_reader_version!==12||m.schedule_config_version!==8)||!Number.isSafeInteger(m.bytes)||m.bytes<1||m.bytes>MAX_BACKUP_BYTES||!Number.isSafeInteger(m.records)||!/^[a-f0-9]{64}$/.test(m.sha256))throw new Error('备份版本、长度或哈希格式校验失败');
+  if(m.format!=='dramapulse-sqlite-backup-v1'||![6,7,8,9,11,12,13].includes(m.application_version)||m.minimum_reader_version!==undefined&&(!Number.isInteger(m.minimum_reader_version)||m.minimum_reader_version>13)||m.application_version===12&&(m.minimum_reader_version!==12||m.schedule_config_version!==8)||m.application_version===13&&m.minimum_reader_version!==13||!Number.isSafeInteger(m.bytes)||m.bytes<1||m.bytes>MAX_BACKUP_BYTES||!Number.isSafeInteger(m.records)||!/^[a-f0-9]{64}$/.test(m.sha256))throw new Error('备份版本、长度或哈希格式校验失败');
   if(!await absent(lock.file))validateDatabase(lock.file);
   stagedBase=staged=path.join(lock.dir,'restore-pending-'+randomUUID()+'.sqlite');await fs.copyFile(from,staged,constants.COPYFILE_EXCL);
   if((await fs.stat(staged)).size!==m.bytes||await hashFile(staged)!==m.sha256)throw new Error('备份长度或哈希校验失败');
-  const checks=validateDatabase(staged);if(m.records!==checks.records||m.application_version===6&&checks.storage_version!==6||m.application_version>=7&&m.storage_version!==checks.storage_version||checks.schedule_config_version===8&&(m.application_version!==12||m.schedule_config_version!==8)||m.application_version===12&&checks.schedule_config_version!==8)throw new Error('备份记录数量、计划或存储版本校验失败');
+  const checks=validateDatabase(staged);if(m.records!==checks.records||m.application_version===6&&checks.storage_version!==6||m.application_version>=7&&m.storage_version!==checks.storage_version||checks.schedule_config_version===8&&(![12,13].includes(m.application_version)||m.schedule_config_version!==8)||m.application_version===12&&checks.schedule_config_version!==8||checks.application_version===13&&m.application_version!==13||m.application_version===13&&checks.application_version!==13)throw new Error('备份记录数量、计划或存储版本校验失败');
   const prepared=new DatabaseSync(staged);try{resetInterrupted(prepared);prepared.exec('PRAGMA wal_checkpoint(TRUNCATE)');}finally{prepared.close();}validateDatabase(staged);
   if(!await absent(lock.file)){
    validateDatabase(lock.file);const original=new DatabaseSync(lock.file,{timeout:1000});try{original.exec('PRAGMA wal_checkpoint(TRUNCATE);BEGIN EXCLUSIVE;ROLLBACK');}finally{original.close();}

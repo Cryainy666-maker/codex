@@ -1,0 +1,97 @@
+{
+  "freeze_sha256": "4b656b149e2161181997d9807ca04be66a278ae6c441ba5c44094a2e4d2c95ab",
+  "verified_source_files": 251,
+  "actual_source_http": 0,
+  "scope": "Private copied freeze; actual SQLite backup/restore, saved public JSON replay; synthetic control records and corruption only",
+  "not_a_consensus_score": true,
+  "tests": [
+    {
+      "name": "real saved public JSON becomes one self-contained five-row SQLite record with no source networking",
+      "conclusion": "pass",
+      "mock_rank_requests": 1,
+      "rows": 5,
+      "raw_sha256": "5931c588596ef0844333c7af6f76a6cc7cc9729e27d0ebe53956fdfceefee188"
+    },
+    {
+      "name": "snapshot-aware backup declares application/minimum reader13 while retaining v8 source selection",
+      "conclusion": "pass",
+      "application_version": 13,
+      "minimum_reader_version": 13,
+      "schedule_config_version": 8,
+      "records": 9,
+      "storage_version": 6
+    },
+    {
+      "name": "backupData to restoreData to GET preserves exact snapshot, raw bytes and zero-write read; source HTTP remains zero",
+      "conclusion": "pass",
+      "rows": 5,
+      "source_date": "2026-10-15",
+      "captured_at": "2026-10-15T16:00:00.000Z",
+      "raw_byte_equivalence": true,
+      "get_writes": 0,
+      "get_source_http": 0
+    },
+    {
+      "name": "restore removes only provider writer lock, preserves provider backoff, revokes interrupted owners and disables selected plan",
+      "conclusion": "pass",
+      "provider_lock_removed": true,
+      "backoff_preserved": true,
+      "source_ids": [
+        "sceneweaver",
+        "goodshort"
+      ],
+      "master_enabled": false
+    },
+    {
+      "name": "raw corruption with recomputed outer hash is refused by validate, backup and restore without target replacement",
+      "conclusion": "pass",
+      "recomputed_outer_hash": true,
+      "validate_error": "MANJU_RAW_HASH",
+      "backup_refused": true,
+      "restore_refused": true,
+      "target_unchanged": true
+    },
+    {
+      "name": "publisher manifest downgrade and lower reader are rejected before replacing a valid target",
+      "conclusion": "pass",
+      "rejected_manifests": [
+        {
+          "application_version": 12,
+          "minimum_reader_version": 12
+        },
+        {
+          "application_version": 11,
+          "minimum_reader_version": 11
+        },
+        {
+          "application_version": 13,
+          "minimum_reader_version": 12
+        }
+      ],
+      "target_unchanged": true
+    },
+    {
+      "name": "old v12 selected-source backup remains readable, restores exact selection with master off and no Manju seed fallback",
+      "conclusion": "pass",
+      "application_version": 12,
+      "minimum_reader_version": 12,
+      "source_ids": [
+        "sceneweaver",
+        "goodshort"
+      ],
+      "master_enabled": false,
+      "manju_snapshot": null,
+      "get_writes": 0,
+      "get_source_http": 0
+    },
+    {
+      "name": "ordinary interrupted reset also clears publisher provider writer lock while preserving selected enabled plan when requested",
+      "conclusion": "pass",
+      "provider_lock_removed": true,
+      "provider_backoff_preserved": true,
+      "existing_schedule_preserved": true
+    }
+  ],
+  "completed_at": "2026-10-15T12:48:14.660Z",
+  "all_requested_checks_passed": true
+}

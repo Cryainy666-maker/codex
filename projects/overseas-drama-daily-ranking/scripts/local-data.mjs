@@ -21,7 +21,7 @@ export function resetInterrupted(database,at=Date.now(),{preserveOfficialSchedul
  const update=database.prepare('UPDATE ranking_state SET value=? WHERE key=?');
  database.exec('BEGIN IMMEDIATE');try{
   for(const item of jobs){const job=JSON.parse(item.value);if(['queued','running','partial'].includes(job.status)){job.status='failed';job.error='本机进程已停止；本次采集终止，历史已保留';job.completed_at=new Date(at).toISOString();delete job.token;delete job.catalog_checkpoint;update.run(JSON.stringify(job),item.key);interrupted++;}}
-  database.prepare("DELETE FROM ranking_state WHERE key LIKE 'own:active:%' OR key LIKE 'own:lease:%'").run();
+  database.prepare("DELETE FROM ranking_state WHERE key LIKE 'own:active:%' OR key LIKE 'own:lease:%' OR key='manju5:lock:provider'").run();
   database.prepare('INSERT INTO ranking_state(key,value) VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value').run('own:local:scheduler',JSON.stringify({enabled:false}));
   if(!preserveOfficialSchedule){const previous=database.prepare('SELECT value FROM ranking_state WHERE key=?').get('own:official:schedule');const config=normalizeOfficialSchedule(previous?JSON.parse(previous.value):null);database.prepare('INSERT INTO ranking_state(key,value) VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value').run('own:official:schedule',JSON.stringify({...config,version:8,enabled:false,reset_at:new Date(at).toISOString()}));}
   database.exec('COMMIT');

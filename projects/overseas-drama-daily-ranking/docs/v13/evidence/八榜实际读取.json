@@ -1,0 +1,95 @@
+{
+  "created_at": "2026-10-15T12:53:42.215Z",
+  "date": "2026-10-15",
+  "manual_requested_each_board_once": true,
+  "maximum_rows_per_source": 5,
+  "detail_requests": 0,
+  "results": [
+    {
+      "board_id": "tiktok-play",
+      "date": "2026-10-15",
+      "capture_status": 200,
+      "read_status": 200,
+      "rows": 5,
+      "fingerprint": "1b42e98c8bea781b5e53b21dff938fcbaa531eb31b65db9b209ace62e267f06b",
+      "links": 0,
+      "detail": null
+    },
+    {
+      "board_id": "reelshort-play",
+      "date": "2026-10-15",
+      "capture_status": 200,
+      "read_status": 200,
+      "rows": 5,
+      "fingerprint": "c189b80ccecf63cc3d602bf4cbea6494a0d5c73e8edd163bdfdbbb748f181377",
+      "links": 0,
+      "detail": null
+    },
+    {
+      "board_id": "dramabox-play",
+      "date": "2026-10-15",
+      "capture_status": "already saved in real UI",
+      "read_status": 200,
+      "rows": 5,
+      "fingerprint": "11971a462a36b2386626c23db51b087d85aa8e20098e575e8a978bbdc29b6ac7",
+      "links": 0,
+      "detail": null
+    },
+    {
+      "board_id": "dramawave-play",
+      "date": "2026-10-15",
+      "capture_status": 200,
+      "read_status": 200,
+      "rows": 5,
+      "fingerprint": "3238eec933c424fcad91b9879f4fb72ab5055261fb5eefd9a19c061fde7f707f",
+      "links": 0,
+      "detail": null
+    },
+    {
+      "board_id": "goodshort-play",
+      "date": "2026-10-15",
+      "capture_status": 200,
+      "read_status": 200,
+      "rows": 5,
+      "fingerprint": "ed96e31299d36b152f25ba2f5634792c44c981460bad20609b17d5dddd02e3da",
+      "links": 0,
+      "detail": null
+    },
+    {
+      "board_id": "shortmax-play",
+      "date": "2026-10-15",
+      "capture_status": 200,
+      "read_status": 200,
+      "rows": 5,
+      "fingerprint": "d286e11f89cecb94db140fd373cd56e3b1f230f8bc875752fe0be4753f65385e",
+      "links": 0,
+      "detail": null
+    },
+    {
+      "board_id": "netshort-collection",
+      "date": "2026-10-15",
+      "capture_status": 200,
+      "read_status": 200,
+      "rows": 5,
+      "fingerprint": "71d5d00bcbbe954ad3096628c6ae509335d1696ddf73d30fc8febc9a0e6b2ef7",
+      "links": 0,
+      "detail": null
+    },
+    {
+      "board_id": "freereels-collection",
+      "date": "2026-10-15",
+      "capture_status": 200,
+      "read_status": 200,
+      "rows": 5,
+      "fingerprint": "0938afe614ab578dfa6ff618bf4c0076a919493804151cd9045207d7edf1c618",
+      "links": 0,
+      "detail": null
+    }
+  ],
+  "yesterday": {
+    "date": "2026-10-14",
+    "rows": 5,
+    "fingerprint": "c1d0b89ca80cbab9886be5ae1d622592be005f657b7c3e5c93deedc5c28499ee"
+  },
+  "no_claim_of_ai_or_hourly_publisher_counts": true
+}

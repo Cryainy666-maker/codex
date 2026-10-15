@@ -1,0 +1,140 @@
+{
+  "reviewer": "/root/v13_media_review",
+  "created_at": "2026-10-15T12:43:35.233Z",
+  "freeze_manifest_sha256": "d7142664b7ad019804edc389dd4ef6f4890f733f0878d11aacf77837f95d41cb",
+  "verified_files": 250,
+  "SOURCE_modified": false,
+  "browser_used": false,
+  "production_database_opened": false,
+  "source_http": 0,
+  "results": [
+    {
+      "name": "Real seedInitial ID is accepted by public composite cursor without skipping or writes",
+      "passed": true,
+      "evidence": {
+        "actual_seed_id": "seed:dramabox:eb73c5fee6bebc89f26b729e",
+        "colon_cursor_accepted": true,
+        "zero_get_writes": true
+      }
+    },
+    {
+      "name": "Public composite cursor rejects missing upper time, invalid ID, duplicate parameters and unknown keys",
+      "passed": true,
+      "evidence": {
+        "bad_cursor_inputs_rejected": true,
+        "zero_get_writes": true
+      }
+    },
+    {
+      "name": "Empty database board/history remain empty and GET zero-write",
+      "passed": true,
+      "evidence": {
+        "zero_get_writes": true
+      }
+    },
+    {
+      "name": "Old explicit IDs and stale current cannot expose expired cumulative or rolling counts",
+      "passed": true,
+      "evidence": {
+        "physical_history_remains": true,
+        "public_counts_suppressed": true,
+        "zero_get_writes": true
+      }
+    },
+    {
+      "name": "Cutoff partial reading and future reading/saving clocks produce empty distinct public states",
+      "passed": true,
+      "evidence": {
+        "before_guard_reads_actual_raw_clocks": true,
+        "zero_get_writes": true
+      }
+    },
+    {
+      "name": "Retained actual fields with later save time remain visible but selected closure corruption still fails",
+      "passed": true,
+      "evidence": {
+        "history_metadata_not_a_full_closure_promise": true,
+        "selected_board_closure_still_required": true
+      }
+    },
+    {
+      "name": "History traverses a completely filtered first page to later retained observations",
+      "passed": true,
+      "evidence": {
+        "pages": 2,
+        "metadata_only": true,
+        "retained_count": 40
+      }
+    },
+    {
+      "name": "History catches explicit more-than-20000 scan limit instead of silently truncating",
+      "passed": true,
+      "evidence": {
+        "explicit_limit": true,
+        "pages": 101
+      }
+    },
+    {
+      "name": "Equal archived timestamps do not let filtered first-page records hide retained same-time records",
+      "passed": true,
+      "evidence": {
+        "formal_same_time_records": 240,
+        "expected_retained": 40,
+        "returned": 40
+      }
+    },
+    {
+      "name": "Actual field components define retention, not saved-time metadata alone",
+      "passed": true,
+      "evidence": {
+        "composite_field_clock_checked": true
+      }
+    },
+    {
+      "name": "Date-index effect now refreshes on successful observation timestamp change",
+      "passed": true,
+      "evidence": {
+        "previous_P2_closed_in_source": true,
+        "rendered_browser_not_run": true
+      }
+    }
+  ],
+  "regressions": [
+    {
+      "file": "verify-calendar-integration.mjs",
+      "fixture_clock_adjustment": null,
+      "exit_code": 0,
+      "checks": 14,
+      "passed": 14,
+      "source_http": 0
+    },
+    {
+      "file": "verify-calendar-legacy.mjs",
+      "fixture_clock_adjustment": null,
+      "exit_code": 0,
+      "checks": 15,
+      "passed": 15,
+      "source_http": 0
+    }
+  ],
+  "findings": [],
+  "limits": [
+    "Public query scope only; no physical database deletion claim.",
+    "No review of TopFiveDashboard or publisher/backend integration.",
+    "History entries are metadata hints; selected board still validates closure."
+  ],
+  "verdict": "PASS for source-stage-r3 public-retention query delta plus the explicitly recorded colon-permission patch. Exact original r3 before_id regex alone is not approved for seed IDs. No Manju or TopFive integration approval.",
+  "supplemental_private_patch": {
+    "base_manifest_sha256": "d7142664b7ad019804edc389dd4ef6f4890f733f0878d11aacf77837f95d41cb",
+    "file": "app/lib/owned-engine.mjs",
+    "before_sha256": "a6fa52948617f4e8f7e48a556c9007e9134b83f1493a329c0cb07abcdaeb47dc",
+    "after_sha256": "cb8dfa02d9c41191b6cea9a4f4b0f1fc667ab2711d27c3eef97d58ce24040d8b",
+    "change": "Only permit colon in existing before_id character class, explicitly authorized by primary; seedInitial creates seed:platform:hash IDs.",
+    "SOURCE_modified": false
+  },
+  "resolved_findings": [
+    "R2 equal-at_ms filtered pagination now returns all40 retained formal observations from240; public7-per-page composite cursor returns exactly40 unique records in identical order.",
+    "Existing seed:platform:hash IDs accepted with the explicitly recorded colon patch.",
+    "Calendar-index success dependency remains fixed."
+  ]
+}

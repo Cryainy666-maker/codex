@@ -1,0 +1,63 @@
+{
+  "created_at": "2026-10-15T12:47:18.691Z",
+  "scope": "Final R4 independent validation extraction addendum, not whole-site or backup E2E",
+  "R4_sha256": "adf0c94ff4615daa5d33bc72b5bc2da23ae03ad38491d9fd78b7ef21ee5fc347",
+  "R3_sha256": "0a1ebf548027dc71771d4016786c4b24f0d45629a15d58665c265f8b148c93af",
+  "validation_only_boundary": {
+    "prefix_byte_identical": true,
+    "prefix_sha256": "3b3d7028d296553c1567389fb576c9d343392a8fe8a789262ac4e54e849c4114",
+    "suffix_byte_identical": true,
+    "suffix_sha256": "3aa6f20096f677e0fcc081447bfd062609d132bdae8021c56859d07ad29260a5",
+    "suffix_includes": "provider cooldown, link resolution, public source reader, guarded publication, auth/request handlers",
+    "dependencies": [
+      {
+        "path": "app/lib/rankings.mjs",
+        "sha256": "bdd9e6f5d1300fe51770046763d8c73446d08affabc47a0d0f399203cdf3244b"
+      },
+      {
+        "path": "app/lib/initial-data.mjs",
+        "sha256": "d2aefa06e462bd54e770c7d02d38a503569a154abc9ecd1ab6016e2c49e317e3"
+      },
+      {
+        "path": "app/lib/verified-links.mjs",
+        "sha256": "541b9a93c920602f594301e56d35b758e07439e3fc7b434a5f4aea0a05d9c1e5"
+      },
+      {
+        "path": "app/lib/calendar-period.mjs",
+        "sha256": "c1dba653baa5f8758e746018bc3d272733c4ac93d4b0fe8b266032d988b0e4cd"
+      }
+    ]
+  },
+  "independent_results": {
+    "file": "independent-r4-core-results.json",
+    "sha256": "f1f4e0983e65e00a1f292d3fd3cbb7a47c85dfa187182cb1fad815b3d8892ba4",
+    "cases": 18,
+    "all_passed": true
+  },
+  "inherited": "R3 final-independent-review-r3.json per-item conclusions apply to unchanged backend code and dependencies. R2 actual P2 failure remains recorded; R3 targeted fix remains valid.",
+  "reviewer_conclusions": [
+    {
+      "item": "Sync backup-callable Core and async runtime semantics",
+      "conclusion": "Independently agree >=90% in substance with the proposed shared Core. Sync Node hash injection, async Worker hashing and old R3 produce the same semantic result on saved public JSON and13 separate malformed cases. Full byte boundary proof shows no unrelated runtime change.",
+      "state": "passed_component_only"
+    },
+    {
+      "item": "Synchronous callback contract",
+      "conclusion": "Valid callbacks return same snapshot object synchronously; missing or Promise/uppercase digest callbacks are rejected synchronously. No Node-only import introduced into product module.",
+      "state": "passed"
+    },
+    {
+      "item": "Backup/restore integration and min-reader13",
+      "conclusion": "Not exercised here. Root must validate actual data-backup dispatch, saved manifest version/records, restore compatibility, valid raw evidence acceptance and corrupt raw refusal. This agreed scope gap is not feature acceptance.",
+      "state": "not_tested"
+    },
+    {
+      "item": "Consensus interpretation",
+      "conclusion": "Each substantive conclusion is independently stated; case counts are evidence only and not a90% vote/acceptance calculation. Root confirmation remains separate.",
+      "state": "explicit"
+    }
+  ],
+  "source_HTTP": 0,
+  "shared_source_writes": 0,
+  "real_DB_access": 0
+}

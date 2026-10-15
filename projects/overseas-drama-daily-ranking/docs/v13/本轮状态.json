@@ -1,0 +1,19 @@
+{
+  "version": 13,
+  "source_commit": "b9fb71378fff795923c5839a9e3264c02aa7d2a9",
+  "saved_version": "appgprj_6acf0f9c68148191ba3b4880ce370176~appgver_6c216a7ac8508191aac9ee5c9a3754d8",
+  "saved_version_number": 14,
+  "deployed": false,
+  "full_goal_complete": false,
+  "development": "pause after successful GitHub upload as requested",
+  "manual_top5": {
+    "platforms": 8,
+    "today_rows": 40,
+    "drama_box_yesterday_rows": 5,
+    "official_links_integrated": 0
+  },
+  "calendar_query_retention_days": 30,
+  "physical_retention_installed": false,
+  "confirmed_ai_series": 6,
+  "pending_ai_series": 1
+}

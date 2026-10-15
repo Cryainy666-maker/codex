@@ -1,0 +1,31 @@
+{
+  "created_at": "2026-10-15T13:09:06.823Z",
+  "online_consistent_clone": true,
+  "live_database_mutated": false,
+  "canonical_5194_untouched": true,
+  "backup": {
+    "format": "dramapulse-sqlite-backup-v1",
+    "application_version": 13,
+    "minimum_reader_version": 13,
+    "storage_version": 9,
+    "schedule_config_version": 8,
+    "created_at": "2026-10-15T13:07:00.510Z",
+    "bytes": 10969088,
+    "sha256": "41217bb7e5dc331d7aa22ccd3c57917b70aa99a4bad0d31dcc9406db228911e6",
+    "records": 3307
+  },
+  "isolated_backup_and_restore_completed": true,
+  "checks": {
+    "records": 3302,
+    "storage_version": 9,
+    "schedule_config_version": 8,
+    "application_version": 13
+  },
+  "exact_publisher_versions": 10,
+  "unique_board_dates": 9,
+  "publisher_version_rows": 50,
+  "publisher_raw_values_unchanged": true,
+  "raw_identity_sha256": "1ebf670b7e010681954d803b905e605633f98b6ef8100b65688b611fba63f45b",
+  "not_a_real_database_replacement": true,
+  "fixture_expectation_correction": "Live data contained an additional real successful same-board version; verify all versions exactly and the nine distinct board/date identities instead of hardcoding nine versions."
+}

@@ -1,6 +1,7 @@
 import { env, waitUntil } from "cloudflare:workers";
 import { handleRankingRequest } from "../../lib/rankings.mjs";
 import { handleOwnedRequest } from "../../lib/owned-engine.mjs";
+import { handleManjuRequest } from "../../lib/manju-top5.mjs";
 export const dynamic = "force-dynamic";
 function options(request:Request){
   const runtime=env as unknown as Cloudflare.Env;
@@ -8,6 +9,7 @@ function options(request:Request){
 }
 export async function GET(request:Request){
  const path=new URL(request.url).pathname;
+ if(path.startsWith('/api/manju/'))return handleManjuRequest(request,env.DB,options(request));
  if(path.startsWith('/api/owned/'))return handleOwnedRequest(request,env.DB,options(request));
  if(path==='/api/update')return new Response(JSON.stringify({retired:true,new_contract:'/api/owned/contract',detail:'旧第三方更新已停用'}),{status:410,headers:{'Content-Type':'application/json'}});
  const response=await handleRankingRequest(request,env.DB,options(request));
@@ -15,6 +17,7 @@ export async function GET(request:Request){
  return response;
 }
 export async function POST(request:Request){
+ if(new URL(request.url).pathname.startsWith('/api/manju/'))return handleManjuRequest(request,env.DB,options(request));
  if(new URL(request.url).pathname.startsWith('/api/owned/'))return handleOwnedRequest(request,env.DB,options(request));
  return Response.json({retired:true,detail:'历史参考档案只读；请使用独立采集入口'}, {status:410});
 }

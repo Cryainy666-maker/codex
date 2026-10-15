@@ -5,6 +5,7 @@ import path from 'node:path';
 import {sqliteBinding} from './sqlite-binding.mjs';
 import {handleOwnedRequest,collectScheduledOnce} from '../app/lib/owned-engine.mjs';
 import {handleRankingRequest} from '../app/lib/rankings.mjs';
+import {handleManjuRequest} from '../app/lib/manju-top5.mjs';
 import {OwnedStore} from '../app/lib/owned-store.mjs';
 import {acquireDataLock,resetInterrupted} from './local-data.mjs';
 import {scheduleStatus} from '../app/lib/owned-scheduler.mjs';
@@ -41,12 +42,13 @@ async function handle(req,res){
   const access={localPreview:true},opts={access,localRuntime:true,budgetMs:120000,fetcher:sourceFetch,background:track,onScheduleChange:queueSchedule,storageStatus:async()=>({database_file_bytes:(await fs.stat(dataLock.file)).size,wal_bytes:await fs.stat(dataLock.file+'-wal').then(s=>s.size).catch(()=>0)})};
   let response;
   if(url.pathname==='/api/runtime/health')response=req.method==='GET'?json(runtime?runtime.health():{phase:'ready',managed:false,port}):json({detail:'只读运行状态'},405);
+  else if(url.pathname.startsWith('/api/manju/'))response=await handleManjuRequest(request,binding,opts);
   else if(url.pathname.startsWith('/api/owned/'))response=await handleOwnedRequest(request,binding,opts);
   else if(url.pathname.startsWith('/api/')){
    if(req.method!=='GET'||url.pathname==='/api/update')response=json({retired:true,detail:'旧第三方更新已停用'},410);
    else{response=await handleRankingRequest(request,binding,{access});if(url.pathname==='/api/boards'&&response.ok){const data=await response.json();response=json({...data,can_update:false,plan:{status:'retired',time:null},source_update_time:'历史参考'});}}
   }else{
-   const file=path.resolve(publicRoot,'.'+decodeURIComponent(url.pathname==='/'||url.pathname==='/archive'?'/index.html':url.pathname==='/guide'?'/guide.html':url.pathname));
+   const file=path.resolve(publicRoot,'.'+decodeURIComponent(['/','/archive','/publisher','/radar'].includes(url.pathname)?'/index.html':url.pathname==='/guide'?'/guide.html':url.pathname));
    if(file!==publicRoot&&!file.startsWith(publicRoot+path.sep))response=json({detail:'地址无效'},400);
    else{try{const data=await fs.readFile(file);response=new Response(data,{headers:{'Content-Type':types[path.extname(file)]||'application/octet-stream','Cache-Control':url.pathname.startsWith('/assets/')?'public,max-age=31536000,immutable':'no-cache'}});}catch{response=json({detail:'页面不存在'},404);}}
   }

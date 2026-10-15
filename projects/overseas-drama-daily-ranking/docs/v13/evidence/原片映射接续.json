@@ -1,0 +1,223 @@
+{
+  "title": "Manju Top5原片身份只读核对：本轮封存交接",
+  "created_at": "2026-10-15T12:58:42.348Z",
+  "status": "r5本版维持链接待核；上传后暂停，不接新映射兼容",
+  "scope": {
+    "source_HTTP": 0,
+    "Manju_ID_decoding": 0,
+    "shared_source_writes": 0,
+    "production_DB_writes": 0,
+    "original_frozen_DB_SQLite_opens": 0,
+    "installed_mappings": 0,
+    "research_extended_after_freeze": false
+  },
+  "inputs": {
+    "official_database_copies": [
+      {
+        "name": "legacy",
+        "sha256": "fadb9b7bb925b7620922fffc4e66979019df31e20cc9d4b819deff09003265d0"
+      },
+      {
+        "name": "current",
+        "sha256": "ed211ef6904adad87433c7cb5f15f91966c313f76dfdffb43a26876696c28aee"
+      }
+    ],
+    "official_snapshots_read": 174,
+    "official_link_records_read": 528,
+    "distinct_official_identities": 642,
+    "publisher_saved_receipts": [
+      {
+        "file": "dramabox-play-saved.json",
+        "sha256": "aba9e105d94cd463d9700b329378e80b03ac4fb7f5a4c39c2b59843c76f9b514"
+      },
+      {
+        "file": "dramabox-yesterday-saved.json",
+        "sha256": "dc4370293499cbe21c1a33a3b401b2752bb6e0b6f34a1fcadd6a4c321fba9f9b"
+      },
+      {
+        "file": "dramawave-play-saved.json",
+        "sha256": "fa6b5809fb976c878c3e7596677aa7537292d993d6135db0138930d44a179278"
+      },
+      {
+        "file": "freereels-collection-saved.json",
+        "sha256": "853362ecb99f8b73d7e61bda1ba67b85774882255d7994d1019cc92abab520f0"
+      },
+      {
+        "file": "goodshort-play-saved.json",
+        "sha256": "c32c40d3e5c87e83221febbe98fdbbb66b5a6ce4268bbed814d571f8e5888cee"
+      },
+      {
+        "file": "netshort-collection-saved.json",
+        "sha256": "37f7ce007de257cc45e540519c4b798e5899f09188303364168776116808e2b3"
+      },
+      {
+        "file": "reelshort-play-saved.json",
+        "sha256": "661d1082fe40ad4a49360fa5ea0c7aff34c4a73052dd2eee6b2f7b542070a0e3"
+      },
+      {
+        "file": "shortmax-play-saved.json",
+        "sha256": "a29a5a5ddbd4efdb29026afb51d834aaa01a37f1542eb9ba9e29d97d04db0773"
+      },
+      {
+        "file": "tiktok-play-saved.json",
+        "sha256": "b38124304c532c88ee93e4d0e63fa1ffa266e6592ecb0359517ee5da91b1aaf9"
+      }
+    ],
+    "publisher_scope": "八榜今日40行，另DramaBox昨日5行；共45行"
+  },
+  "decision_summary": {
+    "unique_multi_field_E1_candidate": 1,
+    "current_resolver_usable": 0,
+    "other_rows_keep_null": 44,
+    "uniqueness_scope": "只证明现有冻结官方证据集合中唯一；不宣称全平台全集或当下实际播放已验"
+  },
+  "candidate": {
+    "board_id": "reelshort-play",
+    "source_date": "2026-10-15",
+    "rank": 3,
+    "opaque_source_id": "cmVlbHNob3J0fDZhYjQ4ZTcyOTBhOTAxNzJmZTA5NjM1Znxlbg",
+    "original_title": "Roaming the World Untamed",
+    "title_zh": "放肆纵横天下",
+    "raw_language": "en",
+    "episodes": 47,
+    "official_work_id": "6ab48e7290a90172fe09635f",
+    "official_identity": "reelshort:en:6ab48e7290a90172fe09635f",
+    "entry_url": "https://www.reelshort.com/episodes/episode-1-roaming-the-world-untamed-6ab48e7290a90172fe09635f-l53fvn4n6x",
+    "matching_basis": [
+      "平台ReelShort一致",
+      "原名逐字符相同：Roaming the World Untamed",
+      "来源raw语种en与官方en一致",
+      "两边47集一致",
+      "现有证据中只有一个官方work_id满足上述全部字段",
+      "冻结当前正式快照也支持该tuple",
+      "已有official-entry-v2首集页面身份校验缓存，canonical URL明确episode-1且包含官方work_id"
+    ],
+    "latest_formal_metadata_proofs": [
+      {
+        "database": "legacy",
+        "kind": "formal_snapshot",
+        "key": "own:snapshot:reelshort:d2a56308f300e48c8f6d2bea",
+        "observation_id": "13c1da37-ce16-48e4-ab40-7e54faed664d",
+        "observed_at": "2026-10-15T11:30:49.493Z",
+        "source_url": "https://www.reelshort.com/"
+      },
+      {
+        "database": "current",
+        "kind": "formal_snapshot",
+        "key": "own:snapshot:reelshort:3f331abc01991c985bdd76a3",
+        "observation_id": "seed:reelshort:3f331abc01991c985bdd76a3",
+        "observed_at": "2026-10-14T17:22:11.356Z",
+        "source_url": "https://www.reelshort.com/"
+      }
+    ],
+    "existing_verified_entries": [
+      {
+        "database": "legacy",
+        "key": "own:link:reelshort:en:6ab48e7290a90172fe09635f",
+        "url": "https://www.reelshort.com/episodes/episode-1-roaming-the-world-untamed-6ab48e7290a90172fe09635f-l53fvn4n6x",
+        "status": "verified",
+        "checked_at": "2026-10-14T10:53:19.900Z",
+        "verification_version": "official-entry-v2",
+        "method": "official_href",
+        "episode_number": null,
+        "evidence_url": "https://www.reelshort.com/episodes/episode-1-roaming-the-world-untamed-6ab48e7290a90172fe09635f-l53fvn4n6x",
+        "evidence_title": "Episode 1 - Roaming the World Untamed Full Movie",
+        "playback_verified": false,
+        "accepted": true,
+        "reasons": [],
+        "reel_v2_implicit_E1": true,
+        "manju_R4_resolver_usable": false
+      },
+      {
+        "database": "current",
+        "key": "own:link:reelshort:en:6ab48e7290a90172fe09635f",
+        "url": "https://www.reelshort.com/episodes/episode-1-roaming-the-world-untamed-6ab48e7290a90172fe09635f-l53fvn4n6x",
+        "status": "verified",
+        "checked_at": "2026-10-14T10:53:19.900Z",
+        "verification_version": "official-entry-v2",
+        "method": "official_href",
+        "episode_number": null,
+        "evidence_url": "https://www.reelshort.com/episodes/episode-1-roaming-the-world-untamed-6ab48e7290a90172fe09635f-l53fvn4n6x",
+        "evidence_title": "Episode 1 - Roaming the World Untamed Full Movie",
+        "playback_verified": false,
+        "accepted": true,
+        "reasons": [],
+        "reel_v2_implicit_E1": true,
+        "manju_R4_resolver_usable": false
+      }
+    ],
+    "compatibility_gap": "旧ReelShort official-entry-v2 verifier实际核serial_number=1、chapter_id、book_id、language和title，但保存entry没有episode_number。Manju r4/r5 resolver硬要求episode_number===1，所以本版仍null。没有擅自给旧cache补字段或把候选安装为映射。",
+    "future_scope_if_user_resumes": "单独审阅精确v2兼容证据契约后再接映射，保留source opaque ID不解码、平台/原名/语种/集数匹配，不放松成title单字段。"
+  },
+  "insufficient_matches": [
+    {
+      "board_id": "shortmax-play",
+      "rank": 3,
+      "original_title": "I Left On My Wedding Day: My Revenge Begins",
+      "publisher_language": "en",
+      "publisher_episodes": 25,
+      "official_candidates": [
+        {
+          "id": "shortmax:unknown:40416",
+          "language": "unknown",
+          "episodes": 25,
+          "reason": "language_different"
+        }
+      ],
+      "conclusion": "官方语言unknown，不能用站点/目录英语界面推断音轨为en；维持null"
+    },
+    {
+      "board_id": "shortmax-play",
+      "rank": 4,
+      "original_title": "Replace the Mafia Heiress? Not A Chance!",
+      "publisher_language": "en",
+      "publisher_episodes": 25,
+      "official_candidates": [
+        {
+          "id": "shortmax:unknown:42274",
+          "language": "unknown",
+          "episodes": 25,
+          "reason": "language_different"
+        }
+      ],
+      "conclusion": "官方语言unknown，不能用站点/目录英语界面推断音轨为en；维持null"
+    },
+    {
+      "board_id": "shortmax-play",
+      "rank": 5,
+      "original_title": "The Heir Who Quit Luxury",
+      "publisher_language": "en",
+      "publisher_episodes": 32,
+      "official_candidates": [
+        {
+          "id": "shortmax:unknown:28706",
+          "language": "unknown",
+          "episodes": 32,
+          "reason": "language_different"
+        }
+      ],
+      "conclusion": "官方语言unknown，不能用站点/目录英语界面推断音轨为en；维持null"
+    }
+  ],
+  "remaining": "未找到现存准确多字段+已核E1证据的其余行均null。不表示官方原片不存在；本轮不联网、不请求详情、不做近同名扩查。",
+  "provenance": {
+    "full_evidence_file": "mapping-candidates.json",
+    "full_evidence_sha256": "504f58d1baf7f5cca182ead84532588556399fd69d4d8081828062a9b07bbdd8",
+    "script": "scan-frozen.mjs",
+    "source_library": "已核WORK12/source-stage-r4私有只读副本；不使用变化SOURCE"
+  },
+  "conclusions_for_per_item_discussion": [
+    {
+      "item": "唯一候选与兼容缺口",
+      "reviewer": "可证平台+原名+语种+集数+现有首集证据共同匹配；当前实现不支持旧v2缺字段，因此仍未交付可点击链接。"
+    },
+    {
+      "item": "未知语种",
+      "reviewer": "三条ShortMax只有title/集数相同而官方语种unknown，不能声称与en同版本。"
+    },
+    {
+      "item": "本轮收口",
+      "reviewer": "同意按用户最新决定封存，r5维持0链接，不改源码或数据库，上传后暂停。"
+    }
+  ]
+}

@@ -10,6 +10,8 @@ import {officialSchedule,configureOfficialSchedule,scheduleStatus,dueScheduleSlo
 import {reserveSourceRequest,restrictSource,passSummary} from './durable-catalog.mjs';
 import {entryMatchesRow} from './source-entry-policy.mjs';
 import {CONTENT_FILTERS} from './content-classification.mjs';
+import {retentionWindow} from './retention-window.mjs';
+import {observationRetention,readRetainedHistory,emptyRetainedBoard,retainedPublicBoard} from './public-retention.mjs';
 import {readGoodshortComparisonRefs,goodshortReferenceValidator} from './goodshort-quality-reference.mjs';
 const json=(value,status=200)=>new Response(JSON.stringify(value),{status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'}});
 const cleanError=error=>error?.name==='AbortError'?'官网读取超时':String(error?.message||'官网暂时无法读取').slice(0,200);
@@ -239,7 +241,11 @@ export async function handleOwnedRequest(request,binding,options={}){
     if([...params.keys()].some(key=>params.getAll(key).length!==1)||calendar&&params.has('observation')||sort==='day'&&params.has('week_start')||sort==='week'&&params.has('date')||!calendar&&['date','week_start','timezone'].some(key=>params.has(key))||params.has('week'))return json({detail:'日历日期、周与观测选择不能混用'},400);
     const timezone=params.has('timezone')?params.get('timezone'):CALENDAR_TIMEZONE,date=params.has('date')?params.get('date'):undefined,weekStart=params.has('week_start')?params.get('week_start'):undefined;
     if(calendar){try{if(sort==='week'&&weekStart!==undefined&&weekMonday(weekStart)!==weekStart)throw Error();calendarPeriod({kind:sort,date:sort==='week'?weekStart:date,timezone,at:clock()});}catch{return json({detail:'纽约日历日期、周一起始或时区无效'},400);}}
-    const board=calendar?await calendarBoard(store,platform,{kind:sort,date,weekStart,timezone,at:clock(),search,language:params.get('language')||'all',content,limit}):await store.board(platform,{sort,search,language:params.get('language')||'all',content,limit,observationId:params.get('observation')});
+    const boardOptions={sort,search,language:params.get('language')||'all',content,limit,observationId:params.get('observation')},queryAt=clock();
+    let expired=null;
+    if(!calendar){const meta=await store.get('own:meta:'+platform),id=boardOptions.observationId||meta?.current_observation_id;if(id){const observation=await store.raw('own:observation:'+platform+':'+id);if(observation){const retention=observationRetention(observation,queryAt);if(!retention.allowed)expired=emptyRetainedBoard(platform,{...boardOptions,meta,retention});}}}
+    const rawBoard=expired||(calendar?await calendarBoard(store,platform,{kind:sort,date,weekStart,timezone,at:queryAt,search,language:boardOptions.language,content,limit}):await store.board(platform,boardOptions));
+    const board=expired||await retainedPublicBoard(store,platform,rawBoard,boardOptions,queryAt);
     if(sort==='1h'){const asOf=board.reading_bounds?.end_at||board.observed_at,at=Date.parse(asOf),age=Number.isFinite(at)?Math.max(0,(clock()-at)/1000):null;board.freshness={as_of:asOf,age_seconds:age,stale:age!==null&&age>600,label:age!==null&&age>600?'上次观测：数据已超过10分钟，非当前实时':'最近已保存观测',source_statistics_updated_at:null};}
    return json({...board,source:sourceById(platform),health:await store.sourceHealth(platform,clock()),recent:await store.recent(platform,clock())});
   }
@@ -253,9 +259,9 @@ export async function handleOwnedRequest(request,binding,options={}){
     return json(await calendarAvailability(store,platform,{from,to,timezone,at:clock()}));
    }
    if(path==='/api/owned/history'){
-   const before=Number(url.searchParams.get('before')||Number.MAX_SAFE_INTEGER),limit=Number(url.searchParams.get('limit')||80),platform=url.searchParams.get('platform')||'reelshort';
-   if(!sourceById(platform)||!Number.isSafeInteger(before)||!Number.isInteger(limit)||limit<1||limit>200)return json({detail:'历史范围无效'},400);
-   return json({observations:await store.history(platform,before,limit)});
+   const before=Number(url.searchParams.get('before')||Number.MAX_SAFE_INTEGER),beforeId=url.searchParams.get('before_id'),limit=Number(url.searchParams.get('limit')||80),platform=url.searchParams.get('platform')||'reelshort';
+   if(!sourceById(platform)||!Number.isSafeInteger(before)||!Number.isInteger(limit)||limit<1||limit>200||(beforeId!==null&&(!/^[a-zA-Z0-9_:-]{1,100}$/.test(beforeId)||!url.searchParams.has('before')))||[...url.searchParams.keys()].some(key=>!['platform','before','before_id','limit'].includes(key)||url.searchParams.getAll(key).length!==1))return json({detail:'历史范围无效'},400);
+   return json({observations:await readRetainedHistory(store,platform,before,limit,clock(),beforeId),retention:retentionWindow(clock())});
   }
   if(path==='/api/owned/scheduler')return json(await scheduleStatus(store,options.localRuntime?'local':'cloud',clock()));
   if(path==='/api/owned/storage'){

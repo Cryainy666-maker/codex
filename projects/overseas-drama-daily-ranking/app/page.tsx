@@ -1,3 +1,3 @@
-import OwnedDashboard from "./OwnedDashboard";
+import TopFiveDashboard from "./TopFiveDashboard";
 import "./owned.css";
-export default function Home(){return <OwnedDashboard/>;}
+export default function Home(){return <TopFiveDashboard/>;}
