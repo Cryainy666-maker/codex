@@ -1,0 +1,134 @@
+{
+  "created_at": "2026-10-15T10:25:23.650Z",
+  "phase": "calendar-legacy-isolated-SQLite",
+  "synthetic_fixtures": true,
+  "source_http": 0,
+  "production_database_access": false,
+  "shared_source_writes": 0,
+  "results": [
+    {
+      "name": "v7 row_times and snapshot coverage restore historical end cohort without writes or present-cohort substitution",
+      "passed": true,
+      "evidence": {
+        "historical_scope": 26,
+        "current_scope": 27,
+        "comparable": 25,
+        "delta": 100,
+        "zero_get_writes": true
+      }
+    },
+    {
+      "name": "field reads at boundary+9m remain eligible when formal archive saves at+11m",
+      "passed": true,
+      "evidence": {
+        "field_offset_seconds": 540,
+        "archive_offset_seconds": 660,
+        "day_rows": 20,
+        "index_uses_actual_field_bounds": true
+      }
+    },
+    {
+      "name": "explicit incomplete observation is not overridden by complete snapshot",
+      "passed": true,
+      "evidence": {
+        "explicit_false_preserved": true
+      }
+    },
+    {
+      "name": "missing both legacy completeness records is not promoted; nearest save time is not labelled field time",
+      "passed": true,
+      "evidence": {
+        "no_fabricated_completeness": true,
+        "nearest_hint_clock_explicit": true
+      }
+    },
+    {
+      "name": "invalid legacy candidate refuses full board: future-field",
+      "passed": true,
+      "evidence": {
+        "rejected": true,
+        "zero_get_writes": true
+      }
+    },
+    {
+      "name": "invalid legacy candidate refuses full board: bad-clock",
+      "passed": true,
+      "evidence": {
+        "rejected": true,
+        "zero_get_writes": true
+      }
+    },
+    {
+      "name": "invalid legacy candidate refuses full board: missing-clock",
+      "passed": true,
+      "evidence": {
+        "rejected": true,
+        "zero_get_writes": true
+      }
+    },
+    {
+      "name": "invalid legacy candidate refuses full board: bad-evidence",
+      "passed": true,
+      "evidence": {
+        "rejected": true,
+        "zero_get_writes": true
+      }
+    },
+    {
+      "name": "invalid legacy candidate refuses full board: bad-snapshot",
+      "passed": true,
+      "evidence": {
+        "rejected": true,
+        "zero_get_writes": true
+      }
+    },
+    {
+      "name": "invalid legacy candidate refuses full board: partial-bounds",
+      "passed": true,
+      "evidence": {
+        "rejected": true,
+        "zero_get_writes": true
+      }
+    },
+    {
+      "name": "invalid legacy candidate refuses full board: new-contract",
+      "passed": true,
+      "evidence": {
+        "rejected": true,
+        "zero_get_writes": true
+      }
+    },
+    {
+      "name": "invalid legacy candidate refuses full board: claimed-clock-index",
+      "passed": true,
+      "evidence": {
+        "rejected": true,
+        "zero_get_writes": true
+      }
+    },
+    {
+      "name": "missing modern declared range cannot be downgraded into a legacy no-index observation",
+      "passed": true,
+      "evidence": {
+        "bad_declared_index_rejected": true
+      }
+    },
+    {
+      "name": "explicitly withdrawn legacy endpoint is excluded before loading its unusable evidence references",
+      "passed": true,
+      "evidence": {
+        "withdrawn_endpoint_excluded": true,
+        "unwithdrawn_corruption_still_rejected_by_separate_cases": true,
+        "zero_get_writes": true
+      }
+    },
+    {
+      "name": "unversioned early archive without verified clock contract is excluded rather than using save time as a field read",
+      "passed": true,
+      "evidence": {
+        "no_unverified_boundary": true,
+        "save_time_not_used_for_growth": true
+      }
+    }
+  ]
+}

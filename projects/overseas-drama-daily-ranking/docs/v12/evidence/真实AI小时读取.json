@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-10-15T09:33:24.1030957Z",
+  "latest_success": "2026-10-15T09:32:02.014Z",
+  "comparison": {
+    "hours": 1,
+    "tolerance_minutes": 10,
+    "comparable": 1,
+    "candidates": 1,
+    "top_count": 1,
+    "top_target": 20,
+    "complete_top20": false
+  },
+  "reasons": {},
+  "rows": [
+    {
+      "title": "Married to the Ice King",
+      "counter": 44,
+      "source_read_at": "2026-10-15T09:31:16.205Z",
+      "growth_1h": {
+        "value": 0,
+        "reason": null,
+        "baseline_at": "2026-10-15T08:25:23.426Z",
+        "baseline_observation_id": "cb2e6c19-66e7-499d-843b-38fde98e2c2c",
+        "baseline_snapshot_id": "sceneweaver:c8a4eff94625140a38000b11",
+        "baseline_value": 44,
+        "window_hours": 1.0979941666666666,
+        "scope": "公开字段观测变化"
+      },
+      "growth_24h": {
+        "value": null,
+        "reason": "尚无可比的24小时基线",
+        "baseline_at": null
+      },
+      "growth_168h": {
+        "value": null,
+        "reason": "尚无可比的七天基线",
+        "baseline_at": null
+      }
+    }
+  ]
+}

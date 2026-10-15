@@ -1,0 +1,117 @@
+{
+  "created_at": "2026-10-15T10:56:46.414Z",
+  "definition": "每项双方实质结论一致程度，不是测试数量通过率、成功概率或文本相似分数",
+  "items": [
+    {
+      "conclusion": "纽约日周DST和边界采样",
+      "partner": "ranking_partner",
+      "scope": "calendar",
+      "primary_at_least_90_percent": true,
+      "partner_at_least_90_percent": true,
+      "unresolved_material_disagreement": false
+    },
+    {
+      "conclusion": "历史结束时集合",
+      "partner": "ranking_partner",
+      "scope": "calendar",
+      "primary_at_least_90_percent": true,
+      "partner_at_least_90_percent": true,
+      "unresolved_material_disagreement": false
+    },
+    {
+      "conclusion": "全部正式历史索引与GET零写",
+      "partner": "ranking_partner",
+      "scope": "calendar",
+      "primary_at_least_90_percent": true,
+      "partner_at_least_90_percent": true,
+      "unresolved_material_disagreement": false
+    },
+    {
+      "conclusion": "累计仅核当前闭包",
+      "partner": "ranking_partner",
+      "scope": "calendar",
+      "primary_at_least_90_percent": true,
+      "partner_at_least_90_percent": true,
+      "unresolved_material_disagreement": false
+    },
+    {
+      "conclusion": "缺测陈旧与失败分别说明",
+      "partner": "ranking_partner",
+      "scope": "calendar",
+      "primary_at_least_90_percent": true,
+      "partner_at_least_90_percent": true,
+      "unresolved_material_disagreement": false
+    },
+    {
+      "conclusion": "旧v7只读兼容且不放宽新契约",
+      "partner": "ranking_partner",
+      "scope": "calendar",
+      "primary_at_least_90_percent": true,
+      "partner_at_least_90_percent": true,
+      "unresolved_material_disagreement": false
+    },
+    {
+      "conclusion": "撤回优先排除且保存时钟明确",
+      "partner": "ranking_partner",
+      "scope": "calendar",
+      "primary_at_least_90_percent": true,
+      "partner_at_least_90_percent": true,
+      "unresolved_material_disagreement": false
+    },
+    {
+      "conclusion": "停止同步撤权和拒绝迟到DML",
+      "partner": "github_upload_check",
+      "scope": "runtime",
+      "primary_at_least_90_percent": true,
+      "partner_at_least_90_percent": true,
+      "unresolved_material_disagreement": false
+    },
+    {
+      "conclusion": "手动定时在途取消",
+      "partner": "github_upload_check",
+      "scope": "runtime",
+      "primary_at_least_90_percent": true,
+      "partner_at_least_90_percent": true,
+      "unresolved_material_disagreement": false
+    },
+    {
+      "conclusion": "正式成功历史保留",
+      "partner": "github_upload_check",
+      "scope": "runtime",
+      "primary_at_least_90_percent": true,
+      "partner_at_least_90_percent": true,
+      "unresolved_material_disagreement": false
+    },
+    {
+      "conclusion": "v7/v8平台选择与reader12恢复边界",
+      "partner": "github_upload_check",
+      "scope": "runtime",
+      "primary_at_least_90_percent": true,
+      "partner_at_least_90_percent": true,
+      "unresolved_material_disagreement": false
+    },
+    {
+      "conclusion": "启动失败资源释放",
+      "partner": "github_upload_check",
+      "scope": "runtime",
+      "primary_at_least_90_percent": true,
+      "partner_at_least_90_percent": true,
+      "unresolved_material_disagreement": false
+    },
+    {
+      "conclusion": "控制身份与日志独占",
+      "partner": "github_upload_check",
+      "scope": "runtime",
+      "primary_at_least_90_percent": true,
+      "partner_at_least_90_percent": true,
+      "unresolved_material_disagreement": false
+    }
+  ],
+  "not_accepted_as_complete": [
+    "真实持续日周",
+    "原八平台完整AI真人竖屏Top20",
+    "他人电脑",
+    "实际关闭Codex",
+    "登录自启与云端可持续"
+  ]
+}

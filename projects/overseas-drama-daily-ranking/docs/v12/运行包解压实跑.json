@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-10-15T10:47:23.247Z",
+  "source_commit": "a3aa4c4ac36483dea72e4fb6f03efa6c7992e754",
+  "files_verified": 77,
+  "cmd_crlf": [
+    "后台启动.cmd",
+    "查看后台状态.cmd",
+    "停止后台.cmd"
+  ],
+  "powershell_utf8_bom": true,
+  "actual_extracted_menu_start_status_stop": true,
+  "http_root": 200,
+  "cold_cumulative": "200, empty, waiting first capture",
+  "same_host_only": true,
+  "another_computer_verified": false,
+  "actual_codex_closed_verified": false
+}

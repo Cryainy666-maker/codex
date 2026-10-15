@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-10-15T09:47:49.657Z",
+  "run": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v12_独立常驻_20261015\\runtime-site-test-721BpW",
+  "checks": 2,
+  "passed": 2,
+  "results": [
+    {
+      "name": "manual actual product HTTP path aborts source, revokes SQLite owners and preserves formal history",
+      "passed": true,
+      "stopped_within_ms": 254,
+      "formal_records": 29,
+      "formal_sha256": "63d25f07ae92b2a7f26e371f7a2db9a11f877907a035dde2e6fbe0908df928b2",
+      "source_calls": 1
+    },
+    {
+      "name": "scheduled actual product HTTP path aborts source, revokes SQLite owners and preserves formal history",
+      "passed": true,
+      "stopped_within_ms": 215,
+      "formal_records": 29,
+      "formal_sha256": "63d25f07ae92b2a7f26e371f7a2db9a11f877907a035dde2e6fbe0908df928b2",
+      "source_calls": 1
+    }
+  ],
+  "scope": "Actual local-server, SQLite, API and manager modules; source fetch is an intentionally blocked synthetic transport using an existing immutable test-copy baseline.",
+  "external_source_http": 0,
+  "closed_codex_test": false,
+  "another_computer_test": false,
+  "production_database_access": false,
+  "task_registered": false
+}

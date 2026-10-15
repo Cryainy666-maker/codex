@@ -1,0 +1,152 @@
+{
+  "created_at": "2026-10-15T10:04:21.008Z",
+  "phase": "calendar-prototype-isolated-SQLite-and-HTTP",
+  "synthetic_fixtures": true,
+  "source_http": 0,
+  "shared_source_writes": 0,
+  "production_database_access": 0,
+  "browser_or_build_run": false,
+  "results": [
+    {
+      "name": "calendar completed-day API pins end cohort, excludes new missing-start work, and never uses present cumulative values",
+      "passed": true,
+      "evidence": {
+        "end_cohort": 25,
+        "current_cohort": 26,
+        "eligible": 24,
+        "delta": 100,
+        "zero_get_writes": true
+      }
+    },
+    {
+      "name": "cumulative validates current closure without depending on a damaged unrelated hourly baseline",
+      "passed": true,
+      "evidence": {
+        "cumulative_independent_of_old_baseline": true,
+        "current_closure_still_required": true,
+        "hour_corruption_rejected": true
+      }
+    },
+    {
+      "name": "boundary missing-start and missing-end are separate and never fall back to cumulative",
+      "passed": true,
+      "evidence": {
+        "start_reason": "缺少美东起始零点后10分钟内的完整观测",
+        "end_reason": "缺少美东结束零点后10分钟内的完整观测"
+      }
+    },
+    {
+      "name": "week_start Monday/date/timezone conflicts and duplicate params fail without writes",
+      "passed": true,
+      "evidence": {
+        "invalid_inputs": "rejected",
+        "zero_get_writes": true
+      }
+    },
+    {
+      "name": "default day, calendar future, 1h and explicit rolling24h/168h remain distinct",
+      "passed": true,
+      "evidence": {
+        "legacy_sorts_preserved": true,
+        "one_hour_stale_label": "上次观测：数据已超过10分钟，非当前实时"
+      }
+    },
+    {
+      "name": "current-period sample is explicitly as-of and old data outside period is not its endpoint",
+      "passed": true,
+      "evidence": {
+        "in_progress": true,
+        "needs_update": true,
+        "no_previous_day_substitute": true
+      }
+    },
+    {
+      "name": "calendar CSV and frontend cache/query helpers carry period, policy, target and actual endpoint identity",
+      "passed": true,
+      "evidence": {
+        "columns": "﻿\"排名\",\"中文参考译名\",\"原名\",\"语言\",\"集数\",\"公开计数字段\",\"所选观测累计\",\"排名口径\",\"排序增量\",\"开始实际读数时间\",\"结束实际读数时间\",\"实际间隔小时\",\"开始观测ID\",\"结束观测ID\",\"开始快照ID\",\"结束快照ID\",\"开始计数\",\"作品ID\",\"官方入口\",\"入口类型\",\"政策版本\",\"IANA时区\",\"日历日期\",\"周一起始日\",\"目标开始UTC\",\"目标结束UTC\",\"开始偏差秒\",\"结束偏差秒\",\"周期状态\",\"结束观测陈旧秒\",\"官方精确日历统计\",\"当前分类\",\"分类核验时间\",\"分类证据链接\",\"官网计数显示原文\",\"来源计数语义\",\"制作方式\",\"人物形态\",\"正片画幅\",\"叙事类型\",\"缺测原因\",\"缺失边界\"",
+        "csv_bytes": 14338,
+        "cache_and_query_period_aware": true
+      }
+    },
+    {
+      "name": "SQLite calendar API respects23/25h days and167/169h Monday weeks with real UTC boundaries",
+      "passed": true,
+      "evidence": [
+        {
+          "sort": "day",
+          "date": "2026-03-08",
+          "hours": 23,
+          "actual_hours": 23.004166666666666
+        },
+        {
+          "sort": "day",
+          "date": "2026-11-01",
+          "hours": 25,
+          "actual_hours": 25.004166666666666
+        },
+        {
+          "sort": "week",
+          "date": "2026-03-02",
+          "hours": 167,
+          "actual_hours": 167.00416666666666
+        },
+        {
+          "sort": "week",
+          "date": "2026-10-26",
+          "hours": 169,
+          "actual_hours": 169.00416666666666
+        }
+      ]
+    },
+    {
+      "name": "explicit withdrawn earliest sample uses next valid same-window sample, never an out-of-window reference",
+      "passed": true,
+      "evidence": {
+        "second_sample_selected": true,
+        "delta": 99
+      }
+    },
+    {
+      "name": "more than80 recent observations cannot hide older selectable calendar dates",
+      "passed": true,
+      "evidence": {
+        "recent_count": 80,
+        "formal_observations": 85,
+        "old_day_selected": true,
+        "index_is_metadata_only": true
+      }
+    },
+    {
+      "name": "calendar availability is bounded and read-only for cold database too",
+      "passed": true,
+      "evidence": {
+        "cold_rows": 0,
+        "cold_triggers": 0
+      }
+    },
+    {
+      "name": "actual isolated loopback HTTP API returns the same period without source network",
+      "passed": true,
+      "evidence": {
+        "loopback_port": 53323,
+        "api_http": true,
+        "source_http": 0
+      }
+    },
+    {
+      "name": "damaged non-displayed content in selected historical endpoint is rejected and cannot fall through to newer cohort",
+      "passed": true,
+      "evidence": {
+        "selected_endpoint_corruption_rejected": true
+      }
+    },
+    {
+      "name": "missing formal range is refused instead of turning a real endpoint into an ordinary missing-boundary empty state",
+      "passed": true,
+      "evidence": {
+        "missing_range_rejected": true
+      }
+    }
+  ]
+}

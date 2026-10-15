@@ -1,0 +1,340 @@
+{
+  "review": "Independent review of root-authored Node runtime integration",
+  "baseline_source_commit": "9b1aa732993404a030d4aea62b960e8cee4ebb68",
+  "input": {
+    "stage_r2_manifest": "16df1c439a4380a7ee36268d01c252f88b06ca64bbb0ba3133d2d52d0cd00836",
+    "stage_r2_files_verified": 235,
+    "stage_r3_manifest": "f77a682350f321ffedffb08258b1e9cf8122548c3b534f2561faf88e5b6a2d7a",
+    "stage_r3_files_verified": 240
+  },
+  "reviewer_boundary": "Four runtime modules were authored by this reviewer. Their27 author cases are not independent review evidence. This report independently reviews root-authored local-server/reset/schedule/binding/backup integration.",
+  "files_semantically_read": [
+    {
+      "path": "scripts/local-server.mjs",
+      "scope": "full r2 and r3 changed lifecycle wiring"
+    },
+    {
+      "path": "scripts/sqlite-binding.mjs",
+      "scope": "full r2 and r3"
+    },
+    {
+      "path": "scripts/local-data.mjs",
+      "scope": "full"
+    },
+    {
+      "path": "app/lib/schedule-policy.mjs",
+      "scope": "full"
+    },
+    {
+      "path": "app/lib/owned-scheduler.mjs",
+      "scope": "full"
+    },
+    {
+      "path": "app/lib/owned-engine.mjs",
+      "scope": "lifecycle creation/execution/resume/HTTP and scheduling entry points"
+    },
+    {
+      "path": "app/lib/owned-store.mjs",
+      "scope": "get/set/update/checkpoint/claimedWriter/attempt/capture publication/acquire/start/renew/claim/resume/finish/failure methods"
+    },
+    {
+      "path": "app/lib/bounded-kv.mjs",
+      "scope": "full write and read implementation"
+    },
+    {
+      "path": "app/lib/projection-integrity.mjs",
+      "scope": "DDL/read call sites and guarded publication dependency"
+    },
+    {
+      "path": "scripts/data-backup.mjs",
+      "scope": "format/version validation and offline restore reset"
+    },
+    {
+      "path": "app/lib/source-adapters.mjs",
+      "scope": "HTML reader and catalog/link option propagation"
+    },
+    {
+      "path": "app/lib/platform-adapters.mjs",
+      "scope": "public API/Scene/durable dispatch option propagation"
+    },
+    {
+      "path": "app/lib/sceneweaver-adapter.mjs",
+      "scope": "readOfficialRecord call paths"
+    },
+    {
+      "path": "app/lib/goodshort-api-reader.mjs",
+      "scope": "fetcher/signal entry"
+    },
+    {
+      "path": "app/lib/rankings.mjs",
+      "scope": "historical GET readOnly and retired POST reachability"
+    },
+    {
+      "path": "AGENTS.md and GOAL.md",
+      "scope": "current rules and per-item substantive consensus; calendar implementation explicitly excluded"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RUNTIME-PRELEASE-P1",
+      "status": "closed in stage-r3 tested scope",
+      "severity": "P1",
+      "r2": "After accepted manual/scheduled flow was delayed before acquire, stopping revoked zero existing jobs. Releasing the async dependency could still create fresh owners, failed meta and source attempts after stop. Scheduled parent even ended completed.",
+      "reproduction_scope": "Deterministic async acquire timing injection in an extra isolated test entry; not claimed spontaneous production observation.",
+      "r2_evidence": "prelease-stop-stage-r2-result.json",
+      "r3_fix": "local-server passes dynamic ready&&!stopping permit to Node sqliteBinding. run/runSync recheck exact true synchronously; batch checks before BEGIN and uses checked runSync per statement, with ROLLBACK on failure. Raw resetInterrupted remains intentional synchronous maintenance.",
+      "r3_evidence": "prelease-stop-stage-r3-result.json",
+      "r3_result": "Both flows0 late job/lease/meta,0 synthetic source calls and identical ranking_state bytes after revocation. Manual preaccepted request refused503, scheduler configuration had already succeeded200. Both stop normally with desired=false.",
+      "remaining": "No material disagreement remains for this reproduced boundary."
+    }
+  ],
+  "per_item_conclusions": [
+    {
+      "item": "Freeze identity and authorship boundary",
+      "independent_conclusion": "Agrees:235/240 hashes verified; only root-authored integration independently assessed here.",
+      "evidence": [
+        "input-review-r2.json",
+        "input-review-r3.json"
+      ],
+      "status": "verified"
+    },
+    {
+      "item": "Stop before new ownership exists",
+      "independent_conclusion": "Agrees with corrected R3 claim: no late write or request after revocation in both deterministic prelease windows.",
+      "evidence": [
+        "prelease-stop-stage-r3-result.json",
+        "stage-r3-write-permit-independent.json"
+      ],
+      "status": "verified after required repair"
+    },
+    {
+      "item": "Stop during current source request",
+      "independent_conclusion": "Agrees: actual product HTTP+SQLite manual and scheduler routes compose cancellation, synchronously revoke owners, exit normally and keep synthetic formal success bytes and plan selection.",
+      "evidence": [
+        "stage-r3-integration-results.json"
+      ],
+      "status": "verified",
+      "actual_stop_ms": [
+        {
+          "item": "manual actual product HTTP in-flight stop aborts synthetic transport and preserves full synthetic success",
+          "ms": 211
+        },
+        {
+          "item": "scheduled actual product HTTP in-flight stop aborts synthetic transport and preserves full synthetic success",
+          "ms": 198
+        }
+      ]
+    },
+    {
+      "item": "Persistent writer and formal publication guards",
+      "independent_conclusion": "Agrees: old owner renewal/publication and job audit replacement reject after reset; existing CAS/finalKeys range publication not relaxed. R3 Node permit closes pre-owner and unowned seed/cleanup paths.",
+      "evidence": [
+        "stage-r2-integration-results.json",
+        "stage-r3-write-permit-independent.json"
+      ],
+      "status": "verified plus unchanged-code evidence"
+    },
+    {
+      "item": "Default CLI and read behavior under denied writes",
+      "independent_conclusion": "Agrees: strict boolean true required, prepared late writes deny, denied BEGIN never starts, midbatch permission failure rolls back. Existing first/all application call sites are SELECT/CTE SELECT; generic future DML RETURNING via first/all is outside this contract.",
+      "evidence": [
+        "stage-r3-write-permit-independent.json"
+      ],
+      "status": "verified"
+    },
+    {
+      "item": "Cold and warm GETs",
+      "independent_conclusion": "Agrees: cold owned GETs create no seed/trigger/migration; actual warm health/owned/storage/guide GETs commit0 transactions; two legacy archive GETs also write0 rows.",
+      "evidence": [
+        "stage-r2-integration-results.json",
+        "stage-r3-integration-results.json",
+        "stage-r3-write-permit-independent.json"
+      ],
+      "status": "verified in named routes"
+    },
+    {
+      "item": "Startup failure and shared log exclusive ownership",
+      "independent_conclusion": "Agrees: occupied public port leaves its synthetic foreign owner unaffected; invalid DB boot exits1, releases OS sockets/DB lock and preserves invalid file bytes. Three direct product duplicate runs do not change live shared log. This does not claim every failure used graceful explicit DB close.",
+      "evidence": [
+        "stage-r2-integration-results.json"
+      ],
+      "status": "verified r2; unchanged call order/module evidence inherited"
+    },
+    {
+      "item": "Schedule selection and version compatibility",
+      "independent_conclusion": "Agrees: normal stop/restart preserves v8 bytes; v7 virtual compatibility grants only original five; invalid saved plan fails closed without write; changing sources revokes scheduled parent/child only. Restore preserves selections but disables automatic master.",
+      "evidence": [
+        "stage-r2-integration-results.json"
+      ],
+      "status": "verified r2; schedule/local-data code unchanged in r3"
+    },
+    {
+      "item": "Backup reader boundary",
+      "independent_conclusion": "Agrees: v8 schedule backup declares application/minimum reader12; restore keeps exact source selection off; downgrade11 and future13 reject. Physical storage version is detected from fixture and is not equated with application12.",
+      "evidence": [
+        "stage-r2-integration-results.json"
+      ],
+      "status": "verified r2; backup implementation unchanged and default CLI permit compatibility independently passed"
+    }
+  ],
+  "evidence_counts": {
+    "r2_independent_integration": 11,
+    "r3_prelease_routes": 2,
+    "r3_actual_HTTP_inflight_routes": 2,
+    "r3_binding_and_legacy_GET_cases": 6,
+    "counts_are_not_consensus_percentages": true
+  },
+  "inheritance": {
+    "unchanged_sha256": [
+      {
+        "path": "scripts/local-data.mjs",
+        "sha256": "658d46d2516d6d256e87d63c2c21b96011431c3a190eebb3136fa3ffefad63ec"
+      },
+      {
+        "path": "scripts/data-backup.mjs",
+        "sha256": "cc2ad28dbf8aa740eaff7eee8c5e96ba1ec030d1c1fa29c1220325b28299ecd6"
+      },
+      {
+        "path": "app/lib/schedule-policy.mjs",
+        "sha256": "af7fcd23a8b00a8c7537f6c84f03b27660616e42bd3bebbbc642ee62686ebcc7"
+      },
+      {
+        "path": "app/lib/owned-scheduler.mjs",
+        "sha256": "60129c8916d62f2d5eff2640dbde57fd77bc87b52decfdb8a5d3d8b5d824b503"
+      },
+      {
+        "path": "app/lib/owned-engine.mjs",
+        "sha256": "303bf7f53bc808dd0e90fa7523877ad16d9b5a2eae09bf13be69ab7ffa245030"
+      },
+      {
+        "path": "app/lib/owned-store.mjs",
+        "sha256": "b487535d86ea30ed94d5fc7c15bb826ead69257bcea7bf5d081325092b906289"
+      },
+      {
+        "path": "app/lib/bounded-kv.mjs",
+        "sha256": "855ab83aed404c79cedda9ff29061f82a7983645ece6b8f099f34e92b11564b7"
+      },
+      {
+        "path": "app/lib/projection-integrity.mjs",
+        "sha256": "d730513d4fecf255ac0b66ac2abf3fe797685a36725209d5befd4a86ebdf5ebf"
+      },
+      {
+        "path": "app/lib/source-adapters.mjs",
+        "sha256": "79a25d768b0c214f65e14f8ef9d57f7e3cdd1cf390b7df3dcf079d463c88ec79"
+      },
+      {
+        "path": "app/lib/platform-adapters.mjs",
+        "sha256": "24f433350ff9b78b2244f1384496bfe69164b74e67ee4e24f8c50a968bc7156b"
+      },
+      {
+        "path": "scripts/runtime-control.mjs",
+        "sha256": "9f146823b4fa460b521bcbd72c82d606ef8ac1fc86cb4b1e76ba93e5cee1ca02"
+      },
+      {
+        "path": "scripts/runtime-manager.mjs",
+        "sha256": "726e742222daadc5cdae304bb29314f128e127e1a18198c041d2278b3871ba45"
+      },
+      {
+        "path": "scripts/runtime-log.mjs",
+        "sha256": "8499099fc2cacb003c2918acebc22a6a2b000e649634ee22ca666c94c4d46d76"
+      },
+      {
+        "path": "scripts/windows-login-plan.mjs",
+        "sha256": "6029d6894f149fa364a8131331ee56cfc73f787c1fde34b2deb301f984d0246d"
+      }
+    ],
+    "existing_file_deltas": [
+      {
+        "path": "scripts/local-server.mjs",
+        "bytes": 7852,
+        "sha256": "78e8c7d7a3eb45710ba1d678aeeef79f1f2020ff5b1cfa99b9bbc71566d1d8c2",
+        "new": false
+      },
+      {
+        "path": "scripts/sqlite-binding.mjs",
+        "bytes": 1067,
+        "sha256": "77744b33fe4ab4cf1ec5dfde108edf5b350c9ae859f42f3805bcc1e17d52a3f3",
+        "new": false
+      }
+    ],
+    "excluded_new_paths": [
+      "scripts/runtime-menu.ps1",
+      "scripts/verify-runtime-write-permit.mjs",
+      "停止后台.cmd",
+      "后台启动.cmd",
+      "查看后台状态.cmd"
+    ],
+    "reason": "Unrelated passed evidence inherited only where exact implementation/call paths are unchanged. Changed dynamic binding behavior and its local-server hookup independently rerun; no author tests counted as independent."
+  },
+  "evidence": [
+    {
+      "path": "input-review-r2.json",
+      "bytes": 834,
+      "sha256": "dbb0690a803a20c296aad3f10f702b7dcf2e4afa5f570dd211c03f807e83f33d"
+    },
+    {
+      "path": "input-review-r3.json",
+      "bytes": 1903,
+      "sha256": "4e3f48c169a21cda683472828e07899bcc9adfcd8dce9c1a112ef76a153fd38f"
+    },
+    {
+      "path": "stage-r2-integration-results.json",
+      "bytes": 4874,
+      "sha256": "41eccd302b2f34728762c493a95c104783af999c4163e45c4605eb67971a4a13"
+    },
+    {
+      "path": "prelease-stop-stage-r2-initial-partial.json",
+      "bytes": 4633,
+      "sha256": "08c27f947209122a91fc5c0a1dced0d084b22b894ff068e3db14418fed7ef08c"
+    },
+    {
+      "path": "prelease-stop-stage-r2-result.json",
+      "bytes": 5936,
+      "sha256": "da1f111adf9d91dd987da7dd4dbbf08b9cfc9a11d2bc301d60de84f4cc0e2fde"
+    },
+    {
+      "path": "prelease-stop-stage-r3-result.json",
+      "bytes": 1768,
+      "sha256": "f5e764bc0e605831ca4370d103f1759ac565aae3a5b299522514cfc20a7fc0b3"
+    },
+    {
+      "path": "stage-r3-integration-results.json",
+      "bytes": 1994,
+      "sha256": "bf2c5230221525ebcc8033ecc412078b87cd467dfc4bc5bb45d0053f9509af92"
+    },
+    {
+      "path": "stage-r3-write-permit-independent.json",
+      "bytes": 2138,
+      "sha256": "83f83c6dcff7d985b5265a74af78f2fccb30689ee6fd42ad29e348fabdc5debf"
+    },
+    {
+      "path": "reproduce-stage-r2-prelease-stop.mjs",
+      "bytes": 7635,
+      "sha256": "95a803cfdda7fa6d76e1ce06b394163cf95fd3bf0867873370fd283d0ff82398"
+    },
+    {
+      "path": "verify-stage-integration.mjs",
+      "bytes": 18210,
+      "sha256": "912cd32ae24d580ffe848336b3d44089fa53b4f31a16467c4144fca4a5c42600"
+    },
+    {
+      "path": "verify-r3-write-permit-independent.mjs",
+      "bytes": 5983,
+      "sha256": "ce5e594b98e2ec4f2d8bc71ca77660580e5f2fc7d35d520c248a504b7b655a3c"
+    }
+  ],
+  "limits": {
+    "only_local_Node24_and_synthetic_input": true,
+    "source_HTTP": 0,
+    "real_DB_access": false,
+    "original_5194_or_5195_process_operations": 0,
+    "system_task_registration": false,
+    "Codex_actually_closed": false,
+    "another_computer_tested": false,
+    "real_Windows_logon_tested": false,
+    "calendar_or_runtime_menu_reviewed": false,
+    "other_platform_source_HTTP_abort_individually_executed": false,
+    "live_network_field_availability_or_24h_168h_windows_proven": false
+  },
+  "conclusion": "No open confirmed blocker remains in the requested R3 root integration scope after the reproduced P1 repair. This is one reviewer conclusion per substantive item; root must acknowledge the same evidence-limited conclusions. No global percentage, deployment approval, full product completion or independent four-module author vote is claimed."
+}

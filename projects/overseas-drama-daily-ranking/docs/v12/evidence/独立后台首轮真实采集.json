@@ -1,0 +1,99 @@
+{
+  "checked_at": "2026-10-15T10:55:41.6767992Z",
+  "background_managed": true,
+  "scheduler": {
+    "version": 8,
+    "kind": "local",
+    "enabled": true,
+    "source_ids": [
+      "sceneweaver"
+    ],
+    "available_sources": [
+      {
+        "id": "sceneweaver",
+        "name": "SceneWeaver",
+        "interval_seconds": 600
+      },
+      {
+        "id": "reelshort",
+        "name": "ReelShort",
+        "interval_seconds": 600
+      },
+      {
+        "id": "dramabox",
+        "name": "DramaBox",
+        "interval_seconds": 3600
+      },
+      {
+        "id": "goodshort",
+        "name": "GoodShort",
+        "interval_seconds": 600
+      },
+      {
+        "id": "netshort",
+        "name": "NetShort",
+        "interval_seconds": 86400
+      },
+      {
+        "id": "shortmax",
+        "name": "ShortMax",
+        "interval_seconds": 600
+      }
+    ],
+    "config_error": null,
+    "legacy_version": null,
+    "interval_seconds": 600,
+    "integer_interval_seconds": 600,
+    "directory_daily_time": "13:10",
+    "timezone": "Asia/Shanghai",
+    "next_at": "2026-10-15T11:00:00Z",
+    "sources": [
+      {
+        "platform": "sceneweaver",
+        "slot": 2986769,
+        "interval_seconds": 600,
+        "planned_at": "2026-10-15T10:50:00Z",
+        "next_at": "2026-10-15T11:00:00Z",
+        "next_due_at": "2026-10-15T11:00:00Z",
+        "next_retry_at": null,
+        "restricted_until": null,
+        "consecutive_failures": 0,
+        "name": "SceneWeaver",
+        "kind": "exact_counter"
+      }
+    ],
+    "last_run": {
+      "job_id": "20d0c876-f294-4e08-a600-5f7d68b241bd",
+      "status": "completed",
+      "started_at": "2026-10-15T10:51:54.38Z",
+      "completed_at": "2026-10-15T10:52:26.493Z",
+      "platforms": [
+        "sceneweaver"
+      ],
+      "results": [
+        {
+          "platform": "sceneweaver",
+          "name": "SceneWeaver",
+          "job_id": "f2920f0b-9dae-48f9-b4eb-17fb50152c5f",
+          "status": "completed",
+          "candidate_count": 7,
+          "verified_links": 7,
+          "pending_links": 0,
+          "error": null,
+          "observed_at": "2026-10-15T10:52:22.978Z",
+          "budget_until": null
+        }
+      ],
+      "failed_sources": 0,
+      "mode": "official_schedule"
+    },
+    "trigger": "本机独立进程执行；多源排队和退避可能延后",
+    "persistent_across_restart": true,
+    "third_party_updates": false
+  },
+  "candidate_count": 7,
+  "ai_rows": 1,
+  "first_counter": 44,
+  "observed_at": "2026-10-15T10:52:22.978Z",
+  "scope": "同机独立后台首次真实定时轮次，不等于关Codex/另机/完整AI20或日周验收"
+}

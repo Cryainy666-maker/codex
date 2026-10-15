@@ -1,5 +1,7 @@
 import {SOURCES,collectOfficialCatalog,verifyOfficialEntry} from './source-adapters.mjs';
 import {OwnedStore} from './owned-store.mjs';
+import {calendarBoard,calendarAvailability} from './calendar-board.mjs';
+import {calendarPeriod,calendarMidnight,weekMonday,CALENDAR_TIMEZONE} from './calendar-period.mjs';
 import ownedInitial from './owned-initial.mjs';
 import ownedMultiInitial from './owned-multi-initial.mjs';
 import {sourceById,entryVersion} from './source-registry.mjs';
@@ -106,7 +108,10 @@ export async function executeOwnedJob(store,job,options={}){
 }
 export async function createOwnedJob(store,platform,options={}){
  if(!sourceById(platform)?.enabled)throw new Error('该来源尚未接入');
- if(options.mode==='scheduled'&&sourceById(platform).schedule_enabled===false)throw new Error('该来源尚未启用自动采集');
+ if(options.mode==='scheduled'){
+  const config=await officialSchedule(store);
+  if(!config.enabled||!config.source_ids.includes(platform)||sourceById(platform).schedule_enabled===false)throw new Error('该来源未选入已开启的自动计划');
+ }
  const clock=options.clock||Date.now,at=clock();
  if(!options.batchChild){const parent=await store.get('own:active:all'),lease=await store.get('own:lease:all');if(parent&&lease?.until>at)return {job:null,retry_after:20};}
  const active=await store.get('own:active:'+platform);
@@ -127,10 +132,10 @@ export async function collectOwnedOnce(binding,options={}){
 }
 function publicJob(job){if(!job)return null;const view={...job};delete view.token;delete view.pass_generation;delete view.link_ids;delete view.catalog_checkpoint;delete view.catalog_checkpoint_ref;delete view.scheduled_slots;return {...view,source_name:job.platform==='all'?'全部已接入平台':sourceById(job.platform)?.name,links_total:job.link_ids?.length||0};}
 export async function createOwnedBatch(store,options={}){
- const platforms=options.platforms||SOURCES.filter(s=>s.enabled&&(options.mode!=='scheduled'||s.schedule_enabled!==false)).map(s=>s.id);if(!platforms.length||new Set(platforms).size!==platforms.length||platforms.some(p=>!sourceById(p)?.enabled||options.mode==='scheduled'&&sourceById(p).schedule_enabled===false))throw new Error('采集范围无效');
+ const config=options.mode==='scheduled'?await officialSchedule(store):null,platforms=options.platforms||(config?config.source_ids:SOURCES.filter(s=>s.enabled).map(s=>s.id));if(!platforms.length||new Set(platforms).size!==platforms.length||platforms.some(p=>!sourceById(p)?.enabled||config&&(!config.enabled||!config.source_ids.includes(p)||sourceById(p).schedule_enabled===false)))throw new Error('采集范围无效');
  const clock=options.clock||Date.now,at=clock(),active=await store.get('own:active:all');
  if(active){const job=await store.get('own:job:'+active),lease=await store.get('own:lease:all');if(job&&['queued','running','partial'].includes(job.status)&&lease?.until>at)return {job,reused:true};}
- const token=await store.acquire('all',at,120000,{scheduled:options.mode==='scheduled'});if(!token)return {job:null,retry_after:20};
+ const token=await store.acquire('all',at,120000,{scheduled:options.mode==='scheduled',platforms});if(!token)return {job:null,retry_after:20};
  const job={id:crypto.randomUUID(),platform:'all',token,status:'queued',stage:'sources',started_at:new Date(at).toISOString(),updated_at:new Date(at).toISOString(),platforms,cursor:0,child_id:null,results:[],candidate_count:0,verified_links:0,pending_links:0,mode:options.mode||'manual',...(options.scheduledSlots?{scheduled_slots:options.scheduledSlots}:{})};
  if(!await store.startJob(job,at))return {job:null,retry_after:20};return {job,reused:false};
 }
@@ -186,8 +191,9 @@ export async function handleOwnedRequest(request,binding,options={}){
    const raw=await request.text();if(raw.length>4000)return json({detail:'请求过大'},413);
    let input;try{input=JSON.parse(raw);}catch{return json({detail:'提交内容无效'},400);}
    if(path==='/api/owned/scheduler'){
-    if(!input||Array.isArray(input)||Object.keys(input).length!==1||typeof input.enabled!=='boolean')return json({detail:'采集设置无效'},400);
-    await configureOfficialSchedule(store,input.enabled,clock());options.onScheduleChange?.();return json(await scheduleStatus(store,options.localRuntime?'local':'cloud',clock()));
+    if(!input||Array.isArray(input)||Object.keys(input).some(k=>!['enabled','source_ids'].includes(k))||typeof input.enabled!=='boolean')return json({detail:'采集设置无效'},400);
+    try{await configureOfficialSchedule(store,input.enabled,clock(),input.source_ids);}catch(error){return json({detail:cleanError(error)},400);}
+    options.onScheduleChange?.();return json(await scheduleStatus(store,options.localRuntime?'local':'cloud',clock()));
    }
    if(path==='/api/owned/scheduler/tick'){
     if(!input||Array.isArray(input)||Object.keys(input).length)return json({detail:'计划触发不接收自定义来源或时钟'},400);
@@ -198,6 +204,10 @@ export async function handleOwnedRequest(request,binding,options={}){
    }
    if(path==='/api/owned/jobs'){
     if(!input||typeof input!=='object'||Array.isArray(input)||Object.keys(input).some(k=>!['platform','mode'].includes(k))||input.platform!=='all'&&!sourceById(input.platform)?.enabled||input.mode&&!['manual','scheduled','local'].includes(input.mode))return json({detail:'采集来源或字段无效'},400);
+    if(input.mode==='scheduled'){
+     const config=await officialSchedule(store);
+     if(!config.enabled||!config.source_ids.length||input.platform!=='all'&&(!config.source_ids.includes(input.platform)||sourceById(input.platform).schedule_enabled===false))return json({detail:'该来源未选入已开启的自动计划'},400);
+    }
      await seedOwned(store);
     const created=await (input.platform==='all'?createOwnedBatch(store,{...options,mode:input.mode||'manual'}):createOwnedJob(store,input.platform,{...options,mode:input.mode||'manual'}));
     if(!created.job)return json({detail:'采集正在运行或处于短冷却',retry_after:20},429);
@@ -221,18 +231,28 @@ export async function handleOwnedRequest(request,binding,options={}){
    return json({sources:SOURCES.map(s=>({...s,meta:values.get('own:meta:'+s.id)||null})),meta,health,catalog_progress,active_job:active?publicJob(await store.get('own:job:'+active)):null,can_update:await authorizedWriter(request,options.access),third_party_updates:false,operating_mode:options.localRuntime?'独立本机后台':'托管独立采集',scheduler:await scheduleStatus(store,options.localRuntime?'local':'cloud',clock()),recent:await store.recent(platform,clock())});
   }
   if(path==='/api/owned/board'){
-   const platform=url.searchParams.get('platform')||'reelshort',sort=url.searchParams.get('sort')||'24h',content=url.searchParams.get('content')||'all';
-   if(!sourceById(platform)||!['cumulative','1h','24h','168h'].includes(sort)||!CONTENT_FILTERS.includes(content))return json({detail:'榜单范围无效'},400);
+   const platform=url.searchParams.get('platform')||'reelshort',sort=url.searchParams.get('sort')||'day',content=url.searchParams.get('content')||'all';
+   if(!sourceById(platform)||!['day','week','cumulative','1h','24h','168h'].includes(sort)||!CONTENT_FILTERS.includes(content))return json({detail:'榜单范围无效'},400);
    const search=(url.searchParams.get('search')||'').slice(0,200),limit=Number(url.searchParams.get('limit')||20);
    if(!Number.isInteger(limit)||limit<1||limit>200)return json({detail:'条数无效'},400);
-   const board=await store.board(platform,{sort,search,language:url.searchParams.get('language')||'all',content,limit,observationId:url.searchParams.get('observation')});
+   const calendar=sort==='day'||sort==='week',params=url.searchParams;
+    if([...params.keys()].some(key=>params.getAll(key).length!==1)||calendar&&params.has('observation')||sort==='day'&&params.has('week_start')||sort==='week'&&params.has('date')||!calendar&&['date','week_start','timezone'].some(key=>params.has(key))||params.has('week'))return json({detail:'日历日期、周与观测选择不能混用'},400);
+    const timezone=params.has('timezone')?params.get('timezone'):CALENDAR_TIMEZONE,date=params.has('date')?params.get('date'):undefined,weekStart=params.has('week_start')?params.get('week_start'):undefined;
+    if(calendar){try{if(sort==='week'&&weekStart!==undefined&&weekMonday(weekStart)!==weekStart)throw Error();calendarPeriod({kind:sort,date:sort==='week'?weekStart:date,timezone,at:clock()});}catch{return json({detail:'纽约日历日期、周一起始或时区无效'},400);}}
+    const board=calendar?await calendarBoard(store,platform,{kind:sort,date,weekStart,timezone,at:clock(),search,language:params.get('language')||'all',content,limit}):await store.board(platform,{sort,search,language:params.get('language')||'all',content,limit,observationId:params.get('observation')});
+    if(sort==='1h'){const asOf=board.reading_bounds?.end_at||board.observed_at,at=Date.parse(asOf),age=Number.isFinite(at)?Math.max(0,(clock()-at)/1000):null;board.freshness={as_of:asOf,age_seconds:age,stale:age!==null&&age>600,label:age!==null&&age>600?'上次观测：数据已超过10分钟，非当前实时':'最近已保存观测',source_statistics_updated_at:null};}
    return json({...board,source:sourceById(platform),health:await store.sourceHealth(platform,clock()),recent:await store.recent(platform,clock())});
   }
   if(path==='/api/owned/job'){
    const id=url.searchParams.get('id')||'';if(id.length>100)return json({detail:'任务身份无效'},400);
    const job=await store.get('own:job:'+id);return job?json({job:publicJob(job)}):json({detail:'任务不存在'},404);
   }
-  if(path==='/api/owned/history'){
+  if(path==='/api/owned/calendar'){
+    const platform=url.searchParams.get('platform')||'sceneweaver',timezone=url.searchParams.has('timezone')?url.searchParams.get('timezone'):CALENDAR_TIMEZONE,from=url.searchParams.has('from')?url.searchParams.get('from'):undefined,to=url.searchParams.has('to')?url.searchParams.get('to'):undefined;
+    try{if(!sourceById(platform)||timezone!==CALENDAR_TIMEZONE||[...url.searchParams.keys()].some(key=>!['platform','from','to','timezone'].includes(key)||url.searchParams.getAll(key).length!==1))throw Error();if((from===undefined)!==(to===undefined))throw Error();if(from!==undefined)calendarMidnight(from);if(to!==undefined)calendarMidnight(to);if(from&&to&&(Date.parse(to)-Date.parse(from)<0||Date.parse(to)-Date.parse(from)>61*86400000))throw Error();}catch{return json({detail:'日历索引范围无效，每次最多62天'},400);}
+    return json(await calendarAvailability(store,platform,{from,to,timezone,at:clock()}));
+   }
+   if(path==='/api/owned/history'){
    const before=Number(url.searchParams.get('before')||Number.MAX_SAFE_INTEGER),limit=Number(url.searchParams.get('limit')||80),platform=url.searchParams.get('platform')||'reelshort';
    if(!sourceById(platform)||!Number.isSafeInteger(before)||!Number.isInteger(limit)||limit<1||limit>200)return json({detail:'历史范围无效'},400);
    return json({observations:await store.history(platform,before,limit)});
@@ -242,7 +262,7 @@ export async function handleOwnedRequest(request,binding,options={}){
    const summary=await store.db.prepare('SELECT COUNT(*) AS records,COALESCE(SUM(length(CAST(value AS BLOB))),0) AS stored_json_bytes FROM ranking_state').bind().first(),local=await options.storageStatus?.();
     return json({...summary,...local,backup_limit_bytes:2147483648,storage_version:9,retention:'保留历史；不自动删除，容量有限。定期离线备份。',capacity_attention:Math.max(summary.stored_json_bytes,local?.database_file_bytes||0)>1610612736});
   }
-  if(path==='/api/owned/contract')return json({version:9,durable_detail_pass_max_seconds:1200,source_request_budget:{hour:5000,day:90000},durable_catalog_sources:['goodshort','dramabox'],sources:SOURCES,source_policy:'官方直接采集，第三方榜不参与更新',create_job:{path:'/api/owned/jobs',method:'POST',body:{platform:'all',mode:'manual'},platform_values:['all',...SOURCES.filter(s=>s.enabled).map(s=>s.id)]},read_job:'/api/owned/job?id={job.id}',resume_job:{path:'/api/owned/resume',method:'POST',body:{job_id:'返回的准确任务ID'}},read_board:'/api/owned/board?platform={source.id}&sort=24h',sorts:['24h','1h','168h','cumulative'],service_header:'X-Ranking-Service-Authorization',native_legacy_schedule_retired:true,writer_access:'平台站长或单独服务写入授权；本机仅127.0.0.1',interval_baselines:'1h±10分钟/24h±30分钟/168h±60分钟分别按同来源同字段同语义版本与实际字段读取时点；缩写和未公开指标均禁增量；缺失为null',catalogue_checkpoint_max_seconds:300,analysis_version:'official-evidence-rules-v2',analysis_basis:'所选观测绑定的官方简介或摘要；不代表逐集观片',source_health:'最近成功数据时间与最近尝试状态分别返回',ranking_scope:'rank_eligible=false仅发现，不进入榜单或增长基线',storage:{version:9,logical_schema_version:7,bounded_values:true,read_only_get:true,optional_derived_rankings:true,legacy_full_snapshots_readable:true,immutable_content_refs:true,immutable_evidence_sets:true,public_history:'metadata_only',recent_index_limit:80},local_backup:{mode:'offline_sqlite_backup',max_bytes:2147483648,manifest_required:true,active_writer_refused:true,previous_database_preserved:true}});
+  if(path==='/api/owned/contract')return json({version:9,durable_detail_pass_max_seconds:1200,source_request_budget:{hour:5000,day:90000},durable_catalog_sources:['goodshort','dramabox'],sources:SOURCES,source_policy:'官方直接采集，第三方榜不参与更新',create_job:{path:'/api/owned/jobs',method:'POST',body:{platform:'all',mode:'manual'},platform_values:['all',...SOURCES.filter(s=>s.enabled).map(s=>s.id)]},read_job:'/api/owned/job?id={job.id}',resume_job:{path:'/api/owned/resume',method:'POST',body:{job_id:'返回的准确任务ID'}},read_board:'/api/owned/board?platform={source.id}&sort=day&date=YYYY-MM-DD&timezone=America/New_York',sorts:['day','week','1h','24h','168h','cumulative'],calendar:{policy:'calendar-boundary-sampled-v1',timezone:'America/New_York',week_start:'monday',sample_window_minutes:10,history_index:'/api/owned/calendar',official_calendar_exact:false,rolling_legacy_preserved:true},service_header:'X-Ranking-Service-Authorization',native_legacy_schedule_retired:true,writer_access:'平台站长或单独服务写入授权；本机仅127.0.0.1',interval_baselines:'1h±10分钟/24h±30分钟/168h±60分钟分别按同来源同字段同语义版本与实际字段读取时点；缩写和未公开指标均禁增量；缺失为null',catalogue_checkpoint_max_seconds:300,analysis_version:'official-evidence-rules-v2',analysis_basis:'所选观测绑定的官方简介或摘要；不代表逐集观片',source_health:'最近成功数据时间与最近尝试状态分别返回',ranking_scope:'rank_eligible=false仅发现，不进入榜单或增长基线',storage:{version:9,logical_schema_version:7,bounded_values:true,read_only_get:true,optional_derived_rankings:true,legacy_full_snapshots_readable:true,immutable_content_refs:true,immutable_evidence_sets:true,public_history:'metadata_only',recent_index_limit:80},local_backup:{mode:'offline_sqlite_backup',max_bytes:2147483648,manifest_required:true,active_writer_refused:true,previous_database_preserved:true}});
   return json({detail:'接口不存在'},404);
  }catch(error){console.error('Owned ranking:',cleanError(error));return json({detail:'独立榜单暂时无法读取，成功历史已保留'},503);}
 }

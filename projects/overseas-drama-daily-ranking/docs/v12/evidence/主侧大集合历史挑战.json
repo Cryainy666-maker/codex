@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-10-15T09:53:28.237Z",
+  "checks": 3,
+  "passed": 3,
+  "source_http": 0,
+  "production_database_access": false,
+  "synthetic_endpoints": true,
+  "results": [
+    {
+      "name": "1000-member bounded endpoint roots are selected and fully compared without present1001-member cohort substitution",
+      "passed": true,
+      "endpoint_storage_version": 9,
+      "source_http": 0
+    },
+    {
+      "name": "selected range with valid boundary selectors but corrupt hash refuses full calendar result",
+      "passed": true
+    },
+    {
+      "name": "withdrawn historical endpoint does not fall back to present cumulative values",
+      "passed": true
+    }
+  ]
+}

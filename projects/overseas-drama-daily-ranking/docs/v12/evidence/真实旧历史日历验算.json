@@ -1,0 +1,277 @@
+{
+  "checked_at": "2026-10-15T10:20:44.922Z",
+  "source": "read-only SQLite online backup of existing canonical sampler; no collector restart, source HTTP or original writes",
+  "copy_sha256": "bb3de513b895e2339db524b50d25ff589015c298ab7bcd7fa358f1adab5d8410",
+  "copy_bytes": 11153408,
+  "reelshort_formal_observations": 81,
+  "boards": [
+    {
+      "query": "board?platform=reelshort&sort=day&date=2026-10-15&content=all",
+      "status": 200,
+      "candidates": 200,
+      "eligible": 167,
+      "rows": 20,
+      "baseline_status": null,
+      "calendar": {
+        "policy": "calendar-boundary-sampled-v1",
+        "timezone": "America/New_York",
+        "kind": "day",
+        "date": "2026-10-15",
+        "week": null,
+        "week_starts_on": "monday",
+        "start_at": "2026-10-15T04:00:00.000Z",
+        "end_at": "2026-10-16T04:00:00.000Z",
+        "start_ms": 1792036800000,
+        "end_ms": 1792123200000,
+        "hours": 24,
+        "tolerance_minutes": 10,
+        "ongoing": true,
+        "future": false,
+        "complete": false,
+        "label": "2026-10-15",
+        "measurement_label": "日历边界采样增长",
+        "official_calendar_exact": false,
+        "state": "in_progress",
+        "boundary_samples_complete": true,
+        "missing_boundaries": [],
+        "reasons": [],
+        "start": {
+          "id": "3c21205d-e9a2-4957-b054-dabad8bc22d5",
+          "snapshot_id": "reelshort:f754003595b4232621fecb3c",
+          "observed_at": "2026-10-15T04:00:05.994Z",
+          "at_ms": 1792036805994,
+          "field_start_at": "2026-10-15T04:00:05.431Z",
+          "field_end_at": "2026-10-15T04:00:05.993Z"
+        },
+        "end": {
+          "id": "8535b2ff-8821-45fc-a2dd-1780ddd0c872",
+          "snapshot_id": "reelshort:a032f188a3ca2670518676f6",
+          "observed_at": "2026-10-15T10:00:01.496Z",
+          "at_ms": 1792058401496,
+          "field_start_at": "2026-10-15T10:00:01.033Z",
+          "field_end_at": "2026-10-15T10:00:01.494Z"
+        },
+        "nearest_samples": {},
+        "cohort": {
+          "basis": "end_observation_snapshot",
+          "observation_id": "8535b2ff-8821-45fc-a2dd-1780ddd0c872",
+          "snapshot_id": "reelshort:a032f188a3ca2670518676f6",
+          "scope_version": null,
+          "candidate_count": 298,
+          "sampled_at": "2026-10-15T10:00:01.496Z"
+        },
+        "latest_age_seconds": 1243.428,
+        "needs_update": true,
+        "classification_basis": "current_verified_registry",
+        "source_statistics_updated_at": null
+      },
+      "first_row": {
+        "id": "reelshort:en:6aac622e968c52e4da007355",
+        "counter": 18623058,
+        "period_growth": {
+          "value": 252408,
+          "reason": null,
+          "policy": "calendar-boundary-sampled-v1",
+          "scope": "日历边界采样增长",
+          "baseline_at": "2026-10-15T04:00:05.993Z",
+          "endpoint_at": "2026-10-15T10:00:01.494Z",
+          "baseline_observation_id": "3c21205d-e9a2-4957-b054-dabad8bc22d5",
+          "endpoint_observation_id": "8535b2ff-8821-45fc-a2dd-1780ddd0c872",
+          "baseline_snapshot_id": "reelshort:f754003595b4232621fecb3c",
+          "endpoint_snapshot_id": "reelshort:a032f188a3ca2670518676f6",
+          "baseline_value": 18370650,
+          "window_hours": 5.998750277777778,
+          "start_offset_seconds": 5.993,
+          "end_offset_seconds": null,
+          "official_statistics_updated_at": null
+        },
+        "growth_1h": {
+          "value": null,
+          "reason": "切换滚动一小时榜查看",
+          "baseline_at": null
+        }
+      }
+    },
+    {
+      "query": "board?platform=reelshort&sort=day&date=2026-10-14&content=all",
+      "status": 200,
+      "candidates": 200,
+      "eligible": 0,
+      "rows": 0,
+      "baseline_status": "缺少美东起始零点后10分钟内的完整观测",
+      "calendar": {
+        "policy": "calendar-boundary-sampled-v1",
+        "timezone": "America/New_York",
+        "kind": "day",
+        "date": "2026-10-14",
+        "week": null,
+        "week_starts_on": "monday",
+        "start_at": "2026-10-14T04:00:00.000Z",
+        "end_at": "2026-10-15T04:00:00.000Z",
+        "start_ms": 1791950400000,
+        "end_ms": 1792036800000,
+        "hours": 24,
+        "tolerance_minutes": 10,
+        "ongoing": false,
+        "future": false,
+        "complete": true,
+        "label": "2026-10-14",
+        "measurement_label": "日历边界采样增长",
+        "official_calendar_exact": false,
+        "state": "completed",
+        "boundary_samples_complete": false,
+        "missing_boundaries": [
+          "start"
+        ],
+        "reasons": [
+          "缺少美东起始零点后10分钟内的完整观测"
+        ],
+        "start": null,
+        "end": {
+          "id": "3c21205d-e9a2-4957-b054-dabad8bc22d5",
+          "snapshot_id": "reelshort:f754003595b4232621fecb3c",
+          "observed_at": "2026-10-15T04:00:05.994Z",
+          "at_ms": 1792036805994,
+          "field_start_at": "2026-10-15T04:00:05.431Z",
+          "field_end_at": "2026-10-15T04:00:05.993Z"
+        },
+        "nearest_samples": {
+          "start": {
+            "before": null,
+            "after": {
+              "observation_id": "seed:reelshort:ca5f7d9efb8c3840d37c2df1",
+              "field_at": null,
+              "saved_at": "2026-10-14T10:53:17.757Z",
+              "clock_basis": "save_time_only",
+              "offset_seconds": null,
+              "metadata_hint_only": true
+            }
+          }
+        },
+        "cohort": {
+          "basis": "end_observation_snapshot",
+          "observation_id": "3c21205d-e9a2-4957-b054-dabad8bc22d5",
+          "snapshot_id": "reelshort:f754003595b4232621fecb3c",
+          "scope_version": null,
+          "candidate_count": 299,
+          "sampled_at": "2026-10-15T04:00:05.994Z"
+        },
+        "latest_age_seconds": 22838.929,
+        "needs_update": false,
+        "classification_basis": "current_verified_registry",
+        "source_statistics_updated_at": null
+      },
+      "first_row": null
+    },
+    {
+      "query": "board?platform=reelshort&sort=week&week_start=2026-10-12&content=all",
+      "status": 200,
+      "candidates": 200,
+      "eligible": 0,
+      "rows": 0,
+      "baseline_status": "缺少美东起始零点后10分钟内的完整观测",
+      "calendar": {
+        "policy": "calendar-boundary-sampled-v1",
+        "timezone": "America/New_York",
+        "kind": "week",
+        "date": "2026-10-12",
+        "week": "2026-W42",
+        "week_starts_on": "monday",
+        "start_at": "2026-10-12T04:00:00.000Z",
+        "end_at": "2026-10-19T04:00:00.000Z",
+        "start_ms": 1791777600000,
+        "end_ms": 1792382400000,
+        "hours": 168,
+        "tolerance_minutes": 10,
+        "ongoing": true,
+        "future": false,
+        "complete": false,
+        "label": "2026-10-12 至 2026-10-18",
+        "measurement_label": "日历边界采样增长",
+        "official_calendar_exact": false,
+        "state": "in_progress",
+        "boundary_samples_complete": false,
+        "missing_boundaries": [
+          "start"
+        ],
+        "reasons": [
+          "缺少美东起始零点后10分钟内的完整观测"
+        ],
+        "start": null,
+        "end": {
+          "id": "8535b2ff-8821-45fc-a2dd-1780ddd0c872",
+          "snapshot_id": "reelshort:a032f188a3ca2670518676f6",
+          "observed_at": "2026-10-15T10:00:01.496Z",
+          "at_ms": 1792058401496,
+          "field_start_at": "2026-10-15T10:00:01.033Z",
+          "field_end_at": "2026-10-15T10:00:01.494Z"
+        },
+        "nearest_samples": {
+          "start": {
+            "before": null,
+            "after": {
+              "observation_id": "seed:reelshort:ca5f7d9efb8c3840d37c2df1",
+              "field_at": null,
+              "saved_at": "2026-10-14T10:53:17.757Z",
+              "clock_basis": "save_time_only",
+              "offset_seconds": null,
+              "metadata_hint_only": true
+            }
+          }
+        },
+        "cohort": {
+          "basis": "end_observation_snapshot",
+          "observation_id": "8535b2ff-8821-45fc-a2dd-1780ddd0c872",
+          "snapshot_id": "reelshort:a032f188a3ca2670518676f6",
+          "scope_version": null,
+          "candidate_count": 298,
+          "sampled_at": "2026-10-15T10:00:01.496Z"
+        },
+        "latest_age_seconds": 1243.428,
+        "needs_update": true,
+        "classification_basis": "current_verified_registry",
+        "source_statistics_updated_at": null
+      },
+      "first_row": null
+    },
+    {
+      "query": "board?platform=reelshort&sort=cumulative&content=all",
+      "status": 200,
+      "candidates": 200,
+      "eligible": 200,
+      "rows": 20,
+      "baseline_status": null,
+      "first_row": {
+        "id": "reelshort:en:6752885d3d9eb9334300b6ca",
+        "counter": 702353971,
+        "growth_1h": {
+          "value": null,
+          "reason": "切换滚动一小时榜查看",
+          "baseline_at": null
+        }
+      }
+    },
+    {
+      "query": "board?platform=reelshort&sort=1h&content=all",
+      "status": 200,
+      "candidates": 200,
+      "eligible": 167,
+      "rows": 20,
+      "baseline_status": null,
+      "first_row": {
+        "id": "reelshort:en:6aac622e968c52e4da007355",
+        "counter": 18623058,
+        "growth_1h": {
+          "value": 35433,
+          "reason": null,
+          "baseline_at": "2026-10-15T09:00:01.460Z",
+          "baseline_observation_id": "e325150d-fd43-425d-934d-c0cc72d66ed7",
+          "baseline_snapshot_id": "reelshort:16062a928b661d2cd615712b",
+          "baseline_value": 18587625,
+          "window_hours": 1.0000094444444445,
+          "scope": "公开字段观测变化"
+        }
+      }
+    }
+  ]
+}
