@@ -22,9 +22,9 @@ const growthText=(g:Growth)=>g.value===null?"—":g.value>=1e4?"+"+(g.value/1e4)
 const entryLabel=(e:Entry|null)=>e?.kind==="platform_work"?"官方作品":"看第一集";
 async function api<T>(url:string,body?:unknown):Promise<T>{const r=await fetch(url,{cache:"no-store",...(body?{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}:{})});const d:unknown=await r.json();if(!r.ok)throw new Error((d as {detail?:string}).detail||"读取失败，请稍后重试");return d as T;}
 export default function OwnedDashboard(){
- const [platform,setPlatform]=useState("reelshort");
+ const [platform,setPlatform]=useState("sceneweaver");
  const [content,setContent]=useState<ContentFilter>("ai_portrait");
- const boardCache=useRef(new Map<string,Board>()),selectedPlatform=useRef("reelshort"),historyGeneration=useRef(0),existingReadOnly=useRef(false);
+ const boardCache=useRef(new Map<string,Board>()),selectedPlatform=useRef("sceneweaver"),historyGeneration=useRef(0),existingReadOnly=useRef(false);
  const [storedBoard,setBoard]=useState<Board|null>(null),[storedKey,setStoredKey]=useState(""),[overview,setOverview]=useState<Overview|null>(null),[sort,setSort]=useState<Sort>("24h"),[search,setSearch]=useState(""),[query,setQuery]=useState(""),[observation,setObservation]=useState(""),[busy,setBusy]=useState(false),[fetching,setLoading]=useState(true),[job,setJob]=useState<Job|null>(null),[message,setMessage]=useState(""),[error,setError]=useState(""),[selected,setSelected]=useState<(Work&{selected_observed_at:string|null;selected_observation_id:string})|null>(null),[activity,setActivity]=useState(false),[extraHistory,setExtraHistory]=useState<Observation[]>([]);
  const [storage,setStorage]=useState<{stored_json_bytes:number;database_file_bytes?:number;backup_limit_bytes:number;capacity_attention:boolean}|null>(null);
  const dialog=useRef<HTMLDialogElement>(null),requestSequence=useRef(0),latestRead=useRef<()=>Promise<void>>(async()=>{});
@@ -47,7 +47,7 @@ export default function OwnedDashboard(){
  const sources=overview?.sources||[],source=sources.find(s=>s.id===platform)||board?.source;
  const native=board?.metric?.ranking_mode==="native",metricLabel=board?.metric?.label||source?.metric_label||"公开字段",growthSupported=source?.enabled!==false&&board?.metric?.growth_supported!==false;
  const canCollectGrowth=source?.enabled===true&&source.growth_supported===true;
- const langLabel=(code:string)=>({en:"英语",es:"西语",pt:"葡语",id:"印尼语",th:"泰语",ja:"日语",vi:"越南语",zh:"中文",unknown:"原音语种待核对"}[code]||code.toUpperCase());
+ const langLabel=(code:string)=>({en:"英语",es:"西语",pt:"葡语",id:"印尼语",th:"泰语",ja:"日语",vi:"越南语",zh:"中文",und:"音轨语种未核",unknown:"原音语种待核对"}[code]||code.toUpperCase());
  function selectSource(id:string){historyGeneration.current++;selectedPlatform.current=id;setPlatform(id);const nextSort=sources.find(s=>s.id===id)?.growth_supported?"24h":"cumulative";setSort(nextSort);setSearch("");setQuery("");setObservation("");setExtraHistory([]);setError("");setMessage("");const key=[id,nextSort,"","",content].join("|"),cached=boardCache.current.get(key);if(cached){setBoard(cached);setStoredKey(key);}}
  const activeGrowth=(work:Work)=>sort==="1h"?work.growth_1h:sort==="168h"?work.growth_168h:work.growth_24h;
  const catalogProgress=job?.platform===platform&&["queued","running","partial"].includes(job.status)&&job.catalog_progress?job.catalog_progress:overview?.catalog_progress;

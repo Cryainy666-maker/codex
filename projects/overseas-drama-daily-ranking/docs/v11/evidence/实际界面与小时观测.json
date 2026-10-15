@@ -1,0 +1,91 @@
+{
+  "observed_at": "2026-10-15T08:25:34.884Z",
+  "actual_hour_rows": [
+    {
+      "id": "sceneweaver:und:YfbZqjyvguVBDuMnfOSR",
+      "title": "Married to the Ice King",
+      "title_zh": "嫁给冰山总裁",
+      "counter": {
+        "field": "sum(publication.viewCount)",
+        "value": 44,
+        "precision": "public_integer",
+        "semantic_version": "sceneweaver.publication.viewCount.series-sum-v1",
+        "comparison_scope_hash": "e5f8cfd960cad39a8e3ba2d5d6825052d8083423fea5bd54001f2f25edd0627d",
+        "scope": "exact_declared_episode_set_sum"
+      },
+      "growth": {
+        "value": 3,
+        "reason": null,
+        "baseline_at": "2026-10-15T07:23:45.120Z",
+        "baseline_observation_id": "05bd48e7-d31b-4c3f-8d31-bec5c4997cb5",
+        "baseline_snapshot_id": "sceneweaver:042a4aed826cc600096f6a13",
+        "baseline_value": 41,
+        "window_hours": 1.0273072222222221,
+        "scope": "公开字段观测变化"
+      },
+      "entry": {
+        "work_id": "YfbZqjyvguVBDuMnfOSR",
+        "platform": "sceneweaver",
+        "language": "und",
+        "original_title": "Married to the Ice King",
+        "url": "https://www.sceneweaver.ai/watch/dWBDZpVZhSVR0OkpC2HF",
+        "status": "verified",
+        "kind": "platform_episode",
+        "availability": "platform",
+        "verification_version": "official-sceneweaver-entry-v11",
+        "evidence_url": "https://www.sceneweaver.ai/watch/dWBDZpVZhSVR0OkpC2HF",
+        "work_evidence_url": "https://www.sceneweaver.ai/originals/married-to-the-ice-king--YfbZqjyvguVBDuMnfOSR",
+        "evidence_title": "Married to the Ice King",
+        "method": "official_show_all_members_and_first_publication_v11",
+        "first_publication_id": "dWBDZpVZhSVR0OkpC2HF",
+        "media_version": "sceneweaver-public-descriptor-v1:ca9945f2a4fdd64db307f76251883fb1b7f79e810eeb98ea6e5b2dee825b27ab",
+        "episode_number": 1,
+        "checked_at": "2026-10-15T08:25:21.670Z",
+        "playback_verified": false
+      }
+    }
+  ],
+  "classification": {
+    "content_filter": "ai_portrait",
+    "policy_version": "ai-photoreal-portrait-narrative-v2",
+    "registry_version": "classification-registry-v2-sceneweaver-three-publications-20261015",
+    "basis": "current_verified_registry",
+    "historical_classification": false,
+    "counts": {
+      "total": 7,
+      "ai_portrait": 1,
+      "ai_animation": 0,
+      "conventional": 0,
+      "pending": 6,
+      "other": 0,
+      "ai_live_action": 1,
+      "portrait_confirmed": 1,
+      "main_eligible": 1
+    },
+    "selected_count": 1,
+    "window_eligible_count": 1,
+    "classification_complete": false
+  },
+  "ranking_completeness": {
+    "has_twenty_rows": false,
+    "source_has_twenty_eligible": false,
+    "declared_scope_complete": true,
+    "window_all_eligible": true,
+    "declared_scope_count": 7,
+    "measured_count": 7,
+    "window_eligible_count": 7,
+    "window_pending_count": 0,
+    "field_span_seconds": 11.864,
+    "public_directory_complete": true,
+    "platform_catalogue_complete": false,
+    "complete_captured_scope_top20": false,
+    "complete_platform_top20": false,
+    "source_complete_captured_scope_top20": false,
+    "source_complete_platform_top20": false
+  },
+  "active_job": null,
+  "auto_enabled": false,
+  "source": "actual running v11r2 extracted runtime, manual browser click completed",
+  "source_counts_may_include_normal_review_playback": true,
+  "not_organic_virality_evidence": true
+}

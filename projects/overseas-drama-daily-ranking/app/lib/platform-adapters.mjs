@@ -5,6 +5,7 @@ import {collectShortmaxCatalog,readShortmaxWork} from './shortmax-adapter.mjs';
 import {collectDurableCatalog} from './durable-catalog.mjs';
 import {collectGoodshortApiCatalog} from './goodshort-api-catalog.mjs';
 import {readGoodshortApiPage} from './goodshort-api-reader.mjs';
+import {collectSceneweaverCatalog,verifySceneweaverEntry} from './sceneweaver-adapter.mjs';
 export const languageCode=value=>({ENGLISH:'en',SPANISH:'es',PORTUGUESE:'pt',THAI:'th',INDONESIAN:'id',JAPANESE:'ja',VIETNAMESE:'vi',CHINESE:'zh',KOREAN:'ko',GERMAN:'de',FRENCH:'fr'}[value]||(/^[a-z]{2}(?:[_-][A-Z]{2})?$/.test(value||'')?value.split(/[_-]/)[0]:null));
 export function officialUrl(platform,value,kind,workId){
  try{const source=sourceById(platform),u=new URL(value,source.url);if(u.protocol!=='https:'||u.username||u.password||u.port||!source.hosts.includes(u.hostname))return null;
@@ -73,6 +74,7 @@ export function parseNetshortHot(html){
 }
 export async function collectPlatformCatalog(platform,options={}){
  const source=sourceById(platform);if(!source?.enabled)throw new Error(source?.reason||'来源未接入');
+ if(platform==='sceneweaver')return collectSceneweaverCatalog(options);
  if(source.public_api_catalog){const catalog=await collectGoodshortApiCatalog({...options,readGoodshortApiPage:options.readGoodshortApiPage||(page=>readGoodshortApiPage(page,options))});return {...catalog,coverage:{...catalog.coverage,label:'官方英语热门列表 · 本次公开查询范围'},metric:{...catalog.metric,label:'官网公开原始计数',meaning:'官方英语热门列表的原始计数；与展示约值、旧详情路径独立，按真实有效读取时点计算观测变化。'}};}
  if(source.durable_catalog)return collectDurableCatalog(platform,options);
  const clock=options.clock||Date.now,readTimes=new Map(),read=async url=>{const html=await readOfficialDocument(url,{...options,timeout:8000});readTimes.set(url,new Date(clock()).toISOString());return html;};
@@ -85,6 +87,7 @@ export async function collectPlatformCatalog(platform,options={}){
 function checked(row,url,kind,heading,extras={}){return {work_id:row.work_id,platform:row.platform,language:row.language,original_title:row.original_title,url,status:'verified',kind,availability:'platform',verification_version:entryVersion(row.platform),evidence_url:url,evidence_title:heading,method:'official_href_page_identity_checked',checked_at:new Date().toISOString(),playback_verified:false,...extras};}
 function assertBook(row,book){if(String(book.bookId)!==row.work_id||titleIdentity(book.bookName)!==titleIdentity(row.original_title)||languageCode(book.language)!==row.language)throw new Error('官方页面与作品ID、原名或语种不符');}
 export async function verifyPlatformEntry(row,options={}){
+ if(row.platform==='sceneweaver')return verifySceneweaverEntry(row,options);
  try{
   if(row.counter?.semantic_version===row.platform+'.viewCount.work-detail-public-v1'&&row.episode_metadata){
    const m=row.episode_metadata,url=officialUrl(row.platform,m.actual_href,'episode',row.work_id);

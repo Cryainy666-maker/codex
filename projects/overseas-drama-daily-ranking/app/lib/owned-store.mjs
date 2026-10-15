@@ -9,7 +9,8 @@ import {classifyCohort,CLASSIFICATION_POLICY} from './content-classification.mjs
 import {CLASSIFICATION_REGISTRY} from './content-classification-registry.mjs';
 import {validateGoodshortApiDiscovery,validateGoodshortApiDiscoveryCore} from './goodshort-api-schema.mjs';
 import {validateGoodshortComparisonReferences} from './goodshort-quality-reference.mjs';
-export const PROJECTION_RULES='owned-board-v10-20261015-2:'+CLASSIFICATION_POLICY.version+':'+CLASSIFICATION_REGISTRY.version;
+import {SCENE_KIND,SCENE_READING,SCENE_SEMANTIC,deriveSceneArchiveCore,withSceneHashes,sceneClockFields,validateSceneClocks,validateSceneArchive,sceneReferenceIdentity,validateSceneReferencePair} from './sceneweaver-schema.mjs';
+export const PROJECTION_RULES='owned-board-v11-20261015-1:'+CLASSIFICATION_POLICY.version+':'+CLASSIFICATION_REGISTRY.version;
 export const stableCounter=row=>{const {identity_read_at,...sourceFields}=row.source_fields||{};return [row.id,row.original_title,row.language,row.episodes,row.tags,row.book_type,row.content_kind,row.counter,row.collection,row.native_positions,row.native_rank,row.rank_eligible,sourceFields,row.alternate_source_displays?.map(({source_read_at,...evidence})=>evidence)];};
 const hash=async value=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(value))))).map(v=>v.toString(16).padStart(2,'0')).join('');
 export const savedContentCore=body=>{if(body.encoding!==undefined&&body.encoding!=='count-fields-v1')throw new Error('未知作品内容编码');return body.encoding==='count-fields-v1'?{encoding:body.encoding,row:body.row,counter_keys:body.counter_keys,collection_keys:body.collection_keys}:body.row;};
@@ -17,6 +18,8 @@ export function restoreCountFields(template,keys,value,display){if(!Array.isArra
 export function restoreIndexedRow(body,state){if(Object.keys(state).some(k=>!['counter_value','counter_display','collection_value','collection_display','source_fields','alternate_source_displays'].includes(k)))throw new Error('计数状态含未知字段');return {...structuredClone(body.row),counter:restoreCountFields(body.row.counter,body.counter_keys,state.counter_value,state.counter_display),collection:restoreCountFields(body.row.collection,body.collection_keys,state.collection_value,state.collection_display),source_fields:structuredClone(state.source_fields),alternate_source_displays:structuredClone(state.alternate_source_displays)};}
 export const growthWindows={1:{tolerance:10*60000,label:'一小时'},24:{tolerance:30*60000,label:'24小时'},168:{tolerance:60*60000,label:'七天'}};
 export function validateObservationClocks(observation,refs){
+ if(observation.reading_schema===SCENE_READING)return validateSceneClocks(observation,refs);
+ if(observation.min_reader!==undefined&&observation.min_reader>10)throw new Error('未知观测读取契约');
  const times=observation.row_times,ids=Object.keys(refs);
  if(!Number.isSafeInteger(observation.at_ms)||Date.parse(observation.observed_at)!==observation.at_ms||!times||Array.isArray(times)||typeof times!=='object'||Object.keys(times).length!==ids.length||ids.some(id=>typeof times[id]!=='string'||!Number.isFinite(Date.parse(times[id]))))throw new Error('观测字段读取时间缺失或无效');
  const clockValues=ids.map(id=>Date.parse(times[id]));if(observation.row_time_min_ms!==undefined&&observation.row_time_min_ms!==Math.min(...clockValues)||observation.row_time_max_ms!==undefined&&observation.row_time_max_ms!==Math.max(...clockValues))throw new Error('观测字段读取时间边界不一致');
@@ -52,6 +55,7 @@ export function observedGrowth(row,observations,snapshots,at,hours){
   if(!baseline||baseline.rank_eligible===false)continue;
   if(baseline.counter.comparison_eligible===false||baseline.counter.growth_supported===false||!Number.isSafeInteger(baseline.counter.value)||baseline.counter.value<0)continue;
   if(baseline.counter.field!==row.counter.field||baseline.counter.semantic_version!==row.counter.semantic_version||baseline.counter.precision!==row.counter.precision)continue;
+  if(row.counter.semantic_version===SCENE_SEMANTIC&&(!row.counter.comparison_scope_hash||baseline.counter.comparison_scope_hash!==row.counter.comparison_scope_hash))continue;
   if(row.counter.precision!=='public_integer')return {value:null,reason:'来源精度不足',baseline_at:null};
   const baseline_ms=timeOf(observation),baseline_at=observation.row_times?.[identity(row)]||observation.observed_at;
   if(baseline_ms>=at)return {value:null,reason:'需要两个独立观测时点',baseline_at:null};
@@ -97,7 +101,20 @@ export class OwnedStore{
  async raw(key){const row=await this.db.prepare('SELECT value FROM ranking_state WHERE key=?').bind(key).first();return row?this.logicalRaw(key,JSON.parse(row.value)):null;}
  async get(key){return this.decode(key,await this.raw(key));}
  async set(key,value){const mutable=/^own:(?:catalog:[a-z]+|catalog-pass:[a-z]+)$/.test(key),written=await writeLogicalRecords(this.db,[{key,value}],{finalKeys:[key],trackKeys:mutable?[key]:[]});if(mutable)await pruneMutableChunks(this.db,key,written.roots.get(key));return written;}
- async updateJob(job,at=Date.now()){return this.statement('own:job:'+job.id,job,false,job,at).run();}
+ async updateJob(job,at=Date.now()){
+  if(job.platform!=='sceneweaver'||!job.catalog_checkpoint)return this.statement('own:job:'+job.id,job,false,job,at).run();
+  const checkpoint=job.catalog_checkpoint,key='own:catalog-pass:sceneweaver:checkpoint:'+job.id,digest=await hash(checkpoint),next={...job,catalog_checkpoint_ref:{version:11,key,hash:digest}};delete next.catalog_checkpoint;
+  const written=await writeLogicalRecords(this.db,[{key,value:{version:11,platform:'sceneweaver',job_id:job.id,hash:digest,checkpoint}},{key:'own:job:'+job.id,value:next}],{owner:job,at,finalKeys:[key,'own:job:'+job.id],trackKeys:[key]});
+  Object.assign(job,next);delete job.catalog_checkpoint;
+  await pruneMutableChunks(this.db,key,written.roots.get(key),{owner:job,at});return written;
+ }
+ async loadCatalogCheckpoint(job){
+  const ref=job.catalog_checkpoint_ref;if(!ref)return job.catalog_checkpoint;
+  if(job.platform!=='sceneweaver'||ref.version!==11||ref.key!=='own:catalog-pass:sceneweaver:checkpoint:'+job.id)throw new Error('目录断点引用身份无效');
+  const saved=await this.raw(ref.key);
+  if(saved?.version!==11||saved.platform!=='sceneweaver'||saved.job_id!==job.id||saved.hash!==ref.hash||await hash(saved.checkpoint)!==ref.hash)throw new Error('目录断点引用缺失或hash不符');
+  return saved.checkpoint;
+ }
  async saveCatalogPass(job,pass,records,expectedGeneration,at=Date.now()){
   if(pass.platform!==job.platform||![8,10].includes(pass.version)||pass.version===10&&(pass.platform!=='goodshort'||pass.channel!=='goodshort-genres-search-v1'||pass.measurement?.stage_encoding!=='api-pages-v10')||typeof pass.generation!=='string')throw new Error('持久目录来源或代际无效');
   const previous=await this.raw('own:catalog-pass:'+job.platform),discard=previous?.measurement&&previous.measurement.id!==pass.measurement?.id&&!previous.measurement.archive_observation_id?previous.measurement.id:null;
@@ -151,10 +168,18 @@ export class OwnedStore{
    const {row_states,...snapshot}=value;return {...snapshot,rows};
   }
   if(key.startsWith('own:observation:')){
+   if(value.min_reader===11&&(value.platform!=='sceneweaver'||value.coverage?.kind!==SCENE_KIND||value.reading_schema!==SCENE_READING)||value.min_reader>11)throw new Error('未知正式观测契约');
    if((value.min_reader===10||value.coverage?.channel!==undefined)&&value.coverage?.kind!=='durable_public_directory')throw new Error('公开列表归档缺少受保护的发现闭包');
    const set=await this.raw(value.evidence_set_ref);if(!set||set.evidence_set_hash!==await hash(set.refs)||value.evidence_set_ref!=='own:evidence-set:'+value.platform+':'+set.evidence_set_hash)throw new Error('观测原文引用缺失或校验失败');
    for(const [id,ref]of Object.entries(set.refs))if(!id.startsWith(value.platform+':')||!ref.startsWith(id+':'))throw new Error('原文引用作品身份不一致');
    validateObservationClocks(value,set.refs);
+   if(value.platform==='sceneweaver'||value.coverage?.kind===SCENE_KIND){
+    const archive=await this.raw('own:discovery-pass:sceneweaver:'+value.coverage?.discovery_pass_id),snapshot=await this.get('own:snapshot:'+value.snapshot_id);
+    if(!snapshot)throw new Error('AI系列观测快照缺失');
+    const evidence=await this.multi([...new Set(Object.values(set.refs))].map(ref=>'own:evidence:'+ref));
+    const rows=snapshot.rows.map(row=>{const e=evidence.get('own:evidence:'+set.refs[row.id]);if(!e||e.id!==row.id||e.platform!==row.platform||e.work_id!==row.work_id||e.original_title!==row.original_title||e.language!==row.language)throw new Error('AI系列原文与作品身份不一致');return {...row,synopsis:e.synopsis,tags:e.tags,source_url:e.source_url,evidence_scope:e.evidence_scope};});
+    await validateSceneArchive(value,archive,rows);
+   }
    if(value.clock_index_ref){const index=await this.checkedIndex(value.clock_index_ref,'clock-index-v1');if(index.platform!==value.platform||index.observation_id!==value.id||index.snapshot_id!==value.snapshot_id||index.at_ms!==value.at_ms||index.observed_at!==value.observed_at||index.row_time_min_ms!==value.row_time_min_ms||index.row_time_max_ms!==value.row_time_max_ms||await hash(index.row_times)!==await hash(value.row_times))throw new Error('时间索引与正式观测内容不一致');}
    const canonicalRangeRef='own:observation-range:'+value.platform+':'+value.id,range=await this.raw(canonicalRangeRef);
    if(value.range_ref||range){const core=range?{version:range.version,platform:range.platform,observation_id:range.observation_id,min_ms:range.min_ms,max_ms:range.max_ms,row_times_hash:range.row_times_hash}:null;if(!range||range.version!==8||range.platform!==value.platform||range.observation_id!==value.id||value.range_ref!==canonicalRangeRef||range.min_ms!==value.row_time_min_ms||range.max_ms!==value.row_time_max_ms||range.row_times_hash!==await hash(value.row_times)||range.hash!==await hash(core))throw new Error('观测时间索引引用或内容不一致');}
@@ -246,12 +271,48 @@ export class OwnedStore{
   await writeLogicalRecords(this.db,records,{finalKeys:['own:snapshot:'+snapshot_id,'own:observations:'+catalog.platform,'own:observation:'+catalog.platform+':'+observation.id,'own:catalog:'+catalog.platform,'own:meta:'+catalog.platform,'own:seed:'+catalog.platform]});
  }
  async capture(catalog,at=Date.now(),owner=null,{clock=null}={}){
-  if(!catalog.coverage?.read_complete||catalog.rows.length<20)throw new Error('采集范围不完整，保留旧版');
+  const {source_archive:sceneArchive,...storedCatalog}=catalog,scene=catalog.platform==='sceneweaver';catalog=storedCatalog;
+  if(!catalog.coverage?.read_complete||catalog.rows.length<(scene?1:20))throw new Error('采集范围不完整，保留旧版');
+  if(!scene&&(sceneArchive||catalog.coverage?.kind===SCENE_KIND))throw new Error('AI来源契约与平台不符');
+  const sceneDerived=scene?(await withSceneHashes(hashValue=>deriveSceneArchiveCore(sceneArchive,{hashValue}))).value:null;
   const rows=catalog.rows.slice().sort((a,b)=>a.id.localeCompare(b.id));
   const fingerprint=await hash(rows.map(stableCounter)),snapshot_id=catalog.platform+':'+fingerprint.slice(0,24);
   const existing=await this.get('own:snapshot:'+snapshot_id),observations=await this.observations(catalog.platform),previous=observations[0],observed_at=new Date(at).toISOString();
   const snapshot={...catalog,rows,id:snapshot_id,fingerprint,first_captured_at:existing?.first_captured_at||observed_at};
-  const observation={id:crypto.randomUUID(),platform:catalog.platform,snapshot_id,observed_at,at_ms:at,candidate_count:rows.length,unchanged:previous?.snapshot_id===snapshot_id,coverage:catalog.coverage,...readingTimes(rows)};
+  const observation={id:crypto.randomUUID(),platform:catalog.platform,snapshot_id,observed_at,at_ms:at,candidate_count:rows.length,unchanged:previous?.snapshot_id===snapshot_id,coverage:catalog.coverage,...(scene?{min_reader:11,...sceneClockFields(sceneDerived)}:readingTimes(rows))};
+  let sceneBeforePublish=null;
+  if(scene){
+   await validateSceneArchive(observation,sceneArchive,rows);
+   const metaKey='own:meta:sceneweaver',reference=await this.get(metaKey),referenceIdentity=sceneReferenceIdentity(reference);
+   let referenceFingerprint=null;
+   if(referenceIdentity){
+    if(await this.get('own:invalid:'+referenceIdentity.snapshot_id))throw new Error('最近AI质量参考已撤回，需先核对来源，不建立猜测基线');
+    const priorObservation=await this.get('own:observation:sceneweaver:'+referenceIdentity.observation_id);
+    const prior=await this.get('own:snapshot:'+referenceIdentity.snapshot_id);if(!prior)throw new Error('AI质量参考快照缺失');referenceFingerprint=prior.fingerprint;
+    validateSceneReferencePair(referenceIdentity,priorObservation,prior);
+    const old=new Map(prior.rows.map(row=>[row.id,row]));
+    for(const row of rows){const before=old.get(row.id);if(!before||before.counter.semantic_version!==row.counter.semantic_version||before.counter.comparison_scope_hash!==row.counter.comparison_scope_hash)continue;
+     if(row.counter.value<before.counter.value)throw new Error('同成员公开计数合计回退，保留上次成功观测');
+     const components=new Map(before.source_fields.episode_counters.map(c=>[c.publication_id,c.value]));for(const c of row.source_fields.episode_counters)if(c.value<components.get(c.publication_id))throw new Error('公开单集计数回退，保留上次成功观测');
+    }
+   }
+   sceneBeforePublish=async()=>{
+    if(!await projectionIntegrityAvailable(this.db))throw new Error('AI正式数据变更保护缺失');
+    const revision=(await this.get('own:projection-revision:sceneweaver'))??0;
+    if(!Number.isSafeInteger(revision)||revision<0)throw new Error('AI正式数据变更版本无效');
+    const meta=await this.get(metaKey),actual=sceneReferenceIdentity(meta);
+    if(JSON.stringify(actual)!==JSON.stringify(referenceIdentity))throw new Error('AI质量参考代际已改变');
+    if(referenceIdentity){
+     if(await this.get('own:invalid:'+referenceIdentity.snapshot_id))throw new Error('AI质量参考在保存前已撤回');
+     const observation=await this.get('own:observation:sceneweaver:'+referenceIdentity.observation_id);
+     const current=await this.get('own:snapshot:'+referenceIdentity.snapshot_id);
+     if(!current||current.fingerprint!==referenceFingerprint)throw new Error('AI质量参考在保存前已改变');
+     validateSceneReferencePair(referenceIdentity,observation,current);
+    }
+    if(((await this.get('own:projection-revision:sceneweaver'))??0)!==revision||!await projectionIntegrityAvailable(this.db))throw new Error('AI保存依赖核对期间正式数据或保护改变');
+    return {platform:'sceneweaver',revision};
+   };
+  }
   let qualityReferences=null;
   if(catalog.coverage?.channel!==undefined||rows.some(row=>row.counter?.semantic_version===GOODSHORT_API_SEMANTIC)){
    observation.min_reader=10;
@@ -270,7 +331,12 @@ export class OwnedStore{
   for(const row of rows)nextPool[row.id]={...row,last_seen_at:observed_at,first_seen_at:pool[row.id]?.first_seen_at||observed_at};
   const packed=await this.packedSnapshot(snapshot,owner,at),packedObservation=await this.packedObservation(observation,evidence.refs,rows,owner,at);
   const snapshotKey='own:snapshot:'+snapshot_id,observationKey='own:observation:'+catalog.platform+':'+observation.id,recentKey='own:observations:'+catalog.platform,poolKey='own:catalog:'+catalog.platform,metaKey='own:meta:'+catalog.platform;
-  const written=await writeLogicalRecords(this.db,[...evidence.records,...packed.records,...packedObservation.records,{key:snapshotKey,value:packed.value,ignore:true},{key:observationKey,value:packedObservation.value,ignore:true},{key:recentKey,value:retained},{key:poolKey,value:nextPool},{key:metaKey,value:{platform:catalog.platform,last_success_at:observed_at,current_snapshot_id:snapshot_id,current_observation_id:observation.id,candidate_count:rows.length,known_work_count:Object.keys(nextPool).length,coverage:catalog.coverage,last_status:'success',last_error:null}}],{owner,at,clock,finalKeys:[snapshotKey,observationKey,recentKey,poolKey,metaKey],trackKeys:[poolKey],beforePublish:qualityReferences?()=>validateGoodshortComparisonReferences(this,qualityReferences):null});
+  const sceneArchiveKey=scene?'own:discovery-pass:sceneweaver:'+sceneArchive.id:null;
+  // A range points directly at its observation, unlike reusable content/index
+  // blobs. Publish it in the same final transaction so a rejected writer cannot
+  // leave a dangling formal range that blocks an otherwise sound backup.
+  const rangeKey=packedObservation.value.range_ref;
+  const written=await writeLogicalRecords(this.db,[...evidence.records,...packed.records,...packedObservation.records,...(scene?[{key:sceneArchiveKey,value:sceneArchive,ignore:true}]:[]),{key:snapshotKey,value:packed.value,ignore:true},{key:observationKey,value:packedObservation.value,ignore:true},{key:recentKey,value:retained},{key:poolKey,value:nextPool},{key:metaKey,value:{platform:catalog.platform,last_success_at:observed_at,current_snapshot_id:snapshot_id,current_observation_id:observation.id,candidate_count:rows.length,known_work_count:Object.keys(nextPool).length,coverage:catalog.coverage,last_status:'success',last_error:null}}],{owner,at,clock,finalKeys:[...(scene?[sceneArchiveKey]:[]),rangeKey,snapshotKey,observationKey,recentKey,poolKey,metaKey],trackKeys:[poolKey],beforePublish:sceneBeforePublish||(qualityReferences?()=>validateGoodshortComparisonReferences(this,qualityReferences):null)});
    const projection_warnings=[],maintenance_warnings=[];
    try{await pruneMutableChunks(this.db,poolKey,written.roots.get(poolKey),{owner,at:clock?clock():at});}catch{maintenance_warnings.push({phase:'catalog_prune',code:'OPTIONAL_CLEANUP_UNAVAILABLE'});}
    const projection_ready=owner?await this.buildLatestProjection(catalog.platform,observation.id,snapshot_id,owner,{clock,at,onWarning:warning=>projection_warnings.push(warning)}):false;
@@ -323,6 +389,11 @@ export class OwnedStore{
    finally{if(created)try{await this.db.prepare("DELETE FROM ranking_state WHERE key=? AND json_extract(value,'$.id')=?").bind(buildKey,buildId).run();}catch(error){warn('cleanup',error);}}
  }
  async projectedBoard(platform,{sort='cumulative',limit=20}={}){
+  // Series membership depends on every current publication and verified entry.
+  // The generic cached view has no complete link-dependency signature yet.
+  // Use the full validated cohort for this source so warm cache cannot retain
+  // an obsolete AI decision after entry/media verification changes.
+  if(platform==='sceneweaver')return null;
   if(!['cumulative','1h','24h','168h'].includes(sort)||!await projectionIntegrityAvailable(this.db))return null;
   let header;try{header=await this.get('own:projection:'+platform);}catch{return null;}if(!header)return null;
   const {hash:stored,...core}=header;
@@ -362,7 +433,7 @@ export class OwnedStore{
   const invalid=await this.get('own:invalid:'+snapshot.id);
   if(invalid)return {platform,meta,rows:[],observed_at:current.observed_at,observation_id:current.id,history:await this.history(platform),candidate_count:0,eligible_count:0,filtered_count:0,verified_link_count:0,sort,coverage:snapshot.coverage,metric:snapshot.metric,baseline_status:'这份测试榜已撤回：'+invalid.reason,invalid_reason:invalid.reason};
   const comparable=new Map(observations.filter(o=>!o.index_only).map(o=>[o.id,o])),wanted=observations.filter(o=>!o.index_only&&o.id!==current.id).map(o=>o.snapshot_id);comparable.set(current.id,current);
-  const currentTimes=Object.values(current.row_times||{}).map(Date.parse),currentMin=currentTimes.length?Math.min(...currentTimes):current.at_ms,currentMax=currentTimes.length?Math.max(...currentTimes):current.at_ms;
+  const currentTimes=Object.values(current.row_times||{}).map(Date.parse),currentMin=current.reading_schema===SCENE_READING?current.row_time_min_ms:currentTimes.length?Math.min(...currentTimes):current.at_ms,currentMax=current.reading_schema===SCENE_READING?current.row_time_max_ms:currentTimes.length?Math.max(...currentTimes):current.at_ms;
   const archiveKeys=await this.baselineKeys({...current,row_time_min_ms:currentMin,row_time_max_ms:currentMax}),archiveValues=await readPhysicalMany(this.db,archiveKeys);
   for(const key of archiveKeys){const o=await this.baselineObservation(key,archiveValues.get(key));comparable.set(o.id,o);wanted.push(o.snapshot_id);}
   const ids=[...new Set(wanted)],values=await readPhysicalMany(this.db,ids.map(id=>'own:snapshot:'+id)),invalidBaselines=await this.multi(ids.map(id=>'own:invalid:'+id)),snapshots=new Map();

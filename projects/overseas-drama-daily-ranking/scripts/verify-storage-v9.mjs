@@ -84,7 +84,7 @@ await check('backup validation covers bounded storage, index clocks and full ref
 });
 db.close();
 await check('v9 consistent backup restores all identities with automation disabled',async()=>{
- const archive=path.join(runDir,'backup.sqlite'),restored=path.join(runDir,'restored'),receipt=await backupData(dataDir,archive);assert.equal(receipt.application_version,9);assert.equal(receipt.storage_version,9);await restoreData(restored,archive);
+ const archive=path.join(runDir,'backup.sqlite'),restored=path.join(runDir,'restored'),receipt=await backupData(dataDir,archive);assert.equal(receipt.application_version,11);assert.equal(receipt.storage_version,9);await restoreData(restored,archive);
  const restoredDb=new DatabaseSync(path.join(restored,'dramapulse.sqlite'));try{const restoredStore=new OwnedStore(createStrictD1Binding(restoredDb)),board=await restoredStore.board('dramabox',{sort:'168h'});assert.equal(board.candidate_count,3000);assert.equal(board.rows.length,20);assert.equal((await restoredStore.get('own:official:schedule')).enabled,false);}finally{restoredDb.close();}
 });
 const report={checks:results.length,passed:results.filter(result=>result.passed).length,results,measurements,runDir,synthetic:true,network_requests:0,actual_cloud_runtime_verified:false,live_all_platform_hour_day_week_proven:false};

@@ -1,7 +1,7 @@
 // Current verified registry view only. No network, storage, keyword inference, or clock reads.
 import {CLASSIFICATION_REGISTRY} from './content-classification-registry.mjs';
 export const CONTENT_FILTERS=Object.freeze(['ai_portrait','ai_animation','conventional','pending','all']);
-export const CLASSIFICATION_POLICY=Object.freeze({version:'ai-photoreal-portrait-narrative-v1',registry_schema:'classification-registry-v1',record_schema:'classification-record-v1',evidence_schema:'classification-evidence-v1',basis:'current_verified_registry',main_requires:Object.freeze(['ai_generated_core_visuals','photoreal_human_style','portrait','narrative_drama']),secondary_orientation:'may_be_unknown_and_displayed',history:'current_verified_membership_only_not_historical_decision'});
+export const CLASSIFICATION_POLICY=Object.freeze({version:'ai-photoreal-portrait-narrative-v2',registry_schema:'classification-registry-v1',record_schema:'classification-record-v1',evidence_schema:'classification-evidence-v1',sampled_evidence_schema:'classification-evidence-v2',basis:'current_verified_registry',main_requires:Object.freeze(['ai_generated_core_visuals','photoreal_human_style','portrait','narrative_drama']),series_requires:'every_declared_publication_exact_version',secondary_orientation:'may_be_unknown_and_displayed',history:'current_verified_membership_only_not_historical_decision'});
 const LABELS={category:{ai_portrait:'AI真人竖屏',ai_animation:'AI漫剧',conventional:'普通真人',pending:'待确认',other:'不符合主榜条件'},production_method:{ai_generated_core_visuals:'AI生成核心画面',ai_assisted_only:'仅AI辅助',conventional_filmed:'已核实拍制作',mixed_or_unclear:'混合或未明确',unknown:'制作方式待核'},visual_medium:{photoreal_human_style:'真人风格画面',animation:'动画画面',mixed_or_unclear:'混合形态',unknown:'画面形态待核'},orientation:{portrait:'竖屏正片',landscape:'横屏正片',square:'方形正片',mixed:'混合画幅',unknown:'正片画幅待核'},narrative_kind:{narrative_drama:'叙事正片',non_narrative:'非叙事正片',unknown:'叙事范围待核'}};
 const AXES=['production_method','visual_medium','orientation','narrative_kind'],HASH=/^[a-f0-9]{64}$/;
 const object=v=>v!==null&&typeof v==='object'&&!Array.isArray(v),nonempty=v=>typeof v==='string'&&v.trim().length>0&&v.length<=4000;
@@ -15,7 +15,7 @@ function subjectFor(row,registryVersion){
  const source=row.source_fields?.classification_subject,direct=row.classification_subject;
  if(source!==undefined&&direct!==undefined&&!equal(source,direct))fail('两处媒体版本映射不一致');
  const binding=source??(String(registryVersion).startsWith('synthetic-')?direct:null);
- if(!object(binding)||!nonempty(binding.media_version)||!['original','remix','dubbed','recut'].includes(binding.edition))fail('缺少准确媒体版本或原作/改编版本映射');
+ if(!object(binding)||!nonempty(binding.media_version)||!['original','remix','dubbed','recut','public_release_unspecified'].includes(binding.edition))fail('缺少准确媒体版本或发布方式映射');
  if(row.entry?.status!=='verified'||!nonempty(row.entry.verification_version)||!https(row.entry.url)||https(binding.entry_url)!==https(row.entry.url))fail('缺少与媒体版本对应的已核原片入口');
  return {id:row.id,platform:row.platform,work_id:row.work_id,language:row.language,original_title:row.original_title,media_version:binding.media_version,entry_url:https(binding.entry_url),edition:binding.edition};
 }
@@ -38,13 +38,17 @@ function geometryOrientation(g,verifiedAt){
 }
 function validatePlayback(e,subject){
  if(e.kind!=='official_playback_review'||e.source_kind!=='official_player'||e.review_scope!=='actual_main_program'||https(e.source_url)!==subject.entry_url||!object(e.playback)||e.playback.entry_url!==subject.entry_url||e.playback.media_version!==subject.media_version||e.playback.edition!==subject.edition||!Array.isArray(e.playback.samples)||e.playback.samples.length<1||e.playback.samples.length>100)fail('缺少同媒体版本官方正片实际播放证据');
+ const sampled=e.schema_version===CLASSIFICATION_POLICY.sampled_evidence_schema;
+ if(sampled&&(e.review_method!=='sampled_frames'||e.playback.media_reference?.hash_kind!=='url_string_sha256'||!https(e.playback.media_reference.url)||!HASH.test(e.playback.media_reference.sha256||'')||!finite(e.playback.duration_seconds)||e.playback.duration_seconds<=0||e.playback.audio_language!=='unknown'))fail('抽样证据缺少真实媒体引用、时长或未知音轨声明');
+ if(!sampled&&e.review_method!==undefined&&e.review_method!=='reviewed_interval')fail('旧区间证据不能伪装新抽样格式');
  const orientations=[],visuals=[],narratives=[];
- for(const sample of e.playback.samples){if(!object(sample)||!finite(sample.start_seconds)||!finite(sample.end_seconds)||sample.start_seconds<0||sample.end_seconds<=sample.start_seconds||!HASH.test(sample.frame_sha256||'')||!HASH.test(sample.review_sha256||'')||!['photoreal_human_style','animation','mixed_or_unclear'].includes(sample.visual_medium)||!['narrative_drama','non_narrative'].includes(sample.narrative_kind)||!nonempty(sample.visual_basis)||!nonempty(sample.narrative_basis))fail('播放样本缺少实际时段、帧/审阅记录或叙事形态依据');orientations.push(geometryOrientation(sample.geometry,time(e.verified_at)));visuals.push(sample.visual_medium);narratives.push(sample.narrative_kind);}
+ for(const sample of e.playback.samples){const validTime=sampled?finite(sample.at_seconds)&&sample.at_seconds>=0&&sample.at_seconds<e.playback.duration_seconds&&sample.start_seconds===undefined&&sample.end_seconds===undefined:finite(sample.start_seconds)&&finite(sample.end_seconds)&&sample.start_seconds>=0&&sample.end_seconds>sample.start_seconds;
+  if(!object(sample)||!validTime||!HASH.test(sample.frame_sha256||'')||!HASH.test(sample.review_sha256||'')||!['photoreal_human_style','animation','mixed_or_unclear'].includes(sample.visual_medium)||!['narrative_drama','non_narrative'].includes(sample.narrative_kind)||!nonempty(sample.visual_basis)||!nonempty(sample.narrative_basis))fail('播放样本缺少真实点位/区间、帧/审阅记录或叙事形态依据');orientations.push(geometryOrientation(sample.geometry,time(e.verified_at)));visuals.push(sample.visual_medium);narratives.push(sample.narrative_kind);}
  const orientation=orientations.includes('unknown')?'unknown':new Set(orientations).size>1?'mixed':orientations[0],visual_medium=new Set(visuals).size>1?'mixed_or_unclear':visuals[0],narrative_kind=narratives.every(v=>v==='narrative_drama')?'narrative_drama':'non_narrative';
  return {orientation,visual_medium,narrative_kind};
 }
 function validateEvidence(e,subject,verifiedAt){
- if(!object(e)||e.schema_version!==CLASSIFICATION_POLICY.evidence_schema||!nonempty(e.id)||!sameSubject(e.subject,subject)||!https(e.source_url)||!nonempty(e.locator)||!nonempty(e.excerpt)||!HASH.test(e.content_sha256||'')||!Number.isFinite(time(e.observed_at))||!Number.isFinite(time(e.verified_at))||time(e.observed_at)>time(e.verified_at)||time(e.verified_at)>verifiedAt||!nonempty(e.verified_by)||e.scope!=='exact_work_version'||e.status!=='confirmed')fail('分类证据引用、身份/版本、范围、hash或核验时钟无效');
+ if(!object(e)||![CLASSIFICATION_POLICY.evidence_schema,CLASSIFICATION_POLICY.sampled_evidence_schema].includes(e.schema_version)||e.schema_version===CLASSIFICATION_POLICY.sampled_evidence_schema&&e.kind!=='official_playback_review'||!nonempty(e.id)||!sameSubject(e.subject,subject)||!https(e.source_url)||!nonempty(e.locator)||!nonempty(e.excerpt)||!HASH.test(e.content_sha256||'')||!Number.isFinite(time(e.observed_at))||!Number.isFinite(time(e.verified_at))||time(e.observed_at)>time(e.verified_at)||time(e.verified_at)>verifiedAt||!nonempty(e.verified_by)||e.scope!=='exact_work_version'||e.status!=='confirmed')fail('分类证据引用、身份/版本、范围、hash或核验时钟无效');
  if(e.kind==='production_statement'){
   const identity=e.publisher_identity;if(!['official_work_publisher','verified_original_creator'].includes(e.source_kind)||e.statement_subject!=='core_visual_production'||!object(identity)||!nonempty(identity.publisher_id)||!https(identity.source_url)||!nonempty(identity.locator)||!nonempty(identity.excerpt)||!HASH.test(identity.content_sha256||'')||!Number.isFinite(time(identity.observed_at))||time(identity.observed_at)>time(e.verified_at)||!['ai_generated_core_visuals','ai_assisted_only','conventional_filmed','mixed_or_unclear'].includes(e.production_method))fail('缺少准确作品级官方/原作者核心画面制作声明');
   return {production_method:e.production_method};
@@ -65,7 +69,7 @@ function confirmedAxes(record,subject){
  }
  return {values,evidence};
 }
-export function classifyWork(row,registry=CLASSIFICATION_REGISTRY){
+function classifySingleWork(row,registry=CLASSIFICATION_REGISTRY){
  const registryVersion=nonempty(registry?.version)?registry.version:'invalid-registry',result=base(registryVersion);
  try{
   if(!object(registry)||!Array.isArray(registry.records)||!nonempty(registry.version))fail('分类登记表格式无效');
@@ -84,6 +88,18 @@ export function classifyWork(row,registry=CLASSIFICATION_REGISTRY){
   else {result.reasons=AXES.filter(axis=>values[axis]==='unknown').map(axis=>LABELS[axis].unknown);if(!result.reasons.length)result.reasons=['四轴组合未满足主榜或已定义分类条件'];}
   result.label=LABELS.category[result.category];return result;
  }catch(error){return base(registryVersion,['分类保持待确认：'+String(error?.message||error)]);}
+}
+export function classifyWork(row,registry=CLASSIFICATION_REGISTRY){
+ if(row?.platform!=='sceneweaver'||row?.counter?.semantic_version!=='sceneweaver.publication.viewCount.series-sum-v1')return classifySingleWork(row,registry);
+ const result=base(registry?.version||'invalid-registry'),members=row.source_fields?.episode_counters;
+ if(!Array.isArray(members)||!members.length||members.length!==row.episodes||new Set(members.map(m=>m.publication_id)).size!==members.length){result.reasons=['系列声明成员不完整，不能确认整剧分类'];return result;}
+ const classified=members.map(m=>{const url='https://www.sceneweaver.ai/watch/'+m.publication_id;const publication={id:'sceneweaver:'+row.language+':'+m.publication_id,platform:'sceneweaver',language:row.language,work_id:m.publication_id,original_title:m.publication_title,source_fields:{classification_subject:{media_version:m.media_version,entry_url:url,edition:'public_release_unspecified'}},entry:row.entry?.status==='verified'?{status:'verified',url,verification_version:row.entry.verification_version}:null};return {publication_id:m.publication_id,episode_number:m.episode_number,classification:classifySingleWork(publication,registry)};});
+ const eligible=classified.filter(m=>m.classification.main_eligible).length,pending=classified.filter(m=>m.classification.category==='pending').length,categories=new Set(classified.map(m=>m.classification.category));
+ result.series_scope={declared_count:members.length,verified_main_count:eligible,pending_count:pending,members:classified.map(m=>({publication_id:m.publication_id,episode_number:m.episode_number,category:m.classification.category}))};
+ result.evidence=[...new Map(classified.flatMap(m=>m.classification.evidence).map(e=>[e.id,e])).values()];
+ if(categories.size===1&&!categories.has('pending')){const c=classified[0].classification;Object.assign(result,c,{evidence:result.evidence,series_scope:result.series_scope,verified_at:classified.map(m=>m.classification.verified_at).sort().at(-1),reasons:['本次声明的'+members.length+'集均有精确媒体版本四轴证据；采用登记的抽样审阅范围，未表示完整观片']});}
+ else result.reasons=['当前'+eligible+'/'+members.length+'集已核为AI真人竖屏，'+pending+'集待核；逐集条件齐备后整剧才进入主榜'];
+ return result;
 }
 export function classifyCohort(rows,content='all',registry=CLASSIFICATION_REGISTRY){
  if(!Array.isArray(rows))throw new TypeError('分类范围必须是完整行数组');if(!CONTENT_FILTERS.includes(content))throw new TypeError('未知内容筛选');

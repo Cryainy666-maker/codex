@@ -1,0 +1,59 @@
+{
+  "version": 11,
+  "source_commit": "9b1aa732993404a030d4aea62b960e8cee4ebb68",
+  "checks": 9,
+  "passed": 9,
+  "results": [
+    {
+      "name": "actual ZIP extraction preserves every shipped runtime byte",
+      "passed": true,
+      "evidence": {
+        "files": 65,
+        "source_commit": "9b1aa732993404a030d4aea62b960e8cee4ebb68"
+      }
+    },
+    {
+      "name": "extracted runtime starts with Node24 and no npm dependencies",
+      "passed": true,
+      "evidence": {
+        "node": "v24.19.0",
+        "url": "http://127.0.0.1:5199"
+      }
+    },
+    {
+      "name": "cold contract overview storage scheduler and history work without initialization",
+      "passed": true
+    },
+    {
+      "name": "daily hourly and weekly cold views show empty honest baselines and no implicit cumulative fallback",
+      "passed": true
+    },
+    {
+      "name": "all eight historical Top20 archives stay available with original dates and unchanged startup control records",
+      "passed": true
+    },
+    {
+      "name": "v11 guide is included and served from the extracted build",
+      "passed": true
+    },
+    {
+      "name": "foreign Host is rejected by the actual local server",
+      "passed": true
+    },
+    {
+      "name": "cross-origin and invalid manual POST cannot initialize a cold runtime",
+      "passed": true
+    },
+    {
+      "name": "automatic collection remains off in the fresh runtime",
+      "passed": true
+    }
+  ],
+  "startup_control_records": 1,
+  "data_dir": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v11_真实AI来源_20261015\\runtime-smoke-v11-5UGX8I",
+  "same_machine_isolation": true,
+  "another_computer_verified": false,
+  "real_source_network_tested": false,
+  "paid_services": false,
+  "canonical_database_changed": false
+}

@@ -1,0 +1,68 @@
+{
+  "rule": "Each substantive conclusion must be at least90% aligned by both collaborators; this is individual conclusion agreement, never pass-count ratio or textual similarity",
+  "source_manifest_sha256": "ed1365aea9b428df69d6f406bbf4d8b2e8247677d49b4875c2f0c4101763ef09",
+  "items": [
+    {
+      "item": "独立官方声明集合",
+      "conclusion": "已直接实采7部13集，非全站全集",
+      "acceptance": "implemented",
+      "main_partner_no_remaining_material_disagreement": true
+    },
+    {
+      "item": "整数与求和口径",
+      "conclusion": "逐集原值、成员媒体hash及各自时钟保存；不称官网原生整剧总量",
+      "acceptance": "implemented",
+      "main_partner_no_remaining_material_disagreement": true
+    },
+    {
+      "item": "AI真人竖屏资格",
+      "conclusion": "三条精确发布抽样证据齐备后仅1部整剧合格；另外6部待核",
+      "acceptance": "implemented",
+      "main_partner_no_remaining_material_disagreement": true
+    },
+    {
+      "item": "官方入口",
+      "conclusion": "7个首集身份核对，当前已审3个媒体样本；不承诺免费全集",
+      "acceptance": "implemented",
+      "main_partner_no_remaining_material_disagreement": true
+    },
+    {
+      "item": "真实手动小时流程",
+      "conclusion": "已点击站内按钮完成真实读取，最近一小时视图实际1行并保留实际间隔",
+      "acceptance": "implemented",
+      "main_partner_no_remaining_material_disagreement": true
+    },
+    {
+      "item": "失败恢复与备份",
+      "conclusion": "大断点、回退、原子发布、失败后备份及真实库定向遗留修复有各自证据",
+      "acceptance": "implemented",
+      "main_partner_no_remaining_material_disagreement": true
+    },
+    {
+      "item": "完整Top20与原八源AI覆盖",
+      "conclusion": "当前不足20部；原八平台完整AI Top20仍未通过",
+      "acceptance": "not_ready",
+      "main_partner_no_remaining_material_disagreement": true
+    },
+    {
+      "item": "日周真实窗口",
+      "conclusion": "入口和缺测状态已核，真实24h/168h未积累，未以小时外推",
+      "acceptance": "not_ready",
+      "main_partner_no_remaining_material_disagreement": true
+    },
+    {
+      "item": "持续自动采样",
+      "conclusion": "旧第三方暂停；新Scene本版只手动，独立定时仍需下一轮",
+      "acceptance": "not_ready",
+      "main_partner_no_remaining_material_disagreement": true
+    },
+    {
+      "item": "独立交付与发布",
+      "conclusion": "65文件运行包同机解压启动验证通过；他人电脑与关闭Codex常驻待验；暂不发布",
+      "acceptance": "partial",
+      "main_partner_no_remaining_material_disagreement": true
+    }
+  ],
+  "aggregate_score": null,
+  "whole_goal_complete": false
+}

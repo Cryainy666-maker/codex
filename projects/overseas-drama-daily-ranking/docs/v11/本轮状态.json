@@ -1,0 +1,42 @@
+{
+  "version": 11,
+  "source_commit": "9b1aa732993404a030d4aea62b960e8cee4ebb68",
+  "saved_version": "appgprj_6acf0f9c68148191ba3b4880ce370176~appgver_7b9290a1c6e0819180c598e21ac0c68c",
+  "deployed": false,
+  "development_active": true,
+  "real_source": {
+    "platform": "sceneweaver",
+    "shows": 7,
+    "publications": 13,
+    "first_entry_links": 7,
+    "successful_observation": "2026-10-15T07:24:04.231Z",
+    "semantics": "exact declared publication public integer sum; not native series views",
+    "scope": "official Originals page declared set, not full platform"
+  },
+  "confirmed_ai_series": 1,
+  "confirmed_publication_versions": 3,
+  "pending_series": 6,
+  "full_goal_complete": false,
+  "remaining": [
+    "原八平台完整AI真人竖屏Top20",
+    "完整小时Top20和真实24h/168h窗口",
+    "新源持续定时采集",
+    "他人电脑与关闭Codex后独立运行",
+    "达到整体验收后发布"
+  ],
+  "controls": {
+    "mobile_paused": true,
+    "paid_services": false,
+    "old_third_party_updates": false,
+    "sceneweaver_schedule_enabled": false
+  },
+  "latest_actual_manual_observation": "2026-10-15T08:25:34.884Z",
+  "hour_window_verified_for_one_ai_series": true,
+  "hour_window_not_full_top20": true,
+  "preview": {
+    "url": "http://127.0.0.1:5195/",
+    "pid": 29944,
+    "source": "runtime-extracted-r2",
+    "data": "work/v11_真实AI来源_20261015/real-data"
+  }
+}

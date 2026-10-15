@@ -1,0 +1,95 @@
+{
+  "scope": "Final narrow independent review of source-final-r1 registry and Scene cache/entry lifecycle; no source HTTP, shared code, production DB, browser or Sites writes",
+  "source_manifest_sha256": "b0ab381a925713a10a0226610b000daf710525c2a552df3c9d1a172bdc18c734",
+  "source_files": [
+    {
+      "file": "app/lib/owned-store.mjs",
+      "bytes": 70204,
+      "sha256": "6a93dd5a5f08392664146970edeeecc708aab4a50882ec0f3a9cb80d2443f7be"
+    },
+    {
+      "file": "app/lib/content-classification.mjs",
+      "bytes": 19280,
+      "sha256": "be18ac4753c665b4bfcd436c50f68ad284817b3e1effecbd8018a85c1de5d5dd"
+    },
+    {
+      "file": "app/lib/content-classification-registry.mjs",
+      "bytes": 24023,
+      "sha256": "7945877883ce385a1fba4325165fe4a18673cff64fb78bd250646ac996635274"
+    },
+    {
+      "file": "app/lib/owned-engine.mjs",
+      "bytes": 29122,
+      "sha256": "633587b47a6c0b18c6a5f5a270b00775565bf6e9d5ca2515263e915b2ddfd5c4"
+    }
+  ],
+  "consensus_rule": "Per-item substantive conclusions; no aggregate test-pass vote or fabricated similarity percentage",
+  "items": [
+    {
+      "item": "产品登记表与已核候选",
+      "main": "同一份修正后的三条精确pub候选复制到product",
+      "partner": "已逐字节相等，24023字节，SHA7945877883ce385a1fba4325165fe4a18673cff64fb78bd250646ac996635274",
+      "conclusion": "通过，实质结论一致",
+      "remaining": null
+    },
+    {
+      "item": "Scene首写与入口存入时序",
+      "main": "首写后入口保存，所有视图按当前已核入口重算",
+      "partner": "真实SQLite先capture并产生缓存、入口尚未保存时all/AI均待核；saveLinksOwned后all确认1/7且AI1行",
+      "conclusion": "通过，实质结论一致",
+      "remaining": "保存入口前的待核状态是如实状态，不能称已完成入口核验"
+    },
+    {
+      "item": "暖缓存后的入口pending",
+      "main": "Scene忽略派生缓存，改完整cohort重算",
+      "partner": "先真构建AI1的暖缓存并保留；入口pending后all确认0、AI0，完整候选仍7",
+      "conclusion": "通过，实质结论一致",
+      "remaining": null
+    },
+    {
+      "item": "媒体版本不匹配及恢复",
+      "main": "版本不符退出，匹配入口恢复则可重新合格",
+      "partner": "更改入口media_version时两视图均退出；恢复准确verified入口后两视图均重新1/7",
+      "conclusion": "通过，实质结论一致",
+      "remaining": "此处是隔离入口状态回归，不声称远端视频字节不可变"
+    },
+    {
+      "item": "GET零写入和零HTTP",
+      "main": "读取只重算，不写数据或重新抓源",
+      "partner": "逐次真实handleOwnedRequest GET对比ranking_state全行、sqlite_master、total_changes及strict binding committed写计数，均0变化；全程fetch guard调用0",
+      "conclusion": "通过，实质结论一致",
+      "remaining": null
+    },
+    {
+      "item": "旧来源缓存",
+      "main": "Scene限定fallback，不改变旧源缓存路径",
+      "partner": "独立合成ReelShort20行在同源码真生成缓存，projectedBoard返回非null且GET20行；GET0写/0HTTP",
+      "conclusion": "通过，实质结论一致",
+      "remaining": "仅验证旧源缓存能力，合成20行不是新实采或真实排名"
+    },
+    {
+      "item": "既有分类与来源证据复核继承",
+      "main": "未变的23项分类、E1五项、三字段闭包结果不重复",
+      "partner": "当前content-classification SHA与先前be18ac47…c1de5d5dd一致，product候选字节一致；继承相同输入上有效复核，不重复跑数",
+      "conclusion": "通过复核范围继承，实质结论一致",
+      "remaining": "正式3pub是点位抽样，不扩大到完整看听或其他作品"
+    },
+    {
+      "item": "完整成品目标",
+      "main": "八平台完整AI真人竖屏Top20、真实窗口、独立常驻尚未全部完成",
+      "partner": "本轮只确认新增Scene声明集合/一部三集精确分类及本缓存修复；原八平台缺口、真实1h/24h/168h及关闭Codex后的独立常驻仍分项待验",
+      "conclusion": "缺口共识一致；完整目标未通过",
+      "remaining": "不得因本轮工程分项通过改称完整目标完成、已发布或独立部署验收"
+    }
+  ],
+  "test_receipt": {
+    "file": "cache-final-results.json",
+    "passed": 9,
+    "total": 9,
+    "source_http": 0,
+    "count_is_not_consensus_score": true
+  },
+  "findings": [],
+  "full_goal_complete": false,
+  "release_claim": false
+}

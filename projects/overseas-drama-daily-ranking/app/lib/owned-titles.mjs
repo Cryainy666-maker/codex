@@ -43,6 +43,7 @@ const titles={
  '6a63772975b2eafae30ae379':["My Sex Robot Has My Enemy's Face",'我的亲密机器人长着仇人的脸']
 };
 export function referenceTitle(row){
+ const scene=sceneTitles[row.id];if(scene&&scene[0]===row.original_title)return {title_zh:scene[1],translation_status:'reference',translation_label:'中文参考译名'};
  const goal=goalTitles[row.id];
  if(goal&&goal.platform===row.platform&&goal.language===row.language&&goal.work_id===row.work_id&&titleIdentity(goal.original_title)===titleIdentity(row.original_title))return {title_zh:goal.title_zh,translation_status:'reference',translation_label:goal.needs_context_review?'中文参考译名（暂译待核对）':'中文参考译名'};
  const alias=multiTitles[row.id];
@@ -51,3 +52,12 @@ export function referenceTitle(row){
  return value&&row.language==='en'&&titleIdentity(value[0])===titleIdentity(row.original_title)?{title_zh:value[1],translation_status:'reference',translation_label:'中文参考译名'}:{title_zh:null,translation_status:'pending',translation_label:'中文名待核对'};
 }
 import goalTitles from './goal-titles.mjs';
+const sceneTitles={
+ 'sceneweaver:und:YfbZqjyvguVBDuMnfOSR':['Married to the Ice King','嫁给冰山总裁'],
+ 'sceneweaver:und:3LpgKsP0Uou5bsFT940f':['Tips of Tomorrow','明日小费'],
+ 'sceneweaver:und:ZFyq7AMcm8aIagkybgvf':["The Wolf Heir's Secret",'狼族继承人的秘密'],
+ 'sceneweaver:und:UdqHXWsRkG65mg8ifz0V':['Hunt of Vine and Scale','藤与鳞之猎'],
+ 'sceneweaver:und:a256TBY0z5KIOtyFpivW':['Vows in the Margins','页边誓言'],
+ 'sceneweaver:und:XZeZoMQiUKcEiuiq8FSy':['The Throneless Heir','失位继承人'],
+ 'sceneweaver:und:vbCvMvgM692A0qmQmzUw':['The Uninvited Frame','不请自来的画面']
+};

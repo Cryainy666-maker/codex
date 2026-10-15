@@ -1,0 +1,77 @@
+{
+  "records": 1645,
+  "formal_observations_unchanged": true,
+  "success_pointer_unchanged": true,
+  "original_raw_preserved_sha256": "7c6b44639f9026a2f0cfaf95a7cfe08ec3ce884dec99f730ce199b098da5d75f",
+  "audit_key": "own:repair-audit:sceneweaver:247755ca-03e1-45d8-8bfd-98f3ee937b2c",
+  "quarantine_key": "own:unpublished-range:sceneweaver:247755ca-03e1-45d8-8bfd-98f3ee937b2c",
+  "canonical_5194_changed": false,
+  "hour": {
+    "observed_at": "2026-10-15T08:16:25.048Z",
+    "rows": [
+      {
+        "id": "sceneweaver:und:YfbZqjyvguVBDuMnfOSR",
+        "title": "Married to the Ice King",
+        "growth": {
+          "value": 3,
+          "reason": null,
+          "baseline_at": "2026-10-15T07:23:45.120Z",
+          "baseline_observation_id": "05bd48e7-d31b-4c3f-8d31-bec5c4997cb5",
+          "baseline_snapshot_id": "sceneweaver:042a4aed826cc600096f6a13",
+          "baseline_value": 41,
+          "window_hours": 0.8743133333333334,
+          "scope": "公开字段观测变化"
+        }
+      }
+    ],
+    "completeness": {
+      "has_twenty_rows": false,
+      "source_has_twenty_eligible": false,
+      "declared_scope_complete": true,
+      "window_all_eligible": true,
+      "declared_scope_count": 7,
+      "measured_count": 7,
+      "window_eligible_count": 7,
+      "window_pending_count": 0,
+      "field_span_seconds": 11.923,
+      "public_directory_complete": true,
+      "platform_catalogue_complete": false,
+      "complete_captured_scope_top20": false,
+      "complete_platform_top20": false,
+      "source_complete_captured_scope_top20": false,
+      "source_complete_platform_top20": false
+    },
+    "classification": {
+      "content_filter": "ai_portrait",
+      "policy_version": "ai-photoreal-portrait-narrative-v2",
+      "registry_version": "classification-registry-v2-sceneweaver-three-publications-20261015",
+      "basis": "current_verified_registry",
+      "historical_classification": false,
+      "counts": {
+        "total": 7,
+        "ai_portrait": 1,
+        "ai_animation": 0,
+        "conventional": 0,
+        "pending": 6,
+        "other": 0,
+        "ai_live_action": 1,
+        "portrait_confirmed": 1,
+        "main_eligible": 1
+      },
+      "selected_count": 1,
+      "window_eligible_count": 1,
+      "classification_complete": false
+    }
+  },
+  "backup": {
+    "file": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v11_真实AI来源_20261015\\real-observation-backup-final.sqlite",
+    "manifest": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v11_真实AI来源_20261015\\real-observation-backup-final.sqlite.manifest.json",
+    "format": "dramapulse-sqlite-backup-v1",
+    "application_version": 11,
+    "storage_version": 9,
+    "created_at": "2026-10-15T08:17:51.171Z",
+    "bytes": 3973120,
+    "sha256": "7fcbe3d22cd8d512bcbc0f48c44b4861b9706d3265ae1b66d65edc771a52a5a5",
+    "records": 1645
+  }
+}

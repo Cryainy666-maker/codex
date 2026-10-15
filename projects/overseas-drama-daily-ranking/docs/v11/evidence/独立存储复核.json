@@ -1,0 +1,298 @@
+{
+  "review": "Independent incremental review of v11 SceneWeaver core repair R2",
+  "base_commit": "e414fe5436b92d16c2ab65aab8d1f206bc2f086a",
+  "frozen_source": {
+    "directory": "source-core-r2",
+    "manifest_sha256": "76d5de2de2cc6be10bfbc41aecff698393ef8c15c0be5fd001b843f00bec6fc9",
+    "files": 226,
+    "all_tested_source_bytes_reverified_after_run": true,
+    "projection_integrity_matches_original_baseline": true
+  },
+  "method": {
+    "source": "Verified immutable226-file copy; never imported changing website code",
+    "input": "Shared source-shaped synthetic fixture38c8e8da, with independent mutations, assertions, engine failures, SQL fault injection and own SQLite databases",
+    "author_tests_inherited": false,
+    "main_real_capture_replayed": false,
+    "environment": "Node24 offline SQLite strict binding; not real D1/Worker/cloud"
+  },
+  "items": [
+    {
+      "item": "Version11 permanent archive, formal GET and offline backup/restore",
+      "conclusion": "R1 backup blocker closed for tested version11 path",
+      "evidence": [
+        {
+          "case_number": 1,
+          "name": "Initial engine failure retains audit; a later engine success publishes without deleting meta",
+          "evidence": {
+            "retained_failed_job": true,
+            "formal_observations": 1,
+            "raw_expected_sum": 35,
+            "rows": 1,
+            "top20_complete": false
+          }
+        },
+        {
+          "case_number": 6,
+          "name": "Unknown reader and broken permanent archive are rejected without a GET repair write",
+          "evidence": {
+            "unknown_reader_rejected": true,
+            "archive_hash_rejected": true,
+            "get_repair_writes": 0
+          }
+        },
+        {
+          "case_number": 12,
+          "name": "Actual offline backup/restore carries the version11 closure and disables automatic collection",
+          "evidence": {
+            "format": "dramapulse-sqlite-backup-v1",
+            "application_version": 9,
+            "storage_version": 9,
+            "formal_observations": 2,
+            "growth": 15,
+            "scheduler_enabled": false
+          }
+        }
+      ],
+      "code": [
+        "scripts/data-backup.mjs:50-55 explicit11 branch",
+        "scripts/data-backup.mjs:78-80 shared closure",
+        "app/lib/owned-store.mjs:171-181 exact reader/closure"
+      ]
+    },
+    {
+      "item": "First failed meta followed by first success",
+      "conclusion": "R1 recovery blocker closed; failed audit retained",
+      "evidence": [
+        {
+          "case_number": 1,
+          "name": "Initial engine failure retains audit; a later engine success publishes without deleting meta",
+          "evidence": {
+            "retained_failed_job": true,
+            "formal_observations": 1,
+            "raw_expected_sum": 35,
+            "rows": 1,
+            "top20_complete": false
+          }
+        }
+      ],
+      "code": [
+        "sceneReferenceIdentity permits missing-both reference",
+        "engine503 failure creates meta and job; later ordinary engine success works without deleting them"
+      ]
+    },
+    {
+      "item": "Publication callback return and last-moment SQL CAS",
+      "conclusion": "R1 missing return closed; stable reread plus original bounded CAS rejects epoch/trigger races",
+      "evidence": [
+        {
+          "case_number": 2,
+          "name": "Existing-projection second capture succeeds; independent per-episode delta totals15",
+          "evidence": {
+            "expected_delta": 15,
+            "actual_delta": 15,
+            "formal_observations": 2,
+            "projection": true
+          }
+        },
+        {
+          "case_number": 7,
+          "name": "Final SQL latch refuses a dependency revision change after callback checks",
+          "evidence": {
+            "injected_at": "before publication batch after callback",
+            "new_formal_records": 0
+          }
+        },
+        {
+          "case_number": 8,
+          "name": "Final SQL latch refuses loss of a projection-protection trigger after callback checks",
+          "evidence": {
+            "trigger_removed_at": "before final SQL",
+            "new_formal_records": 0
+          }
+        }
+      ],
+      "code": [
+        "app/lib/owned-store.mjs:299-313 stable protected revision, observation/snapshot/invalid recheck, return",
+        "bounded-kv original publication latch predicate retained"
+      ]
+    },
+    {
+      "item": "Large raw HTML checkpoint with inline task control",
+      "conclusion": "R1 capacity blocker closed for tested235949-byte progress; ordinary engine resume succeeds",
+      "evidence": [
+        {
+          "case_number": 9,
+          "name": "Large HTML partial checkpoint stays bounded, rejects ref tampering and resumes through ordinary claim/engine",
+          "evidence": {
+            "checkpoint_bytes": 235949,
+            "inline_job_bytes": 566,
+            "mock_reads": 7,
+            "normal_claim_resumed": true,
+            "tampered_ref_rejected": true,
+            "wrong_owner_rejected": true
+          }
+        }
+      ],
+      "code": [
+        "app/lib/owned-store.mjs:104-116 bounded progress root and checked small ref",
+        "app/lib/bounded-kv.mjs:138 checkpoint progress pruning allowed",
+        "projection-integrity original six-trigger SQL unchanged"
+      ]
+    },
+    {
+      "item": "Minimum cardinality remains source-specific",
+      "conclusion": "Scene strict complete1-row cohort is accepted and labelled incomplete Top20; non-Scene capture still requires20",
+      "evidence": [
+        {
+          "case_number": 1,
+          "name": "Initial engine failure retains audit; a later engine success publishes without deleting meta",
+          "evidence": {
+            "retained_failed_job": true,
+            "formal_observations": 1,
+            "raw_expected_sum": 35,
+            "rows": 1,
+            "top20_complete": false
+          }
+        },
+        {
+          "case_number": 11,
+          "name": "The relaxed source cardinality does not allow a legacy platform to publish a one-row cohort",
+          "evidence": {
+            "legacy_source": "goodshort",
+            "rows": 1,
+            "rejected": true
+          }
+        }
+      ],
+      "code": [
+        "app/lib/owned-store.mjs:274-285 Scene-only branch plus strict archive validator"
+      ]
+    },
+    {
+      "item": "Meta dual-pointer binding",
+      "conclusion": "Incomplete and valid-but-crossed pointer pairs reject in capture and backup",
+      "evidence": [
+        {
+          "case_number": 4,
+          "name": "Meta pointer pairs reject missing-half and valid-but-crossed observation/snapshot in capture and backup",
+          "evidence": {
+            "bad_pairs_rejected": 2
+          }
+        }
+      ],
+      "code": [
+        "sceneReferenceIdentity/validateSceneReferencePair shared by store and backup"
+      ],
+      "boundary": "Per agreed policy both absent pointers mean no reference; test does not claim generic repair of arbitrary corrupted history"
+    },
+    {
+      "item": "Synopsis/tags/source_url/evidence_scope provenance",
+      "conclusion": "R1 evidence gap closed at capture, formal GET and backup, including self-consistent resealed bad evidence",
+      "evidence": [
+        {
+          "case_number": 5,
+          "name": "All four source-evidence fields reject at capture, GET and backup after self-consistent resealing",
+          "evidence": {
+            "fields": 4,
+            "checks_per_field": [
+              "capture",
+              "formal_GET",
+              "offline_database_validator"
+            ],
+            "resealed_hashes": true
+          }
+        }
+      ],
+      "code": [
+        "sceneweaver-schema strict row comparison now includes synopsis",
+        "store/backup rehydrate all four fields from checked evidence before same core validation"
+      ]
+    },
+    {
+      "item": "Explicit scheduled API/single/batch/slot policy",
+      "conclusion": "Stronger consistent entry policy implemented; manual Scene remains available and legacy sources remain due",
+      "evidence": [
+        {
+          "case_number": 10,
+          "name": "Manual new source is allowed; scheduled API, single/batch/slot gates exclude it while legacy sources remain due",
+          "evidence": {
+            "api_status": 503,
+            "manual_allowed": true,
+            "legacy_due": [
+              "reelshort",
+              "dramabox",
+              "goodshort",
+              "netshort",
+              "shortmax"
+            ],
+            "default_scheduled_batch": [
+              "reelshort",
+              "dramabox",
+              "goodshort",
+              "netshort",
+              "shortmax"
+            ]
+          }
+        }
+      ],
+      "code": [
+        "owned-engine single/batch source qualification",
+        "owned-scheduler status/due/reserve qualification"
+      ]
+    },
+    {
+      "item": "Regressing component counts and incompatible baselines",
+      "conclusion": "One component declining while total149 exceeds prior50 still rejects with no new formal record; code retains scope-hash baseline isolation",
+      "evidence": [
+        {
+          "case_number": 3,
+          "name": "An individual episode regression rejects even when the overall sum rises",
+          "evidence": {
+            "incoming_sum": 149,
+            "previous_sum": 50,
+            "new_formal_records": 0
+          }
+        }
+      ],
+      "code": [
+        "owned-store Scene per-member quality checks",
+        "observedGrowth Scene comparison_scope_hash check"
+      ],
+      "boundary": "Synthetic input and real-shaped clocks prove logic only, not real elapsed1h/24h/168h source observations"
+    },
+    {
+      "item": "Full product and actual source acceptance",
+      "conclusion": "Outside this repair review and still separate",
+      "remaining": [
+        "Current official source acquisition and direct playback evidence belong to source review",
+        "No proof here of real qualified portrait AI work or complete AI Top20",
+        "No real elapsed1h/24h/168h measurement",
+        "No production cloud quota/CPU or another-computer/Codex-closed always-on test",
+        "No publication or GitHub action performed"
+      ]
+    }
+  ],
+  "test_evidence": {
+    "file": "r2-independent/independent-results.json",
+    "sha256": "10d24a1fac47e934e6253e138751f47649e478423ea77f21db2f8cd8aee261e9",
+    "cases": 12,
+    "passed": 12,
+    "test_script_sha256": "2853d3f1aafe46095dcb029d2678e9ebee3a47ed8dfa1a56889377fbbe94eb47",
+    "input_receipt_sha256": "50c9335abbd392f8e1143397281eed02cf43b163218781e30316fa696460c702",
+    "source_network_requests": 0,
+    "mock_fetch_reads": 16,
+    "max_bound_parameters": 23,
+    "max_sql_bytes": 72822,
+    "max_statement_result_bytes": 243078,
+    "not_a_cloud_billing_meter": true
+  },
+  "scope": {
+    "writes": "Only integration-review/r2-independent test scripts, isolated databases, backups and reports",
+    "production_database_access": false,
+    "product_source_modified": false,
+    "network_or_browser_access": false,
+    "services_restarted": false,
+    "source_copied_for_independent_imports": true
+  },
+  "consensus": "Each substantive item above has its own result.12/12 is an executed-test count and is not a90-percent acceptance vote. No substantive repair difference found in these frozen paths; real-source/product gaps cannot be offset by passing engineering checks."
+}

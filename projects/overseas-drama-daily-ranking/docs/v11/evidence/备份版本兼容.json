@@ -1,0 +1,243 @@
+{
+  "scope": "Independent final-r1 backup-version increment only; prior core R2 evidence inherited",
+  "source_manifest_sha256": "b0ab381a925713a10a0226610b000daf710525c2a552df3c9d1a172bdc18c734",
+  "source_total_files": 227,
+  "actual_dependency_files_read": 31,
+  "dependency_files": [
+    {
+      "path": "app/lib/bounded-json-core.mjs",
+      "bytes": 14586,
+      "sha256": "f39f94e65c183007c8abccc75d5adc137a62ed61e140906ee04dacb490fbc075"
+    },
+    {
+      "path": "app/lib/bounded-json-node.mjs",
+      "bytes": 2927,
+      "sha256": "aaaaf9817af43a31951521de049308943e36ecf5ab60721dc95e5a6663012692"
+    },
+    {
+      "path": "app/lib/bounded-json.mjs",
+      "bytes": 11268,
+      "sha256": "2d0eb9caceaa6332537454b1650e7cd15eaa7c175ddc6b2dd696d648712aec92"
+    },
+    {
+      "path": "app/lib/bounded-kv.mjs",
+      "bytes": 11831,
+      "sha256": "28db2644bfe1d327af0fb3b3f07a007799a2d5b0a88339287b17c8f53e103458"
+    },
+    {
+      "path": "app/lib/content-classification-registry.mjs",
+      "bytes": 24023,
+      "sha256": "7945877883ce385a1fba4325165fe4a18673cff64fb78bd250646ac996635274"
+    },
+    {
+      "path": "app/lib/content-classification.mjs",
+      "bytes": 19280,
+      "sha256": "be18ac4753c665b4bfcd436c50f68ad284817b3e1effecbd8018a85c1de5d5dd"
+    },
+    {
+      "path": "app/lib/durable-catalog.mjs",
+      "bytes": 21590,
+      "sha256": "d985a2f173da4133bfe93524442f6c18502698d6d7fbccb8224b4a1594d98072"
+    },
+    {
+      "path": "app/lib/goal-titles.mjs",
+      "bytes": 3665,
+      "sha256": "af34b2a80e871b396e5792a1bdbfc8b71dfaa1db6f36f9c81bee0a28654fefe5"
+    },
+    {
+      "path": "app/lib/goodshort-api-catalog.mjs",
+      "bytes": 14289,
+      "sha256": "36a8667ac80a4a0f450f55472bcaf2db4fcc196b25c66af5ea8845baa1000e38"
+    },
+    {
+      "path": "app/lib/goodshort-api-reader.mjs",
+      "bytes": 2488,
+      "sha256": "32646f02e5aa27912aa8946c2e9bb7c623fafa50255e2fa5eaf650f11f6763ab"
+    },
+    {
+      "path": "app/lib/goodshort-api-schema.mjs",
+      "bytes": 19804,
+      "sha256": "cf76b10e30c30657899096eb995caf162b92bc0ab43bc0a8deb532802b88366f"
+    },
+    {
+      "path": "app/lib/goodshort-quality-reference.mjs",
+      "bytes": 7751,
+      "sha256": "79c7ab7916ca4362bfafff5cea7367800082fd13525d1458898f3a9c9b453330"
+    },
+    {
+      "path": "app/lib/multi-titles.mjs",
+      "bytes": 33671,
+      "sha256": "c23b5c74c91eaeff6c3845b7f7b5b77dcf85ac97ddccbe9acfc2460c56d0e338"
+    },
+    {
+      "path": "app/lib/owned-analysis.mjs",
+      "bytes": 5309,
+      "sha256": "37fa958dca4b2dce5f97e6a08ef37a2f9ddbfc1b8b0ba8b4de91b8bb4b941e2c"
+    },
+    {
+      "path": "app/lib/owned-store.mjs",
+      "bytes": 70204,
+      "sha256": "6a93dd5a5f08392664146970edeeecc708aab4a50882ec0f3a9cb80d2443f7be"
+    },
+    {
+      "path": "app/lib/owned-titles.mjs",
+      "bytes": 5633,
+      "sha256": "260c8a5cc5dc0f3899e043def504426531439c466e905de4689e020a54052754"
+    },
+    {
+      "path": "app/lib/platform-adapters.mjs",
+      "bytes": 22114,
+      "sha256": "24f433350ff9b78b2244f1384496bfe69164b74e67ee4e24f8c50a968bc7156b"
+    },
+    {
+      "path": "app/lib/projection-integrity.mjs",
+      "bytes": 15254,
+      "sha256": "d730513d4fecf255ac0b66ac2abf3fe797685a36725209d5befd4a86ebdf5ebf"
+    },
+    {
+      "path": "app/lib/public-page-data.mjs",
+      "bytes": 2671,
+      "sha256": "e86f015ec5abe62836960735d1b1b8a30e96b4b857d8b1754ea931eca494610f"
+    },
+    {
+      "path": "app/lib/sceneweaver-adapter.mjs",
+      "bytes": 5684,
+      "sha256": "16975c9f2ada6145e021e8e37eccefceb445a89ad7c89416855cf717bda0ac4e"
+    },
+    {
+      "path": "app/lib/sceneweaver-document.mjs",
+      "bytes": 1560,
+      "sha256": "41cd5cd840b4f50de9af957e63cf855a9ea7dff8c853a9ef2a1fba5f5976a80e"
+    },
+    {
+      "path": "app/lib/sceneweaver-parser.mjs",
+      "bytes": 16196,
+      "sha256": "aefbd0aef4f2cf6868c7cf2b7344dfd505eb0eea16ebf9b566ca6ba77f782240"
+    },
+    {
+      "path": "app/lib/sceneweaver-schema.mjs",
+      "bytes": 16329,
+      "sha256": "e60d9771af5c01f5d362e59e63fd08042060510b9688dd7230e3ceea9fa3e67b"
+    },
+    {
+      "path": "app/lib/shortmax-adapter.mjs",
+      "bytes": 6906,
+      "sha256": "0f9b2a3ed480c24c84cde169778741551b7a48767434785a668b7a88a5aec385"
+    },
+    {
+      "path": "app/lib/source-adapters.mjs",
+      "bytes": 17823,
+      "sha256": "79a25d768b0c214f65e14f8ef9d57f7e3cdd1cf390b7df3dcf079d463c88ec79"
+    },
+    {
+      "path": "app/lib/source-entry-policy.mjs",
+      "bytes": 1991,
+      "sha256": "0a83bac006af34c619ff4052e7b5e281d6c7c74f562a83769bb8908719266993"
+    },
+    {
+      "path": "app/lib/source-evidence.mjs",
+      "bytes": 3469,
+      "sha256": "b5e57a000c61fb3c92b22cad80354e42f10e34c560d01bb44615d120181545b7"
+    },
+    {
+      "path": "app/lib/source-registry.mjs",
+      "bytes": 2894,
+      "sha256": "863d703798f45f984239fa3db485253fccb8420dffd6472e6b6d6cf233c8b6e6"
+    },
+    {
+      "path": "scripts/data-backup.mjs",
+      "bytes": 24161,
+      "sha256": "c23f21a949c86bf45815f2965e5cbc334abbe99fb966bdc0093ed235cb1dc0ee"
+    },
+    {
+      "path": "scripts/local-data.mjs",
+      "bytes": 2677,
+      "sha256": "474ab74ebc66fbb511f6f3a3420688061c1bcc3db2d99f6fae4048cad955e68f"
+    },
+    {
+      "path": "scripts/sqlite-binding.mjs",
+      "bytes": 619,
+      "sha256": "357d041ce5fc97dc775e65da16d034b97b527fac4a57d0a1bc20401c3c3d5540"
+    }
+  ],
+  "application_allowlist_static": [
+    6,
+    7,
+    8,
+    9,
+    11
+  ],
+  "new_storage_version": 9,
+  "run_root": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v11_真实AI来源_20261015\\integration-review\\final-backup-version\\runs\\311e3fc0-02f9-4dd0-b42f-3a5b3fbb414e",
+  "cases": 5,
+  "passed": 5,
+  "results": [
+    {
+      "name": "New application11 backup and actual restore preserve storage9 and Scene closure",
+      "passed": true,
+      "evidence": {
+        "application_version": 11,
+        "storage_version": 9,
+        "restored_observations": 2,
+        "scheduler_enabled": false
+      }
+    },
+    {
+      "name": "A genuine older application9 backup without Scene records restores under the new reader",
+      "passed": true,
+      "evidence": {
+        "writer": "Frozen R2 actual application9 writer, original manifest retained",
+        "application_version": 9,
+        "storage_version": 7,
+        "restored_legacy_rows": 20,
+        "scene_records": 0,
+        "targeted_receipt": "targeted-legacy9-receipt.json"
+      }
+    },
+    {
+      "name": "Application9 backup from the previous isolated review also restores with its existing Scene records",
+      "passed": true,
+      "evidence": {
+        "previous_artifact_sha256": "3f4bfcf1511ae4241a5d4c02d77ad106ab99c685f2f17c9af59ceb2154f22087",
+        "application_version": 9,
+        "storage_version": 9,
+        "restored_observations": 2
+      }
+    },
+    {
+      "name": "Unknown application versions are rejected before replacing an existing valid target",
+      "passed": true,
+      "evidence": {
+        "rejected_versions": [
+          10,
+          12,
+          "11"
+        ],
+        "target_bytes_unchanged": true,
+        "no_restore_stage_or_rollback_files": true
+      }
+    },
+    {
+      "name": "The older application9 restore implementation refuses a new11 backup",
+      "passed": true,
+      "evidence": {
+        "older_reader": "Frozen R2 application9 allowlist6/7/8/9",
+        "rejected_application_version": 11,
+        "target_unchanged": true
+      }
+    }
+  ],
+  "source_network_requests": 0,
+  "production_database_access": false,
+  "product_source_modified": false,
+  "full_core_tests_repeated": false,
+  "github_action_performed": false,
+  "reviewer_assertion_correction": {
+    "initial_report_preserved": "initial-version-results.json",
+    "initial_report_sha256": "51ba2bfe1a685825d7311c194779f029f9c264de31939c0ad3222ec70dd33a97",
+    "reason": "Small legacy inline records legitimately retain storage7 under application9; initial reviewer test incorrectly assumed every application9 backup is storage9",
+    "only_affected_case_rerun": true,
+    "prior_four_checks_repeated": false,
+    "targeted_receipt_sha256": "3f82a030d6fed7c610a7d08814c615dccf9be7f6b72a83a8dc3548be5e1b9acd"
+  }
+}

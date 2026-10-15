@@ -1,0 +1,44 @@
+{
+  "scope": "SYNTHETIC source-shaped fixture; never production observations",
+  "source_http": 0,
+  "cases": 9,
+  "passed": 9,
+  "results": [
+    {
+      "name": "first failed meta is retained and subsequent complete N=1 capture succeeds with owned publication guard",
+      "passed": true
+    },
+    {
+      "name": "formal read and backup validate permanent version11 source closure",
+      "passed": true
+    },
+    {
+      "name": "warm all view and AI view both recompute full series qualification when entry becomes pending",
+      "passed": true
+    },
+    {
+      "name": "second full capture with existing projection accepts same member exact integer growth and real shaped synthetic clocks",
+      "passed": true
+    },
+    {
+      "name": "same membership counter regression cannot replace success pointer",
+      "passed": true
+    },
+    {
+      "name": "missing one current pointer and cross-snapshot observation pair reject capture and backup",
+      "passed": true
+    },
+    {
+      "name": "unrelated synopsis and source evidence cannot satisfy permanent source closure",
+      "passed": true
+    },
+    {
+      "name": "Scene explicit scheduled single and batch requests are rejected",
+      "passed": true
+    },
+    {
+      "name": "HTML checkpoint larger than128KiB remains out of inline job and can be read and resumed",
+      "passed": true
+    }
+  ]
+}

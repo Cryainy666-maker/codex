@@ -11,6 +11,7 @@ import {createStrictD1Binding} from './testing/strict-d1-binding.mjs';
 import {syntheticGoodshortApi} from './testing/synthetic-goodshort-api.mjs';
 import {validateDatabase} from './data-backup.mjs';
 
+await fs.mkdir(path.resolve('data'),{recursive:true});
 const directory=await fs.mkdtemp(path.resolve('data/goodshort-quality-check-')),results=[];
 globalThis.fetch=async()=>{throw new Error('Unexpected real HTTP in quality fixture');};
 const check=async(name,fn)=>{try{const evidence=await fn();results.push({name,passed:true,evidence});}catch(error){results.push({name,passed:false,error:error.stack});}};

@@ -1,0 +1,129 @@
+{
+  "scope": "Only the outstanding tags/source_url/evidence_scope source-evidence closure item, on source-core-r2 immutable freeze. Other unchanged valid R2 findings are inherited without rerunning broad suites.",
+  "source_manifest_sha256": "76d5de2de2cc6be10bfbc41aecff698393ef8c15c0be5fd001b843f00bec6fc9",
+  "consensus": {
+    "main_conclusion": "已补tags/source_url/evidence_scope同synopsis一起水合核对",
+    "partner_conclusion": "Confirmed implemented and independently exercised in capture, GET and synchronous backup; no remaining substantive disagreement for this item",
+    "status": "通过：本项方案及实现结论实质一致",
+    "meaning": "Per-item substantive alignment; no percentage algorithm or passed-item aggregate"
+  },
+  "evidence": [
+    {
+      "file": "app/lib/owned-store.mjs",
+      "bytes": 69852,
+      "sha256": "e491e90f2ec6be5eededb3bb4cf1edae1a3e5a532f8ffb643d6def80c519e802"
+    },
+    {
+      "file": "app/lib/sceneweaver-schema.mjs",
+      "bytes": 16329,
+      "sha256": "e60d9771af5c01f5d362e59e63fd08042060510b9688dd7230e3ceea9fa3e67b"
+    },
+    {
+      "file": "scripts/data-backup.mjs",
+      "bytes": 24157,
+      "sha256": "de229d96b10fee6eeb804a682db7b0b28965cdc5a4336fc6779d7e04edef48d2"
+    }
+  ],
+  "checks": {
+    "source_http": 0,
+    "isolated_sqlite": true,
+    "cases": [
+      {
+        "name": "capture rejects mismatched tags before formal observation",
+        "passed": true,
+        "detail": {
+          "actual_sqlite": true,
+          "formal_observations": 0
+        }
+      },
+      {
+        "name": "capture rejects mismatched source_url before formal observation",
+        "passed": true,
+        "detail": {
+          "actual_sqlite": true,
+          "formal_observations": 0
+        }
+      },
+      {
+        "name": "capture rejects mismatched evidence_scope before formal observation",
+        "passed": true,
+        "detail": {
+          "actual_sqlite": true,
+          "formal_observations": 0
+        }
+      },
+      {
+        "name": "legitimate small cohort captures, GETs and validates backup with exact source evidence",
+        "passed": true,
+        "detail": {
+          "actual_sqlite": true,
+          "rows": 1,
+          "backup_records": 51
+        }
+      },
+      {
+        "name": "self-consistent external evidence tags mismatch is rejected by GET and backup",
+        "passed": true,
+        "detail": {
+          "actual_sqlite": true,
+          "hashes_and_reference_sets_reserialized": true,
+          "get_rejected": true,
+          "get_message": "SceneWeaver闭包：正式行与逐集原文不符：tags",
+          "backup_rejected": true,
+          "backup_message": "SceneWeaver闭包：正式行与逐集原文不符：tags"
+        }
+      },
+      {
+        "name": "self-consistent external evidence source_url mismatch is rejected by GET and backup",
+        "passed": true,
+        "detail": {
+          "actual_sqlite": true,
+          "hashes_and_reference_sets_reserialized": true,
+          "get_rejected": true,
+          "get_message": "SceneWeaver闭包：正式行与逐集原文不符：source_url",
+          "backup_rejected": true,
+          "backup_message": "SceneWeaver闭包：正式行与逐集原文不符：source_url"
+        }
+      },
+      {
+        "name": "self-consistent external evidence evidence_scope mismatch is rejected by GET and backup",
+        "passed": true,
+        "detail": {
+          "actual_sqlite": true,
+          "hashes_and_reference_sets_reserialized": true,
+          "get_rejected": true,
+          "get_message": "SceneWeaver闭包：正式行与逐集原文不符：evidence_scope",
+          "backup_rejected": true,
+          "backup_message": "SceneWeaver闭包：正式行与逐集原文不符：evidence_scope"
+        }
+      }
+    ],
+    "tests_passed": 7,
+    "tests_total": 7,
+    "count_is_not_consensus_score": true
+  },
+  "substantive_result": [
+    "Capture validates exact source-derived fields before formal save; each unsupported field value yields zero formal observations.",
+    "GET resolves evidence identities and hydrates synopsis, tags, source_url and evidence_scope before the same strict archive validator.",
+    "Synchronous backup hydrates those same evidence fields and invokes the same source closure core.",
+    "Counterexample evidence was serialized with genuine new hashes, sets and observation references; rejection is specifically archived-source mismatch, not invalid hash metadata.",
+    "A legitimate complete synthetic one-show/three-publication cohort remains capturable, readable and backup-valid (51 records)."
+  ],
+  "unchanged_boundaries": {
+    "actual_samples": "Existing 4 raw captionToken values are $undefined Flight placeholders; not real-token leakage. Prior future-canary redaction fix remains verified by R2 unchanged evidence.",
+    "true_counts": "The test sum35 is explicitly synthetic-fixture use of saved publication samples, not a new production baseline.",
+    "production_state": "Main reports real7shows/13publications/7entries success; this narrow review does not repeat live collection or independently claim actual 1h/24h/168h growth.",
+    "goal": "Original eight-platform complete AI真人竖屏Top20, real windows and independent always-on delivery remain separately unverified. No deployment in this review."
+  },
+  "findings": [],
+  "files": {
+    "test_script": "verify-evidence-fields.mjs",
+    "receipt": "evidence-fields-results.json",
+    "sqlite_directory": "D:/ai/chatgpt/开发/海外短剧每日榜单/work/v11_真实AI来源_20261015/partner-source/code-review-r3/sqlite-d1fd6c44-f493-4f3d-bc03-ac2f1e2c17a5",
+    "fixture": {
+      "file": "D:/ai/chatgpt/开发/海外短剧每日榜单/work/v11_真实AI来源_20261015/partner-source/code-review-r1/fixture-for-store-r1.frozen.json",
+      "sha256": "38c8e8dab0eec369b3e17e71f16a78c032e276801444ceed297d5429763ec159",
+      "bytes": 454502
+    }
+  }
+}

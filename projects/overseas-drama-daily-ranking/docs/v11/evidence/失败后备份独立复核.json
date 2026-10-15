@@ -1,0 +1,70 @@
+{
+  "review": "Independent v11 final-r2 range publication and strict backup increment",
+  "decision_method": "Each substantive conclusion is recorded separately. Test totals are evidence coverage, never a 9-of-10 approval rule.",
+  "input": {
+    "source_freeze": "D:/ai/chatgpt/开发/海外短剧每日榜单/work/v11_真实AI来源_20261015/source-final-r2",
+    "source_manifest_sha256": "ed1365aea9b428df69d6f406bbf4d8b2e8247677d49b4875c2f0c4101763ef09",
+    "source_manifest_files": 227,
+    "dependency_files_read_and_copied_exactly": 38,
+    "owned_store_sha256": "658283b5e0123458bc9394c58fea1660572f2b3ddba6f1bbe1b2def7fc0617de",
+    "data_backup_sha256": "c23f21a949c86bf45815f2965e5cbc334abbe99fb966bdc0093ed235cb1dc0ee",
+    "backup_module_identical_to_final_r1": true,
+    "diff_read": "Only owned-store capture gains three explanatory comment lines, rangeKey, and rangeKey in finalKeys. The same existing guarded publication path is retained.",
+    "driver": "D:/ai/chatgpt/开发/海外短剧每日榜单/work/v11_真实AI来源_20261015/integration-review/verify-range-final-r2.mjs",
+    "driver_sha256": "ba7d4f1a7bbb4bbf57eef48cb9796618d6f68f74618640fbbcb5a9dd67c493d8",
+    "result_file": "D:/ai/chatgpt/开发/海外短剧每日榜单/work/v11_真实AI来源_20261015/integration-review/range-final-r2/independent-range-results.json",
+    "result_sha256": "c9985b57eb6276747a8f524ed5a70f2645b390856982b5423840e70a6cf54ff7"
+  },
+  "items": [
+    {
+      "item": "Prevent future unpublished range roots",
+      "conclusion": "Pass for this increment; agree with the minimal atomic-publication fix",
+      "evidence": "The latest range root is a finalKey in the same guarded batch as its observation. Real SQL-hook mutations after callback checks tested dependency revision change, loss of an integrity trigger, and initial capture revision change. Each failed engine job retained its audit; no new range/observation/archive was published.",
+      "case_indices_1_based": [2, 3, 4]
+    },
+    {
+      "item": "A failed publication database remains normally backupable and restorable",
+      "conclusion": "Pass for all three injected failure cases",
+      "evidence": "Actual backupData and restoreData completed after each engine failure. Epoch and trigger cases restored one previous observation and one range; the first-capture case restored zero of each. Failed jobs remained failed, application_version was 11, storage_version was 9, and restore disabled automatic collection.",
+      "case_indices_1_based": [2, 3, 4]
+    },
+    {
+      "item": "Strict historical closure is preserved",
+      "conclusion": "Pass; no orphan-ignore or missing-range relaxation is accepted or present",
+      "evidence": "The old isolated failing artifact still has one observation and two ranges and is refused by both validateDatabase and normal backup without changing the input copy. Deleting a published range, making a historical observation point at a different real range, or deleting a formally published observation all still cause normal backup rejection. Missing/wrong range also cause formal GET rejection.",
+      "case_indices_1_based": [1, 6, 7, 8]
+    },
+    {
+      "item": "Successful publication still retains coherent ranges and counts",
+      "conclusion": "Pass for the exercised two-observation synthetic source cohort",
+      "evidence": "Two successful captures published exactly two observation/range pairs. The independent episode increments 2+4+9 produced growth 15; normal application backup completed. This case creates a valid backup; the actual restore calls are the three failure cases above.",
+      "case_indices_1_based": [5]
+    },
+    {
+      "item": "Targeted repair of the previously affected real database",
+      "conclusion": "Design agreement retained; implementation and real execution not independently verified here",
+      "evidence": "The parent reports an exact raw forensic snapshot, successful source bytes unchanged, and normal backup/restore after the one-key quarantine. This reviewer did not open the real DB or run/read the revised quarantine script. Transactional exact-value/hash checks, no formal references, failed-job evidence, absent destination, raw-byte retention and a separate audit remain required as recorded in range-repair-design-review.json.",
+      "own_old_fixture_is_not_real_quarantine_eligibility_proof": true
+    }
+  ],
+  "evidence_correction": "The prior 12-case core report checked CAS pointer/observation behavior but never backed up the failed-attempt DB. This was an uncovered subitem, not proof of backupability. The present failure-specific backup/restore checks supply that evidence only for final-r2. Unrelated earlier core/version checks are inherited without being rerun.",
+  "actual_execution": {
+    "offline_cases": 8,
+    "passed": 8,
+    "synthetic_fetcher_reads": 21,
+    "source_network_requests": 0,
+    "model": "Local Node24 node:sqlite with the strict D1-shaped binding; this is not actual D1/workerd/cloud validation",
+    "shared_fixture_is_input_only": true,
+    "author_test_assertions_reused_as_independent": false
+  },
+  "boundaries": {
+    "production_database_access": false,
+    "product_source_modified": false,
+    "services_restarted": false,
+    "browser_used": false,
+    "remote_git_action": false,
+    "real_database_rekey_tested": false,
+    "real_source_ai_classification_or_top20_or_time_windows_accepted": false,
+    "cloud_free_plan_or_another_computer_accepted": false
+  }
+}

@@ -1,4 +1,5 @@
 export const SOURCES = [
+ {id:'sceneweaver',name:'SceneWeaver',url:'https://www.sceneweaver.ai/originals',hosts:['www.sceneweaver.ai'],color:'#8b5cf6',enabled:true,schedule_enabled:false,request_budgeted:true,growth_supported:true,ai_focus:true,metric_label:'声明剧集公开计数之和',scope_label:'官方Originals本页完整声明集合；非全站全集'},
  {id:'reelshort',name:'ReelShort',url:'https://www.reelshort.com/',hosts:['www.reelshort.com','reelshort.com'],color:'#fc225c',enabled:true,growth_supported:true,metric_label:'公开累计字段',scope_label:'TOP书架公开JSON；首页额外作品仅发现'},
  {id:'dramabox',name:'DramaBox',url:'https://www.dramabox.com/browse/0',hosts:['www.dramabox.com','dramabox.com'],color:'#0669ef',enabled:true,growth_supported:true,durable_catalog:true,schedule_interval_seconds:3600,metric_label:'官网原始计数字段',scope_label:'实际公开目录连续发现、逐作品字段；全范围核验中'},
  {id:'goodshort',name:'GoodShort',url:'https://www.goodshort.com/dramas/playlets',hosts:['www.goodshort.com','goodshort.com'],color:'#08b475',enabled:true,growth_supported:true,durable_catalog:true,public_api_catalog:true,source_channel:'goodshort-genres-search-v1',schedule_interval_seconds:600,metric_label:'官网公开整数（英语查询）',scope_label:'官网英语列表，独立分页采集；全部语种覆盖待核'},
@@ -9,4 +10,4 @@ export const SOURCES = [
  {id:'tiktok',name:'TikTok',url:'https://www.tiktok.com/',hosts:['www.tiktok.com','tiktok.com'],color:'#7e36e9',enabled:false,reason:'未取得官方全平台短剧Top20数据源；授权账号视频接口不能替代全平台榜单'}
 ];
 export const sourceById=id=>SOURCES.find(s=>s.id===id);
-export const entryVersion=platform=>platform==='reelshort'?'official-entry-v2':'official-entry-v5';
+export const entryVersion=platform=>platform==='sceneweaver'?'official-sceneweaver-entry-v11':platform==='reelshort'?'official-entry-v2':'official-entry-v5';

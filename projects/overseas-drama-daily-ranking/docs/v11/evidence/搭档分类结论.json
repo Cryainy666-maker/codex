@@ -1,0 +1,195 @@
+{
+  "scope": "Independent offline classification implementation and actual saved3-image review; no product changes, source HTTP or production DB use",
+  "rule": "Each item is a substantive conclusion comparison with main; actual test counts are not a consensus score.",
+  "status": "Current classification gate and corrected3-publication evidence agree; no remaining classification-text or identity/hash issue",
+  "implementation_sha256": "be18ac4753c665b4bfcd436c50f68ad284817b3e1effecbd8018a85c1de5d5dd",
+  "candidate_sha256": "7945877883ce385a1fba4325165fe4a18673cff64fb78bd250646ac996635274",
+  "tests": {
+    "logic_cases": "23/23",
+    "correction_cases": "5/5",
+    "source_http": 0
+  },
+  "records": [
+    {
+      "publication_id": "dWBDZpVZhSVR0OkpC2HF",
+      "frame_sha256": "8aa0eb76725be694b57e51ecea08368b2470f4712ee2a0d8edd0837311238d48",
+      "review_sha256": "1f153176889126e02c496b639318c752e4fe68306875db6c1597fba755d658bb",
+      "metadata_sha256": "0f499c98592ea289c0732b1b184f7dbfea5dc3a4142f522e0223adce9872ef5d",
+      "media_url_sha256": "746db8d042ff2ec5e7467c220570ea17eba3107c4c6e3ab0207a50d48a3d2d51",
+      "media_version": "sceneweaver-public-descriptor-v1:ca9945f2a4fdd64db307f76251883fb1b7f79e810eeb98ea6e5b2dee825b27ab",
+      "sample_at_seconds": 23.635925,
+      "actual_duration_seconds": 56.042667,
+      "declared_duration_seconds": 342,
+      "dom_intrinsic": {
+        "width": 1080,
+        "height": 1920
+      },
+      "displayed": {
+        "width": 405,
+        "height": 720
+      },
+      "audio_language": "unknown",
+      "continuous_review": false,
+      "manual_image_review": "view_image performed: photoreal human characters and portrait scene; not a full video/audio review",
+      "manual_basis_correction_required": null,
+      "corrected_visual_basis": "Observed photoreal people seated and standing beside a table in a city-view interior at night; no claim of live filming",
+      "declared_duration_retained": 342,
+      "duration_mismatch_unresolved": true,
+      "subject": {
+        "id": "sceneweaver:und:dWBDZpVZhSVR0OkpC2HF",
+        "platform": "sceneweaver",
+        "work_id": "dWBDZpVZhSVR0OkpC2HF",
+        "language": "und",
+        "original_title": "Married to the Ice King",
+        "media_version": "sceneweaver-public-descriptor-v1:ca9945f2a4fdd64db307f76251883fb1b7f79e810eeb98ea6e5b2dee825b27ab",
+        "entry_url": "https://www.sceneweaver.ai/watch/dWBDZpVZhSVR0OkpC2HF",
+        "edition": "public_release_unspecified"
+      }
+    },
+    {
+      "publication_id": "AHEWd8FUI9SAdUdAaPbZ",
+      "frame_sha256": "f9238e35636270980d9417fa8af176ddea149cd48d26043dd2274fd9742f70b5",
+      "review_sha256": "0d82907f0150ee13bd2771b8ee51ff4c214c7168b9aed815fdc241dbf1170aa8",
+      "metadata_sha256": "e499c661815e836256663dbfd519b08530820d57d98f8551b18a32e532f323bf",
+      "media_url_sha256": "fc00493065e2e90a47be2fc11baaeecefde20f8ecf054a3bc839e8721b26888f",
+      "media_version": "sceneweaver-public-descriptor-v1:2d8666013c1b5daa7bca3354c396b2d06ad32c6e6594c7101df73c6c146f308d",
+      "sample_at_seconds": 13.125494,
+      "actual_duration_seconds": 40.042667,
+      "declared_duration_seconds": 277,
+      "dom_intrinsic": {
+        "width": 1080,
+        "height": 1920
+      },
+      "displayed": {
+        "width": 405,
+        "height": 720
+      },
+      "audio_language": "unknown",
+      "continuous_review": false,
+      "manual_image_review": "view_image performed: photoreal human characters and portrait scene; not a full video/audio review",
+      "manual_basis_correction_required": null,
+      "corrected_visual_basis": "Observed photoreal man and woman in a dramatic close interaction and interior",
+      "declared_duration_retained": 277,
+      "duration_mismatch_unresolved": true,
+      "subject": {
+        "id": "sceneweaver:und:AHEWd8FUI9SAdUdAaPbZ",
+        "platform": "sceneweaver",
+        "work_id": "AHEWd8FUI9SAdUdAaPbZ",
+        "language": "und",
+        "original_title": "Married to the Ice King",
+        "media_version": "sceneweaver-public-descriptor-v1:2d8666013c1b5daa7bca3354c396b2d06ad32c6e6594c7101df73c6c146f308d",
+        "entry_url": "https://www.sceneweaver.ai/watch/AHEWd8FUI9SAdUdAaPbZ",
+        "edition": "public_release_unspecified"
+      }
+    },
+    {
+      "publication_id": "azOpKJJ9aHHsZ6iptRUK",
+      "frame_sha256": "1a31c395c5f85a9700db9f4a29ee912026f1b4ed6aeeee791399b4af859e19aa",
+      "review_sha256": "95d01537a0ff0292c5643536a05221e5918651c943d6e440fb92d539186f065a",
+      "metadata_sha256": "abf9806528eef077cefd03f17498c7229515ba75328a9aba09507b316e295d65",
+      "media_url_sha256": "4618371a6dea8ed8d75462c58e198b1b13c21859381a19174f9eb07d85d78601",
+      "media_version": "sceneweaver-public-descriptor-v1:7c3692151b13cc1c23fa03f1f090a573afa5a472884cf68d4fc5b69e38f3d6f6",
+      "sample_at_seconds": 13.947583,
+      "actual_duration_seconds": 48.042667,
+      "declared_duration_seconds": 298,
+      "dom_intrinsic": {
+        "width": 1080,
+        "height": 1920
+      },
+      "displayed": {
+        "width": 405,
+        "height": 720
+      },
+      "audio_language": "unknown",
+      "continuous_review": false,
+      "manual_image_review": "view_image performed: photoreal human characters and portrait scene; not a full video/audio review",
+      "manual_basis_correction_required": null,
+      "corrected_visual_basis": "Observed two photoreal women facing each other with an envelope/bag in a night interior",
+      "declared_duration_retained": 298,
+      "duration_mismatch_unresolved": true,
+      "subject": {
+        "id": "sceneweaver:und:azOpKJJ9aHHsZ6iptRUK",
+        "platform": "sceneweaver",
+        "work_id": "azOpKJJ9aHHsZ6iptRUK",
+        "language": "und",
+        "original_title": "Married to the Ice King",
+        "media_version": "sceneweaver-public-descriptor-v1:7c3692151b13cc1c23fa03f1f090a573afa5a472884cf68d4fc5b69e38f3d6f6",
+        "entry_url": "https://www.sceneweaver.ai/watch/azOpKJJ9aHHsZ6iptRUK",
+        "edition": "public_release_unspecified"
+      }
+    }
+  ],
+  "items": [
+    {
+      "item": 1,
+      "topic": "实际帧与四轴含义",
+      "conclusion": "通过：与主侧结论实质一致",
+      "evidence": "Independently view_image all3 exact PNGs. Human-style rendered scenes with portrait effective frames; production is not inferred from appearance alone.",
+      "limit": "Photoreal human style, not a claim of live filming or forensic AI provenance."
+    },
+    {
+      "item": 2,
+      "topic": "精确pub/媒体版本/und/edition",
+      "conclusion": "通过",
+      "evidence": "All3 metadata URLs, publication IDs, source archive member IDs, descriptor URL hashes and media versions match. Subjects are und/public_release_unspecified exact.",
+      "limit": "Caption-language en is not audio-language proof; media version is public descriptor hash, not video bytes."
+    },
+    {
+      "item": 3,
+      "topic": "制作声明及出处",
+      "conclusion": "通过限定官方自述证据",
+      "evidence": "Exact official show end-to-end script/cast/design/shots/render statement and declared publication membership, with prior official AI studio workflow source review retained.",
+      "limit": "First-party declaration; not third-party forensic certification. Applies to this exact show/pub mapping."
+    },
+    {
+      "item": 4,
+      "topic": "sampled_frames不冒充连续区间",
+      "conclusion": "通过",
+      "evidence": "v2 uses actual23.635925/13.125494/13.947583-second point samples. Adding start/end, negative/nonfinite or at/outside duration forces pending.",
+      "limit": "No full episode viewing, full plot review or audio-language verification is claimed."
+    },
+    {
+      "item": 5,
+      "topic": "竖屏几何及旧裁切负例",
+      "conclusion": "通过",
+      "evidence": "Observed all3 display/metadata consistent1080x1920 to405x720 with equal aspect ratio. New E3 rect top0/bottom720; oldtop-90 not used. CSS crop, invalid size, encoded/display conflict reject.",
+      "limit": "Container rotation/SAR not inspected; recorded encoded and container metadata as null, not guessed."
+    },
+    {
+      "item": 6,
+      "topic": "SHA与实际媒体引用链",
+      "conclusion": "通过；E1修订链已闭合",
+      "evidence": "PNG SHA, metadata JSON SHA, review JSON SHA, build receipt, actual media URL SHA and source descriptor binding checked for all3. Corrected E1 room/table description now matches same frame; dependent review hash rebuilt.",
+      "limit": "Hash equality binds saved metadata and evidence; it does not prove immutable remote media bytes."
+    },
+    {
+      "item": 7,
+      "topic": "逐集全部合格后整剧入榜",
+      "conclusion": "通过",
+      "evidence": "OnlyEP1 registry→whole show pending1/3; exact3 records→eligible3/3; full7-show cohort yields1 selected and6 pending. Additional/replaced/missing/duplicate pub or changed descriptor exits.",
+      "limit": "One confirmed show is not20 or platform-wide AI coverage."
+    },
+    {
+      "item": 8,
+      "topic": "精确匹配与冲突退出",
+      "conclusion": "通过",
+      "evidence": "und/en, unspecified/original/dubbed/recut mismatch, duplicate active decisions, disputed decisions and conflicting visual evidence all remove eligibility.",
+      "limit": "Uses current verified registry and source-validated cohort, not inferred historic production identity."
+    },
+    {
+      "item": 9,
+      "topic": "旧interval兼容与时长并存",
+      "conclusion": "通过限定格式兼容",
+      "evidence": "Evidence-v1 reviewed_interval format remains accepted under current matchingv2 policy in explicitly synthetic compatibility case. Actual56.04/40.04/48.04 seconds retained separately from declared342/277/298 and mismatch flags.",
+      "limit": "Does not assert a real continuous interval was watched; old policy decisions are not silently auto-migrated."
+    },
+    {
+      "item": 10,
+      "topic": "登记/缓存/最终目标边界",
+      "conclusion": "分类代码及当前候选可登记；缓存集成另待定向验收",
+      "evidence": "Current candidate hashes independently verified. Main reports copying exact3 candidate records to product; this reviewed candidate is the accepted registration input. Agreed Scene projectedBoard fallback to complete cohort; old-source cache unchanged.",
+      "limit": "Final source freeze cache/first-link behavior still pending this reviewer. Real1h/24h/168h, original8-platform completeAI20 and independent always-on delivery remain separate open goals."
+    }
+  ],
+  "open_integration": "Await source-final-r1 solely for Scene cache first-write and later pending/media invalidation regression. No new source request needed."
+}

@@ -135,7 +135,7 @@ export async function writeLogicalRecords(binding,records,{owner=null,at=Date.no
 
 /** Only mutable progress/cache namespaces may discard unreachable blocks. */
 export async function pruneMutableChunks(binding,key,current,{owner=null,at=Date.now()}={}){
- if(!/^own:(?:catalog:[a-z]+|catalog-pass:[a-z]+|catalog-pass-batch:[a-z]+:[^:]+:\d{5}|view:[a-z]+:(?:cumulative|1h|24h|168h)|projection:[a-z]+)$/.test(key))throw new Error('禁止清理正式历史分块');
+ if(!/^own:(?:catalog:[a-z]+|catalog-pass:[a-z]+(?::checkpoint:[a-f0-9-]{36})?|catalog-pass-batch:[a-z]+:[^:]+:\d{5}|view:[a-z]+:(?:cumulative|1h|24h|168h)|projection:[a-z]+)$/.test(key))throw new Error('禁止清理正式历史分块');
  if(!current||!Array.isArray(current.keys))throw new Error('缺少当前分块集合');
  const prefix=await chunkPrefixFor(key),keep=new Set(current.keys),condition=guard(owner,at),root=JSON.stringify(current.value);let after='';
  while(true){

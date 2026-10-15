@@ -1,0 +1,117 @@
+{
+  "suites": [
+    {
+      "script": "verify-owned.mjs",
+      "exit_code": 0,
+      "checks": 26,
+      "passed": 26,
+      "log": "verify-owned.mjs.log",
+      "source_folder": "range-fix-regressions",
+      "scope": "Affected v11 scope actually rerun"
+    },
+    {
+      "script": "verify-platforms.mjs",
+      "exit_code": 0,
+      "checks": 24,
+      "passed": 24,
+      "log": "verify-platforms.mjs.log",
+      "source_folder": "platforms-final-check",
+      "scope": "Affected v11 scope actually rerun"
+    },
+    {
+      "script": "verify-write-boundaries.mjs",
+      "exit_code": 0,
+      "checks": 9,
+      "passed": 9,
+      "log": "verify-write-boundaries.mjs.log",
+      "source_folder": "core-regressions",
+      "scope": "Inherited valid unchanged legacy-source scope; final Scene/range delta independently verified"
+    },
+    {
+      "script": "verify-storage-v9.mjs",
+      "exit_code": 0,
+      "checks": 11,
+      "passed": 11,
+      "log": "verify-storage-v9.mjs.log",
+      "source_folder": "range-fix-regressions",
+      "scope": "Affected v11 scope actually rerun"
+    },
+    {
+      "script": "verify-depth.mjs",
+      "exit_code": 0,
+      "checks": 19,
+      "passed": 19,
+      "log": "verify-depth.mjs.log",
+      "source_folder": "core-regressions",
+      "scope": "Inherited valid unchanged legacy-source scope; final Scene/range delta independently verified"
+    },
+    {
+      "script": "verify-goodshort-quality.mjs",
+      "exit_code": 0,
+      "checks": 13,
+      "passed": 13,
+      "log": "verify-goodshort-quality.mjs.log",
+      "source_folder": "range-fix-regressions",
+      "scope": "Affected v11 scope actually rerun"
+    },
+    {
+      "script": "verify-durable.mjs",
+      "exit_code": 0,
+      "checks": 29,
+      "passed": 29,
+      "log": "verify-durable.mjs.log",
+      "source_folder": "final-integration-regressions",
+      "scope": "Affected v11 scope actually rerun"
+    },
+    {
+      "script": "verify-goodshort-api.mjs",
+      "exit_code": 0,
+      "checks": 11,
+      "passed": 11,
+      "log": "verify-goodshort-api.mjs.log",
+      "source_folder": "final-integration-regressions",
+      "scope": "Affected v11 scope actually rerun"
+    },
+    {
+      "script": "verify-source-depth.mjs",
+      "exit_code": 0,
+      "checks": 8,
+      "passed": 8,
+      "log": "verify-source-depth.mjs.log",
+      "source_folder": "final-integration-regressions",
+      "scope": "Affected v11 scope actually rerun"
+    },
+    {
+      "script": "verify-goal-core.mjs",
+      "exit_code": 0,
+      "checks": 23,
+      "passed": 23,
+      "log": "verify-goal-core.mjs.log",
+      "source_folder": "classification-and-backup",
+      "scope": "Affected v11 scope actually rerun"
+    },
+    {
+      "script": "verify-ai-portrait.mjs",
+      "exit_code": 0,
+      "checks": 8,
+      "passed": 8,
+      "log": "verify-ai-portrait.mjs.log",
+      "source_folder": "classification-and-backup",
+      "scope": "Affected v11 scope actually rerun"
+    },
+    {
+      "script": "verify-sceneweaver-classification.mjs",
+      "exit_code": 0,
+      "checks": 7,
+      "passed": 7,
+      "log": "verify-sceneweaver-classification.mjs.log",
+      "source_folder": "classification-and-backup",
+      "scope": "Affected v11 scope actually rerun"
+    }
+  ],
+  "main_checks": 188,
+  "main_passed": 188,
+  "source_http_in_unit_suites": 0,
+  "independent_suites": "See individual partner receipts; test counts are never agreement scores",
+  "whole_goal_complete": false
+}

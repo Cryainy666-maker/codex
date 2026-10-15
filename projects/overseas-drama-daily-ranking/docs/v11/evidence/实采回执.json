@@ -1,0 +1,299 @@
+{
+  "source_http_requests": 29,
+  "ledger": [
+    {
+      "url": "https://www.sceneweaver.ai/originals",
+      "started_at": "2026-10-15T08:16:09.194Z",
+      "headers_at": "2026-10-15T08:16:10.395Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/originals/married-to-the-ice-king--YfbZqjyvguVBDuMnfOSR",
+      "started_at": "2026-10-15T08:16:10.639Z",
+      "headers_at": "2026-10-15T08:16:11.083Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/watch/dWBDZpVZhSVR0OkpC2HF",
+      "started_at": "2026-10-15T08:16:11.158Z",
+      "headers_at": "2026-10-15T08:16:11.583Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/watch/AHEWd8FUI9SAdUdAaPbZ",
+      "started_at": "2026-10-15T08:16:11.626Z",
+      "headers_at": "2026-10-15T08:16:12.100Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/watch/azOpKJJ9aHHsZ6iptRUK",
+      "started_at": "2026-10-15T08:16:12.149Z",
+      "headers_at": "2026-10-15T08:16:12.609Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/originals/married-to-the-ice-king--YfbZqjyvguVBDuMnfOSR",
+      "started_at": "2026-10-15T08:16:12.650Z",
+      "headers_at": "2026-10-15T08:16:13.060Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/originals/tips-of-tomorrow--3LpgKsP0Uou5bsFT940f",
+      "started_at": "2026-10-15T08:16:13.124Z",
+      "headers_at": "2026-10-15T08:16:13.502Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/watch/3xb2NCAi5v1FihILNa0R",
+      "started_at": "2026-10-15T08:16:13.574Z",
+      "headers_at": "2026-10-15T08:16:14.052Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/originals/tips-of-tomorrow--3LpgKsP0Uou5bsFT940f",
+      "started_at": "2026-10-15T08:16:14.101Z",
+      "headers_at": "2026-10-15T08:16:14.450Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/originals/the-wolf-heir-s-secret--ZFyq7AMcm8aIagkybgvf",
+      "started_at": "2026-10-15T08:16:14.513Z",
+      "headers_at": "2026-10-15T08:16:14.920Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/watch/mJUUgQ3u1TzjHHPpZAMh",
+      "started_at": "2026-10-15T08:16:14.987Z",
+      "headers_at": "2026-10-15T08:16:15.431Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/watch/9HSCRlb2uQCuThVWdh8L",
+      "started_at": "2026-10-15T08:16:15.472Z",
+      "headers_at": "2026-10-15T08:16:15.975Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/watch/ABFRfh6Bz4Ddxnn5iklv",
+      "started_at": "2026-10-15T08:16:16.015Z",
+      "headers_at": "2026-10-15T08:16:16.526Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/originals/the-wolf-heir-s-secret--ZFyq7AMcm8aIagkybgvf",
+      "started_at": "2026-10-15T08:16:16.568Z",
+      "headers_at": "2026-10-15T08:16:16.982Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/originals/hunt-of-vine-and-scale--UdqHXWsRkG65mg8ifz0V",
+      "started_at": "2026-10-15T08:16:17.045Z",
+      "headers_at": "2026-10-15T08:16:17.448Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/watch/1uCpNLSCJ1mWtSrfmrUj",
+      "started_at": "2026-10-15T08:16:17.526Z",
+      "headers_at": "2026-10-15T08:16:18.009Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/watch/SdyAnI224FxEgWPrnnvJ",
+      "started_at": "2026-10-15T08:16:18.061Z",
+      "headers_at": "2026-10-15T08:16:18.500Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/watch/feay8lijuJF7889lPiSk",
+      "started_at": "2026-10-15T08:16:18.540Z",
+      "headers_at": "2026-10-15T08:16:18.987Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/originals/hunt-of-vine-and-scale--UdqHXWsRkG65mg8ifz0V",
+      "started_at": "2026-10-15T08:16:19.029Z",
+      "headers_at": "2026-10-15T08:16:19.530Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/originals/vows-in-the-margins--a256TBY0z5KIOtyFpivW",
+      "started_at": "2026-10-15T08:16:19.592Z",
+      "headers_at": "2026-10-15T08:16:19.985Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/watch/esif24KKCd7p4Quqqbt8",
+      "started_at": "2026-10-15T08:16:20.065Z",
+      "headers_at": "2026-10-15T08:16:20.504Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/originals/vows-in-the-margins--a256TBY0z5KIOtyFpivW",
+      "started_at": "2026-10-15T08:16:20.540Z",
+      "headers_at": "2026-10-15T08:16:21.031Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/originals/the-throneless-heir--XZeZoMQiUKcEiuiq8FSy",
+      "started_at": "2026-10-15T08:16:21.045Z",
+      "headers_at": "2026-10-15T08:16:21.398Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/watch/kGS2VvVqBzaKLJROEguA",
+      "started_at": "2026-10-15T08:16:21.465Z",
+      "headers_at": "2026-10-15T08:16:21.931Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/originals/the-throneless-heir--XZeZoMQiUKcEiuiq8FSy",
+      "started_at": "2026-10-15T08:16:21.990Z",
+      "headers_at": "2026-10-15T08:16:22.349Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/originals/the-uninvited-frame--vbCvMvgM692A0qmQmzUw",
+      "started_at": "2026-10-15T08:16:22.420Z",
+      "headers_at": "2026-10-15T08:16:22.747Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/watch/4eECoO8sFXsqVMyVHxF2",
+      "started_at": "2026-10-15T08:16:22.806Z",
+      "headers_at": "2026-10-15T08:16:23.515Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/originals/the-uninvited-frame--vbCvMvgM692A0qmQmzUw",
+      "started_at": "2026-10-15T08:16:23.548Z",
+      "headers_at": "2026-10-15T08:16:23.905Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.sceneweaver.ai/originals",
+      "started_at": "2026-10-15T08:16:24.178Z",
+      "headers_at": "2026-10-15T08:16:24.553Z",
+      "status": 200
+    }
+  ],
+  "job": {
+    "id": "874185af-603d-4859-84e7-c7eae229f76d",
+    "platform": "sceneweaver",
+    "status": "completed",
+    "stage": "done",
+    "started_at": "2026-10-15T08:16:09.088Z",
+    "updated_at": "2026-10-15T08:16:09.170Z",
+    "cursor": 0,
+    "candidate_count": 7,
+    "verified_links": 0,
+    "pending_links": 0,
+    "mode": "local",
+    "observed_at": "2026-10-15T08:16:25.048Z",
+    "projection_ready": true,
+    "projection_warnings": [],
+    "maintenance_warnings": [],
+    "snapshot_id": "sceneweaver:c8a4eff94625140a38000b11",
+    "observation_id": "e61fd045-8a78-4d99-9b08-bc44088bfb62",
+    "known_work_count": 7,
+    "content_unchanged": false,
+    "cached_verified_links": 7,
+    "completed_at": "2026-10-15T08:16:29.812Z"
+  },
+  "board": {
+    "observed_at": "2026-10-15T08:16:25.048Z",
+    "candidates": 7,
+    "rows": [
+      {
+        "id": "sceneweaver:und:UdqHXWsRkG65mg8ifz0V",
+        "title": "Hunt of Vine and Scale",
+        "count": 85,
+        "episodes": 3,
+        "entry": "https://www.sceneweaver.ai/watch/1uCpNLSCJ1mWtSrfmrUj"
+      },
+      {
+        "id": "sceneweaver:und:YfbZqjyvguVBDuMnfOSR",
+        "title": "Married to the Ice King",
+        "count": 44,
+        "episodes": 3,
+        "entry": "https://www.sceneweaver.ai/watch/dWBDZpVZhSVR0OkpC2HF"
+      },
+      {
+        "id": "sceneweaver:und:XZeZoMQiUKcEiuiq8FSy",
+        "title": "The Throneless Heir",
+        "count": 26,
+        "episodes": 1,
+        "entry": "https://www.sceneweaver.ai/watch/kGS2VvVqBzaKLJROEguA"
+      },
+      {
+        "id": "sceneweaver:und:ZFyq7AMcm8aIagkybgvf",
+        "title": "The Wolf Heir's Secret",
+        "count": 26,
+        "episodes": 3,
+        "entry": "https://www.sceneweaver.ai/watch/mJUUgQ3u1TzjHHPpZAMh"
+      },
+      {
+        "id": "sceneweaver:und:3LpgKsP0Uou5bsFT940f",
+        "title": "Tips of Tomorrow",
+        "count": 20,
+        "episodes": 1,
+        "entry": "https://www.sceneweaver.ai/watch/3xb2NCAi5v1FihILNa0R"
+      },
+      {
+        "id": "sceneweaver:und:a256TBY0z5KIOtyFpivW",
+        "title": "Vows in the Margins",
+        "count": 14,
+        "episodes": 1,
+        "entry": "https://www.sceneweaver.ai/watch/esif24KKCd7p4Quqqbt8"
+      },
+      {
+        "id": "sceneweaver:und:vbCvMvgM692A0qmQmzUw",
+        "title": "The Uninvited Frame",
+        "count": 7,
+        "episodes": 1,
+        "entry": "https://www.sceneweaver.ai/watch/4eECoO8sFXsqVMyVHxF2"
+      }
+    ],
+    "coverage": {
+      "kind": "official_originals_series_v11",
+      "contract": "sceneweaver-originals-series-sum-v1",
+      "version": 11,
+      "discovery_pass_id": "1c46d668-890c-42f1-a3aa-eed253ef0f76",
+      "archive_hash": "7e637d50587fd50573ca3e3f10ca6dfdbfed9cce274f64c98e3f1f0440a193b2",
+      "scope_version": "e5d01d464c97559c58ad1da53018123d77bfadf8a3f16cd9f5c9477e6ab7c905",
+      "label": "官方Originals声明集合 · 已核全部剧集",
+      "read_complete": true,
+      "declared_scope_complete": true,
+      "public_directory_complete": true,
+      "platform_catalogue_complete": false,
+      "candidate_count": 7,
+      "declared_scope_count": 7,
+      "measured_count": 7,
+      "total_declared": 7,
+      "pages_read": 1,
+      "total_pages": 1,
+      "source_movement": false,
+      "field_span_seconds": 11.923,
+      "max_capture_span_seconds": 300,
+      "rank_scope": "本次官方Originals声明集合；非全站public feed/平台全集",
+      "started_at": "2026-10-15T08:16:09.182Z",
+      "completed_at": "2026-10-15T08:16:24.618Z"
+    }
+  },
+  "ai": {
+    "candidate_count": 7,
+    "classified": {
+      "total": 7,
+      "ai_portrait": 1,
+      "ai_animation": 0,
+      "conventional": 0,
+      "pending": 6,
+      "other": 0,
+      "ai_live_action": 1,
+      "portrait_confirmed": 1,
+      "main_eligible": 1
+    },
+    "rows": 0
+  },
+  "canonical_5194_changed": false,
+  "source_research_observations_imported": false
+}

@@ -1,0 +1,21 @@
+{
+  "source_commit": "9b1aa732993404a030d4aea62b960e8cee4ebb68",
+  "files": [
+    {
+      "file": "DramaPulse_v11_完整源码.zip",
+      "bytes": 5533857,
+      "sha256": "1724ee97b0bd854c1c8893cd70232f22d0f493b0aa6cc61cc35de153b589bb59"
+    },
+    {
+      "file": "DramaPulse_v11_Node24运行包.zip",
+      "bytes": 5203825,
+      "sha256": "3ba5d175ec9ae18618bfd28afeb0e56d1936566ce2f61c6d3712b29effed0a02"
+    },
+    {
+      "file": "v11r2_待发布.tar",
+      "bytes": 5406643,
+      "sha256": "5453866038f13fa179b913b23a4a81f116144ae0952655d08c467fb4600cf573"
+    }
+  ],
+  "native_saved_archive_hash_is_separate": true
+}
