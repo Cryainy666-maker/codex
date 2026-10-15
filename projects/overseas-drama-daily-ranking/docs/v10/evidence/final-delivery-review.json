@@ -1,0 +1,79 @@
+{
+  "review_scope": "Independent read-only verification of the final transport delta, runtime ZIP bytes, extracted bytes and Chinese launcher names; no service rerun or upload",
+  "source_commit": "e414fe5436b92d16c2ab65aab8d1f206bc2f086a",
+  "items": [
+    {
+      "item": "GitHub transport source identity and limited line-ending acceptance",
+      "status": "agree",
+      "evidence": "transport-delta-review.json",
+      "script_sha256": "69cf9081c2fbd4dea6ca51d1d128b17eaf5f51c0780af16b245f72f55952f91b",
+      "canonical_manifest_sha256": "92652cff305865f7028c396e6b273c29c32bdb63e6a6ffe77ee8305adf5dd090",
+      "conclusion": "The only script delta is the source loop. All 222 canonical/worktree SHA pairs match the independent immutable proof. Only 15 explicitly marked valid UTF-8 text files permit CRLF-to-LF; CMD/binary files remain exact. The loop still verifies actual Git blob SHA and uploads actual git-show bytes, with no mutation of remote refs or local source during this review."
+    },
+    {
+      "item": "Runtime ZIP identity, payload manifest, UTF-8 Chinese launchers and extraction",
+      "status": "agree",
+      "zip_bytes": 5179441,
+      "zip_sha256": "0e110c5a2afda7139d093ce4da5fdd3c05548d3125b2af6f78d0daf9143d357f",
+      "payload_files": 61,
+      "actual_zip_file_entries": 62,
+      "conclusion": "All 61 payload files independently match the runtime manifest in both the ZIP and runtime-extracted-utf8. The additional member is runtime-manifest.json, whose bytes equal the delivered manifest. No missing, duplicate or extra extracted files were found. Both Chinese CMD names are exact and have the ZIP UTF-8 flag.",
+      "chinese_cmds": [
+        {
+          "name": "启动本地运行版.cmd",
+          "sha256": "4f8385e5732c7795b77e96638b2ff6b2c6acb444840f8764f7cacb289e568c97"
+        },
+        {
+          "name": "备份本地数据.cmd",
+          "sha256": "93ddaf3181f13146f1185bfc3152c663348463ea7ff0e0e8cf6d70c3b3881a86"
+        }
+      ],
+      "evidence": "final-runtime-byte-review.json"
+    },
+    {
+      "item": "Main-side extracted-runtime test receipt",
+      "status": "agree_with_stated_evidence_boundary",
+      "receipt_sha256": "fefc02663e57c9745d13b5f845aef5b9a1b3556d8c9f6e8a237c800c5cc39156",
+      "conclusion": "Read the main-side 9-of-9 actual-extraction runtime receipt. Those nine runtime tests were not rerun by this reviewer. The receipt expressly covers same-machine isolation, not another computer, real-source collection or cloud hosting; Node 24 is still required."
+    },
+    {
+      "item": "Additional source ZIP canonical-byte claim",
+      "status": "agree_after_targeted_correction",
+      "reviewed_zip_bytes": 5507448,
+      "reviewed_zip_sha256": "b4bfedf932b51e77be31d5c006c01004221358f6de2a4fe381cb1aa088c50d59",
+      "conclusion": "The corrected source ZIP has exactly the canonical 222-file set; every member length and SHA256 matches actual canonical commit bytes without line-ending normalization. Archive identity remained stable during inspection. The original export conversion finding and preserved original ZIP identity remain in this report. Runtime verification was not repeated.",
+      "evidence": "canonical-source-zip-review.json",
+      "initial_finding": {
+        "item": "Additional source ZIP canonical-byte claim",
+        "status": "correction_required_if_claimed_byte_identical",
+        "reviewed_zip_bytes": 5510494,
+        "reviewed_zip_sha256": "a19397afe7773f12301cedaefb5dbbed79b2e583bd7a04f8c01dbd06d357e97b",
+        "conclusion": "The reviewed source ZIP contains the exact 222-file set but only 23 members are byte-identical to the canonical commit. The other 199 are valid UTF-8 and become exactly canonical after CRLF-to-LF; no substantive content difference was found. Therefore this artifact must not be labelled canonical-byte-identical. The runtime/transport conclusions above remain valid. The main owner may rebuild only this ZIP with a command-local autocrlf override and refresh its checksum, without changing source, commit or shared configuration.",
+        "evidence": "final-runtime-byte-review.json"
+      },
+      "exact_canonical_members": 222
+    }
+  ],
+  "evidence_hashes": {
+    "transport-delta-review.json": "da2e17bd642ce32f115e0e7a28760b7240aed4646a6a2377bc8eccc1b9f3b459",
+    "final-runtime-byte-review.json": "8534e08fdff7cd25dba852238dd5fdc7cf7b5da8a342082555ac8f71e7dae5be",
+    "canonical-source-zip-review.json": "b013e74c2a398518bcd1848c4272f4db10c869ad05c286a0298bf2dbcd3c1a15"
+  },
+  "boundaries": {
+    "source_http_requests": 0,
+    "remote_git_access": false,
+    "uploaded": false,
+    "services_started_or_restarted": false,
+    "canonical_database_accessed_or_changed": false,
+    "source_or_configuration_modified": false,
+    "another_computer_tested": false,
+    "publication_performed": false,
+    "final_remote_CAS_and_readback": "main owner pending; not covered by this review"
+  },
+  "consensus_rule": "Each item has its own substantive conclusion; test counts are evidence and are not an aggregate acceptance vote.",
+  "last_targeted_correction": {
+    "source_zip_only": true,
+    "runtime_tests_rerun": false,
+    "closed_initial_export_conversion": true
+  }
+}

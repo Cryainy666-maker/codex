@@ -1,0 +1,63 @@
+{
+  "checks": 10,
+  "passed": 10,
+  "results": [
+    {
+      "name": "withdrawn current100 cannot exclude a fresh90; genuine next-hour95 compares to90",
+      "passed": true
+    },
+    {
+      "name": "a withdrawn inherited100 anchor is discarded without promoting old excluded90 into a baseline",
+      "passed": true
+    },
+    {
+      "name": "withdrawn current observation falls back to the earlier valid same-channel80 reference",
+      "passed": true
+    },
+    {
+      "name": "withdrawal after partial page invalidates its frozen measurement; next job rereads both pages",
+      "passed": true
+    },
+    {
+      "name": "withdrawal while the last API response is in flight prevents sealing a formal observation",
+      "passed": true
+    },
+    {
+      "name": "atomic publication rejects withdrawal after validation; owner=true",
+      "passed": true,
+      "evidence": {
+        "actual_sqlite_atomic_batch": true,
+        "old_latch_not_reused": true,
+        "source_http": 0
+      }
+    },
+    {
+      "name": "atomic publication rejects withdrawal after validation; owner=false",
+      "passed": true,
+      "evidence": {
+        "actual_sqlite_atomic_batch": true,
+        "old_latch_not_reused": true,
+        "source_http": 0
+      }
+    },
+    {
+      "name": "the final barrier also rejects a missing trigger even when its epoch did not change",
+      "passed": true
+    },
+    {
+      "name": "mismatched anchor value is corruption, not a silently discarded first reference",
+      "passed": true
+    },
+    {
+      "name": "invalid insert/replace/update/delete advance the epoch with no projection header",
+      "passed": true,
+      "evidence": {
+        "no_header": true,
+        "mutations": 4
+      }
+    }
+  ],
+  "source_http": 0,
+  "synthetic_clocks": true,
+  "directory": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\website\\data\\goodshort-quality-check-OuG5hL"
+}

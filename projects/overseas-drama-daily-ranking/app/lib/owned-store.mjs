@@ -4,7 +4,12 @@ import {analyzeWork} from './owned-analysis.mjs';
 import {decodeBounded,inspectBoundedHeader,chunkPrefixFor} from './bounded-json.mjs';
 import {guardedStatement,readPhysicalMany,writeLogicalRecords,pruneMutableChunks} from './bounded-kv.mjs';
 import {projectionIntegrityAvailable,chunkOwnerKey,protectedLogicalKey} from './projection-integrity.mjs';
-export const PROJECTION_RULES='owned-board-v9-20261015-2';
+import {entryMatchesRow,GOODSHORT_API_SEMANTIC} from './source-entry-policy.mjs';
+import {classifyCohort,CLASSIFICATION_POLICY} from './content-classification.mjs';
+import {CLASSIFICATION_REGISTRY} from './content-classification-registry.mjs';
+import {validateGoodshortApiDiscovery,validateGoodshortApiDiscoveryCore} from './goodshort-api-schema.mjs';
+import {validateGoodshortComparisonReferences} from './goodshort-quality-reference.mjs';
+export const PROJECTION_RULES='owned-board-v10-20261015-2:'+CLASSIFICATION_POLICY.version+':'+CLASSIFICATION_REGISTRY.version;
 export const stableCounter=row=>{const {identity_read_at,...sourceFields}=row.source_fields||{};return [row.id,row.original_title,row.language,row.episodes,row.tags,row.book_type,row.content_kind,row.counter,row.collection,row.native_positions,row.native_rank,row.rank_eligible,sourceFields,row.alternate_source_displays?.map(({source_read_at,...evidence})=>evidence)];};
 const hash=async value=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(value))))).map(v=>v.toString(16).padStart(2,'0')).join('');
 export const savedContentCore=body=>{if(body.encoding!==undefined&&body.encoding!=='count-fields-v1')throw new Error('未知作品内容编码');return body.encoding==='count-fields-v1'?{encoding:body.encoding,row:body.row,counter_keys:body.counter_keys,collection_keys:body.collection_keys}:body.row;};
@@ -21,8 +26,9 @@ export function validateObservationClocks(observation,refs){
   for(const id of ids){const t=traces[id],a=Date.parse(t?.request_started_at),b=Date.parse(t?.response_headers_received_at),c=Date.parse(t?.response_completed_at);if(!t||!Number.isFinite(a)||!Number.isFinite(b)||!Number.isFinite(c)||a>b||b>c||c>observation.at_ms||t.response_completed_at!==times[id]||!/^https:\/\//.test(t.source_url)||!/^[a-f0-9]{64}$/.test(t.response_sha256)||!Number.isSafeInteger(t.bytes)||t.bytes<0||t.statistics_updated_at!==null)throw new Error('逐作品读取时钟、出处或哈希证据无效');}
  }
 }
-export function validateDiscoveryClosure(observation,archive,ids,archiveHash,scopeHash){
+export function validateDiscoveryClosure(observation,archive,ids,archiveHash,scopeHash,rows=null,options={}){
  const coverage=observation.coverage,discovery=archive?.discovery;
+ if(archive?.version===10||coverage?.channel!==undefined||archive?.channel!==undefined)return validateGoodshortApiDiscoveryCore(observation,archive,ids,archiveHash,scopeHash,rows,options);
  if(coverage?.kind!=='durable_public_directory')return;
  if(!archive||archive.version!==8||archive.platform!==observation.platform||archive.id!==coverage.discovery_pass_id||archive.hash!==archiveHash||!discovery||discovery.complete!==true||!Array.isArray(discovery.seen_ids)||new Set(discovery.seen_ids).size!==discovery.seen_ids.length||coverage.declared_scope_count!==ids.length||coverage.scope_version!==scopeHash||JSON.stringify(discovery.seen_ids.slice().sort())!==JSON.stringify(ids))throw new Error('观测发现范围归档身份、哈希或作品集合不一致');
  const pages=Object.values(discovery.pages||{}),pageNumbers=new Set(pages.map(page=>page.page));
@@ -35,6 +41,7 @@ export function observationView(o){return {id:o.id,platform:o.platform,snapshot_
 const observationIndex=o=>({...observationView(o),index_only:true});
 const countRows=rows=>rows.map(row=>({id:row.id,rank_eligible:row.rank_eligible!==false,counter:row.counter}));
 export function observedGrowth(row,observations,snapshots,at,hours){
+ if(row.counter.comparison_eligible===false)return {value:null,reason:'同一公开计数通道回退，等待核对后再参与增长比较',baseline_at:null};
  if(row.counter.growth_supported===false||row.counter.precision!=='public_integer'||!Number.isSafeInteger(row.counter.value)||row.counter.value<0)return {value:null,reason:row.counter.precision==='display_rounded'?'官网仅公开约值，不计算小时或日增长':'官网未公开可比整数计数',baseline_at:null};
  const target=at-hours*3600000,tolerance=growthWindows[hours]?.tolerance;
  if(!Number.isFinite(at)||!Number.isFinite(tolerance))return {value:null,reason:'字段读取时间或比较窗口无效',baseline_at:null};
@@ -43,7 +50,7 @@ export function observedGrowth(row,observations,snapshots,at,hours){
  for(const observation of candidates){
   const snapshot=snapshots.get(observation.snapshot_id),baseline=snapshot?.rows_by_id?snapshot.rows_by_id.get(identity(row)):snapshot?.rows.find(r=>r.id===identity(row));
   if(!baseline||baseline.rank_eligible===false)continue;
-  if(baseline.counter.growth_supported===false||!Number.isSafeInteger(baseline.counter.value)||baseline.counter.value<0)continue;
+  if(baseline.counter.comparison_eligible===false||baseline.counter.growth_supported===false||!Number.isSafeInteger(baseline.counter.value)||baseline.counter.value<0)continue;
   if(baseline.counter.field!==row.counter.field||baseline.counter.semantic_version!==row.counter.semantic_version||baseline.counter.precision!==row.counter.precision)continue;
   if(row.counter.precision!=='public_integer')return {value:null,reason:'来源精度不足',baseline_at:null};
   const baseline_ms=timeOf(observation),baseline_at=observation.row_times?.[identity(row)]||observation.observed_at;
@@ -55,8 +62,9 @@ export function observedGrowth(row,observations,snapshots,at,hours){
  }
  return {value:null,reason:'尚无可比的'+growthWindows[hours].label+'基线',baseline_at:null};
 }
-export function renderBoardModel({platform,meta,current,snapshot,decorated,currentMin,currentMax},{sort='cumulative',search='',language='all',limit=20,history=[]}={}){
- const ranked=decorated.filter(row=>row.rank_eligible!==false),filtered=ranked.filter(row=>(language==='all'||row.language===language)&&(!search||[row.title_zh,row.original_title,...row.tags].filter(Boolean).join(' ').toLowerCase().includes(search.toLowerCase())));
+export function renderBoardModel({platform,meta,current,snapshot,decorated,currentMin,currentMax},{sort='cumulative',search='',language='all',content='all',limit=20,history=[],classificationRegistry=CLASSIFICATION_REGISTRY}={}){
+ const cohort=classifyCohort(decorated.filter(row=>row.rank_eligible!==false),content,classificationRegistry),ranked=cohort.rows,contentRows=cohort.selected;
+ const filtered=contentRows.filter(row=>(language==='all'||row.language===language)&&(!search||[row.title_zh,row.original_title,...row.tags].filter(Boolean).join(' ').toLowerCase().includes(search.toLowerCase())));
  const key=sort==='1h'?'growth_1h':sort==='24h'?'growth_24h':sort==='168h'?'growth_168h':null,eligible=key?filtered.filter(row=>row[key].value!==null):filtered,native=snapshot.metric?.ranking_mode==='native';
  eligible.sort((a,b)=>(key?b[key].value-a[key].value:native?a.native_rank-b.native_rank:b.counter.value-a.counter.value)||a.id.localeCompare(b.id));
  const rows=eligible.slice(0,Math.max(1,Math.min(200,limit))).map((row,i)=>({...row,analysis:analyzeWork(row),rank:i+1,display_tied:!key&&!native&&row.counter.precision==='display_rounded'&&eligible.some(other=>other.id!==row.id&&other.counter.value===row.counter.value),sort_value:key?row[key].value:native?row.native_rank:row.counter.value,sort_display:key?formatOwnedCount(row[key].value):native?'#'+row.native_rank:row.total_display}));
@@ -65,7 +73,14 @@ export function renderBoardModel({platform,meta,current,snapshot,decorated,curre
  const ranking_completeness={has_twenty_rows:rows.length>=20,source_has_twenty_eligible:allEligible.length>=20,declared_scope_complete:snapshot.coverage?.declared_scope_complete??!!snapshot.coverage?.read_complete,window_all_eligible:allEligible.length===ranked.length&&ranked.length>0,declared_scope_count:snapshot.coverage?.declared_scope_count||ranked.length,measured_count:ranked.length,window_eligible_count:allEligible.length,window_pending_count:ranked.length-allEligible.length,field_span_seconds:(currentMax-currentMin)/1000,public_directory_complete:!!snapshot.coverage?.public_directory_complete,platform_catalogue_complete:!!snapshot.coverage?.platform_catalogue_complete};
  ranking_completeness.complete_captured_scope_top20=ranking_completeness.source_has_twenty_eligible&&ranking_completeness.declared_scope_complete&&ranking_completeness.window_all_eligible&&ranking_completeness.field_span_seconds<=20*60;
  ranking_completeness.complete_platform_top20=ranking_completeness.complete_captured_scope_top20&&ranking_completeness.platform_catalogue_complete;
- return {platform,meta,observed_at:current.observed_at,observation_id:current.id,snapshot_id:current.snapshot_id,rows,sort,candidate_count:ranked.length,discovery_candidate_count:snapshot.rows.length,filtered_count:filtered.length,eligible_count:eligible.length,verified_link_count:rows.filter(r=>r.entry?.status==='verified').length,coverage:snapshot.coverage,metric:snapshot.metric,languages:[...new Set(snapshot.rows.map(r=>r.language))],history,baseline_status:key&&filtered.length>0&&eligible.length===0?(snapshot.metric?.growth_supported===false?'这次观测没有可比整数，暂不提供变化榜':growthWindows[Number(sort.slice(0,-1))].label+'基线正在积累'):null,baseline_reasons,ranking_completeness,comparison:key?{hours:Number(sort.slice(0,-1)),tolerance_minutes:growthWindows[Number(sort.slice(0,-1))].tolerance/60000,comparable:eligible.length,candidates:filtered.length,top_count:rows.length,top_target:20,complete_top20:rows.length>=20&&ranking_completeness.complete_captured_scope_top20}:null,content_fingerprint:snapshot.fingerprint,source_updated_at:null};
+ const classification_scope={content_filter:content,policy_version:cohort.policy_version,registry_version:cohort.registry_version,basis:'current_verified_registry',historical_classification:false,counts:cohort.counts,selected_count:contentRows.length,window_eligible_count:eligible.length,classification_complete:cohort.counts.pending===0};
+ const scopeEligible=key?contentRows.filter(row=>row[key].value!==null):contentRows;
+ const completeSelected=content==='all'?ranking_completeness.complete_captured_scope_top20:content!=='pending'&&classification_scope.classification_complete&&ranking_completeness.declared_scope_complete&&contentRows.length>=20&&scopeEligible.length===contentRows.length&&ranking_completeness.field_span_seconds<=20*60;
+ ranking_completeness.source_complete_captured_scope_top20=ranking_completeness.complete_captured_scope_top20;
+ ranking_completeness.source_complete_platform_top20=ranking_completeness.complete_platform_top20;
+ if(content!=='all'){ranking_completeness.complete_captured_scope_top20=completeSelected;ranking_completeness.complete_platform_top20=completeSelected&&ranking_completeness.platform_catalogue_complete;}
+ const emptyReason=content!=='all'&&ranked.length>0&&contentRows.length===0?({ai_portrait:'尚未核实到符合条件的竖屏 AI 真人短剧',ai_animation:'尚未核实到 AI 漫剧',conventional:'尚未核实到普通真人短剧',pending:'当前候选没有待核验作品'}[content]||'当前类型暂无合格作品'):null;
+ return {platform,meta,observed_at:current.observed_at,observation_id:current.id,snapshot_id:current.snapshot_id,rows,sort,content_filter:content,classification_scope,classification_empty_reason:emptyReason,candidate_count:ranked.length,discovery_candidate_count:snapshot.rows.length,filtered_count:filtered.length,eligible_count:eligible.length,verified_link_count:rows.filter(r=>r.entry?.status==='verified').length,coverage:snapshot.coverage,metric:snapshot.metric,languages:[...new Set(snapshot.rows.map(r=>r.language))],history,baseline_status:key&&filtered.length>0&&eligible.length===0?(snapshot.metric?.growth_supported===false?'这次观测没有可比整数，暂不提供变化榜':growthWindows[Number(sort.slice(0,-1))].label+'基线正在积累'):null,baseline_reasons,ranking_completeness,comparison:key?{hours:Number(sort.slice(0,-1)),tolerance_minutes:growthWindows[Number(sort.slice(0,-1))].tolerance/60000,comparable:eligible.length,candidates:filtered.length,top_count:rows.length,top_target:20,complete_top20:rows.length>=20&&completeSelected}:null,content_fingerprint:snapshot.fingerprint,source_updated_at:null};
 }
 export class OwnedStore{
  constructor(binding){if(!binding)throw new Error('独立榜单数据库尚未就绪');this.db=binding;}
@@ -84,7 +99,7 @@ export class OwnedStore{
  async set(key,value){const mutable=/^own:(?:catalog:[a-z]+|catalog-pass:[a-z]+)$/.test(key),written=await writeLogicalRecords(this.db,[{key,value}],{finalKeys:[key],trackKeys:mutable?[key]:[]});if(mutable)await pruneMutableChunks(this.db,key,written.roots.get(key));return written;}
  async updateJob(job,at=Date.now()){return this.statement('own:job:'+job.id,job,false,job,at).run();}
  async saveCatalogPass(job,pass,records,expectedGeneration,at=Date.now()){
-  if(pass.platform!==job.platform||pass.version!==8||typeof pass.generation!=='string')throw new Error('持久目录来源或代际无效');
+  if(pass.platform!==job.platform||![8,10].includes(pass.version)||pass.version===10&&(pass.platform!=='goodshort'||pass.channel!=='goodshort-genres-search-v1'||pass.measurement?.stage_encoding!=='api-pages-v10')||typeof pass.generation!=='string')throw new Error('持久目录来源或代际无效');
   const previous=await this.raw('own:catalog-pass:'+job.platform),discard=previous?.measurement&&previous.measurement.id!==pass.measurement?.id&&!previous.measurement.archive_observation_id?previous.measurement.id:null;
   const baseOwner={...job};delete baseOwner.pass_generation;const owner=expectedGeneration?{...baseOwner,pass_generation:expectedGeneration}:baseOwner;
   for(const record of records)if(!record.key.startsWith('own:catalog-pass-row:'+job.platform+':')&&!record.key.startsWith('own:catalog-pass-batch:'+job.platform+':')&&!record.key.startsWith('own:discovery-pass:'+job.platform+':'))throw new Error('持久采集行写入越界');
@@ -136,6 +151,7 @@ export class OwnedStore{
    const {row_states,...snapshot}=value;return {...snapshot,rows};
   }
   if(key.startsWith('own:observation:')){
+   if((value.min_reader===10||value.coverage?.channel!==undefined)&&value.coverage?.kind!=='durable_public_directory')throw new Error('公开列表归档缺少受保护的发现闭包');
    const set=await this.raw(value.evidence_set_ref);if(!set||set.evidence_set_hash!==await hash(set.refs)||value.evidence_set_ref!=='own:evidence-set:'+value.platform+':'+set.evidence_set_hash)throw new Error('观测原文引用缺失或校验失败');
    for(const [id,ref]of Object.entries(set.refs))if(!id.startsWith(value.platform+':')||!ref.startsWith(id+':'))throw new Error('原文引用作品身份不一致');
    validateObservationClocks(value,set.refs);
@@ -144,7 +160,13 @@ export class OwnedStore{
    if(value.range_ref||range){const core=range?{version:range.version,platform:range.platform,observation_id:range.observation_id,min_ms:range.min_ms,max_ms:range.max_ms,row_times_hash:range.row_times_hash}:null;if(!range||range.version!==8||range.platform!==value.platform||range.observation_id!==value.id||value.range_ref!==canonicalRangeRef||range.min_ms!==value.row_time_min_ms||range.max_ms!==value.row_time_max_ms||range.row_times_hash!==await hash(value.row_times)||range.hash!==await hash(core))throw new Error('观测时间索引引用或内容不一致');}
     if(value.coverage?.kind==='durable_public_directory'){
      const archive=await this.raw('own:discovery-pass:'+value.platform+':'+value.coverage.discovery_pass_id),{hash:stored,...core}=archive||{},ids=Object.keys(set.refs).sort();
-     validateDiscoveryClosure(value,archive,ids,await hash(core),await hash(ids));
+     if(archive?.version===10||value.coverage?.channel!==undefined){
+      const snapshot=await this.get('own:snapshot:'+value.snapshot_id);if(!snapshot)throw new Error('公开列表观测的快照缺失');
+      const evidence=await this.multi([...new Set(Object.values(set.refs))].map(ref=>'own:evidence:'+ref));
+      const rows=snapshot.rows.map(row=>{const e=evidence.get('own:evidence:'+set.refs[row.id]);if(!e||e.id!==row.id||e.platform!==row.platform||e.work_id!==row.work_id||e.original_title!==row.original_title||e.language!==row.language)throw new Error('公开列表原文与作品身份不一致');return {...row,synopsis:e.synopsis,tags:e.tags,source_url:e.source_url};});
+      await validateGoodshortApiDiscovery(value,archive,ids,await hash(core),await hash(ids),rows);
+     }
+     else validateDiscoveryClosure(value,archive,ids,await hash(core),await hash(ids));
     }
     return {...value,evidence_refs:structuredClone(set.refs)};
   }
@@ -230,6 +252,13 @@ export class OwnedStore{
   const existing=await this.get('own:snapshot:'+snapshot_id),observations=await this.observations(catalog.platform),previous=observations[0],observed_at=new Date(at).toISOString();
   const snapshot={...catalog,rows,id:snapshot_id,fingerprint,first_captured_at:existing?.first_captured_at||observed_at};
   const observation={id:crypto.randomUUID(),platform:catalog.platform,snapshot_id,observed_at,at_ms:at,candidate_count:rows.length,unchanged:previous?.snapshot_id===snapshot_id,coverage:catalog.coverage,...readingTimes(rows)};
+  let qualityReferences=null;
+  if(catalog.coverage?.channel!==undefined||rows.some(row=>row.counter?.semantic_version===GOODSHORT_API_SEMANTIC)){
+   observation.min_reader=10;
+   const archive=await this.raw('own:discovery-pass:'+catalog.platform+':'+catalog.coverage.discovery_pass_id),{hash:stored,...core}=archive||{},ids=rows.map(row=>row.id).sort();
+   await validateGoodshortApiDiscovery(observation,archive,ids,await hash(core),await hash(ids),rows);
+   qualityReferences=archive.comparison_refs;
+  }
   const evidence=await this.evidenceBatch(rows,observed_at,owner);observation.evidence_refs=evidence.refs;
   // Content may be reused; observed_at always represents this real successful read.
   const retained=[observation,...observations].filter(o=>at-o.at_ms<=15*86400000).slice(0,80).map(observationIndex);
@@ -241,7 +270,7 @@ export class OwnedStore{
   for(const row of rows)nextPool[row.id]={...row,last_seen_at:observed_at,first_seen_at:pool[row.id]?.first_seen_at||observed_at};
   const packed=await this.packedSnapshot(snapshot,owner,at),packedObservation=await this.packedObservation(observation,evidence.refs,rows,owner,at);
   const snapshotKey='own:snapshot:'+snapshot_id,observationKey='own:observation:'+catalog.platform+':'+observation.id,recentKey='own:observations:'+catalog.platform,poolKey='own:catalog:'+catalog.platform,metaKey='own:meta:'+catalog.platform;
-  const written=await writeLogicalRecords(this.db,[...evidence.records,...packed.records,...packedObservation.records,{key:snapshotKey,value:packed.value,ignore:true},{key:observationKey,value:packedObservation.value,ignore:true},{key:recentKey,value:retained},{key:poolKey,value:nextPool},{key:metaKey,value:{platform:catalog.platform,last_success_at:observed_at,current_snapshot_id:snapshot_id,current_observation_id:observation.id,candidate_count:rows.length,known_work_count:Object.keys(nextPool).length,coverage:catalog.coverage,last_status:'success',last_error:null}}],{owner,at,clock,finalKeys:[snapshotKey,observationKey,recentKey,poolKey,metaKey],trackKeys:[poolKey]});
+  const written=await writeLogicalRecords(this.db,[...evidence.records,...packed.records,...packedObservation.records,{key:snapshotKey,value:packed.value,ignore:true},{key:observationKey,value:packedObservation.value,ignore:true},{key:recentKey,value:retained},{key:poolKey,value:nextPool},{key:metaKey,value:{platform:catalog.platform,last_success_at:observed_at,current_snapshot_id:snapshot_id,current_observation_id:observation.id,candidate_count:rows.length,known_work_count:Object.keys(nextPool).length,coverage:catalog.coverage,last_status:'success',last_error:null}}],{owner,at,clock,finalKeys:[snapshotKey,observationKey,recentKey,poolKey,metaKey],trackKeys:[poolKey],beforePublish:qualityReferences?()=>validateGoodshortComparisonReferences(this,qualityReferences):null});
    const projection_warnings=[],maintenance_warnings=[];
    try{await pruneMutableChunks(this.db,poolKey,written.roots.get(poolKey),{owner,at:clock?clock():at});}catch{maintenance_warnings.push({phase:'catalog_prune',code:'OPTIONAL_CLEANUP_UNAVAILABLE'});}
    const projection_ready=owner?await this.buildLatestProjection(catalog.platform,observation.id,snapshot_id,owner,{clock,at,onWarning:warning=>projection_warnings.push(warning)}):false;
@@ -304,7 +333,7 @@ export class OwnedStore{
   let value;try{value=await this.get(ref.key);}catch{return null;}
   if(!value||await hash(value)!==ref.hash||value.platform!==platform||value.sort!==sort||value.observation_id!==header.observation_id||value.snapshot_id!==header.snapshot_id||!Array.isArray(value.rows)||value.rows.length>20)return null;
   const count=Math.max(1,Math.min(20,limit)),selected=value.rows.slice(0,count),links=await this.links(selected),rows=selected.map(row=>{
-   const link=links.get('own:link:'+row.id),same=link?.original_title===row.original_title&&link?.language===row.language&&link?.work_id===row.work_id&&(link.status!=='verified'||row.counter.semantic_version!==platform+'.viewCount.work-detail-public-v1'||link.url===row.episode_metadata?.actual_href);
+   const link=links.get('own:link:'+row.id),same=entryMatchesRow(row,link);
    return {...row,entry:same?link:null};
   });
   // These reads may race another writer. Re-check the immutable generation and
@@ -321,12 +350,12 @@ export class OwnedStore{
   if(results.some(result=>result.meta?.changes===0))throw new Error('任务写入权已过期，未覆盖新缓存');
  }
  async fail(platform,message,at=Date.now(),owner=null){const current=await this.get('own:meta:'+platform)||{platform};await this.statement('own:meta:'+platform,{...current,last_status:'failed',last_error:String(message).slice(0,200),last_attempt_at:new Date(at).toISOString()},false,owner,at).run();}
- async board(platform,{sort='cumulative',search='',language='all',limit=20,observationId=null,_returnModel=false,_current=null,_snapshot=null,_observations=null,_links=null,_evidence=null,_meta=null}={}){
-  if(!_returnModel&&!_current&&!observationId&&!search&&language==='all'&&limit<=20){const projected=await this.projectedBoard(platform,{sort,limit});if(projected)return projected;}
+ async board(platform,{sort='cumulative',search='',language='all',content='all',limit=20,observationId=null,_returnModel=false,_current=null,_snapshot=null,_observations=null,_links=null,_evidence=null,_meta=null}={}){
+  if(content==='all'&&!_returnModel&&!_current&&!observationId&&!search&&language==='all'&&limit<=20){const projected=await this.projectedBoard(platform,{sort,limit});if(projected)return projected;}
   const meta=_meta||await this.get('own:meta:'+platform),observations=_observations||await this.observations(platform);
   const id=observationId||_current?.id||observations[0]?.id,current=_current||(id?(await this.get('own:observation:'+platform+':'+id)||observations.find(o=>o.id===id&&!o.index_only)):null);
   if(observationId&&!current)throw new Error('指定的观测记录不存在');
-   if(!current)return {...renderBoardModel({platform,meta:meta||null,current:{id:null,snapshot_id:null,observed_at:null},snapshot:{rows:[]},decorated:[],currentMin:0,currentMax:0},{sort,search,language,limit}),coverage:null,baseline_status:'等待首次采集'};
+   if(!current)return {...renderBoardModel({platform,meta:meta||null,current:{id:null,snapshot_id:null,observed_at:null},snapshot:{rows:[]},decorated:[],currentMin:0,currentMax:0},{sort,search,language,content,limit}),coverage:null,baseline_status:'等待首次采集'};
   const savedSnapshot=_snapshot||await this.get('own:snapshot:'+current.snapshot_id);
   if(!savedSnapshot)throw new Error('观测内容缺失');
   const snapshot={...savedSnapshot,coverage:current.coverage||savedSnapshot.coverage};
@@ -345,13 +374,13 @@ export class OwnedStore{
    const evidence=evidenceValues.get('own:evidence:'+current.evidence_refs?.[row.id]),valid=evidence?.id===row.id&&evidence.platform===row.platform&&evidence.work_id===row.work_id&&evidence.original_title===row.original_title&&evidence.language===row.language;
    if(current.storage_version===7&&!valid)throw new Error('当前观测原文证据缺失或身份不符');
    const content=valid?{...row,synopsis:evidence.synopsis,tags:evidence.tags,source_url:evidence.source_url,evidence_scope:evidence.evidence_scope,evidence_id:evidence.evidence_id,evidence_observed_at:current.row_times?.[row.id]||current.observed_at}:{...row,evidence_id:null,evidence_observed_at:snapshot.first_captured_at,evidence_legacy:true};
-   const link=linkValues.get('own:link:'+row.id),same=link?.original_title===row.original_title&&link?.language===row.language&&link?.work_id===row.work_id&&(link.status!=='verified'||row.counter.semantic_version!==platform+'.viewCount.work-detail-public-v1'||link.url===current.entry_metadata?.[row.id]?.actual_href),source_read_at=current.row_times?.[row.id]||current.observed_at,rowAt=Date.parse(source_read_at),source_fields=current.identity_times?.[row.id]?{...row.source_fields,identity_read_at:current.identity_times[row.id]}:row.source_fields,alternate_source_displays=row.alternate_source_displays?.map((display,i)=>({...display,...(current.alternate_times?.[row.id]?.[i]?{source_read_at:current.alternate_times[row.id][i]}:{})}));
-   if(row.counter.semantic_version===platform+'.viewCount.work-detail-public-v1'&&(current.reading_schema!=='official-record-v1'||current.read_traces?.[row.id]?.source_url!==row.source_url))throw new Error('新计数字段缺少同出处读取证据');
+   const link=linkValues.get('own:link:'+row.id),same=entryMatchesRow(row,link,current.entry_metadata?.[row.id]),source_read_at=current.row_times?.[row.id]||current.observed_at,rowAt=Date.parse(source_read_at),source_fields=current.identity_times?.[row.id]?{...row.source_fields,identity_read_at:current.identity_times[row.id]}:row.source_fields,alternate_source_displays=row.alternate_source_displays?.map((display,i)=>({...display,...(current.alternate_times?.[row.id]?.[i]?{source_read_at:current.alternate_times[row.id][i]}:{})}));
+   if((row.counter.semantic_version===platform+'.viewCount.work-detail-public-v1'||row.counter.semantic_version===GOODSHORT_API_SEMANTIC)&&(current.reading_schema!=='official-record-v1'||current.read_traces?.[row.id]?.source_url!==row.source_url))throw new Error('新计数字段缺少同出处读取证据');
    return {...content,...referenceTitle(row),source_fields,alternate_source_displays,source_read_at,source_read_trace:current.read_traces?.[row.id],...(current.entry_metadata?{episode_metadata:current.entry_metadata[row.id]??null}:{}),growth_1h:observedGrowth(row,[...comparable.values()],snapshots,rowAt,1),growth_24h:observedGrowth(row,[...comparable.values()],snapshots,rowAt,24),growth_168h:observedGrowth(row,[...comparable.values()],snapshots,rowAt,168),entry:same?link:null,total_display:row.counter.precision==='display_rounded'?row.counter.raw_display+'（约）':formatOwnedCount(row.counter.value),collection_display:formatOwnedCount(row.collection.value)};
   });
   const model={platform,meta,current,snapshot,decorated,currentMin,currentMax};
   if(_returnModel)return model;
-  return renderBoardModel(model,{sort,search,language,limit,history:await this.history(platform)});
+  return renderBoardModel(model,{sort,search,language,content,limit,history:await this.history(platform)});
  }
  async recent(platform,at=Date.now()){
   const archived=(await this.db.prepare("SELECT json_object('id',json_extract(value,'$.id'),'platform',json_extract(value,'$.platform'),'snapshot_id',json_extract(value,'$.snapshot_id'),'observed_at',json_extract(value,'$.observed_at'),'at_ms',json_extract(value,'$.at_ms'),'candidate_count',json_extract(value,'$.candidate_count'),'unchanged',json_extract(value,'$.unchanged')) AS value FROM ranking_state WHERE key LIKE ? AND json_extract(value,'$.at_ms') BETWEEN ? AND ?").bind('own:observation:'+platform+':%',at-3600000,at).all()).results.map(r=>JSON.parse(r.value));

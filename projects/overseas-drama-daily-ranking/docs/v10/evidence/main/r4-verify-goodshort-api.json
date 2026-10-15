@@ -1,0 +1,69 @@
+{
+  "checks": 11,
+  "passed": 11,
+  "results": [
+    {
+      "name": "public API through actual job, bounded SQL, snapshot, projection and E1 contracts",
+      "passed": true,
+      "evidence": {
+        "total": 24,
+        "top20": 20,
+        "source_http": 0,
+        "fixture_calls": 42
+      }
+    },
+    {
+      "name": "saved v10 API closure validates synchronously with Node backup",
+      "passed": true
+    },
+    {
+      "name": "counter regression stays in complete cohort and never becomes the next hourly baseline",
+      "passed": true,
+      "evidence": {
+        "sequence": [
+          100,
+          90,
+          95,
+          110
+        ],
+        "one_hour_values": "null after recovery because100 is outside window",
+        "source_http": 0
+      }
+    },
+    {
+      "name": "after recovery a genuine same-channel one-hour observation produces10",
+      "passed": true
+    },
+    {
+      "name": "query/archive tampering outside Top20 invalidates warm cache and offline backup",
+      "passed": true
+    },
+    {
+      "name": "API E1 cache rejects work URLs, wrong chapters and unverifiable old methods",
+      "passed": true
+    },
+    {
+      "name": "GET and invalid cross-origin POST do not alter a populated API database",
+      "passed": true
+    },
+    {
+      "name": "partial API pass commits one page with its cursor and resumes through the job engine",
+      "passed": true
+    },
+    {
+      "name": "source refusal on API page2 preserves previous success and records shared backoff",
+      "passed": true
+    },
+    {
+      "name": "second measurement partial page keeps quality references independently backup-valid",
+      "passed": true
+    },
+    {
+      "name": "offline backup and restore preserve API history and quality metadata with automation off",
+      "passed": true
+    }
+  ],
+  "source_http": 0,
+  "synthetic_time_windows": true,
+  "run_dir": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\website\\data\\goodshort-api-check-PpDlci"
+}

@@ -1,5 +1,5 @@
 import {encodeBounded,decodeBounded,chunkPrefixFor} from './bounded-json.mjs';
-import {ensureProjectionIntegrity,chunkOwnerKey,logicalPlatform,protectedLogicalKey} from './projection-integrity.mjs';
+import {ensureProjectionIntegrity,projectionIntegrityCondition,chunkOwnerKey,logicalPlatform,protectedLogicalKey} from './projection-integrity.mjs';
 
 const utf8=new TextEncoder();
 export const KV_LIMITS=Object.freeze({valueBytes:128*1024,parameterBytes:96*1024,resultBytes:1024*1024,keysPerRead:512,statementsPerBatch:12});
@@ -53,10 +53,12 @@ function guard(owner,at){
  return {sql:" AND EXISTS (SELECT 1 FROM ranking_state WHERE key=? AND json_extract(value,'$.token')=? AND json_extract(value,'$.until')>?) AND EXISTS (SELECT 1 FROM ranking_state WHERE key=? AND value=?)"+(owner.mode==='scheduled'?" AND EXISTS (SELECT 1 FROM ranking_state WHERE key='own:official:schedule' AND json_extract(value,'$.enabled')=1)":'')+(owner.pass_generation?" AND EXISTS (SELECT 1 FROM ranking_state WHERE key=? AND json_extract(value,'$.generation')=?)":'')+(projection?" AND EXISTS (SELECT 1 FROM ranking_state WHERE key=? AND json_extract(value,'$.current_observation_id')=? AND json_extract(value,'$.current_snapshot_id')=?) AND COALESCE((SELECT CAST(value AS INTEGER) FROM ranking_state WHERE key=?),0)=? AND EXISTS (SELECT 1 FROM ranking_state WHERE key=? AND json_extract(value,'$.id')=?)":''),args:['own:lease:'+owner.platform,owner.token,at,'own:active:'+owner.platform,JSON.stringify(owner.id),...(owner.pass_generation?['own:catalog-pass:'+owner.platform,owner.pass_generation]:[]),...(projection?['own:meta:'+owner.platform,projection.observation_id,projection.snapshot_id,'own:projection-revision:'+owner.platform,projection.revision,'own:projection-build:'+owner.platform,projection.build_id]:[])]};
 }
 
-export function guardedStatement(binding,key,value,ignore=false,owner=null,at=Date.now()){
+export function guardedStatement(binding,key,value,ignore=false,owner=null,at=Date.now(),publication=null){
  const encoded=JSON.stringify(value);
  if(bytes(encoded)>=KV_LIMITS.valueBytes)throw new Error('记录必须先分块再写入');
  const condition=guard(owner,at);
+ if(publication?.revision){const integrity=projectionIntegrityCondition();condition.sql+=" AND COALESCE((SELECT CAST(value AS INTEGER) FROM ranking_state WHERE key=?),0)=? AND "+integrity.sql;condition.args.push('own:projection-revision:'+publication.revision.platform,publication.revision.revision,...integrity.args);}
+ if(publication?.latch){condition.sql+=" AND EXISTS (SELECT 1 FROM ranking_state WHERE key=? AND json_extract(value,'$.id')=?)";condition.args.push(publication.latch.key,publication.latch.id);}
  return binding.prepare('INSERT '+(ignore?'OR IGNORE ':'')+'INTO ranking_state(key,value) SELECT ?,? WHERE 1'+condition.sql+(ignore?'':' ON CONFLICT(key) DO UPDATE SET value=excluded.value')).bind(key,encoded,...condition.args);
 }
 
@@ -88,7 +90,7 @@ function recordGroups(records){
  * roots, indexes and current pointers, so a failed segment preserves the last
  * successful observation. Caller supplies one final mutable root as a barrier.
  */
-export async function writeLogicalRecords(binding,records,{owner=null,at=Date.now(),finalKeys=[],clock=null,trackKeys=[]}={}){
+export async function writeLogicalRecords(binding,records,{owner=null,at=Date.now(),finalKeys=[],clock=null,trackKeys=[],beforePublish=null}={}){
  await ensureProjectionIntegrity(binding);
  const finals=new Set(finalKeys),tracked=new Set(trackKeys),roots=new Map(),staging=new Map(),publish=[];
  for(const record of records){
@@ -111,9 +113,16 @@ export async function writeLogicalRecords(binding,records,{owner=null,at=Date.no
   const writeAt=now(),queries=groups.slice(offset,offset+KV_LIMITS.statementsPerBatch).map(group=>group.single?guardedStatement(binding,group.single.key,group.single.value,!!group.single.ignore,owner,writeAt):bulkStatement(binding,group.records,group.ignore,owner,writeAt));
   await binding.batch(queries);
  }
+ const checked=beforePublish?await beforePublish():null;
+ if(beforePublish&&!checked)throw new Error('正式发布依赖守卫缺失');
+ if(checked&&(!/^[a-z]{1,64}$/.test(checked.platform)||!Number.isSafeInteger(checked.revision)||checked.revision<0||owner&&checked.platform!==owner.platform))throw new Error('正式发布依赖守卫无效');
  const finalAt=now();
  if(publish.length){
-  const results=await binding.batch(publish.map(record=>guardedStatement(binding,record.key,record.value,!!record.ignore,owner,finalAt)));
+  const latch=checked?{key:'own:publication-guard:'+checked.platform,id:crypto.randomUUID()}:null;
+  const queries=publish.map(record=>guardedStatement(binding,record.key,record.value,!!record.ignore,owner,finalAt,latch?{latch}:null));
+  if(latch)queries.unshift(guardedStatement(binding,latch.key,{id:latch.id,platform:checked.platform,created_at:new Date(finalAt).toISOString()},false,owner,finalAt,{revision:checked}));
+  const batch=await binding.batch(queries),results=latch?batch.slice(1):batch;
+  if(latch&&!(batch[0]?.meta?.changes>0)){const error=new Error('计数质量引用在正式提交前已变化，保留上次成功观测');error.code='GOODSHORT_QUALITY_REFERENCE_STALE';error.quality_reference_invalid=true;throw error;}
   // The barrier must be an ordinary upsert, whose matched owner writes one row.
   const barrier=publish.findLastIndex(record=>finals.has(record.key)&&!record.ignore);
   // D1 includes trigger side effects in changes. A guarded, non-ignore upsert

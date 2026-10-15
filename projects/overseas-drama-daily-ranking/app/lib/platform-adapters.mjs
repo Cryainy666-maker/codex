@@ -3,6 +3,8 @@ import {readOfficialDocument,extractNextData,titleIdentity,identity} from './sou
 import {initialState,flightData,findObjects,hrefs,text,safeInteger,displayedCounter} from './public-page-data.mjs';
 import {collectShortmaxCatalog,readShortmaxWork} from './shortmax-adapter.mjs';
 import {collectDurableCatalog} from './durable-catalog.mjs';
+import {collectGoodshortApiCatalog} from './goodshort-api-catalog.mjs';
+import {readGoodshortApiPage} from './goodshort-api-reader.mjs';
 export const languageCode=value=>({ENGLISH:'en',SPANISH:'es',PORTUGUESE:'pt',THAI:'th',INDONESIAN:'id',JAPANESE:'ja',VIETNAMESE:'vi',CHINESE:'zh',KOREAN:'ko',GERMAN:'de',FRENCH:'fr'}[value]||(/^[a-z]{2}(?:[_-][A-Z]{2})?$/.test(value||'')?value.split(/[_-]/)[0]:null));
 export function officialUrl(platform,value,kind,workId){
  try{const source=sourceById(platform),u=new URL(value,source.url);if(u.protocol!=='https:'||u.username||u.password||u.port||!source.hosts.includes(u.hostname))return null;
@@ -71,6 +73,7 @@ export function parseNetshortHot(html){
 }
 export async function collectPlatformCatalog(platform,options={}){
  const source=sourceById(platform);if(!source?.enabled)throw new Error(source?.reason||'来源未接入');
+ if(source.public_api_catalog){const catalog=await collectGoodshortApiCatalog({...options,readGoodshortApiPage:options.readGoodshortApiPage||(page=>readGoodshortApiPage(page,options))});return {...catalog,coverage:{...catalog.coverage,label:'官方英语热门列表 · 本次公开查询范围'},metric:{...catalog.metric,label:'官网公开原始计数',meaning:'官方英语热门列表的原始计数；与展示约值、旧详情路径独立，按真实有效读取时点计算观测变化。'}};}
  if(source.durable_catalog)return collectDurableCatalog(platform,options);
  const clock=options.clock||Date.now,readTimes=new Map(),read=async url=>{const html=await readOfficialDocument(url,{...options,timeout:8000});readTimes.set(url,new Date(clock()).toISOString());return html;};
  if(platform==='shortmax')return collectShortmaxCatalog(options);
@@ -101,11 +104,13 @@ export async function verifyPlatformEntry(row,options={}){
    if(!books.some(b=>titleIdentity(b.shortPlayNameNoHL||b.shortPlayName)===titleIdentity(row.original_title)&&languageCode(b.language)===row.language))throw new Error('官方剧集语种与作品身份待核对');
    return checked(row,url,'platform_episode',heading,{episode_number:1,method:'official_first_episode_href_identity_checked'});
   }
-  let firstUrl;
+  let firstUrl,firstChapterId=null;
   if(row.platform==='goodshort'){
    const state=initialState(html).BookInfoModule,book=state?.book;assertBook(row,book||{});const c=state.firstChapterVo;
    if(String(c?.bookId)!==row.work_id||c.prevChapterId!==0||Number(c.chapterName)!==1||!/^0*1-\d+$/.test(c.chapterResourceUrl||''))throw new Error('官方第一集章节身份缺失');
-   firstUrl=hrefs(html).map(h=>officialUrl(row.platform,h,'episode',row.work_id)).find(Boolean);
+   const api=row.counter?.semantic_version==='goodshort.viewCount.genres-search-public-v1';
+   if(api){firstChapterId=String(c.id??c.chapterId??'');if(!/^\d+$/.test(firstChapterId)||c.chapterResourceUrl.match(/-(\d+)$/)?.[1]!==firstChapterId)throw new Error('公开列表作品的第一集章节ID不符');}
+   firstUrl=hrefs(html).map(h=>officialUrl(row.platform,h,'episode',row.work_id)).find(url=>url&&(!api||new URL(url).pathname.endsWith('/'+c.chapterResourceUrl)));
   }else if(row.platform==='dramabox'){
    const data=extractNextData(html).props?.pageProps;assertBook(row,data?.bookInfo||{});const first=data?.chapterList?.[0];
    if(first?.index!==0||Number(first.indexStr)!==1)throw new Error('官方第一集章节缺失');
@@ -114,8 +119,8 @@ export async function verifyPlatformEntry(row,options={}){
   if(!firstUrl)throw new Error('官方尚未给出第一集直达地址');
   const episodeHtml=await readOfficialDocument(firstUrl,{...options,timeout:8000}),episodeHeading=text(episodeHtml.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]);
   if(!titleIdentity(episodeHeading).includes(titleIdentity(row.original_title)))throw new Error('第一集页面标题不符');
-  if(row.platform==='goodshort'){const s=initialState(episodeHtml),book=s.BookRead?.bookInfo||s.BookInfoModule?.book,c=s.BookRead?.chapterInfo;assertBook(row,book||{});if(String(c?.bookId)!==row.work_id||Number(c.chapterName)!==1)throw new Error('第一集页面章节身份不符');}
+  if(row.platform==='goodshort'){const s=initialState(episodeHtml),book=s.BookRead?.bookInfo||s.BookInfoModule?.book,c=s.BookRead?.chapterInfo;assertBook(row,book||{});if(String(c?.bookId)!==row.work_id||Number(c.chapterName)!==1||firstChapterId&&String(c.id??c.chapterId)!==firstChapterId)throw new Error('第一集页面章节身份不符');}
   else{const s=extractNextData(episodeHtml).props?.pageProps;assertBook(row,s.bookInfo||{});if(!/episode.?1\b/i.test(episodeHeading))throw new Error('第一集页面章节标题不符');}
-  return checked(row,firstUrl,'platform_episode',episodeHeading,{episode_number:1});
+  return checked(row,firstUrl,'platform_episode',episodeHeading,{episode_number:1,...(firstChapterId?{method:'official_work_and_first_episode_identity_checked_v10',work_evidence_url:url,first_chapter_id:firstChapterId}:{})});
  }catch(error){return {work_id:row.work_id,platform:row.platform,language:row.language,original_title:row.original_title,status:'pending',url:null,reason:error.name==='AbortError'?'官方核对超时':String(error.message).slice(0,160),checked_at:new Date().toISOString(),playback_verified:false,...([403,429].includes(error.http_status)?{http_status:error.http_status,retry_after:error.retry_after}:{}),...(error.budget_until?{budget_until:error.budget_until,wait_reason:error.wait_reason}: {})};}
 }

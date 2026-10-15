@@ -1,0 +1,125 @@
+{
+  "checks": 29,
+  "passed": 29,
+  "results": [
+    {
+      "name": "DramaBox actual page links measure all36 and verify20 E1 pages with closed staging refs",
+      "passed": true
+    },
+    {
+      "name": "missing next href never causes synthesized pagination and leaves prior observation intact",
+      "passed": true
+    },
+    {
+      "name": "GoodShort API empty main records rejects recommendations and preserves prior formal observation",
+      "passed": true
+    },
+    {
+      "name": "unsafe or wrong-identity detail fields and non-first chapter metadata are not accepted",
+      "passed": true
+    },
+    {
+      "name": "a job older than120s is reused with a current renewed lease; a later generation cannot write old rows",
+      "passed": true
+    },
+    {
+      "name": "partial detail failure saves independent successes and next job retries only the missing read",
+      "passed": true
+    },
+    {
+      "name": "serial quota reservations within four-way requests cannot overshoot budget or manufacture fresh capture",
+      "passed": true
+    },
+    {
+      "name": "new hour after budget wait rereads expired staging and preserves honest discarded-pass audit",
+      "passed": true
+    },
+    {
+      "name": "unchanged counter content reuses static refs but current observation owns its coverage and read trace",
+      "passed": true
+    },
+    {
+      "name": "GoodShort API in-pass total drift rejects new formal observation and keeps prior success",
+      "passed": true
+    },
+    {
+      "name": "cross-page duplicates without a published total are movement evidence, not proof of complete discovery",
+      "passed": true
+    },
+    {
+      "name": "scheduled pause during HTTP response revokes generation writes and does not promote a partial cohort",
+      "passed": true
+    },
+    {
+      "name": "new source schedule is hourly and HTTP clients cannot choose budgets, credentials or clocks",
+      "passed": true
+    },
+    {
+      "name": "row-time range intersection finds valid50-minute baselines even when batch times fall outside old coarse search",
+      "passed": true
+    },
+    {
+      "name": "missing or corrupt per-work traces are refused and a21-minute staged pass restarts every field read",
+      "passed": true
+    },
+    {
+      "name": "actual SQLite closure validates archived directory, trace, completed stage cleanup and backup tamper refusal",
+      "passed": true
+    },
+    {
+      "name": "same-length substituted cohort with recomputed scope hash cannot pass archive closure validation",
+      "passed": true
+    },
+    {
+      "name": "corrupt archival coarse bounds do not hide valid baselines and backup rejects the wrong clock index",
+      "passed": true
+    },
+    {
+      "name": "changed actual first-episode href is rechecked independently of unchanged counter fingerprint",
+      "passed": true
+    },
+    {
+      "name": "aliased range pointer or independently corrupt canonical bounds cannot silently remove baseline rows",
+      "passed": true
+    },
+    {
+      "name": "first403 enters completed waiting_source, cancels body and blocks all reads/formal promotion until cooldown",
+      "passed": true
+    },
+    {
+      "name": "first429 honors full Retry-After and legacy403 migration blocks repeated clicks with zero source reads",
+      "passed": true
+    },
+    {
+      "name": "first-episode403 waits after its active batch, preserving captured count and no extra reads while restricted",
+      "passed": true
+    },
+    {
+      "name": "a later parallel429 survives an earlier503 and does not promote incomplete counts",
+      "passed": true
+    },
+    {
+      "name": "parallel source restrictions preserve the longest wait in either response order",
+      "passed": true
+    },
+    {
+      "name": "changed unverified first-episode href never inherits a verified old cached address after a refusal",
+      "passed": true
+    },
+    {
+      "name": "GoodShort current API traverses fixed POST pages, measures36 raw rows and verifies20 independent E1 routes",
+      "passed": true
+    },
+    {
+      "name": "legacy GoodShort HTML parser and version8 archived observations remain readable without restoring old engine routing",
+      "passed": true
+    },
+    {
+      "name": "GoodShort first API403/429 blocks repeat clicks with no formal observation and resumes only after cooldown",
+      "passed": true
+    }
+  ],
+  "synthetic_clocks": true,
+  "live_all_platform_hour_day_week_proven": false,
+  "directory": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\website\\data\\durable-verification\\run-VSF0Rx"
+}

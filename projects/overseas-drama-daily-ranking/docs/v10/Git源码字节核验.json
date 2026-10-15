@@ -1,0 +1,25 @@
+{
+  "source_commit": "e414fe5436b92d16c2ab65aab8d1f206bc2f086a",
+  "files": 222,
+  "worktree_manifest_sha256": "b4893dcadfe39463c721598fafd6455a037452ed3d05caab3fea41864b1d5ad8",
+  "all_worktree_bytes_match_frozen": true,
+  "canonical_commit_only_crlf_to_lf_differences": [
+    ".gitignore",
+    "AGENTS.md",
+    "README.md",
+    "app/OwnedDashboard.tsx",
+    "app/lib/owned-analysis.mjs",
+    "app/lib/owned-engine.mjs",
+    "app/lib/owned-store.mjs",
+    "app/lib/source-evidence.mjs",
+    "app/lib/source-registry.mjs",
+    "app/owned.css",
+    "package.json",
+    "public/guide.html",
+    "scripts/testing/synthetic-classification.mjs",
+    "scripts/verify-depth.mjs",
+    "testdata/netshort-public-20261014.json"
+  ],
+  "windows_launchers_exact": true,
+  "binary_files_exact": true
+}

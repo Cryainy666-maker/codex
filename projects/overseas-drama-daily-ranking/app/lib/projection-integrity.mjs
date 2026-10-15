@@ -125,6 +125,8 @@ export const PROJECTION_TRIGGERS = Object.freeze([
 const normalized = sql => typeof sql === 'string' ? sql.replace(/^CREATE TRIGGER IF NOT EXISTS /, 'CREATE TRIGGER ').trim().replace(/;$/, '') : '';
 const availabilitySQL = "SELECT count(*) AS total,sum(CASE WHEN " + PROJECTION_TRIGGERS.map(() => '(name=? AND sql=?)').join(' OR ') + " THEN 1 ELSE 0 END) AS matched FROM sqlite_master WHERE type='trigger' AND tbl_name='ranking_state' AND name GLOB 'owned_projection_*'";
 const availabilityArgs = PROJECTION_TRIGGERS.flatMap(trigger => [trigger.name, normalized(trigger.sql)]);
+/** Atomic predicates for a publication barrier; no schema mutation or repair. */
+export function projectionIntegrityCondition(){return {sql:'EXISTS (SELECT 1 FROM ('+availabilitySQL+') WHERE total=? AND matched=?)',args:[...availabilityArgs,PROJECTION_TRIGGERS.length,PROJECTION_TRIGGERS.length]};}
 const initialization = new WeakMap();
 async function definitions(binding) {
   return (await binding.prepare("SELECT name,sql FROM sqlite_master WHERE type='trigger' AND tbl_name='ranking_state'").bind().all()).results || [];

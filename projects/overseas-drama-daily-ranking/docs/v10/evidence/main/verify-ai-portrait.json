@@ -1,0 +1,41 @@
+{
+  "checks": 8,
+  "passed": 8,
+  "source_http": 0,
+  "real_ai_portrait_source_proven": false,
+  "synthetic_positive_fixtures_only": true,
+  "results": [
+    {
+      "name": "product registry is empty and title keywords cannot create real membership",
+      "passed": true
+    },
+    {
+      "name": "entire cohort is classified before Top20, including25 works outside old cumulative20",
+      "passed": true
+    },
+    {
+      "name": "hourly ordering uses eligible AI subset and does not claim complete AI coverage while20 unknown remain",
+      "passed": true
+    },
+    {
+      "name": "matching works with no window get a baseline state, unlike an unverified cohort",
+      "passed": true
+    },
+    {
+      "name": "known landscape AI humans, animation, ordinary filming and unverified works stay in separate views",
+      "passed": true
+    },
+    {
+      "name": "search does not shrink the classification denominator or turn unknown candidates into complete AI coverage",
+      "passed": true
+    },
+    {
+      "name": "actual persisted current projection is not filtered as if its20 rows were the full AI cohort",
+      "passed": true
+    },
+    {
+      "name": "classification API, invalid filter and historical view are read-only and return the right scope",
+      "passed": true
+    }
+  ]
+}

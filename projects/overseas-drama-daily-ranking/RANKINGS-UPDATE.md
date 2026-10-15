@@ -1,27 +1,37 @@
-# 官方独立采集契约 v7
+# 官方独立采集契约 v10 开发版
 
-仅/api/owned/*。启用reelshort、dramabox、goodshort、netshort、shortmax；其余三源保留具体缺口。旧/api/update写入410，旧自动化暂停，网站本版仅保存不部署。
+本版仅保存，不部署；手机端设计暂停。当前启用来源仍为 ReelShort、DramaBox、GoodShort、NetShort、ShortMax，其余三源保留具体缺口。旧第三方更新及自动化不恢复。新版AI真人竖屏来源尚未接通，正式分类登记表为空，不能把附带普通剧快照当作AI榜。
 
-GET /api/owned/contract返回version:6、来源能力、分析版本official-evidence-rules-v2、真实计数口径及本地备份约定。POST /api/owned/jobs提交{"platform":"all","mode":"manual"}或精确启用source.id；202返回job.id。GET /api/owned/job?id=…读取，partial时写入者POST /api/owned/resume传准确job_id。429短冷却，复用正在运行的准确任务。总队列completed可以含failed_sources，逐源结果为准。
+## 分类与排名
 
-GET /api/owned/board?platform={id}&sort=cumulative读取Top20；sort=1h/24h仅使用可比公开整数。limit最高200，search只搜索当前排名资格为真的候选，observation传真实历史ID。发现-only、invalid试验和旧口径不进入增长基线。ReelShort新TOP200单独排序，另99个首页作品仅发现；保留备选原值与出处。DramaBox/GoodShort约值禁增量，NetShort保留官方主目录顺序。
+桌面默认显示“AI 真人 · 竖屏”及每日增长。AI生成核心画面、真人风格、真实有效竖屏正片和叙事正片四项证据同时成立才入主榜；海报、AI剧情、AI辅助配音、Shorts路径、竖播放器外框或公司名均不能替代。使用当前已核分类集合，不伪装历史当时已确认；空登记表显示0/20，不回退普通剧或横片补榜。
 
-GET /api/owned/history?platform={id}&before={ms}&limit=80读取真实更早历史。撤回试验有invalid_reason，不展示为正式榜，不计成功次数。GET /api/owned/overview分开展示最近成功数据、最近尝试状态、后台任务与权限。失败和空目录保留成功版：当前GoodShort仍是10月14日19:55的24候选，最近失败是10月15日01:27，不能称刚更新。
+GET `/api/owned/board?platform={id}&sort=24h&content=ai_portrait`。sort 为 cumulative/1h/24h/168h；content 为 ai_portrait/ai_animation/conventional/pending/all；未传content时API兼容返回all。完整rankable候选集合先分类与筛选，再按有效窗口排序并取Top20，不只过滤原综合20条。发现-only、撤回试验和不兼容口径不进入增长基线。AI漫剧、已核普通真人和全部候选为独立视图，画幅未知仍如实显示。
 
-冷库幂等导入实际采集版并保留原始时钟；已有真实记录不重初始化。计数内容版本、简介证据版本及链接身份核对各自独立：所选observation的evidence_refs绑定作品ID/原名/语种及原文来源。分析用当前规则版本重新解释所选历史原文，不重放当时的旧规则输出。同计数而简介变更保存新证据但不造增长；历史回看所选原文。分析只展示有逐字原文依据的线索与待验证问题；书架摘要不作完整剧情、平台公司不作作品制作方。
+1h容差±10分钟，24h±30分钟，168h±60分钟，按同作品、同来源字段/精度/语义版本、真实逐作品读取时点比较；缺基线或无效回退为null，两个有效相同整数才为0。各平台、视频/整剧实体不相加造全网榜。官网公开整数不等于已知真实观看事件，范围完整、窗口合格、当前已核AI集合与平台全集分别报告。
 
-所有GET只读、不触发外网。POST须原生站长或既有服务授权，跨站Origin拒绝。凭据不进URL、源文件、日志、GitHub或计划提示词。托管custom受众不变。云端新版尚未部署，云端冷启动、计划运行和真实发布另行验收。
+## 当前来源与旧格式
 
-本地Node24+SQLite只绑定127.0.0.1，默认手动。可选POST /api/owned/scheduler {"enabled":true/false}；精确整数源每10分钟，目录每日北京时间13:10，首次开启观测当前数据。关闭窗口停止，普通重启保留明确启用的新计划；恢复/导入关闭自动。POST /api/owned/scheduler/tick {}为受授权保护的新计划触发入口，旧第三方任务持续停用。server/collect/backup/restore对同一规范路径共享排他锁。恢复撤销旧job写入权、保留审计、自动关闭；不是全部崩溃点无损续游标的承诺。
+GoodShort 新默认渠道是匿名公开客户端 POST `/hwycreels/genres/search` 的 ENGLISH/POPULAR 查询，固定12条/页，完整遍历每轮实际报告页数及总数。计数语义为 `goodshort.viewCount.genres-search-public-v1`，pass/page/archive业务版本10、min_reader10、stage_encoding api-pages-v10。每轮最多20分钟，逐页保存原records、请求payload/hash、三本地读取时钟与HTTP响应hash；空主列表、重复、缺页、total/pages漂移或闭包损坏拒绝新正式成功并保留上一成功。查询完整不代表全部语种或平台全集。作品候选URL还须独立核首集，详情核页计数不混入API读数。
 
-备份使用Node内置SQLite backup，离线运行。文件和manifest必须一起；备份/恢复都上限2GiB，校验版本、SHA256、字节数、记录数、SQLite完整性与项目schema。原库保留before-restore副本，替换阶段失败回滚，旧WAL/SHM隔离。活跃writer、坏备份和错误目标拒绝。
+同渠道回退保留原始值，comparison_eligible=false 隔离其作为当前增长与后续基线；comparison_reference_value只作质量阈值，不充当某个小时的真实基线。旧GoodShort详情/约值历史按原时间和原语义保留，不与新API混用。每页暂存参考子集自包含，可同步离线核验；与完整pass/archive仍核精确投影。
 
-1h容差±10分钟，24h±30分钟，168h容差±60分钟，按真实逐作品读取时点与同来源字段语义比较，返回实际间隔；未知/回退null，相同有效计数才0。逐页超过5分钟重读。官网计数不保证真实观看事件；入口已核身份不代表免费全集或实际媒体播放。
+DramaBox仍沿实际公开相邻href发现到终页，并逐作品读取安全整数，20分钟范围约束和完整身份闭包保留。NetShort保留已核公开目录顺序。ReelShort TOP200与首页额外仅发现身份分开。所有附带历史快照日期及原始范围保留，最新实际来源状态只以当次观测/交付回执为准，不写死旧的最近失败时间。
 
-用户新成品目标和下一轮日/小时/周计划见GOAL.md，168h算法与入口已实现，真实24h/168h和云端计划仍未完成成品实跑。
+存储底座仍为version9有界分块，旧6/7/8历史可读；业务archive10与底层存储版本不混称。正式观测、逐行clock、简介evidence-set、目录归档和非Top20引用闭包一起验证，坏数据不靠旧缓存掩盖。简介规则分析基于所选观测的官方原文，不等于逐集观片或已部署大模型。
 
-默认GET board为24h；sort可为24h/1h/168h/cumulative。响应comparison包含实际可比N、候选M、top_count/20与容差；不足20不填充，不回退累计。history/recent仅元数据，内部基线回读永久原始观测。每周Top20进入入口核对并集。
+质量参考只来自未撤回且闭包有效的同通道正式观测，继承锚点核对准确作品、原值和真实读取时钟。合法撤回与引用损坏分别处理：撤回参考排除；损坏闭包拒绝而不伪装首次读取。采集途中参考失效则本轮measurement失效，下轮重读；旧页组和历史计数不改。正式提交前再次校验依赖，并在同一数据库批次用已核触发器、变更版本和新随机发布标识守卫成功指针。此实现与实际生产云端可持续运行分别验收。
 
-存储version7、content-index-v1；counter/collection原键序重建，动态source_fields保留。静态主体、有序引用索引和evidence-set不可变去重；错顺序、错引用、错完整指纹或缺证据整版拒绝，旧full/thin兼容。所有观测写入与成功指针在同事务中检验当前job/token，迟到writer不能写入新观测。
+## 更新、限制与运行
 
-自动目录失败的退避受当前writer保护，10/20/40/60分钟封顶，手动不受退避限流但仍受权限/lease/冷却。next_retry_at与next_due_at分列，目录每日时段不变。创建计划、触发一次、持续稳定与生产发布分别验收。
+POST `/api/owned/jobs` 只接受精确platform和mode，202返回任务id；partial可由写入者POST `/api/owned/resume`续采。`completed`任务可能处于waiting_source/waiting_budget，表示已结束本次执行并等待，不代表新正式观测成功；成功数据时间、最近尝试时间、等待截止和逐源结果分列。
+
+每平台共用5000/UTC小时、90000/北京时间日的请求保护预算，API、详情、E1和失败请求不另开预算。403/429取消剩余读取并至少等待30/15分钟，尊重更长Retry-After；等待期间重复点击不发请求，另保留20秒本地任务短冷却。E1遇拒绝可保留已完成的计数观测，但不宣称入口核验全部成功。
+
+所有GET只读、不抓源、不初始化或迁移。写入须站长或既有服务授权，跨站Origin拒绝；客户端不能选择伪clock、预算或凭据。`/api/owned/contract`当前传输version仍为9，不将版本号当作全目标已完成。普通查看可浏览、搜索、导出及访问已核官网链接；不改变受众。
+
+本地Node24+SQLite仅绑定127.0.0.1，默认手动。可选官方计划：ReelShort/ShortMax/GoodShort每10分钟、DramaBox每小时、NetShort每日北京时间13:10；普通重启保留明确选择，恢复/导入关闭自动。电脑与进程必须持续运行；关闭窗口或电脑停止采集，不宣称关掉Codex后的独立交付已经验收。新定时使用已授权独立计划，不恢复旧第三方云任务。
+
+备份/恢复离线执行，server/collect/backup/restore共享同规范DB路径排他锁。上限2GiB，文件与manifest配套，流式SHA、长度、记录数、SQLite与完整引用闭包校验，恢复保留旧库并在替换失败时回滚，撤销旧writer并关闭自动。历史有限容量，不自动删除。当前本地与托管数据库不自动同步。
+
+真实AI真人竖屏正例、八平台稳定范围、任意时刻小时可用性、真实24h/168h、实际云CPU/免费额度，以及另一台电脑或关闭Codex后独立常驻均继续待验。工程测试、来源事实、持续运行和发布分别记录；逐项核对双方实质结论，关键差异不以其他项抵消。

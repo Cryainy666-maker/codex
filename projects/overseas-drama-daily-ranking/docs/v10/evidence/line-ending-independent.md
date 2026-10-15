@@ -1,0 +1,9 @@
+交付字节身份子项：同意主侧提出的受限CRLF规范化证明方案。
+
+实际只读核对 commit e414fe5436b92d16c2ab65aab8d1f206bc2f086a 与 source-review-r4（manifest SHA256 b4893dcadfe39463c721598fafd6455a037452ed3d05caab3fea41864b1d5ad8）：工作树222/222文件与冻结逐字节一致；commit路径集合也是准确222文件。其中207文件提交字节完全相同，15文件仅为有效UTF8文本的既有CRLF→LF，未发现其他字节变化。所有CMD及非文本文件提交字节完全相同，三份CMD的index/worktree均CRLF、attr=-text。
+
+受限变换逐字节删除CRLF中的CR，保留BOM、裸CR及全部其他字节；只给明确文本扩展/名称且有效UTF8、无NUL的文件使用，CMD/未知或二进制必须exact。每个commit原始blob另算Git SHA与ls-tree对应，不能对它再次替换换行。
+
+因此可让源码ZIP使用exact git archive commit；runtime使用与r4冻结相同的工作树和已核构建。commit-source-manifest须并列canonical_sha256、worktree_sha256、freeze_sha256、exact或crlf-only证明。不能称两套文件byte-identical。后续GitHub计划核canonical bytes/blob SHA，工作树另核冻结及受限变换；若任一文件有其他变化，应拒绝该项，不由其他文件通过抵消。
+
+本结论仅关闭已实际核对的交付字节身份子项。没有改源码/配置、HTTP或远程Git操作；没有增加开发、重建或新版本，也不扩展为另一机、云端或Codex关闭独立运行验收。

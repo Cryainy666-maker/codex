@@ -6,6 +6,9 @@ import {sourceById,entryVersion} from './source-registry.mjs';
 import {authorizedWriter} from './rankings.mjs';
 import {officialSchedule,configureOfficialSchedule,scheduleStatus,dueScheduleSlots,reserveScheduleSlots,recordScheduledRun,clearSourceBackoff,failSourceBackoff} from './owned-scheduler.mjs';
 import {reserveSourceRequest,restrictSource,passSummary} from './durable-catalog.mjs';
+import {entryMatchesRow} from './source-entry-policy.mjs';
+import {CONTENT_FILTERS} from './content-classification.mjs';
+import {readGoodshortComparisonRefs,goodshortReferenceValidator} from './goodshort-quality-reference.mjs';
 const json=(value,status=200)=>new Response(JSON.stringify(value),{status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'}});
 const cleanError=error=>error?.name==='AbortError'?'官网读取超时':String(error?.message||'官网暂时无法读取').slice(0,200);
 export async function seedOwned(store){
@@ -48,6 +51,7 @@ export async function executeOwnedJob(store,job,options={}){
  if(!options.alreadyClaimed&&!await store.claimJob(job,clock()))return await store.get('own:job:'+job.id)||job;
  if(sourceById(job.platform)?.durable_catalog){
   const baseFetch=options.fetcher||fetch,sourceBudget=options.sourceBudget;let reservation=Promise.resolve(),credit=null,lastHeartbeat=-Infinity;
+  const validateComparisonReferences=goodshortReferenceValidator(store);
   const sourceWrite=operation=>{const turn=reservation.then(operation);reservation=turn.catch(()=>{});return turn;};
   const reserve=()=>sourceWrite(async()=>{
    const at=clock(),hour=Math.floor(at/3600000),day=Math.floor((at+8*3600000)/86400000);
@@ -61,6 +65,9 @@ export async function executeOwnedJob(store,job,options={}){
    credit.remaining--;
   });
   options={...options,fetcher:async(...args)=>{await reserve();const response=await baseFetch(...args);if([403,429].includes(response.status)){try{await sourceWrite(async()=>{credit=null;await restrictSource(store,job,{http_status:response.status,retry_after:response.headers.get('retry-after')},clock());});}catch(error){await response.body?.cancel().catch(()=>{});throw error;}}return response;},
+   readComparisonRefs:()=>readGoodshortComparisonRefs(store),
+   resolveMissingComparisonRefs:(ids,anchor)=>readGoodshortComparisonRefs(store,{ids,anchor}),
+   validateComparisonReferences,
    passIO:{read:key=>store.get(key),readMany:keys=>store.multi(keys),save:(pass,records,expected)=>store.saveCatalogPass(job,pass,records,expected,clock()),heartbeat:async()=>{const at=clock();if(at-lastHeartbeat<20000)return;if(!await store.claimedWriter(job,at)||!await store.renew(job.platform,job.token,at))throw new Error('持久采集写入权已失效');if(options.parentJob&&!await store.renew('all',options.parentJob.token,at))throw new Error('总任务写入权已失效');lastHeartbeat=at;}}};
  }
  try{
@@ -78,13 +85,17 @@ export async function executeOwnedJob(store,job,options={}){
    const top=[...new Map([...current.rows,...hour.rows,...day.rows,...week.rows].map(r=>[r.id,r])).values()],cached=await store.links(top);
    const now=clock();
    job.snapshot_id=capture.snapshot.id;job.observation_id=capture.observation.id;job.observed_at=capture.observation.observed_at;job.candidate_count=catalog.rows.length;job.known_work_count=meta.known_work_count;job.content_unchanged=capture.observation.unchanged;
-   job.link_ids=top.filter(row=>{const link=cached.get('own:link:'+row.id);return link?.status!=='verified'||link.verification_version!==entryVersion(row.platform)||link.original_title!==row.original_title||link.language!==row.language||sourceById(row.platform)?.durable_catalog&&link.url!==row.episode_metadata?.actual_href||now-Date.parse(link.checked_at)>7*86400000;}).map(row=>row.id);
+   job.link_ids=top.filter(row=>{const link=cached.get('own:link:'+row.id);return link?.status!=='verified'||!entryMatchesRow(row,link)||link.verification_version!==entryVersion(row.platform)||!Number.isFinite(Date.parse(link.checked_at))||now-Date.parse(link.checked_at)>7*86400000;}).map(row=>row.id);
    delete job.catalog_checkpoint;job.cached_verified_links=top.length-job.link_ids.length;job.stage='links';job.cursor=0;job.verified_links=0;job.pending_links=0;job.status='running';await store.updateJob(job,clock());
   }
   const result=await advanceLinks(store,job,{...options,startedAt});await store.attempt(result,clock());return result;
  }catch(error){
-  if(sourceById(job.platform)?.durable_catalog){const progress=passSummary(await store.get('own:catalog-pass:'+job.platform));if(progress){job.catalog_progress=progress;job.catalog_done=progress.measured_count;job.catalog_total=progress.measure_target||progress.source_reported_total||0;}await restrictSource(store,job,error,clock());}
-  if(error.durable_checkpoint){const progress=error.durable_checkpoint;job.catalog_progress=progress;job.catalog_done=progress.measured_count;job.catalog_total=progress.measure_target||progress.source_reported_total||0;job.status='partial';job.updated_at=new Date(clock()).toISOString();await store.updateJob(job,clock());await store.attempt(job,clock());return job;}
+  if(error.quality_reference_invalid&&job.platform==='goodshort'){
+   const pass=await store.get('own:catalog-pass:goodshort');
+   if(pass&&pass.generation===job.pass_generation){pass.invalidated=true;pass.last_error=cleanError(error);await store.saveCatalogPass(job,pass,[],pass.generation,clock());}
+  }
+  if(sourceById(job.platform)?.durable_catalog){const progress=passSummary(await store.get('own:catalog-pass:'+job.platform));if(progress){job.catalog_progress=progress;job.catalog_done=progress.measured_count;job.catalog_total=progress.measure_target||progress.source_reported_total||0;}await restrictSource(store,job,error,clock());if([403,429].includes(error.http_status)){const budget=await store.get('own:source-budget:'+job.platform);if(budget?.blocked_until){error.budget_until=budget.blocked_until;error.wait_reason='source_restricted';}}}
+  if(error.durable_checkpoint){const progress={...error.durable_checkpoint,...(error.durable_checkpoint.channel==='goodshort-genres-search-v1'?{stage:'public_api'}:{})};job.catalog_progress=progress;job.catalog_done=progress.measured_count;job.catalog_total=progress.measure_target||progress.source_reported_total||0;job.status='partial';job.updated_at=new Date(clock()).toISOString();await store.updateJob(job,clock());await store.attempt(job,clock());return job;}
   if(error.budget_until){job.status='completed';job.stage=error.wait_reason==='source_restricted'?'waiting_source':'waiting_budget';job.budget_until=error.budget_until;job.fresh_read_pending=true;job.error=cleanError(error);job.completed_at=new Date(clock()).toISOString();await store.updateJob(job,clock());await store.attempt(job,clock());await store.finish(job,clock());return job;}
   if(error.catalog_checkpoint){job.catalog_checkpoint=error.catalog_checkpoint;job.catalog_done=error.catalog_checkpoint.cursor;job.catalog_total=error.catalog_checkpoint.candidates.length;job.status='partial';job.updated_at=new Date(clock()).toISOString();await store.updateJob(job,clock());await store.attempt(job,clock());return job;}
   job.status='failed';job.error=cleanError(error);job.completed_at=new Date(clock()).toISOString();
@@ -209,11 +220,11 @@ export async function handleOwnedRequest(request,binding,options={}){
    return json({sources:SOURCES.map(s=>({...s,meta:values.get('own:meta:'+s.id)||null})),meta,health,catalog_progress,active_job:active?publicJob(await store.get('own:job:'+active)):null,can_update:await authorizedWriter(request,options.access),third_party_updates:false,operating_mode:options.localRuntime?'独立本机后台':'托管独立采集',scheduler:await scheduleStatus(store,options.localRuntime?'local':'cloud',clock()),recent:await store.recent(platform,clock())});
   }
   if(path==='/api/owned/board'){
-   const platform=url.searchParams.get('platform')||'reelshort',sort=url.searchParams.get('sort')||'24h';
-   if(!sourceById(platform)||!['cumulative','1h','24h','168h'].includes(sort))return json({detail:'榜单范围无效'},400);
+   const platform=url.searchParams.get('platform')||'reelshort',sort=url.searchParams.get('sort')||'24h',content=url.searchParams.get('content')||'all';
+   if(!sourceById(platform)||!['cumulative','1h','24h','168h'].includes(sort)||!CONTENT_FILTERS.includes(content))return json({detail:'榜单范围无效'},400);
    const search=(url.searchParams.get('search')||'').slice(0,200),limit=Number(url.searchParams.get('limit')||20);
    if(!Number.isInteger(limit)||limit<1||limit>200)return json({detail:'条数无效'},400);
-   const board=await store.board(platform,{sort,search,language:url.searchParams.get('language')||'all',limit,observationId:url.searchParams.get('observation')});
+   const board=await store.board(platform,{sort,search,language:url.searchParams.get('language')||'all',content,limit,observationId:url.searchParams.get('observation')});
    return json({...board,source:sourceById(platform),health:await store.sourceHealth(platform,clock()),recent:await store.recent(platform,clock())});
   }
   if(path==='/api/owned/job'){

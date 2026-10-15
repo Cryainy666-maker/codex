@@ -1,0 +1,280 @@
+{
+  "review_version": "r2",
+  "recorded_at": "2026-10-15T03:01:44.251Z",
+  "reviewer": "/root/ranking_partner",
+  "input": {
+    "at": "2026-10-15T02:49:17.929Z",
+    "freeze": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v10_来源覆盖_20261015\\source-review-r2",
+    "copy": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v10_来源覆盖_20261015\\whole-partner-review\\r2\\isolated-source",
+    "manifest_sha256": "c54ec1d01045137d172e8c2f02402a35ddf419e988c81abed5460a9972831990",
+    "verified_files": 222,
+    "changed": [
+      {
+        "path": "AGENTS.md",
+        "kind": "changed",
+        "old_sha256": "fffcbdbdb949296190c25a12b3f5d6e29d6b51ecdcd73be9e73d7ebe0c16c2ad",
+        "new_sha256": "fb8387b14572cc7c06e75054ea5a6dddb82bdaeaa1e1713d07cb34bfedcd4757"
+      },
+      {
+        "path": "GOAL.md",
+        "kind": "changed",
+        "old_sha256": "73defd90ed32b868b535ec8d3ee35ca5ad650ff2d5e074d96b1b4cf5ec3810fe",
+        "new_sha256": "19effb749f0012a07dd15e4ca6c60be8a040c0d502107bb18d963e4251f7c80b"
+      },
+      {
+        "path": "RANKINGS-UPDATE.md",
+        "kind": "changed",
+        "old_sha256": "3ce86c273c8e07a62ffa85390c98823a1d44a4fda38ad12066053617fa340688",
+        "new_sha256": "9263f77c4e08182b50517f5fdc7038fdbb286e390c69ae272348da226e69082a"
+      },
+      {
+        "path": "README.md",
+        "kind": "changed",
+        "old_sha256": "e2b2a4836a9dec99853158d49a35787323156b3c185aea510ae4b934318a50f4",
+        "new_sha256": "40a2d378288cfc2a364ec5f248e04994b10a6733c8e813865ea3ed3895c14ad3"
+      },
+      {
+        "path": "app/OwnedDashboard.tsx",
+        "kind": "changed",
+        "old_sha256": "1095bb3550ff4a32555ac83b4c68e070f3ecc2e3f731cfd65484e7ebc289759c",
+        "new_sha256": "13a4ec5ac39d3dbe7847e8388783e0f17b8258338bfbe502d880effea524ba83"
+      },
+      {
+        "path": "app/lib/bounded-kv.mjs",
+        "kind": "changed",
+        "old_sha256": "7f1ed8a6b0d70283ddad3f723b58c35dc14af6930e50629a3b091120838604c1",
+        "new_sha256": "21f3ee2231d7ee1790e9be261afc30c480818a1c5ebfac47591e169c0480e9dc"
+      },
+      {
+        "path": "app/lib/goodshort-api-catalog.mjs",
+        "kind": "changed",
+        "old_sha256": "db7690512d1599bbfc57d4820d4bf5f26e16f750af27400f96b29956d2ffdb6d",
+        "new_sha256": "614060d69a9b9cbe563bd0477c9ee072275df9bf02af790babeb85ab6d411799"
+      },
+      {
+        "path": "app/lib/goodshort-quality-reference.mjs",
+        "kind": "new",
+        "old_sha256": null,
+        "new_sha256": "7c0ff0309389b0943d0e91d29bf6467f992d515d6cc9ae890c736375f90a53c6"
+      },
+      {
+        "path": "app/lib/owned-engine.mjs",
+        "kind": "changed",
+        "old_sha256": "c7b76580a3f067382b42f77e97cb2adcaeb4309b925e65af028fc46f512d58c5",
+        "new_sha256": "811e33c2e2f7bc9765cbeded7e1fa5e648fc9c566019a1e869633c53e15b5d8b"
+      },
+      {
+        "path": "app/lib/owned-store.mjs",
+        "kind": "changed",
+        "old_sha256": "55cf751a49ba9bec3323c8560f1182f7a892986ea00cc6c8056ff709c8679e64",
+        "new_sha256": "75b71df75b71d2d2239fd988e7d05b2f164520c7fdfa0bd309578d53447846cc"
+      },
+      {
+        "path": "app/lib/projection-integrity.mjs",
+        "kind": "changed",
+        "old_sha256": "6b8e665a753357e264197774513a302ad161b19159c373b8f257459a29eef4ca",
+        "new_sha256": "d730513d4fecf255ac0b66ac2abf3fe797685a36725209d5befd4a86ebdf5ebf"
+      },
+      {
+        "path": "app/owned.css",
+        "kind": "changed",
+        "old_sha256": "af3f0ca0027c01e2123d07367ee7a1593cd8e4dc3940f278d513b1e7f090d97a",
+        "new_sha256": "4099131ad6bac5b56f44c8137978e65eafac5202e7456c96bce7e6ec12f6a9f5"
+      },
+      {
+        "path": "scripts/verify-goodshort-quality.mjs",
+        "kind": "new",
+        "old_sha256": null,
+        "new_sha256": "527015e8db0eddc46f04180a83b009fa5a28a55104848b4ee49139cb35fe794f"
+      }
+    ],
+    "removed": [],
+    "source_http": 0
+  },
+  "isolated_manifest_files_unchanged": 222,
+  "scope": "Only frozen r1-to-r2 delta and affected offline tests; 0 realHTTP, no main source/realDB/browser/Sites/Git writes.",
+  "agreement_rule": "Each substantive item separately discussed; no aggregate score or fabricated numerical similarity.",
+  "independent_tests": [
+    {
+      "test": "verify-goodshort-quality",
+      "exit_code": 0,
+      "signal": null,
+      "error": null,
+      "duration_ms": 26294,
+      "checks": 10,
+      "passed": 10,
+      "failures": [],
+      "source_http": 0,
+      "scope": "Frozen source in isolated copy; global real fetch blocked",
+      "guard": {
+        "real_fetch_attempts": 0,
+        "real_http_performed": 0,
+        "at": "2026-10-15T02:56:53.882Z"
+      }
+    },
+    {
+      "test": "verify-goodshort-api",
+      "exit_code": 0,
+      "signal": null,
+      "error": null,
+      "duration_ms": 12367,
+      "checks": 11,
+      "passed": 11,
+      "failures": [],
+      "source_http": 0,
+      "scope": "Frozen source in isolated copy; global real fetch blocked",
+      "guard": {
+        "real_fetch_attempts": 0,
+        "real_http_performed": 0,
+        "at": "2026-10-15T02:56:39.962Z"
+      }
+    },
+    {
+      "test": "verify-write-boundaries",
+      "exit_code": 0,
+      "signal": null,
+      "error": null,
+      "duration_ms": 5400,
+      "checks": 9,
+      "passed": 9,
+      "failures": [],
+      "source_http": 0,
+      "scope": "Frozen source in isolated copy; global real fetch blocked",
+      "guard": {
+        "real_fetch_attempts": 0,
+        "real_http_performed": 0,
+        "at": "2026-10-15T02:56:33.003Z"
+      }
+    },
+    {
+      "test": "verify-ai-portrait",
+      "exit_code": 0,
+      "signal": null,
+      "error": null,
+      "duration_ms": 700,
+      "checks": 8,
+      "passed": 8,
+      "failures": [],
+      "source_http": 0,
+      "scope": "Frozen source in isolated copy; global real fetch blocked",
+      "guard": {
+        "real_fetch_attempts": 0,
+        "real_http_performed": 0,
+        "at": "2026-10-15T02:56:28.291Z"
+      }
+    }
+  ],
+  "repaired_subcases": {
+    "current_withdrawn100_then90": "Fixed in the independently rerun frozen quality suite:90 can establish a fresh threshold when no legitimate prior exists; later95 compares +5.",
+    "withdrawn_inherited_anchor_with_no_earlier_legal_reference": "Fixed in the frozen quality suite; old90 remains excluded rather than being promoted as a baseline.",
+    "current_withdrawn100_with_earlier_valid80": "Fixed when the latest observation itself is withdrawn; historical80 is found.",
+    "partial_and_inflight_withdrawal": "Pass invalidated with staged original groups unchanged; no new formal observation.",
+    "final_atomic_boundary": "Owner and null-owner paths reject a withdrawal injected immediately before the final transaction. Formal snapshot/observation/meta and old latch do not advance.",
+    "trigger_signal": "Final CAS checks exact six-trigger definitions, not epoch alone. Invalid INSERT/REPLACE/UPDATE/DELETE advance epoch even with no cache header.",
+    "anchor_corruption": "Mismatched value rejects as corruption rather than silently treating the work as first-seen.",
+    "UI_history_note": "Exact new conditional note by historical selection:分类按当前核验结果；计数来自所选历史观测。CSS is solely the new note style."
+  },
+  "remaining_P2": {
+    "id": "V10-R2-P2-EARLIER-VALID-REFERENCE",
+    "source": "app/lib/goodshort-quality-reference.mjs readGoodshortComparisonReference",
+    "trigger": "80 valid →100 valid →90 excluded against100 →withdraw100 →70 →75",
+    "actual": "The reader selects the still-valid90 observation, discards its withdrawn100 inherited anchor and returns no row-level threshold.70 becomes eligible with no reference;75 becomes eligible and produces hourly+5, despite valid80 still existing.",
+    "expected": "Search the exact work/field/channel/semantic/clock history for the latest legal80;70 and75 remain excluded. Never promote old90 or use an all-history maximum.",
+    "independent_reproduction": {
+      "checks": 1,
+      "passed": 1,
+      "results": [
+        {
+          "name": "R2 fails to find valid80 after the latest90 inherited anchor100 is withdrawn",
+          "passed": true
+        }
+      ],
+      "product_defect_confirmed": true,
+      "counts": [
+        80,
+        100,
+        90,
+        70,
+        75
+      ],
+      "valid80_snapshot": "goodshort:aa0e34ac97d72d5c403f7114",
+      "withdrawn100_snapshot": "goodshort:2f242f9ea0bade4385a2e5fa",
+      "excluded90_counter": {
+        "field": "viewCount",
+        "value": 90,
+        "raw_display": "90",
+        "precision": "public_integer",
+        "growth_supported": true,
+        "semantic_version": "goodshort.viewCount.genres-search-public-v1",
+        "scope": "goodshort-genres-search-v1",
+        "comparison_eligible": false,
+        "comparison_reference_value": 100,
+        "comparison_reference": {
+          "observation_id": "f443f040-b753-47b8-af49-3e1f8d2a2018",
+          "snapshot_id": "goodshort:2f242f9ea0bade4385a2e5fa",
+          "read_at": "2026-10-15T03:00:00.020Z"
+        },
+        "comparison_reason": "same_channel_counter_regression_pending_review"
+      },
+      "actual70_counter": {
+        "field": "viewCount",
+        "value": 70,
+        "raw_display": "70",
+        "precision": "public_integer",
+        "growth_supported": true,
+        "semantic_version": "goodshort.viewCount.genres-search-public-v1",
+        "scope": "goodshort-genres-search-v1",
+        "comparison_eligible": true
+      },
+      "actual75_counter": {
+        "field": "viewCount",
+        "value": 75,
+        "raw_display": "75",
+        "precision": "public_integer",
+        "growth_supported": true,
+        "semantic_version": "goodshort.viewCount.genres-search-public-v1",
+        "scope": "goodshort-genres-search-v1",
+        "comparison_eligible": true,
+        "comparison_reference_value": 70,
+        "comparison_reference": {
+          "observation_id": "c98110b6-b02a-4a91-927a-e933f016d846",
+          "snapshot_id": "goodshort:ed2b89b38abe4f34122e4ecb",
+          "read_at": "2026-10-15T05:00:00.020Z"
+        }
+      },
+      "actual_hourly_growth": {
+        "value": 5,
+        "reason": null,
+        "baseline_at": "2026-10-15T05:00:00.020Z",
+        "baseline_observation_id": "c98110b6-b02a-4a91-927a-e933f016d846",
+        "baseline_snapshot_id": "goodshort:ed2b89b38abe4f34122e4ecb",
+        "baseline_value": 70,
+        "window_hours": 1,
+        "scope": "公开字段观测变化"
+      },
+      "expected": "70 and75 remain ineligible against the latest legal same-work80;90 remains excluded and is never promoted to a time baseline.",
+      "source_http": 0
+    },
+    "evidence": "verify-partner-earlier-valid-reference.stdout.txt",
+    "product_status": "NOT PASSED",
+    "main_reply": "Parent explicitly agrees valid80 must still be found and is repairing r3.",
+    "joint_substantive_conclusion": "Both main and partner agree this r2 quality-reference item remains failed. No numerical agreement metric or aggregate release score is claimed."
+  },
+  "repair_design_agreement": {
+    "status": "Substantive direction agreed; implementation awaits r3.",
+    "required": [
+      "Find the latest legal same-work/field/semantic reference through the full normal history when an inherited anchor is withdrawn.",
+      "Return validated comparison_refs directly; do not fabricate historical rows or change excluded flags to fit a previous-row API.",
+      "Preserve existing legal references and original saved counters.",
+      "Use one shared chronological archive cursor and pair cache where possible; avoid repeating a full archive scan once for each of3450 works.",
+      "Keep the final epoch+exact-trigger+random-publication-latch atomic guard and all original owner/generation conditions."
+    ],
+    "boundary_for_parent_confirmation": "A work absent from the latest snapshot but present in valid earlier same-channel history must not silently be assumed first-seen; parent is considering the exact return-to-scope reference policy."
+  },
+  "documentation": {
+    "consensus_rule": "AGENTS/GOAL clearly state per-item substantive agreement, old aggregate counts overridden; current unmet realAI/fullTop20/windows/autonomous delivery remain explicit.",
+    "small_correction": "README.md line34 still says GoodShort hourly alongsideDramaBox; source registry, RANKINGS and UI say GoodShort every10min. Parent notified for r3."
+  },
+  "inherited_scope": "Unchanged four-axis gate, whole-cohort classification/filtering, CSV function, official-link mapping and prior backup/legacy compatibility retain their already bounded valid evidence. New realAI/fullscope/timewindows/independent runtime do not inherit approval.",
+  "next": "Review r3 affected delta and independent earliest-valid-reference reproduction; no release or quality-item pass on r2."
+}

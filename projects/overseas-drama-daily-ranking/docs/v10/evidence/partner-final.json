@@ -1,0 +1,343 @@
+{
+  "review_version": "v10-r4-final-partner",
+  "recorded_at": "2026-10-15T03:19:00.530Z",
+  "reviewer": "/root/ranking_partner",
+  "input": {
+    "at": "2026-10-15T03:13:46.124Z",
+    "freeze": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v10_来源覆盖_20261015\\source-review-r4",
+    "copy": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v10_来源覆盖_20261015\\whole-partner-review\\r4\\isolated-source",
+    "manifest_sha256": "b4893dcadfe39463c721598fafd6455a037452ed3d05caab3fea41864b1d5ad8",
+    "verified_files": 222,
+    "changed": [
+      {
+        "path": "GOAL.md",
+        "kind": "changed",
+        "old_sha256": "19effb749f0012a07dd15e4ca6c60be8a040c0d502107bb18d963e4251f7c80b",
+        "new_sha256": "5377d3f79d8092dcfadd19ec15edf0886bc1a61b6dc3cdca5c58f29de66b328d"
+      },
+      {
+        "path": "README.md",
+        "kind": "changed",
+        "old_sha256": "40a2d378288cfc2a364ec5f248e04994b10a6733c8e813865ea3ed3895c14ad3",
+        "new_sha256": "615ac55c8728d851bb4db456438255b4ca8035c9bd39a1a0f21128bc79f138e2"
+      },
+      {
+        "path": "app/lib/goodshort-api-catalog.mjs",
+        "kind": "changed",
+        "old_sha256": "614060d69a9b9cbe563bd0477c9ee072275df9bf02af790babeb85ab6d411799",
+        "new_sha256": "36a8667ac80a4a0f450f55472bcaf2db4fcc196b25c66af5ea8845baa1000e38"
+      },
+      {
+        "path": "app/lib/goodshort-quality-reference.mjs",
+        "kind": "changed",
+        "old_sha256": "7c0ff0309389b0943d0e91d29bf6467f992d515d6cc9ae890c736375f90a53c6",
+        "new_sha256": "79c7ab7916ca4362bfafff5cea7367800082fd13525d1458898f3a9c9b453330"
+      },
+      {
+        "path": "app/lib/owned-engine.mjs",
+        "kind": "changed",
+        "old_sha256": "811e33c2e2f7bc9765cbeded7e1fa5e648fc9c566019a1e869633c53e15b5d8b",
+        "new_sha256": "a7355cf10454ed9e5a2a29730d26a34e7f64c4ec9c177b25d416facc38af4312"
+      },
+      {
+        "path": "scripts/verify-goodshort-quality.mjs",
+        "kind": "changed",
+        "old_sha256": "527015e8db0eddc46f04180a83b009fa5a28a55104848b4ee49139cb35fe794f",
+        "new_sha256": "5e7eabd3cccf53404e643a06ad923e4b501d713362e1b92d628307517b6b978d"
+      }
+    ],
+    "removed": [],
+    "source_http": 0
+  },
+  "isolated_source_files_verified_unchanged": 222,
+  "scope": "Only immutable frozen source and isolated synthetic transport/Node SQLite tests; 0 source HTTP and no main source/real DB/browser/canonical sampler/Sites/Git mutation.",
+  "agreement_rule": "User rule is per-item substantive agreement. A shared incomplete conclusion is not functional acceptance. No aggregate score, voting, success probability or textual similarity percentage is calculated.",
+  "tests": [
+    {
+      "test": "verify-goodshort-quality",
+      "exit_code": 0,
+      "signal": null,
+      "error": null,
+      "duration_ms": 45347,
+      "checks": 13,
+      "passed": 13,
+      "failures": [],
+      "source_http": 0,
+      "scope": "Frozen source in isolated copy; global real fetch blocked",
+      "network_guard": {
+        "real_fetch_attempts": 0,
+        "real_http_performed": 0,
+        "at": "2026-10-15T03:15:09.961Z"
+      }
+    },
+    {
+      "test": "verify-goodshort-api",
+      "exit_code": 0,
+      "signal": null,
+      "error": null,
+      "duration_ms": 16216,
+      "checks": 11,
+      "passed": 11,
+      "failures": [],
+      "source_http": 0,
+      "scope": "Frozen source in isolated copy; global real fetch blocked",
+      "network_guard": {
+        "real_fetch_attempts": 0,
+        "real_http_performed": 0,
+        "at": "2026-10-15T03:14:40.852Z"
+      }
+    },
+    {
+      "test": "verify-partner-returning-reference",
+      "exit_code": 0,
+      "signal": null,
+      "error": null,
+      "duration_ms": 5177,
+      "checks": 1,
+      "passed": 1,
+      "failures": [],
+      "source_http": 0,
+      "scope": "Frozen source in isolated copy; global real fetch blocked",
+      "network_guard": {
+        "real_fetch_attempts": 0,
+        "real_http_performed": 0,
+        "at": "2026-10-15T03:14:29.808Z"
+      }
+    },
+    {
+      "test": "verify-partner-earlier-valid-reference",
+      "exit_code": 0,
+      "signal": null,
+      "error": null,
+      "duration_ms": 6309,
+      "checks": 1,
+      "passed": 1,
+      "failures": [],
+      "source_http": 0,
+      "scope": "Frozen source in isolated copy; global real fetch blocked",
+      "network_guard": {
+        "real_fetch_attempts": 0,
+        "real_http_performed": 0,
+        "at": "2026-10-15T03:15:09.280Z"
+      }
+    },
+    {
+      "test": "verify-partner-pinned-missing-reference",
+      "exit_code": 0,
+      "signal": null,
+      "error": null,
+      "duration_ms": 3590,
+      "checks": 1,
+      "passed": 1,
+      "failures": [],
+      "source_http": 0,
+      "scope": "Frozen source in isolated copy; global real fetch blocked",
+      "network_guard": {
+        "real_fetch_attempts": 0,
+        "real_http_performed": 0,
+        "at": "2026-10-15T03:15:56.611Z"
+      }
+    },
+    {
+      "test": "verify-partner-reference-capacity",
+      "exit_code": 0,
+      "signal": null,
+      "error": null,
+      "duration_ms": 629,
+      "checks": 1,
+      "passed": 1,
+      "failures": [],
+      "source_http": 0,
+      "scope": "Frozen source in isolated copy; global real fetch blocked",
+      "network_guard": {
+        "real_fetch_attempts": 0,
+        "real_http_performed": 0,
+        "at": "2026-10-15T03:17:35.266Z"
+      }
+    }
+  ],
+  "unchanged_implementation_evidence_inherited": [
+    "app/lib/bounded-kv.mjs",
+    "app/lib/owned-store.mjs",
+    "app/lib/projection-integrity.mjs",
+    "app/lib/content-classification.mjs",
+    "app/lib/content-classification-registry.mjs",
+    "app/OwnedDashboard.tsx",
+    "app/lib/source-entry-policy.mjs",
+    "scripts/data-backup.mjs"
+  ],
+  "resolved_findings": [
+    {
+      "id": "V10-R1-P2-WITHDRAWN-REFERENCE",
+      "status": "Resolved within reviewed engineering scope",
+      "evidence": "verify-goodshort-quality.stdout.txt"
+    },
+    {
+      "id": "V10-R2-P2-EARLIER-VALID-REFERENCE",
+      "status": "Resolved within reviewed engineering scope",
+      "evidence": "verify-partner-earlier-valid-reference.stdout.txt"
+    },
+    {
+      "id": "RETURNING-WORK-REFERENCE",
+      "status": "Resolved within reviewed engineering scope",
+      "evidence": "verify-partner-returning-reference.stdout.txt"
+    }
+  ],
+  "additional_independent_boundaries": [
+    {
+      "case": "Pinned context lacks the target; later meta has100; historical lookup must return older80",
+      "result": "passed",
+      "evidence": "verify-partner-pinned-missing-reference.stdout.txt"
+    },
+    {
+      "case": "20000 prior auxiliary refs plus24 returning works; retain actual24 scope without editing page1",
+      "result": "passed in pure collector-state fixture, not a D1/cloud throughput claim",
+      "evidence": "verify-partner-reference-capacity.stdout.txt"
+    }
+  ],
+  "items": [
+    {
+      "id": "1",
+      "topic": "四轴分类与准确作品身份",
+      "main_conclusion_received": "限定工程范围通过",
+      "partner_conclusion": "限定工程范围通过",
+      "shared_substantive_conclusion": "AI核心视觉、写实人物、实际竖屏和叙事同时确认；缺证据保持未知，严格绑定作品/语言/入口/媒体版次。",
+      "evidence": [
+        "Inherited r1 verify-ai-portrait8 checks, rerun unchanged in r2",
+        "app/lib/content-classification.mjs unchanged"
+      ],
+      "remaining_material_difference": "None in this stated scope; no numerical similarity metric was computed.",
+      "remaining_acceptance_boundary": "真实registry仍为空；模拟门禁正例不代表真实AI来源接通。"
+    },
+    {
+      "id": "2",
+      "topic": "完整候选筛选与Top20/搜索/缓存",
+      "main_conclusion_received": "限定工程范围通过",
+      "partner_conclusion": "限定工程范围通过",
+      "shared_substantive_conclusion": "从全rankable cohort分类再筛选排序，AI视图不用旧综合Top20充作全候选；搜索不缩分母。",
+      "evidence": [
+        "Inherited r1/r2 full45-candidate and warm-cache checks",
+        "app/lib/owned-store.mjs renderBoardModel/board unchanged fromr2"
+      ],
+      "remaining_material_difference": "None in this stated scope; no numerical similarity metric was computed.",
+      "remaining_acceptance_boundary": "实际源范围是否完整及候选是否全核另见第8项。"
+    },
+    {
+      "id": "3",
+      "topic": "默认入口、空态、CSV、历史与官方链接",
+      "main_conclusion_received": "限定工程范围通过",
+      "partner_conclusion": "限定工程范围通过",
+      "shared_substantive_conclusion": "默认AI真人竖屏+每日；0合格如实空态，不回退普通剧。31列CSV保留分类/观测/基线，待核链接不导出为官方；历史旁明确分类为当前核验结果。",
+      "evidence": [
+        "Inherited actual CSV-function VM execution",
+        "r2 OwnedDashboard history-note delta and r2 gate/API checks",
+        "OwnedDashboard/source-entry-policy unchanged fromr2"
+      ],
+      "remaining_material_difference": "None in this stated scope; no numerical similarity metric was computed.",
+      "remaining_acceptance_boundary": "本轮未新增实际媒体播放验收；实际UI浏览器QA由主侧独立记录。"
+    },
+    {
+      "id": "4",
+      "topic": "GoodShort公开API全页与口径闭包",
+      "main_conclusion_received": "限定工程范围通过",
+      "partner_conclusion": "限定工程范围通过",
+      "shared_substantive_conclusion": "固定正常公开ENGLISH/POPULAR查询和pageSize12，完整声明页/精确ID/原始字段/请求时钟/归档互证；失败不替代旧成功。",
+      "evidence": [
+        "r4 verify-goodshort-api11 checks",
+        "schema/reader unchanged; new page-ref integration reviewed"
+      ],
+      "remaining_material_difference": "None in this stated scope; no numerical similarity metric was computed.",
+      "remaining_acceptance_boundary": "英语查询完整不等于全平台各语种全集；本复核全程模拟传输。"
+    },
+    {
+      "id": "5",
+      "topic": "质量回溯、重新出现作品与保存边界",
+      "main_conclusion_received": "限定工程范围通过",
+      "partner_conclusion": "限定工程范围通过",
+      "shared_substantive_conclusion": "逐作品寻找最近合法同通道参考，撤回继承锚不能导致fresh；缺席后重返也回查80。固定context限制历史上界；原值/旧excluded不改，不取历史max。最终uncached核验+epoch/精确trigger/random-latch/CAS保留。",
+      "evidence": [
+        "r4 verify-goodshort-quality13 checks",
+        "Independent inherited80/returning80/pinned-missing-context fixtures",
+        "Independent20000-ref capacity/archive/page-immutability fixture"
+      ],
+      "remaining_material_difference": "None in this stated scope; no numerical similarity metric was computed.",
+      "remaining_acceptance_boundary": "所有已复现P2在此freeze关闭；真实超大历史吞吐与云免费额度不由隔离测试推断。"
+    },
+    {
+      "id": "6",
+      "topic": "写入边界、预算、备份及兼容",
+      "main_conclusion_received": "限定工程范围通过",
+      "partner_conclusion": "限定工程范围通过",
+      "shared_substantive_conclusion": "原lease/generation/owner限制保留，GET/无效POST只读；新页组及ref闭包可备份/恢复，旧有效兼容不被新source语义覆盖。",
+      "evidence": [
+        "r2 write-boundaries9 checks inherited by exact relevant hashes",
+        "r4 API backup/restore and corruption checks",
+        "r4 quality owner/null final-CAS and missing-trigger checks"
+      ],
+      "remaining_material_difference": "None in this stated scope; no numerical similarity metric was computed.",
+      "remaining_acceptance_boundary": "新runtime正式云配额/CPU与持续来源负载仍待验。"
+    },
+    {
+      "id": "7",
+      "topic": "真实AI真人竖屏来源",
+      "main_conclusion_received": "未通过／尚未接通",
+      "partner_conclusion": "未通过／尚未接通",
+      "shared_substantive_conclusion": "正式分类登记仍0，SceneWeaver仅研究，不激活新source或以横片/普通剧补主榜。",
+      "evidence": [
+        "content-classification-registry unchanged and empty",
+        "r4 README/GOAL current boundaries"
+      ],
+      "remaining_material_difference": "None in this stated scope; no numerical similarity metric was computed.",
+      "remaining_acceptance_boundary": "需未来另行授权恢复后真实登记来源和准确媒体证据；本轮收尾后暂停。"
+    },
+    {
+      "id": "8",
+      "topic": "八平台完整AI增长Top20",
+      "main_conclusion_received": "未通过／尚未完成",
+      "partner_conclusion": "未通过／尚未完成",
+      "shared_substantive_conclusion": "八平台最终目标保留；公开查询、已核AI范围和平台全集分别报告，不能把局部候选或固定20监测池称完成。",
+      "evidence": [
+        "Source registry and frozen project-goal boundaries",
+        "No new source enabled by this review"
+      ],
+      "remaining_material_difference": "None in this stated scope; no numerical similarity metric was computed.",
+      "remaining_acceptance_boundary": "待真实完整候选范围、AI核验和足够窗口合格数，缺多少如实报告。"
+    },
+    {
+      "id": "9",
+      "topic": "真实1h/24h/168h窗口",
+      "main_conclusion_received": "待验",
+      "partner_conclusion": "待验",
+      "shared_substantive_conclusion": "真实窗口与模拟时钟、非AI历史各自记录；不足基线显示未知，不推算、不用0补。",
+      "evidence": [
+        "Offline test outputs explicitly synthetic",
+        "GOAL/README preserve real-window limitations"
+      ],
+      "remaining_material_difference": "None in this stated scope; no numerical similarity metric was computed.",
+      "remaining_acceptance_boundary": "本轮不为验收新窗口继续采集或新研究；按暂停要求保留现态。"
+    },
+    {
+      "id": "10",
+      "topic": "关闭Codex后独立常驻与他人使用",
+      "main_conclusion_received": "待验",
+      "partner_conclusion": "待验",
+      "shared_substantive_conclusion": "源码保存、私库上传、同机启动与实际关闭Codex/他人电脑持续运行分开，不能将工程检查当最终交付。",
+      "evidence": [
+        "GOAL final delivery and pause clauses",
+        "No deployment/runtime operation by this reviewer"
+      ],
+      "remaining_material_difference": "None in this stated scope; no numerical similarity metric was computed.",
+      "remaining_acceptance_boundary": "本次只准收尾保存及原已授权私库上传后暂停；不发布，不启动下一轮。"
+    }
+  ],
+  "documentation": {
+    "readme_goodshort_schedule": "Corrected to every10min; old detail channel explicitly historical.",
+    "historical_classification_note": "Present by historical selection; no historic-count mutation.",
+    "pause": "GOAL explicitly limits this version to finishing defects/review/save/authorized private GitHub upload then pause; no SceneWeaver activation, next-round work or publishing."
+  },
+  "remaining_P1_P2_in_reviewed_implementation": [],
+  "partner_substantive_agreement": "I confirm the main-side item conclusions listed in the latest handoff: items1–6 limited engineering pass, items7–10 independently incomplete/pending. No remaining disagreement affecting functionality, truthfulness or usability exists within these stated conclusions. This is not a claim the final product is complete.",
+  "release_allowed": false,
+  "allowed_next_action": "Main sole writer may finish this v10 save and already-authorized private repository upload, then pause as requested. This reviewer does not perform those writes.",
+  "source_http": 0
+}

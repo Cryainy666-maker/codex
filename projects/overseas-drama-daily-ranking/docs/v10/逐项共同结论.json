@@ -1,0 +1,93 @@
+{
+  "version": "v10-r4",
+  "source_commit": "e414fe5436b92d16c2ab65aab8d1f206bc2f086a",
+  "source_manifest_sha256": "b4893dcadfe39463c721598fafd6455a037452ed3d05caab3fea41864b1d5ad8",
+  "rule": "Each individual substantive conclusion must be at least 90% aligned by both collaborators. This is a per-item judgement, never a total pass ratio, textual similarity score or probability.",
+  "features": [
+    {
+      "item": "AI四轴与准确身份",
+      "main_conclusion": "限定工程范围通过",
+      "partner_conclusion": "限定工程范围通过",
+      "main_substantive_agreement_at_least_90_percent": true,
+      "partner_confirmation": "r4 final-review and direct independent reply: no remaining substantive disagreement",
+      "function_passed": true
+    },
+    {
+      "item": "完整候选分类后排名",
+      "main_conclusion": "限定工程范围通过",
+      "partner_conclusion": "限定工程范围通过",
+      "main_substantive_agreement_at_least_90_percent": true,
+      "partner_confirmation": "r4 final-review and direct independent reply: no remaining substantive disagreement",
+      "function_passed": true
+    },
+    {
+      "item": "默认入口、历史提示、CSV与原片链接",
+      "main_conclusion": "已测桌面与工程范围通过",
+      "partner_conclusion": "已测桌面与工程范围通过",
+      "main_substantive_agreement_at_least_90_percent": true,
+      "partner_confirmation": "r4 final-review and direct independent reply: no remaining substantive disagreement",
+      "function_passed": true
+    },
+    {
+      "item": "GoodShort官方API与完整页闭包",
+      "main_conclusion": "限定工程契约通过，未声称3450实采完成",
+      "partner_conclusion": "限定工程契约通过，未声称3450实采完成",
+      "main_substantive_agreement_at_least_90_percent": true,
+      "partner_confirmation": "r4 final-review and direct independent reply: no remaining substantive disagreement",
+      "function_passed": true
+    },
+    {
+      "item": "质量回溯、重返作品与原子保存",
+      "main_conclusion": "本轮复现缺陷均修复，限定工程范围通过",
+      "partner_conclusion": "本轮复现缺陷均修复，限定工程范围通过",
+      "main_substantive_agreement_at_least_90_percent": true,
+      "partner_confirmation": "r4 final-review and direct independent reply: no remaining substantive disagreement",
+      "function_passed": true
+    },
+    {
+      "item": "写入、预算、备份与兼容",
+      "main_conclusion": "已测工程范围通过",
+      "partner_conclusion": "已测工程范围通过",
+      "main_substantive_agreement_at_least_90_percent": true,
+      "partner_confirmation": "r4 final-review and direct independent reply: no remaining substantive disagreement",
+      "function_passed": true
+    },
+    {
+      "item": "真实AI真人竖屏生产来源",
+      "main_conclusion": "未通过，正式登记0",
+      "partner_conclusion": "未通过，正式登记0",
+      "main_substantive_agreement_at_least_90_percent": true,
+      "partner_confirmation": "r4 final-review and direct independent reply: no remaining substantive disagreement",
+      "function_passed": false
+    },
+    {
+      "item": "八平台完整AI增长Top20",
+      "main_conclusion": "未通过，尚未完成",
+      "partner_conclusion": "未通过，尚未完成",
+      "main_substantive_agreement_at_least_90_percent": true,
+      "partner_confirmation": "r4 final-review and direct independent reply: no remaining substantive disagreement",
+      "function_passed": false
+    },
+    {
+      "item": "真实合格AI的1h/24h/168h窗口",
+      "main_conclusion": "待验",
+      "partner_conclusion": "待验",
+      "main_substantive_agreement_at_least_90_percent": true,
+      "partner_confirmation": "r4 final-review and direct independent reply: no remaining substantive disagreement",
+      "function_passed": false
+    },
+    {
+      "item": "关闭Codex、跨机独立常驻交付",
+      "main_conclusion": "待验",
+      "partner_conclusion": "待验",
+      "main_substantive_agreement_at_least_90_percent": true,
+      "partner_confirmation": "r4 final-review and direct independent reply: no remaining substantive disagreement",
+      "function_passed": false
+    }
+  ],
+  "aggregate_score": null,
+  "whole_goal_complete": false,
+  "allows_saved_version_and_authorized_private_github": true,
+  "allows_publication": false,
+  "user_requested_pause_after_this_version": true
+}

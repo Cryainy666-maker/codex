@@ -1,0 +1,264 @@
+{
+  "created_at": "2026-10-15T03:18:59.058Z",
+  "reviewer": "independent partner",
+  "scope": "v10 R4 quality-reference final delta",
+  "frozen": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v10_来源覆盖_20261015\\source-review-r4",
+  "manifest_sha256": "b4893dcadfe39463c721598fafd6455a037452ed3d05caab3fea41864b1d5ad8",
+  "file_count": 222,
+  "all_files_rehashed_at_report": true,
+  "source_http": 0,
+  "production_db": false,
+  "browser": false,
+  "cloud": false,
+  "source_data": "Synthetic business records only; no research receipt promoted into a baseline.",
+  "independent_executions": {
+    "verify-goodshort-quality": {
+      "passed": 13,
+      "checks": 13,
+      "exit_code": 0,
+      "source_http": 0,
+      "receipt": "standard-checks/verify-goodshort-quality.json"
+    },
+    "verify-goodshort-api": {
+      "passed": 11,
+      "checks": 11,
+      "exit_code": 0,
+      "source_http": 0,
+      "receipt": "standard-checks/verify-goodshort-api.json"
+    },
+    "verify-durable": {
+      "passed": 29,
+      "checks": 29,
+      "exit_code": 0,
+      "source_http": 0,
+      "receipt": "standard-checks/verify-durable.json"
+    }
+  },
+  "original_counterexamples": {
+    "earlier_valid_threshold": "pass: unchanged assertions and business sequence",
+    "returning_work": "pass: unchanged assertions and business sequence"
+  },
+  "new_checks": {
+    "passed": 3,
+    "total": 3,
+    "receipt": "independent-page-context-backup.json"
+  },
+  "inherited": [
+    {
+      "file": "app/lib/bounded-kv.mjs",
+      "sha256": "21f3ee2231d7ee1790e9be261afc30c480818a1c5ebfac47591e169c0480e9dc",
+      "evidence": "../r2/r2逐项独立复核.json and R1 same-source checks",
+      "retested_in_r4": false
+    },
+    {
+      "file": "app/lib/projection-integrity.mjs",
+      "sha256": "d730513d4fecf255ac0b66ac2abf3fe797685a36725209d5befd4a86ebdf5ebf",
+      "evidence": "../r2/r2逐项独立复核.json and R1 same-source checks",
+      "retested_in_r4": false
+    },
+    {
+      "file": "app/lib/owned-store.mjs",
+      "sha256": "75b71df75b71d2d2239fd988e7d05b2f164520c7fdfa0bd309578d53447846cc",
+      "evidence": "../r2/r2逐项独立复核.json and R1 same-source checks",
+      "retested_in_r4": false
+    },
+    {
+      "file": "scripts/data-backup.mjs",
+      "sha256": "0b19b95f5d769d49676560cb0015326b264ee0ba69f90c0ef4dc1e5972867a3e",
+      "evidence": "../r2/r2逐项独立复核.json and R1 same-source checks",
+      "retested_in_r4": false
+    },
+    {
+      "file": "app/lib/content-classification.mjs",
+      "sha256": "57f66ba7d039a81b57abb0729c2c424dce4c3e1a14e1d7cf283a1d403b1cc87e",
+      "evidence": "../r2/r2逐项独立复核.json and R1 same-source checks",
+      "retested_in_r4": false
+    },
+    {
+      "file": "app/lib/content-classification-registry.mjs",
+      "sha256": "c1881171cc3403d03396043ed6a9b73d5330340192d1b3a326786b24e9c6bd39",
+      "evidence": "../r2/r2逐项独立复核.json and R1 same-source checks",
+      "retested_in_r4": false
+    }
+  ],
+  "items": [
+    {
+      "id": "E1",
+      "item": "冻结输入与继承边界",
+      "status": "通过",
+      "evidence": [
+        "freeze-verification.json"
+      ],
+      "conclusion": "R4 manifest SHA和222文件长度/SHA全部匹配；相对R2只有6个文件变化。bounded-kv、projection-integrity、owned-store、backup及AI两模块SHA均未变。",
+      "remaining_difference": "无；只证明当前冻结及证据可继承范围。"
+    },
+    {
+      "id": "E2",
+      "item": "GoodShort正常API读取/固定页组/声明范围/归档闭包",
+      "status": "通过（离线工程范围）",
+      "evidence": [
+        "standard-checks/verify-goodshort-api.json",
+        "standard-checks/verify-durable.json"
+      ],
+      "conclusion": "由本搭档实际运行API11和durable29，全部exit0；来源HTTP为0。计数原值、精度和语义保留；公开查询完整不被称为平台全集。",
+      "remaining_difference": "无工程实质差异；不把合成输入当实际官方来源长期可用证据。"
+    },
+    {
+      "id": "E3",
+      "item": "质量前值撤回、继承撤回与逐作品完整历史回溯",
+      "status": "通过（原P2闭合）",
+      "evidence": [
+        "older-valid-threshold-replay-receipt.json",
+        "older-valid-threshold-reproduction.json",
+        "disappearing-work-reproduction.json",
+        "standard-checks/verify-goodshort-quality.json"
+      ],
+      "conclusion": "两条R2反例原业务和原断言不变，只替换R4 import后通过。80→100→excluded90→撤回100→70，及A80→最新集合无A→A70，均保存70原值并使用最近合法80排除比较；旧90仍保持排除，hour无伪基线。作者质量13项由本搭档实际执行全过。",
+      "remaining_difference": "无；质量阈值与真实时间窗口基线继续分开。"
+    },
+    {
+      "id": "E4",
+      "item": "当页缺失ID、固定context、已读页及引用裁剪",
+      "status": "通过（定向独立范围）",
+      "evidence": [
+        "independent-page-context-backup.json"
+      ],
+      "conclusion": "真实engine/SQLite回放将returning work放到第3页，pass起点context无该作品；较晚meta已有200时，partial恢复仍回查固定context之前的80；旧第1页完整对象未变。另用纯catalog I/O模型让20000备用refs+12当页refs超限，裁掉未使用refs后保留全部24真实fixture ID，封存refs无cohort外条目。错误context/页外ref均拒绝归档。",
+      "remaining_difference": "无；20000压力仅是合成协议模型，不称真实源规模或实际源采集。"
+    },
+    {
+      "id": "E5",
+      "item": "partial/封存备份恢复与引用闭包",
+      "status": "通过（实际隔离SQLite）",
+      "evidence": [
+        "independent-page-context-backup.json",
+        "standard-checks/verify-goodshort-api.json"
+      ],
+      "conclusion": "新混合ref分支的partial备份、恢复、继续采集和最终封存备份/恢复实际完成；hash/页组/当前观测/质量值/历史一致，恢复自动关闭。既有坏闭包拒绝和旧编码兼容沿用同SHA证据。",
+      "remaining_difference": "无工程差异；不代表另一电脑部署或关闭Codex运行实测。"
+    },
+    {
+      "id": "E6",
+      "item": "最终CAS、owner/no-owner、精确trigger、失权及403/429保旧",
+      "status": "通过（继承有效隔离证据）",
+      "evidence": [
+        "../r2/independent-publication-boundaries.json",
+        "../r2/publication-trigger-definition-recheck.json",
+        "standard-checks/verify-goodshort-quality.json",
+        "standard-checks/verify-goodshort-api.json"
+      ],
+      "conclusion": "关键实现相对R2同SHA，继承已通过独立注入证据；R4质量/API脚本再次覆盖触发器缺失、无owner最终CAS和拒绝来源保旧。新回溯没有更改这些SQL策略。",
+      "remaining_difference": "无工程实质差异；实际D1/云端未验证，不能声称云端通过。"
+    },
+    {
+      "id": "E7",
+      "item": "AI四轴/整cohort分类/空registry",
+      "status": "通过（实现范围）",
+      "evidence": [
+        "Inherited identical AI component SHA",
+        "R1 whole independent review",
+        "../r2/r2逐项独立复核.json"
+      ],
+      "conclusion": "两个AI模块同SHA，继承r2组件及整站有效证据；先分类全cohort再取前20，unknown不能混入主榜。当前registry仍为空。",
+      "remaining_difference": "无工程差异；真实合格作品来源未完成，见R1。"
+    },
+    {
+      "id": "E8",
+      "item": "默认AI类型、空态、历史当前分类提示、CSV",
+      "status": "通过（既有执行函数/代码范围）",
+      "evidence": [
+        "R1/r2 actual CSV function receipts",
+        "app/OwnedDashboard.tsx unchanged since r2"
+      ],
+      "conclusion": "UI文件与R2同SHA，继承默认、内容范围缓存key、空态和CSV31列实际函数检查；历史分类按当前证据、计数按所选历史说明保留。",
+      "remaining_difference": "无代码范围差异；本搭档未做浏览器端到端。"
+    },
+    {
+      "id": "R1",
+      "item": "真实AI真人竖屏叙事来源及Top20/原片",
+      "status": "未通过",
+      "evidence": [
+        "Empty production classification registry",
+        "Prior bounded source research"
+      ],
+      "conclusion": "没有足够已绑定workID、AI制作声明、真人画面、竖屏正片画幅、叙事范围、计数与入口的真实生产数据。工程门禁通过不能替代此项。",
+      "remaining_difference": "无；与主侧都应保留未完成状态。"
+    },
+    {
+      "id": "R2",
+      "item": "八平台完整候选与完整Top20",
+      "status": "未通过",
+      "evidence": [
+        "Existing explicit source scopes/disabled sources"
+      ],
+      "conclusion": "当前各源声明范围和未接入源限制保留；有20行不证明全平台完整。",
+      "remaining_difference": "无；本轮不扩展来源。"
+    },
+    {
+      "id": "R3",
+      "item": "真实AI主榜最近1h",
+      "status": "条件待验",
+      "evidence": [
+        "No real AI cohort or real elapsed-window collection in this review"
+      ],
+      "conclusion": "合成时间、普通剧旧观测与质量前值不得当真实AI主榜小时验收。",
+      "remaining_difference": "无；不发布。"
+    },
+    {
+      "id": "R4",
+      "item": "真实AI主榜24h",
+      "status": "条件待验",
+      "evidence": [
+        "No real24h AI cohort evidence"
+      ],
+      "conclusion": "真实24h覆盖、两时点计数/时钟和合格集合尚未验收。",
+      "remaining_difference": "无。"
+    },
+    {
+      "id": "R5",
+      "item": "真实AI主榜168h",
+      "status": "条件待验",
+      "evidence": [
+        "No real168h AI cohort evidence"
+      ],
+      "conclusion": "真实168h持续观测与完整集合尚未验收，mock不作替代。",
+      "remaining_difference": "无。"
+    },
+    {
+      "id": "R6",
+      "item": "持续云端计划/免费配额/生产运行",
+      "status": "条件待验",
+      "evidence": [
+        "No cloud deployment or production job access"
+      ],
+      "conclusion": "当前不发布；SQLite和strict-binding通过不等于D1云端/CPU/额度或持续计划已通过。",
+      "remaining_difference": "无。"
+    },
+    {
+      "id": "R7",
+      "item": "关闭Codex仍常驻与另一电脑完整部署",
+      "status": "条件待验",
+      "evidence": [
+        "No actual Codex shutdown or second-machine test"
+      ],
+      "conclusion": "纯Node结构、便携运行包和备份恢复的已有证据不替代真正关闭Codex或跨机验收。",
+      "remaining_difference": "无。"
+    },
+    {
+      "id": "C1",
+      "item": "逐项共识及本版收尾暂停",
+      "status": "结论一致",
+      "evidence": [
+        "AGENTS/GOAL current rule",
+        "Parent current task"
+      ],
+      "conclusion": "与主侧所列每项实质结论一致，未保留影响本次有界工程收尾的分歧；不统计总通过率或9/10。允许主侧完成已授权的保存/私库上传，随后暂停；不发布、不进入下一来源轮。",
+      "remaining_difference": "上传/平台保存应由主侧执行并单独回读，本报告不声称已完成这些外部动作。"
+    }
+  ],
+  "remaining_p1_p2_in_reviewed_scope": [],
+  "original_r2_failure_evidence_preserved": true,
+  "aggregate_consensus_score": null,
+  "consensus_policy": "Each item is a substantive conclusion compared separately; no aggregate pass count or invented textual percentage.",
+  "conclusion": "R4 closes the two observed GoodShort quality-reference P2 examples and passes the bounded engineering delta. Real product-target items remain individually unpassed/pending. Save and already-authorized private upload may finish, then pause; no deployment or new source round."
+}

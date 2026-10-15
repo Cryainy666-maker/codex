@@ -1,0 +1,40 @@
+{
+  "checks": 8,
+  "passed": 8,
+  "input_kind": "sanitized actual captures replayed offline, not a claim that GoodShort live page3 currently succeeds",
+  "source_network_requests": 0,
+  "results": [
+    {
+      "name": "actual sanitized third pages extend bounded normal pagination without inventing live availability",
+      "passed": true
+    },
+    {
+      "name": "a third page with a wrong identity or without an observed preceding link is rejected",
+      "passed": true
+    },
+    {
+      "name": "TOP primary JSON has 200 distinct identities and exactly matches the visible first-page order",
+      "passed": true
+    },
+    {
+      "name": "a DOM order mismatch cannot masquerade as a complete primary TOP list",
+      "passed": true
+    },
+    {
+      "name": "homepage-only candidates stay out of ranking and overlap retains the original alternate count",
+      "passed": true
+    },
+    {
+      "name": "NetShort collector records the actual document read time before strict v7 capture",
+      "passed": true
+    },
+    {
+      "name": "actual sanitized GoodShort detail raw fields use their own clock and independent semantic channel",
+      "passed": true
+    },
+    {
+      "name": "actual sanitized DramaBox detail fields never inherit catalog display values or homepage capture clocks",
+      "passed": true
+    }
+  ]
+}

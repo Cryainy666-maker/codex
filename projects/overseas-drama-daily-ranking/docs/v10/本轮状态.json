@@ -1,0 +1,122 @@
+{
+  "version": 10,
+  "source_commit": "e414fe5436b92d16c2ab65aab8d1f206bc2f086a",
+  "saved_version": "appgprj_6acf0f9c68148191ba3b4880ce370176~appgver_17d778266670819182bd74740ff5197e",
+  "deployed": false,
+  "source_files": 222,
+  "main_regressions": {
+    "checks": 187,
+    "passed": 187,
+    "suites": [
+      {
+        "suite": "owned",
+        "checks": 26,
+        "passed": 26,
+        "evidence": "r2-verify-owned.json",
+        "inheritance": "Valid earlier v10 result inherited only for unchanged affected scope"
+      },
+      {
+        "suite": "platforms",
+        "checks": 24,
+        "passed": 24,
+        "evidence": "verify-platforms.json",
+        "inheritance": "Valid earlier v10 result inherited only for unchanged affected scope"
+      },
+      {
+        "suite": "depth",
+        "checks": 19,
+        "passed": 19,
+        "evidence": "verify-depth.json",
+        "inheritance": "Valid earlier v10 result inherited only for unchanged affected scope"
+      },
+      {
+        "suite": "write-boundaries",
+        "checks": 9,
+        "passed": 9,
+        "evidence": "r2-verify-write-boundaries.json",
+        "inheritance": "Valid earlier v10 result inherited only for unchanged affected scope"
+      },
+      {
+        "suite": "source-depth",
+        "checks": 8,
+        "passed": 8,
+        "evidence": "verify-source-depth.json",
+        "inheritance": "Valid earlier v10 result inherited only for unchanged affected scope"
+      },
+      {
+        "suite": "storage-v9",
+        "checks": 11,
+        "passed": 11,
+        "evidence": "r2-verify-storage-v9.json",
+        "inheritance": "Valid earlier v10 result inherited only for unchanged affected scope"
+      },
+      {
+        "suite": "goal-core",
+        "checks": 23,
+        "passed": 23,
+        "evidence": "goal-core-final.json",
+        "inheritance": "Valid earlier v10 result inherited only for unchanged affected scope"
+      },
+      {
+        "suite": "durable",
+        "checks": 29,
+        "passed": 29,
+        "evidence": "r4-verify-durable.json",
+        "inheritance": "Final affected integration tests"
+      },
+      {
+        "suite": "durable-capacity",
+        "checks": 6,
+        "passed": 6,
+        "evidence": "capacity-final.json",
+        "inheritance": "Valid earlier v10 result inherited only for unchanged affected scope"
+      },
+      {
+        "suite": "goodshort-api",
+        "checks": 11,
+        "passed": 11,
+        "evidence": "r4-verify-goodshort-api.json",
+        "inheritance": "Final affected integration tests"
+      },
+      {
+        "suite": "ai-portrait",
+        "checks": 8,
+        "passed": 8,
+        "evidence": "verify-ai-portrait.json",
+        "inheritance": "Valid earlier v10 result inherited only for unchanged affected scope"
+      },
+      {
+        "suite": "goodshort-quality",
+        "checks": 13,
+        "passed": 13,
+        "evidence": "r4-verify-goodshort-quality.json",
+        "inheritance": "Final affected integration tests"
+      }
+    ]
+  },
+  "classification_registry_records": 0,
+  "real_ai_growth_source_enabled": false,
+  "full_goal_complete": false,
+  "pause_after_save_and_github_readback": true,
+  "limits": [
+    "真实AI真人竖屏来源尚未接通",
+    "八平台完整AI增长Top20尚未完成",
+    "真实合格AI的小时、日、周窗口待验",
+    "他人电脑和关闭Codex后常驻待验",
+    "本机与云端数据各自积累，当前不发布"
+  ],
+  "controls": {
+    "mobile_paused": true,
+    "paid_services": false,
+    "old_third_party_updates": false,
+    "access_changed": false
+  },
+  "runtime_package_verification": {
+    "checks": 9,
+    "passed": 9,
+    "same_machine_isolation": true,
+    "another_computer_verified": false
+  },
+  "source_zip_export": "git -c core.autocrlf=false archive; canonical bytes verified separately",
+  "development_status": "Pause immediately after authorized GitHub upload and readback, at explicit user request; no next round"
+}
