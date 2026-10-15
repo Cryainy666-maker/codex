@@ -1,0 +1,105 @@
+{
+  "kind": "GitHub-readonly-upload-preflight",
+  "checked_at_utc": "2026-10-15 00:21:00 UTC",
+  "connector": "GitHub",
+  "repository": {
+    "full_name": "Cryainy666-maker/codex",
+    "visibility": "private",
+    "default_branch": "main",
+    "archived": false
+  },
+  "main_ref": {
+    "ref": "refs/heads/main",
+    "sha": "080d851ceb89e1c355655bf5428d2a030bde72f0",
+    "sha_rechecked_after_tree_reads": "080d851ceb89e1c355655bf5428d2a030bde72f0",
+    "unchanged_during_preflight": true,
+    "matches_supplied_previous_sha": true
+  },
+  "commit": {
+    "sha": "080d851ceb89e1c355655bf5428d2a030bde72f0",
+    "tree_sha": "7bb37e0cc97e65c46eba9bbef8242aaeaf95a162",
+    "parents": [
+      "81f4dea303e121f0b62001ff3c455e6aaf92feed"
+    ]
+  },
+  "root_entries": [
+    {
+      "path": "README.md",
+      "type": "blob",
+      "sha": "6da3a343a9975624c90d76425ccbc5306b179aba"
+    },
+    {
+      "path": "projects",
+      "type": "tree",
+      "sha": "7b492446a6cf3e8a4fd188c1f2cc04648e0ebf82"
+    }
+  ],
+  "projects_tree_sha": "7b492446a6cf3e8a4fd188c1f2cc04648e0ebf82",
+  "existing_project_directories": [
+    {
+      "path": "projects/overseas-drama-daily-ranking",
+      "tree_sha": "820cb025a05ad3f5fcd8090ab1f23fee762f644f"
+    }
+  ],
+  "target_project": {
+    "path": "projects/overseas-drama-daily-ranking",
+    "exists": true,
+    "tree_sha": "820cb025a05ad3f5fcd8090ab1f23fee762f644f",
+    "top_level_entry_count": 42,
+    "top_level_directories": [
+      ".openai",
+      "app",
+      "build",
+      "components",
+      "db",
+      "docs",
+      "drizzle",
+      "examples",
+      "hooks",
+      "lib",
+      "public",
+      "scripts",
+      "standalone",
+      "testdata",
+      "third-party",
+      "vendor"
+    ],
+    "top_level_files": [
+      ".gitattributes",
+      ".gitignore",
+      ".npmrc",
+      "AGENTS.md",
+      "GOAL.md",
+      "LICENSE",
+      "RANKINGS-UPDATE.md",
+      "README.md",
+      "THIRD-PARTY.md",
+      "cloudflare-env.d.ts",
+      "components.json",
+      "design-qa.md",
+      "drizzle.config.ts",
+      "eslint.config.mjs",
+      "next.config.ts",
+      "package-lock.json",
+      "package.json",
+      "postcss.config.mjs",
+      "tsconfig.json",
+      "vite.config.ts",
+      "vite.local.config.mjs",
+      "先读我_本地使用.txt",
+      "启动本地版.cmd",
+      "启动本地运行版.cmd",
+      "备份本地数据.cmd",
+      "版本与文件核对.json"
+    ]
+  },
+  "write_boundary": {
+    "upload_executed": false,
+    "external_mutations": 0,
+    "allowed_upload_prefix": "projects/overseas-drama-daily-ranking/",
+    "preserve_all_other_paths": true,
+    "final_engineering_gate_evaluated_here": false,
+    "re_read_current_main_before_actual_upload": true,
+    "require_expected_sha_for_ref_update": true
+  }
+}

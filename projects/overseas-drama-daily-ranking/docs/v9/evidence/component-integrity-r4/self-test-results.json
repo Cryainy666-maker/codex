@@ -1,0 +1,238 @@
+{
+  "kind": "component-author-isolated-node-sqlite-self-test",
+  "independent_review": false,
+  "network_used": false,
+  "production_db_used": false,
+  "d1_cloud_verified": false,
+  "node": "v24.19.0",
+  "generated_at": "2026-10-15T00:03:48.331Z",
+  "total": 29,
+  "passed": 29,
+  "failed": 0,
+  "elapsed_ms": 5480.32,
+  "checks": [
+    {
+      "name": "helper identity, formal/cache/progress classes and namespace validation",
+      "passed": true,
+      "ms": 0.7
+    },
+    {
+      "name": "fresh install, every availability read is readonly, matching ensure preserves headers and latches",
+      "passed": true,
+      "ms": 44.29
+    },
+    {
+      "name": "all generated trigger, availability and repair LIKE/GLOB patterns are literal and shorter than 50 bytes",
+      "passed": true,
+      "ms": 29.69,
+      "detail": {
+        "statements": 15,
+        "pattern_occurrences": 1599,
+        "max_pattern_bytes": 24,
+        "unique_patterns": [
+          "*[^a-f0-9]*",
+          "*[^a-z]*",
+          "own:catalog-pass-batch:*",
+          "own:catalog-pass-row:*",
+          "own:catalog-pass:*",
+          "own:catalog:*",
+          "own:chunk-owner9:*",
+          "own:chunk9:*",
+          "own:clock-index:*",
+          "own:content-index:*",
+          "own:content:*",
+          "own:count-index:*",
+          "own:discovery-pass:*",
+          "own:evidence-set:*",
+          "own:evidence:*",
+          "own:invalid:*",
+          "own:meta:*",
+          "own:observation-range:*",
+          "own:observation:*",
+          "own:observations:*",
+          "own:projection-build:*",
+          "own:projection:*",
+          "own:snapshot:*",
+          "own:view:*",
+          "owned_projection_*"
+        ]
+      }
+    },
+    {
+      "name": "dropped or changed trigger returns false without GET repair; explicit repair clears only headers and build latches",
+      "passed": true,
+      "ms": 145.64
+    },
+    {
+      "name": "unknown owned trigger fails closed; unrelated audit trigger does not hide matching definitions",
+      "passed": true,
+      "ms": 27.75
+    },
+    {
+      "name": "all existing formal roots UPDATE and DELETE advance one key-derived epoch without header or latch",
+      "passed": true,
+      "ms": 541.55
+    },
+    {
+      "name": "root no-op, same-platform rename, cross-platform rename and formal/progress transitions deduplicate correctly",
+      "passed": true,
+      "ms": 130.88
+    },
+    {
+      "name": "new observation/invalid/meta always signal; other new roots only signal when header or build latch exists",
+      "passed": true,
+      "ms": 783.76
+    },
+    {
+      "name": "INSERT OR IGNORE formal roots is not mistaken for an actual INSERT",
+      "passed": true,
+      "ms": 698.44
+    },
+    {
+      "name": "INSERT OR REPLACE root invalidates with recursive triggers OFF and ON while a build is active",
+      "passed": true,
+      "ms": 123.45
+    },
+    {
+      "name": "first-ever live chunk REPLACE with recursive triggers ON cannot collide with an epoch rowid",
+      "passed": true,
+      "ms": 38.9
+    },
+    {
+      "name": "real codec formal live chunks INSERT/UPDATE/DELETE persist epochs without headers; stale chunk keys do not signal",
+      "passed": true,
+      "ms": 240.7,
+      "detail": {
+        "encoded_live_keys": 9
+      }
+    },
+    {
+      "name": "chunk key rename signals OLD and NEW live owners, once per platform",
+      "passed": true,
+      "ms": 100.78
+    },
+    {
+      "name": "cache maps, views and live chunks invalidate headers while never incrementing formal epochs",
+      "passed": true,
+      "ms": 254.66
+    },
+    {
+      "name": "progress owner maps and chunks do not dirty projection state",
+      "passed": true,
+      "ms": 95.79
+    },
+    {
+      "name": "large discovery-pass archive is formal while legacy large catalog-pass-row remains progress under the strict binding",
+      "passed": true,
+      "ms": 437.24,
+      "detail": {
+        "synthetic_candidates": 3000,
+        "archive_logical_bytes": 132139,
+        "archive_chunks": 7,
+        "legacy_progress_chunks": 13,
+        "strict_rejected_limits": {},
+        "cloud_verified": false
+      }
+    },
+    {
+      "name": "formal owner UPDATE/DELETE and key rename signal OLD plus NEW platforms with no header",
+      "passed": true,
+      "ms": 57.23
+    },
+    {
+      "name": "owner-map REPLACE cannot lose the old formal owner when recursive triggers are OFF",
+      "passed": true,
+      "ms": 178.6
+    },
+    {
+      "name": "identical owner-map REPLACE with recursive triggers ON also preallocates the first epoch safely",
+      "passed": true,
+      "ms": 46.34
+    },
+    {
+      "name": "owner conflict IGNORE is conservatively invalidated; UPSERT can advance twice but does not leave stale headers",
+      "passed": true,
+      "ms": 92.24,
+      "detail": {
+        "changed_upsert_epoch_steps": 2
+      }
+    },
+    {
+      "name": "bad owner-map JSON, classification, cross-namespace live keys and fake platforms reject atomically",
+      "passed": true,
+      "ms": 98.9
+    },
+    {
+      "name": "preexisting corrupt owner cannot throw a JSON exception or poison another platform; referenced edits fail closed",
+      "passed": true,
+      "ms": 117.74
+    },
+    {
+      "name": "malformed formal JSON still invalidates its key platform; malformed platform keys reject",
+      "passed": true,
+      "ms": 92.65
+    },
+    {
+      "name": "revision values are JSON safe integers; malformed/exhausted epochs abort the whole source statement",
+      "passed": true,
+      "ms": 373.11
+    },
+    {
+      "name": "multirow write rolls back all source/epoch/header changes if one platform epoch is invalid",
+      "passed": true,
+      "ms": 78.13
+    },
+    {
+      "name": "explicit trigger repair is atomic and retryable after a staged DDL failure",
+      "passed": true,
+      "ms": 70.56
+    },
+    {
+      "name": "3000 cold content INSERTs do not blanket-increment epochs; a running build activates the next INSERT",
+      "passed": true,
+      "ms": 182.86,
+      "detail": {
+        "rows": 3001,
+        "node_sqlite_ms": 163.4
+      }
+    },
+    {
+      "name": "epoch plus build latch prevents publishing a projection after an unseen formal edit",
+      "passed": true,
+      "ms": 54.36
+    },
+    {
+      "name": "real file-backed SQLite retains epochs and definitions across close/reopen",
+      "passed": true,
+      "ms": 52.11
+    }
+  ],
+  "details": {
+    "trigger_sql_bytes": [
+      {
+        "name": "owned_projection_before_insert_v9",
+        "bytes": 72822
+      },
+      {
+        "name": "owned_projection_before_update_v9",
+        "bytes": 30650
+      },
+      {
+        "name": "owned_projection_before_delete_v9",
+        "bytes": 15347
+      },
+      {
+        "name": "owned_projection_update_v9",
+        "bytes": 60889
+      },
+      {
+        "name": "owned_projection_delete_v9",
+        "bytes": 30761
+      },
+      {
+        "name": "owned_projection_insert_v9",
+        "bytes": 32341
+      }
+    ]
+  }
+}

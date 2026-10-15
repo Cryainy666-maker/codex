@@ -51,14 +51,24 @@ export function validatePassRow(value,pass,id){
  if(!value||value.version!==8||value.pass_id!==pass.measurement.id||value.row?.id!==id||identity(value.row)!==id||value.row.platform!==pass.platform||value.row.counter.semantic_version!==pass.platform+'.viewCount.work-detail-public-v1'||value.row.counter.precision!=='public_integer'||safeInteger(value.row.counter.value)===null||!Number.isFinite(Date.parse(value.row.source_read_at))||value.row.source_read_at!==value.row.source_read_trace?.response_completed_at)throw new Error('持久采集行引用或字段身份无效');
  return value.row;
 }
-export async function reserveSourceRequest(store,job,at,limits=SOURCE_BUDGET){
+export const STAGE_GROUP_SIZE=64;
+export function stageGroupKey(platform,measurement,index){return 'own:catalog-pass-batch:'+platform+':'+measurement.id+':'+String(Math.floor(index/STAGE_GROUP_SIZE)).padStart(5,'0');}
+export async function validateStageGroup(value,pass,groupIndex){
+ const m=pass.measurement,core=value?{version:value.version,platform:value.platform,pass_id:value.pass_id,scope_hash:value.scope_hash,group_index:value.group_index,group_size:value.group_size,rows:value.rows}:null;
+ if(!core||value.version!==9||value.platform!==pass.platform||value.pass_id!==m.id||value.scope_hash!==m.scope_hash||value.group_index!==groupIndex||value.group_size!==STAGE_GROUP_SIZE||!value.rows||Array.isArray(value.rows)||value.hash!==await durableHash(core))throw new Error('持久采集分组身份、范围或哈希无效');
+ const allowed=new Set(m.ids.slice(groupIndex*STAGE_GROUP_SIZE,(groupIndex+1)*STAGE_GROUP_SIZE));
+ for(const [id,row] of Object.entries(value.rows)){if(!allowed.has(id))throw new Error('持久采集分组含范围外身份');validatePassRow(row,pass,id);if(row.hash!==await durableHash(row.row))throw new Error('持久采集分组行哈希无效');}
+ return value;
+}
+export async function reserveSourceRequest(store,job,at,limits=SOURCE_BUDGET,reserveCount=1){
+ if(!Number.isSafeInteger(reserveCount)||reserveCount<1||reserveCount>8)throw new Error('来源请求预留数量无效');
  const key='own:source-budget:'+job.platform,previous=await store.get(key),hour=Math.floor(at/3600000),day=Math.floor((at+8*3600000)/86400000),h=previous?.hour===hour?previous.hour_count:0,d=previous?.day===day?previous.day_count:0;
  let blockedUntil=previous?.blocked_until;
  if(previous?.restriction_schema!==1){const meta=await store.get('own:meta:'+job.platform),status=Number(meta?.last_error?.match(/HTTP (403|429)/)?.[1]),time=Date.parse(meta?.last_attempt_at);if(status&&Number.isFinite(time))blockedUntil=iso(time+(status===403?30:15)*60000);}
  if(blockedUntil&&Date.parse(blockedUntil)>at){const value={...previous,version:8,platform:job.platform,restriction_schema:1,blocked_until:blockedUntil,updated_at:iso(at)};await store.statement(key,value,false,job,at).run();const e=new Error('官网暂时拒绝或限制读取，采集已停止并保存进度');e.budget_until=blockedUntil;e.wait_reason='source_restricted';throw e;}
  if(h>=limits.hour||d>=limits.day){const e=new Error('公开来源请求预算已用尽；保留进度，等待下一时段');e.budget_until=iso(h>=limits.hour?(hour+1)*3600000:(day+1)*86400000-8*3600000);throw e;}
- const value={version:8,platform:job.platform,hour,day,hour_count:h+1,day_count:d+1,hour_limit:limits.hour,day_limit:limits.day,restriction_schema:1,blocked_until:null,updated_at:iso(at)},result=await store.statement(key,value,false,job,at).run();
- if(result.meta?.changes===0)throw new Error('来源请求写入权失效，未启动网络读取');return value;
+ const granted=Math.min(reserveCount,limits.hour-h,limits.day-d),value={version:8,platform:job.platform,hour,day,hour_count:h+granted,day_count:d+granted,hour_limit:limits.hour,day_limit:limits.day,accounting:'conservative_reserved_upper_bound',restriction_schema:1,blocked_until:null,updated_at:iso(at)},result=await store.statement(key,value,false,job,at).run();
+ if(result.meta?.changes===0)throw new Error('来源请求写入权失效，未启动网络读取');return {...value,granted};
 }
 export async function restrictSource(store,job,error,at){
  if(![403,429].includes(error.http_status))return;
@@ -80,7 +90,13 @@ export async function collectDurableCatalog(platform,options={}){
  if(pass.measurement?.completed_at||pass.measurement&&clock()-Date.parse(pass.measurement.started_at)>DETAIL_SPAN_MS){if(!pass.measurement.archive_observation_id)pass.abandoned_measurements=[...(pass.abandoned_measurements||[]),{id:pass.measurement.id,started_at:pass.measurement.started_at,cursor:pass.measurement.cursor,scope_count:pass.measurement.ids.length,reason:'超过20分钟或未封存的旧暂存批次',ended_at:iso(clock())}].slice(-20);pass.measurement=null;}
  pass.generation=crypto.randomUUID();delete pass.last_error;delete pass.budget_until;
  await io.save(pass,[],oldGeneration);
- async function save(records=[]){await io.save(pass,records,pass.generation);}
+ const stageGroups=new Map(),dirtyGroups=new Set();
+ async function stageGroup(index){const key=stageGroupKey(platform,pass.measurement,index);if(stageGroups.has(key))return stageGroups.get(key);const pending=(async()=>{const stored=await io.read(key),groupIndex=Math.floor(index/STAGE_GROUP_SIZE);return stored?validateStageGroup(stored,pass,groupIndex):{version:9,platform,pass_id:pass.measurement.id,scope_hash:pass.measurement.scope_hash,group_index:groupIndex,group_size:STAGE_GROUP_SIZE,rows:{}};})();stageGroups.set(key,pending);return pending;}
+ async function save(records=[]){
+  const grouped=[];
+  for(const key of dirtyGroups){const value=await stageGroups.get(key),{hash,...core}=value;value.hash=await durableHash(core);grouped.push({key,value});}
+  await io.save(pass,[...records,...grouped],pass.generation);dirtyGroups.clear();
+ }
  async function checkpoint(){await save();const error=new Error('官方完整范围正在分段采集');error.durable_checkpoint=passSummary(pass);throw error;}
  async function read(url){await io.heartbeat();return readOfficialRecord(url,{...options,timeout:8000});}
  try{
@@ -101,22 +117,27 @@ export async function collectDurableCatalog(platform,options={}){
    if(d.complete){const evidence={version:8,platform,id:d.id,discovery:structuredClone(d)},value={...evidence,hash:await durableHash(evidence)};await save([{key:'own:discovery-pass:'+platform+':'+d.id,value,ignore:true}]);}else await save();
    await (options.sleeper||((ms)=>new Promise(resolve=>setTimeout(resolve,ms))))(150);
   }
-  if(!pass.measurement){const ids=pass.discovery.seen_ids.slice().sort();pass.measurement={id:crypto.randomUUID(),started_at:iso(clock()),ids,cursor:0,scope_hash:await durableHash(ids)};await save();}
+  if(!pass.measurement){const ids=pass.discovery.seen_ids.slice().sort();pass.measurement={id:crypto.randomUUID(),started_at:iso(clock()),ids,cursor:0,scope_hash:await durableHash(ids),stage_encoding:'row-groups-v1',stage_group_size:STAGE_GROUP_SIZE};await save();}
   const m=pass.measurement;
+  if(m.stage_encoding!==undefined&&(m.stage_encoding!=='row-groups-v1'||m.stage_group_size!==STAGE_GROUP_SIZE))throw new Error('未知持久采集分组编码');
   while(m.cursor<m.ids.length){
    if(clock()-start+10000>budget)await checkpoint();
    if(clock()-Date.parse(m.started_at)>DETAIL_SPAN_MS)throw new Error('全量字段读取跨度超过20分钟；下轮重读，不合并为同步小时榜');
-   const slice=m.ids.slice(m.cursor,m.cursor+4),records=[],outcomes=await Promise.allSettled(slice.map(async id=>{
-    const rowKey='own:catalog-pass-row:'+platform+':'+m.id+':'+id,existing=await io.read(rowKey);
+   const cursor=m.cursor,slice=m.ids.slice(cursor,cursor+4),records=[],outcomes=await Promise.allSettled(slice.map(async(id,offset)=>{
+    const rowKey='own:catalog-pass-row:'+platform+':'+m.id+':'+id,grouped=m.stage_encoding==='row-groups-v1',group=grouped?await stageGroup(cursor+offset):null,existing=grouped?group.rows[id]:await io.read(rowKey);
     if(existing){const row=validatePassRow(existing,pass,id);if(existing.hash!==await durableHash(row))throw new Error('持久采集行内容哈希不符');return row;}
-    const row=parseDetail(platform,pass.registry[id],await read(pass.registry[id].candidate_url));records.push({key:rowKey,value:{version:8,pass_id:m.id,hash:await durableHash(row),row}});return row;
+    const row=parseDetail(platform,pass.registry[id],await read(pass.registry[id].candidate_url)),value={version:8,pass_id:m.id,hash:await durableHash(row),row};
+    if(grouped){group.rows[id]=value;dirtyGroups.add(stageGroupKey(platform,m,cursor+offset));}else records.push({key:rowKey,value});return row;
    }));
    const firstFailure=outcomes.findIndex(r=>r.status==='rejected');m.cursor+=firstFailure<0?slice.length:firstFailure;
-   await save(records);
+   if(records.length||firstFailure>=0||m.cursor===m.ids.length||m.cursor%STAGE_GROUP_SIZE===0)await save(records);
    if(firstFailure>=0)throw outcomes[firstFailure].reason;
    await (options.sleeper||((ms)=>new Promise(resolve=>setTimeout(resolve,ms))))(400);
   }
-  const rows=[];for(const id of m.ids){const value=await io.read('own:catalog-pass-row:'+platform+':'+m.id+':'+id),row=validatePassRow(value,pass,id);if(value.hash!==await durableHash(row))throw new Error('持久采集行内容哈希不符');rows.push(row);}
+  await save();
+  const stageKeys=m.stage_encoding==='row-groups-v1'?[...new Set(m.ids.map((id,index)=>stageGroupKey(platform,m,index)))]:m.ids.map(id=>'own:catalog-pass-row:'+platform+':'+m.id+':'+id),staged=io.readMany?await io.readMany(stageKeys):new Map(await Promise.all(stageKeys.map(async key=>[key,await io.read(key)])));
+  if(m.stage_encoding==='row-groups-v1')for(let i=0;i<stageKeys.length;i++)await validateStageGroup(staged.get(stageKeys[i]),pass,i);
+  const rows=[];for(let index=0;index<m.ids.length;index++){const id=m.ids[index],value=m.stage_encoding==='row-groups-v1'?staged.get(stageGroupKey(platform,m,index)).rows[id]:staged.get(stageKeys[index]),row=validatePassRow(value,pass,id);if(value.hash!==await durableHash(row))throw new Error('持久采集行内容哈希不符');rows.push(row);}
   if(rows.length<20)throw new Error('公开完整范围不足20个有效计数；保留成功版');
   const rowTimes=rows.map(r=>Date.parse(r.source_read_at)),span=Math.max(...rowTimes)-Math.min(...rowTimes);if(span>DETAIL_SPAN_MS)throw new Error('真实全量读取跨度超限，不发布完整小时榜');
   m.completed_at=iso(clock());await save();

@@ -1,0 +1,134 @@
+{
+  "kind": "Local Miniflare D1 R2 DDL minimal reproduction, not cloud",
+  "component_SHA256": "86a26287fb0eb5f44ecd8068656d5442fb82f3f76ccf53c74b80565fdc19ebbf",
+  "triggers": [
+    {
+      "name": "owned_projection_before_insert_v9",
+      "SQL_bytes": 68950,
+      "accepted": false,
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR"
+    },
+    {
+      "name": "owned_projection_before_update_v9",
+      "SQL_bytes": 29022,
+      "accepted": true
+    },
+    {
+      "name": "owned_projection_before_delete_v9",
+      "SQL_bytes": 14533,
+      "accepted": true
+    },
+    {
+      "name": "owned_projection_update_v9",
+      "SQL_bytes": 57647,
+      "accepted": false,
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR"
+    },
+    {
+      "name": "owned_projection_delete_v9",
+      "SQL_bytes": 29172,
+      "accepted": true
+    },
+    {
+      "name": "owned_projection_insert_v9",
+      "SQL_bytes": 30752,
+      "accepted": true
+    }
+  ],
+  "compound": [
+    {
+      "terms": 2,
+      "accepted": true,
+      "rows": 2
+    },
+    {
+      "terms": 4,
+      "accepted": true,
+      "rows": 4
+    },
+    {
+      "terms": 5,
+      "accepted": true,
+      "rows": 5
+    },
+    {
+      "terms": 6,
+      "accepted": false,
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR"
+    },
+    {
+      "terms": 8,
+      "accepted": false,
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR"
+    },
+    {
+      "terms": 9,
+      "accepted": false,
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR"
+    },
+    {
+      "terms": 10,
+      "accepted": false,
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR"
+    },
+    {
+      "terms": 11,
+      "accepted": false,
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR"
+    },
+    {
+      "terms": 15,
+      "accepted": false,
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR"
+    },
+    {
+      "terms": 20,
+      "accepted": false,
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR"
+    },
+    {
+      "terms": 30,
+      "accepted": false,
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR"
+    }
+  ],
+  "parameters_without_expression_depth": [
+    {
+      "count": 100,
+      "accepted": true,
+      "columns": 100
+    },
+    {
+      "count": 101,
+      "accepted": false,
+      "message": "D1_ERROR: too many SQL variables at offset 897: SQLITE_ERROR"
+    }
+  ],
+  "raw_input_value_bytes": [
+    {
+      "bytes": 2000000,
+      "accepted": true
+    },
+    {
+      "bytes": 2000001,
+      "accepted": true
+    },
+    {
+      "bytes": 2097151,
+      "accepted": true
+    },
+    {
+      "bytes": 2097152,
+      "accepted": true
+    },
+    {
+      "bytes": 2097153,
+      "accepted": true
+    },
+    {
+      "bytes": 2200000,
+      "accepted": false,
+      "message": "D1_ERROR: string or blob too big: SQLITE_TOOBIG"
+    }
+  ]
+}

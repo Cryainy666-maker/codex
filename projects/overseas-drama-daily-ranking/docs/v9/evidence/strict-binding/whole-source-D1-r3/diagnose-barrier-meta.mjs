@@ -1,0 +1,17 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+const root=path.dirname(fileURLToPath(import.meta.url)),source=path.join(root,'..','..','source-review-r3-1');process.env.TEMP=path.join(root,'runtime-temp');process.env.TMP=process.env.TEMP;
+const {ensureProjectionIntegrity}=await import(pathToFileURL(path.join(source,'app/lib/projection-integrity.mjs')).href),{Miniflare}=await import('file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/website/node_modules/miniflare/dist/src/index.js');
+const mf=new Miniflare({rootPath:root,modules:true,script:'export default {fetch(){return new Response("local diagnostic");}};',compatibilityDate:'2026-05-15',d1Databases:{DB:'independent-whole-r3-3000',MIN:'independent-barrier-minimal'},d1Persist:path.join(root,'miniflare-whole-r3-db'),cachePersist:false,kvPersist:false});
+let report;
+try{
+ const b=await mf.getD1Database('DB'),metaRow=await b.prepare("SELECT value FROM ranking_state WHERE key='own:meta:dramabox'").first(),meta=metaRow?JSON.parse(metaRow.value):null;
+ const controls={meta,observation_roots:(await b.prepare("SELECT count(*) AS n FROM ranking_state WHERE key LIKE 'own:observation:dramabox:%'").first()).n,snapshot_roots:(await b.prepare("SELECT count(*) AS n FROM ranking_state WHERE key LIKE 'own:snapshot:dramabox:%'").first()).n,projection_headers:(await b.prepare("SELECT count(*) AS n FROM ranking_state WHERE key='own:projection:dramabox'").first()).n,revision:(await b.prepare("SELECT value FROM ranking_state WHERE key='own:projection-revision:dramabox'").first())?.value??null};
+ const m=await mf.getD1Database('MIN');await m.prepare('DROP TABLE IF EXISTS ranking_state').run();await m.prepare('CREATE TABLE ranking_state(key TEXT PRIMARY KEY,value TEXT NOT NULL)').run();await ensureProjectionIntegrity(m);
+ const plain=await m.prepare('INSERT INTO ranking_state VALUES(?,?)').bind('independent:plain','1').run();
+ const formalInsert=await m.prepare('INSERT INTO ranking_state VALUES(?,?)').bind('own:meta:dramabox','{"platform":"dramabox","current_observation_id":"new-obs"}').run();
+ const formalUpdate=await m.prepare('UPDATE ranking_state SET value=? WHERE key=?').bind('{"platform":"dramabox","current_observation_id":"second-obs"}','own:meta:dramabox').run();
+ const denied=await m.prepare('INSERT INTO ranking_state(key,value) SELECT ?,? WHERE 0 ON CONFLICT(key) DO UPDATE SET value=excluded.value').bind('own:meta:dramabox','{"bad":true}').run();
+ report={kind:'Independent actual LOCAL D1 meta.changes and post-error pointer audit',source_manifest_SHA256:'e6c9a47f5edc1a763a04717b739e202df739e8b16599a652fa3a4ea05a6d793d',failed_capture_3000_after_error:controls,minimal_single_target_row_results:{unprotected_insert:plain.meta,protected_meta_insert:formalInsert.meta,protected_meta_update:formalUpdate.meta,guarded_INSERT_SELECT_WHERE0:denied.meta},conclusion:'D1 meta.changes includes trigger mutations; exact===1 check rejects successful protected root publication after the transaction committed. In this3000 run current meta/observation/snapshot already exist but projection never built.',real_DB:false,source_network_requests:0,cloud:false};
+}finally{await mf.dispose();if(report){await fs.writeFile(path.join(root,'d1-barrier-meta-minimal-reproduction.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report));}}

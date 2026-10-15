@@ -1,0 +1,51 @@
+{
+  "captured_at": "2026-10-15T00:12:36.449Z",
+  "source": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v9_云端有界存储_20261015\\source-review-r5-1",
+  "dest": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v9_云端有界存储_20261015\\plan-partner\\review-r5-1\\source",
+  "manifest_sha256": "a3434d91bf9262b23bce9da54fee34be0b9c8b2c1a58bc7c57a8fe22a26d7da5",
+  "verified_source_files": 210,
+  "changed": [
+    {
+      "path": "app/lib/bounded-kv.mjs",
+      "bytes": 10276,
+      "sha256": "7f1ed8a6b0d70283ddad3f723b58c35dc14af6930e50629a3b091120838604c1"
+    },
+    {
+      "path": "app/lib/owned-engine.mjs",
+      "bytes": 27520,
+      "sha256": "ec04b49db7e53ecaca13b09822e2adb6a2540e78ff179ffc2f12ecace5714664"
+    },
+    {
+      "path": "app/lib/owned-store.mjs",
+      "bytes": 59239,
+      "sha256": "64b257ca6c5a85b1b748ef494f48bac46ec5018c66e7b83e4a2cb1d292d0d440"
+    },
+    {
+      "path": "app/lib/projection-integrity.mjs",
+      "bytes": 14954,
+      "sha256": "6b8e665a753357e264197774513a302ad161b19159c373b8f257459a29eef4ca"
+    },
+    {
+      "path": "scripts/data-backup.mjs",
+      "bytes": 20223,
+      "sha256": "a5a26827e7a45ae8045ee2b9f8769d60d613530cd1ceda143ef2da51000b4a98"
+    },
+    {
+      "path": "scripts/verify-durable-capacity.mjs",
+      "bytes": 7890,
+      "sha256": "72d780095603125ae46efa285296d9a78c79f8413934451ec68fdb7e15e92a65"
+    },
+    {
+      "path": "scripts/verify-owned.mjs",
+      "bytes": 19059,
+      "sha256": "dba66b8e3bef277ccfdd0335dff4a671eaa8e4e1ad98acefd4b93756bf333bbf"
+    },
+    {
+      "path": "scripts/verify-write-boundaries.mjs",
+      "bytes": 7422,
+      "sha256": "9c49e8ff42d0845ca1991ba2d756631749963ed94a593f9d09b2349b6fd29546"
+    }
+  ],
+  "removed": [],
+  "scope": "frozen read/copy only; no source execution or production DB/network/browser/cloud access"
+}

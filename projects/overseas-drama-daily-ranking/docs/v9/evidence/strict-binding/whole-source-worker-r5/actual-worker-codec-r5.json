@@ -1,0 +1,60 @@
+{
+  "kind": "Independent local workerd Worker codec execution, not Node+D1 proxy",
+  "source_manifest_SHA256": "a3434d91bf9262b23bce9da54fee34be0b9c8b2c1a58bc7c57a8fe22a26d7da5",
+  "copied_modules": [
+    {
+      "path": "app/lib/bounded-json.mjs",
+      "sha256": "2d0eb9caceaa6332537454b1650e7cd15eaa7c175ddc6b2dd696d648712aec92",
+      "bytes": 11268
+    },
+    {
+      "path": "app/lib/bounded-json-core.mjs",
+      "sha256": "f39f94e65c183007c8abccc75d5adc137a62ed61e140906ee04dacb490fbc075",
+      "bytes": 14586
+    }
+  ],
+  "miniflare": "4.20260515.0",
+  "node_used_only_as_launcher": "v24.19.0",
+  "no_nodejs_compat_flag": true,
+  "actual_loopback_HTTP": true,
+  "response": {
+    "status": 200,
+    "body": {
+      "passed": true,
+      "environment": {
+        "process_type": "undefined",
+        "Buffer_type": "undefined",
+        "crypto_subtle_digest": "function",
+        "CompressionStream_type": "function",
+        "DecompressionStream_type": "function",
+        "navigator_userAgent": "Cloudflare-Workers"
+      },
+      "execution": "Actual local workerd Worker ESModule, Web-only codec and core; not Node global or D1 proxy",
+      "cohort_count": 3000,
+      "logical_JSON_bytes": 9624528,
+      "input_SHA256": "b3460647dfc5704e89a7bcb361a944add7e2c3681def13a052287dc9c92fc347",
+      "decoded_SHA256": "b3460647dfc5704e89a7bcb361a944add7e2c3681def13a052287dc9c92fc347",
+      "physical_records": 206,
+      "gzip_leaf_count": 200,
+      "identity_leaf_count": 2,
+      "compressed_paths_actual": true,
+      "loadMany_calls": 7,
+      "max_loadMany_keys": 64,
+      "total_requested_keys": 206,
+      "max_physical_JSON_bytes": 48167,
+      "all_identity_counter_clock_entry_refs_equal": true,
+      "elapsed_Wall_ms": 733,
+      "external_source_requests": 0,
+      "cloud": false,
+      "cloud_CPU_budget_verified": false
+    }
+  },
+  "passed": true,
+  "no_D1_tests_repeated": true,
+  "source_network_requests": 0,
+  "real_DB": false,
+  "cloud_resources": false,
+  "cloud_CPU_or_free_plan_not_verified": true,
+  "script_SHA256": "524d928dd88dc3609326e501d7a9ec980310f71e1557bea2b5d4f6fc5e7bdfd8",
+  "worker_SHA256": "69427a64e2514fe39637bb88481f882c5b8764e8c1e6873ad358477dbfb4946b"
+}

@@ -1,0 +1,41 @@
+{
+  "captured_at": "2026-10-15T00:18:45.651Z",
+  "source": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v9_云端有界存储_20261015\\source-review-r6-1",
+  "dest": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v9_云端有界存储_20261015\\plan-partner\\review-r6-1\\source",
+  "manifest_sha256": "0511a0820ef9360bb4261eb7ac60c6c30517eb063c27e347e38550f0cc2e2b2a",
+  "verified_source_files": 210,
+  "changed": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 15222,
+      "sha256": "0a841b23896045189b0b6dfb8fa1d4046e7180f31d88a488596e130113a8ac3e"
+    },
+    {
+      "path": "GOAL.md",
+      "bytes": 3380,
+      "sha256": "73defd90ed32b868b535ec8d3ee35ca5ad650ff2d5e074d96b1b4cf5ec3810fe"
+    },
+    {
+      "path": "README.md",
+      "bytes": 12669,
+      "sha256": "e2b2a4836a9dec99853158d49a35787323156b3c185aea510ae4b934318a50f4"
+    },
+    {
+      "path": "app/lib/rankings.mjs",
+      "bytes": 28130,
+      "sha256": "fde67612b9eb42ac3d1501d6209f675c2a8b1353e56039edcffa247c28a49dda"
+    },
+    {
+      "path": "public/guide.html",
+      "bytes": 9070,
+      "sha256": "c8ea1daae47ec616c6484273a4c17546b3a0c83c6de0c444a2b9dbc575a1a496"
+    },
+    {
+      "path": "scripts/verify-write-boundaries.mjs",
+      "bytes": 8503,
+      "sha256": "de92a210c6d70354e05a5d9c02419e24182a11f334e3ddce5c68f2850d7030a0"
+    }
+  ],
+  "removed": [],
+  "scope": "frozen read/copy only; no source execution or production DB/network/browser/cloud access"
+}

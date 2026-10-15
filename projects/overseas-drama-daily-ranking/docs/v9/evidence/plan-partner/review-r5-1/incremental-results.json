@@ -1,0 +1,133 @@
+{
+  "created_at": "2026-10-15T00:15:37.270Z",
+  "freeze_manifest_sha256": "a3434d91bf9262b23bce9da54fee34be0b9c8b2c1a58bc7c57a8fe22a26d7da5",
+  "checks": 12,
+  "passed": 11,
+  "results": [
+    {
+      "name": "old cache write failure now preserves completed capture and auditable warning",
+      "passed": true,
+      "evidence": {
+        "status": "completed",
+        "meta_status": "success",
+        "observed_at": "2026-10-15T06:00:05.300Z",
+        "warning": [
+          {
+            "phase": "write",
+            "code": "SYNTHETIC_CACHE_WRITE_FAILURE"
+          }
+        ],
+        "backoff": [
+          {
+            "key": "own:source-backoff:dramabox",
+            "value": "{\"consecutive_failures\":0,\"next_retry_at\":null,\"last_success_at\":\"2026-10-15T06:00:05.300Z\"}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "catalog maintenance cleanup failure cannot reverse committed success",
+      "passed": true,
+      "evidence": {
+        "warning": [
+          {
+            "phase": "catalog_prune",
+            "code": "OPTIONAL_CLEANUP_UNAVAILABLE"
+          }
+        ],
+        "status": "completed"
+      }
+    },
+    {
+      "name": "latch cleanup failure is an auditable warning without covering success",
+      "passed": true,
+      "evidence": {
+        "status": "completed",
+        "projection_ready": true,
+        "warning": [
+          {
+            "phase": "cleanup",
+            "code": "SYNTHETIC_LATCH_CLEANUP"
+          }
+        ]
+      }
+    },
+    {
+      "name": "all cold GETs and rejected POSTs remain zero-write and do not install triggers",
+      "passed": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n404 !== 200\n\n    at file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/plan-partner/review-r5-1/incremental-probes.mjs:33:317\n    at async check (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/plan-partner/review-r5-1/incremental-probes.mjs:17:50)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/plan-partner/review-r5-1/incremental-probes.mjs:31:1"
+    },
+    {
+      "name": "missing discovery archive invalidates default cache and full fallback rejects",
+      "passed": true,
+      "evidence": {
+        "default_error": "观测发现范围归档身份、哈希或作品集合不一致",
+        "fallback_error": "观测发现范围归档身份、哈希或作品集合不一致",
+        "formal_pointer_preserved": true
+      }
+    },
+    {
+      "name": "corrupt physical discovery root cannot be hidden by cache",
+      "passed": true,
+      "evidence": {
+        "default_error": "bounded-json: root hash mismatch",
+        "fallback_error": "bounded-json: root hash mismatch",
+        "formal_pointer_preserved": true
+      }
+    },
+    {
+      "name": "missing discovery chunk invalidates header and rejects complete version",
+      "passed": true,
+      "evidence": {
+        "default_error": "bounded-json: missing chunk own:chunk9:bace68d95de39283fc0d56b23c263a1587e0aaf3f2772dfea96ff41635915f5c:leaf:3d2fd9f6920fd58bb0995687d7fdd9002b74f65aab0a7666cfc0ea3c70e9618e",
+        "fallback_error": "bounded-json: missing chunk own:chunk9:bace68d95de39283fc0d56b23c263a1587e0aaf3f2772dfea96ff41635915f5c:leaf:3d2fd9f6920fd58bb0995687d7fdd9002b74f65aab0a7666cfc0ea3c70e9618e",
+        "formal_pointer_preserved": true
+      }
+    },
+    {
+      "name": "self-consistent archive hash with changed exact scope is rejected",
+      "passed": true,
+      "evidence": {
+        "default_error": "观测发现范围归档身份、哈希或作品集合不一致",
+        "fallback_error": "观测发现范围归档身份、哈希或作品集合不一致",
+        "formal_pointer_preserved": true
+      }
+    },
+    {
+      "name": "changed observation scope version cannot use old derived rows",
+      "passed": true,
+      "evidence": {
+        "default_error": "观测发现范围归档身份、哈希或作品集合不一致",
+        "fallback_error": "观测发现范围归档身份、哈希或作品集合不一致",
+        "formal_pointer_preserved": true
+      }
+    },
+    {
+      "name": "non-top-twenty corrupt formal content remains a hard failure",
+      "passed": true,
+      "evidence": {
+        "get_rejected": true,
+        "projection_build_formal_read_rejected": true
+      }
+    },
+    {
+      "name": "large discovery can register protected owner after kind fix",
+      "passed": true,
+      "evidence": {
+        "logical_bytes": 101473,
+        "protected_owner": true
+      }
+    },
+    {
+      "name": "trigger-inclusive changes model accepts positives and still rejects owner zero",
+      "passed": true,
+      "evidence": {
+        "positive_trigger_changes_accepted": true,
+        "zero_guard_rejected": true,
+        "not_actual_D1": true
+      }
+    }
+  ],
+  "scope": "isolated synthetic Node SQLite incremental review; not actual D1; no production DB/source requests/browser/cloud",
+  "network_requests": 0
+}

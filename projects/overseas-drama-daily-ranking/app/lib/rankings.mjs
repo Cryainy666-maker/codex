@@ -140,8 +140,24 @@ export async function authorizedWriter(request,access={}){
   return difference===0;
 }
 class Store{
-  constructor(binding){if(!binding)throw new Error('榜单数据库尚未就绪');this.db=binding;}
-  async get(key){const row=await this.db.prepare('SELECT value FROM ranking_state WHERE key=?').bind(key).first();return row?JSON.parse(row.value):null;}
+  constructor(binding,{readOnly=false}={}){if(!binding)throw new Error('榜单数据库尚未就绪');this.db=binding;this.readOnly=readOnly;this.bundledArchive=null;}
+  async usesBundledArchive(){
+    if(!this.readOnly)return false;
+    this.bundledArchive??=this.db.prepare("SELECT key FROM ranking_state WHERE key GLOB 'seed:*' OR key GLOB 'meta:*' OR key GLOB 'snapshot:*' OR key GLOB 'link:*' LIMIT 1").bind().first().then(row=>!row);
+    return this.bundledArchive;
+  }
+  async get(key){
+    if(!await this.usesBundledArchive()){const row=await this.db.prepare('SELECT value FROM ranking_state WHERE key=?').bind(key).first();return row?JSON.parse(row.value):null;}
+    // The retired archive can show the bundled historical evidence without
+    // turning a visitor's GET into a database initialization or a fresh read.
+    if(key==='plan')return {status:'retired',timezone:'Asia/Shanghai',time:null,automation_id:null};
+    if(key.startsWith('snapshot:'))return structuredClone(initial.snapshots.find(snapshot=>snapshot.id===key.slice('snapshot:'.length))||null);
+    if(key.startsWith('meta:')&&BOARDS.some(board=>key==='meta:'+board.id)){
+      const snapshots=initial.snapshots.filter(snapshot=>key==='meta:'+snapshot.board_id).map(snapshotMeta).sort((a,b)=>b.date.localeCompare(a.date)||b.captured_at.localeCompare(a.captured_at));
+      return {snapshots,current_snapshot_id:snapshots.find(snapshot=>snapshot.kind==='api')?.id||snapshots[0]?.id,last_read_at:snapshots.find(snapshot=>snapshot.kind==='api')?.captured_at||null,last_status:'historical',last_error:null};
+    }
+    return null;
+  }
   statement(key,value,ignore=false){return this.db.prepare('INSERT '+(ignore?'OR IGNORE ':'')+'INTO ranking_state (key,value) VALUES (?,?)'+(ignore?'':' ON CONFLICT(key) DO UPDATE SET value=excluded.value')).bind(key,JSON.stringify(value));}
   async set(key,value){return this.statement(key,value).run();}
   async seed(){
@@ -164,9 +180,11 @@ class Store{
     }
   }
   async withLinks(snapshot){
-    const keys=snapshot.rows.map(r=>'link:'+snapshot.board_id+':'+r.id),result=await this.db.prepare('SELECT key,value FROM ranking_state WHERE key IN ('+keys.map(()=>'?').join(',')+')').bind(...keys).all();
+    if(!snapshot)throw new Error('历史档案缺少所选快照，未使用初始记录补齐');
+    const bundled=await this.usesBundledArchive(),keys=snapshot.rows.map(r=>'link:'+snapshot.board_id+':'+r.id),result=bundled?{results:[]}:await this.db.prepare('SELECT key,value FROM ranking_state WHERE key IN ('+keys.map(()=>'?').join(',')+')').bind(...keys).all();
     const links=new Map(result.results.map(r=>[r.key,JSON.parse(r.value)]));
     const board=BOARDS.find(b=>b.id===snapshot.board_id);
+    if(bundled)for(const row of snapshot.rows){const key='link:'+board.id+':'+row.id,bundledLink=verifiedLinks.find(link=>link.board_id===board.id&&link.work_id===row.id&&link.original_title===row.original_title&&link.language===row.language);if(bundledLink)links.set(key,{...validateEntry(board,row,bundledLink),verified_at:null});}
     return {...snapshot,rows:snapshot.rows.map(row=>{const link=links.get('link:'+snapshot.board_id+':'+row.id),matches=link&&link.original_title===row.original_title&&link.language===row.language,fallback=nativeEntryUrl(board,row.entry_url);return {...row,entry_url:matches?link.url:fallback,entry_kind:matches?link.kind:fallback?(snapshot.board_id==='tiktok-play'?'platform_clip':'platform_episode'):null,entry_evidence:matches?link.evidence_url:fallback?snapshot.source_api:null,entry_verified_at:matches?link.verified_at:null};})};
   }
   async linkTodos(){
@@ -224,7 +242,7 @@ async function updateBoard(store,board,date,mode,options={}){
 }
 export async function handleRankingRequest(request,binding,options={}){
   try{
-    const url=new URL(request.url),path=url.pathname,store=new Store(binding);await store.seed();
+    const url=new URL(request.url),path=url.pathname,store=new Store(binding,{readOnly:request.method!=='POST'});
     const at=options.clock?options.clock():Date.now(),date=url.searchParams.get('date')||localDate(new Date(at));
     if(request.method==='POST'){
       if(!await authorizedWriter(request,options.access))return response({detail:'只有站长或授权的每日任务可以更新榜单'},403);
@@ -232,6 +250,7 @@ export async function handleRankingRequest(request,binding,options={}){
       if(request.headers.get('Sec-Fetch-Site')==='cross-site'||origin&&origin!==url.origin)return response({detail:'请通过本站或授权的日更任务操作'},403);
       const raw=await request.text();if(raw.length>4000)return response({detail:'请求过大'},413);
       let input;try{input=JSON.parse(raw);}catch{return response({detail:'提交内容无效'},400);}
+      await store.seed();
       if(path==='/api/plan'){
         if(Object.keys(input).some(k=>!['status','automation_id'].includes(k))||!['active','paused'].includes(input.status)||typeof input.automation_id!=='string'||input.automation_id.length>250)return response({detail:'日更计划登记无效'},400);
         await store.set('plan',{status:input.status,automation_id:input.automation_id,time:'13:10',timezone:'Asia/Shanghai'});

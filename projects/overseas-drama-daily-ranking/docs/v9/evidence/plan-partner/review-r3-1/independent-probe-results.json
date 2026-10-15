@@ -1,0 +1,54 @@
+{
+  "created_at": "2026-10-15T00:11:15.151Z",
+  "freeze_manifest_sha256": "e6c9a47f5edc1a763a04717b739e202df739e8b16599a652fa3a4ea05a6d793d",
+  "scope": "isolated in-memory synthetic fixture only; no production DB/source requests/browser/cloud",
+  "probes": [
+    {
+      "name": "missing_discovery_dependency_not_rejected",
+      "job_status": "completed",
+      "deleted": 1,
+      "header_survives": true,
+      "projected_rows": 20,
+      "projected_error": null,
+      "fallback_rows": 21,
+      "fallback_error": null,
+      "classification": "independently reproduced known parent closure gap; normal full source fixture then delete proof",
+      "network_requests": 0
+    },
+    {
+      "name": "bounded_discovery_pass_owner_kind_missing",
+      "logical_bytes": 101473,
+      "error": "projection invalid chunk owner",
+      "formal_root_present": false,
+      "classification": "independently reproduced known parent P1 without any source request",
+      "network_requests": 0
+    },
+    {
+      "name": "projection_write_failure_after_formal_commit",
+      "injected": 1,
+      "job_status": "failed",
+      "job_stage": "catalog",
+      "job_error": "SYNTHETIC_CACHE_WRITE_FAILURE",
+      "job_observed_at": null,
+      "formal_observation_count": 1,
+      "meta_last_status": "failed",
+      "meta_last_error": "SYNTHETIC_CACHE_WRITE_FAILURE",
+      "meta_current_observation_id": "cac7b768-9f39-48d7-a0e4-3517f9a21f56",
+      "meta_last_success_at": "2026-10-15T06:00:05.300Z",
+      "fallback_rows": 21,
+      "cache_header_present": false,
+      "source_requests": 26,
+      "network_requests": 0
+    },
+    {
+      "name": "cold_GET_initialization_readonly_boundary",
+      "response_status": 200,
+      "rows_after": 1270,
+      "trigger_count_after": 6,
+      "committed_direct_changes": 1265,
+      "committed_total_changes": 1280,
+      "scope": "pre-existing cold seed behavior now also installs v9 triggers; not presented as new v9 regression",
+      "network_requests": 0
+    }
+  ]
+}

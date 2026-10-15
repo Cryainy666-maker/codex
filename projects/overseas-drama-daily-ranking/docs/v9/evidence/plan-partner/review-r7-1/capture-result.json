@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-10-15T00:19:58.254Z",
+  "source": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v9_云端有界存储_20261015\\source-review-r7-1",
+  "dest": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v9_云端有界存储_20261015\\plan-partner\\review-r7-1\\source",
+  "manifest_sha256": "3083d4985c652718caf9d6d9128b29c1f34bfb5299e8c8dc37106ebf9a49908e",
+  "verified_source_files": 210,
+  "changed": [
+    {
+      "path": "app/lib/rankings.mjs",
+      "bytes": 28600,
+      "sha256": "bdd9e6f5d1300fe51770046763d8c73446d08affabc47a0d0f399203cdf3244b"
+    },
+    {
+      "path": "scripts/verify-write-boundaries.mjs",
+      "bytes": 9239,
+      "sha256": "aae36603e013dde26f7182cf05527d263a8461d703bc1261d1e9a8bc062813f8"
+    }
+  ],
+  "removed": [],
+  "scope": "frozen read/copy only; no source execution or production DB/network/browser/cloud access"
+}

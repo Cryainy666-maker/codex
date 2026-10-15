@@ -1,0 +1,22 @@
+{
+  "version": 9,
+  "at": "2026-10-15T00:24:15.819Z",
+  "url": "http://127.0.0.1:5198/",
+  "isolated_database": true,
+  "canonical_database_changed": false,
+  "seed_initialized_explicitly_before_preview": true,
+  "external_source_requests": 0,
+  "checks": {
+    "daily_missing_baseline_visible": true,
+    "cumulative_twenty_rows": true,
+    "twenty_official_episode_links_visible": true,
+    "analysis_has_verbatim_evidence_and_unknown_producer": true,
+    "weekly_waiting_baseline_visible": true,
+    "retired_archive_original_date_preserved": true,
+    "guide_v9_opened_from_real_link": true,
+    "error_logs_empty": true
+  },
+  "mobile_tested": false,
+  "actual_playback_tested": false,
+  "actual_cloud_tested": false
+}

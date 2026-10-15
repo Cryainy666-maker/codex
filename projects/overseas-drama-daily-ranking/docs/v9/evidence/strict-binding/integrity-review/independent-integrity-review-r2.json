@@ -1,0 +1,258 @@
+{
+  "kind": "Independent integrity R2 behavior on strict NodeSQLite and actual LOCAL Miniflare D1",
+  "component_SHA256": "86a26287fb0eb5f44ecd8068656d5442fb82f3f76ccf53c74b80565fdc19ebbf",
+  "manifest_SHA256": "34e5458958853fa5f8301ed2920941e4c0759827e0d70a4ec0097dd487d18770",
+  "Node": "v24.19.0",
+  "miniflare": "4.20260515.0",
+  "author_tests_counted": 0,
+  "source_network_requests": 0,
+  "real_DB_access": false,
+  "cloud_resources": false,
+  "tests": [
+    {
+      "engine": "native",
+      "name": "Formal UPDATE without header invalidates key platform, not contradictory body platform",
+      "status": "passed",
+      "without_header": true,
+      "key_platform_epoch": 2,
+      "body_platform_epoch": 0,
+      "elapsed_ms": 64.6081
+    },
+    {
+      "engine": "native",
+      "name": "Same-platform rename bumps once; cross-platform rename bumps both",
+      "status": "passed",
+      "same_platform_delta": 1,
+      "cross_old_delta": 1,
+      "cross_new_delta": 1,
+      "elapsed_ms": 62.89839999999998
+    },
+    {
+      "engine": "native",
+      "name": "REPLACE recursive OFF preserves OLD owner platform invalidation",
+      "status": "passed",
+      "recursive_triggers": false,
+      "old_and_new_protected_platforms_invalidated": true,
+      "old_owner_to_progress_invalidated": true,
+      "elapsed_ms": 115.74900000000002
+    },
+    {
+      "engine": "native",
+      "name": "REPLACE recursive ON preserves OLD owner platform invalidation",
+      "status": "passed",
+      "recursive_triggers": true,
+      "old_and_new_protected_platforms_invalidated": true,
+      "old_owner_to_progress_invalidated": true,
+      "elapsed_ms": 118.06670000000003
+    },
+    {
+      "engine": "native",
+      "name": "Latch existence protects INSERT/REPLACE even when expired or malformed and header absent",
+      "status": "passed",
+      "latch_body_not_trusted": true,
+      "INSERT_and_REPLACE_invalidated": true,
+      "elapsed_ms": 60.686800000000005
+    },
+    {
+      "engine": "native",
+      "name": "Live protected chunks invalidate without header; orphan keys remain inert",
+      "status": "passed",
+      "protected_live_mutations": 3,
+      "orphan_mutation_epoch_delta": 0,
+      "elapsed_ms": 90.22840000000002
+    },
+    {
+      "engine": "native",
+      "name": "Cache-owner live chunk mutation clears header without formal epoch increment",
+      "status": "passed",
+      "header_cleared": true,
+      "formal_epoch_delta": 0,
+      "elapsed_ms": 69.9502
+    },
+    {
+      "engine": "native",
+      "name": "Invalid mapping classification/platform/namespace and wrapped live_keys reject atomically",
+      "status": "passed",
+      "invalid_attempts": 5,
+      "owner_and_epoch_unchanged": true,
+      "elapsed_ms": 103.01089999999999
+    },
+    {
+      "engine": "native",
+      "name": "Availability is fresh read-only; explicit repair clears header+latch and preserves formal state",
+      "status": "passed",
+      "GET_checks": 3,
+      "GET_only_SELECT": true,
+      "repair_cleared_header_and_latch": true,
+      "formal_and_epoch_preserved": true,
+      "elapsed_ms": 83.22900000000004
+    },
+    {
+      "engine": "native",
+      "name": "Unknown definition blocks repair; missing-definition batch failure retains old latch and schema",
+      "status": "passed",
+      "unknown_not_overwritten": true,
+      "repair_failure_atomic": true,
+      "latch_and_header_retained": true,
+      "elapsed_ms": 59.61399999999992
+    },
+    {
+      "engine": "native",
+      "name": "Invalid/exhausted epoch aborts formal mutation rather than wrapping or deleting header",
+      "status": "passed",
+      "invalid_epoch_inputs": 4,
+      "formal_source_and_header_retained": true,
+      "elapsed_ms": 117.13389999999993
+    },
+    {
+      "engine": "d1",
+      "name": "Formal UPDATE without header invalidates key platform, not contradictory body platform",
+      "status": "failed",
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR",
+      "stack": "Error: D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:153:21\n    at async ensureProjectionIntegrity (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:158:16)\n    at async d1Factory (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:33:226)\n    at async check (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:46:105)\n    at async suite (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:49:2)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:123:2",
+      "elapsed_ms": 314.4086
+    },
+    {
+      "engine": "d1",
+      "name": "Same-platform rename bumps once; cross-platform rename bumps both",
+      "status": "failed",
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR",
+      "stack": "Error: D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:153:21\n    at async ensureProjectionIntegrity (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:158:16)\n    at async d1Factory (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:33:226)\n    at async check (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:46:105)\n    at async suite (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:55:2)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:123:2",
+      "elapsed_ms": 56.41880000000015
+    },
+    {
+      "engine": "d1",
+      "name": "REPLACE recursive OFF preserves OLD owner platform invalidation",
+      "status": "failed",
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR",
+      "stack": "Error: D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:153:21\n    at async ensureProjectionIntegrity (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:158:16)\n    at async d1Factory (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:33:226)\n    at async check (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:46:105)\n    at async suite (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:60:38)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:123:2",
+      "elapsed_ms": 51.65409999999997
+    },
+    {
+      "engine": "d1",
+      "name": "REPLACE recursive ON preserves OLD owner platform invalidation",
+      "status": "failed",
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR",
+      "stack": "Error: D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:153:21\n    at async ensureProjectionIntegrity (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:158:16)\n    at async d1Factory (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:33:226)\n    at async check (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:46:105)\n    at async suite (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:60:38)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:123:2",
+      "elapsed_ms": 48.71630000000005
+    },
+    {
+      "engine": "d1",
+      "name": "Latch existence protects INSERT/REPLACE even when expired or malformed and header absent",
+      "status": "failed",
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR",
+      "stack": "Error: D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:153:21\n    at async ensureProjectionIntegrity (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:158:16)\n    at async d1Factory (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:33:226)\n    at async check (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:46:105)\n    at async suite (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:69:2)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:123:2",
+      "elapsed_ms": 46.274400000000014
+    },
+    {
+      "engine": "d1",
+      "name": "Live protected chunks invalidate without header; orphan keys remain inert",
+      "status": "failed",
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR",
+      "stack": "Error: D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:153:21\n    at async ensureProjectionIntegrity (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:158:16)\n    at async d1Factory (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:33:226)\n    at async check (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:46:105)\n    at async suite (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:75:2)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:123:2",
+      "elapsed_ms": 45.4855
+    },
+    {
+      "engine": "d1",
+      "name": "Cache-owner live chunk mutation clears header without formal epoch increment",
+      "status": "failed",
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR",
+      "stack": "Error: D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:153:21\n    at async ensureProjectionIntegrity (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:158:16)\n    at async d1Factory (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:33:226)\n    at async check (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:46:105)\n    at async suite (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:83:2)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:123:2",
+      "elapsed_ms": 47.30970000000002
+    },
+    {
+      "engine": "d1",
+      "name": "Invalid mapping classification/platform/namespace and wrapped live_keys reject atomically",
+      "status": "failed",
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR",
+      "stack": "Error: D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:153:21\n    at async ensureProjectionIntegrity (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:158:16)\n    at async d1Factory (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:33:226)\n    at async check (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:46:105)\n    at async suite (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:87:2)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:123:2",
+      "elapsed_ms": 45.777900000000045
+    },
+    {
+      "engine": "d1",
+      "name": "Availability is fresh read-only; explicit repair clears header+latch and preserves formal state",
+      "status": "failed",
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR",
+      "stack": "Error: D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:153:21\n    at async ensureProjectionIntegrity (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:158:16)\n    at async d1Factory (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:33:226)\n    at async check (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:46:105)\n    at async suite (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:94:2)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:123:2",
+      "elapsed_ms": 46.33879999999999
+    },
+    {
+      "engine": "d1",
+      "name": "Unknown definition blocks repair; missing-definition batch failure retains old latch and schema",
+      "status": "failed",
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR",
+      "stack": "Error: D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:153:21\n    at async ensureProjectionIntegrity (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:158:16)\n    at async d1Factory (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:33:226)\n    at async check (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:46:105)\n    at async suite (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:103:2)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:123:2",
+      "elapsed_ms": 45.904199999999946
+    },
+    {
+      "engine": "d1",
+      "name": "Invalid/exhausted epoch aborts formal mutation rather than wrapping or deleting header",
+      "status": "failed",
+      "message": "D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR",
+      "stack": "Error: D1_ERROR: too many terms in compound SELECT: SQLITE_ERROR\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:153:21\n    at async ensureProjectionIntegrity (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/frozen-component/projection-integrity.mjs:158:16)\n    at async d1Factory (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:33:226)\n    at async check (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:46:105)\n    at async suite (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:110:2)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/integrity-review/verify-integrity-independent.mjs:123:2",
+      "elapsed_ms": 46.177400000000034
+    }
+  ],
+  "passed": 11,
+  "failed": 11,
+  "metrics": {
+    "native": {
+      "binding_calls": 185,
+      "application_SQL_statements": 342,
+      "max_SQL_bytes": 68950,
+      "max_bound_params": 12,
+      "max_parameter_payload_bytes": 230169,
+      "definition_GET_calls": 19
+    },
+    "d1": {
+      "binding_calls": 22,
+      "application_SQL_statements": 154,
+      "max_SQL_bytes": 68950,
+      "max_bound_params": 0,
+      "max_parameter_payload_bytes": 0,
+      "definition_GET_calls": 0
+    }
+  },
+  "actual_local_D1_limit_observations": [
+    {
+      "name": "100 actual local D1 bound parameters",
+      "accepted": true,
+      "value": 100
+    },
+    {
+      "name": "101 actual local D1 bound parameters",
+      "accepted": false,
+      "message": "D1_ERROR: Expression tree is too large (maximum depth 100): SQLITE_ERROR"
+    },
+    {
+      "name": "SQL100000 bytes actual local D1",
+      "accepted": true,
+      "bytes": 100000,
+      "value": 1
+    },
+    {
+      "name": "SQL100001 bytes actual local D1",
+      "accepted": false,
+      "message": "D1_ERROR: statement too long: SQLITE_TOOBIG"
+    },
+    {
+      "name": "GLOB51bytes actual local D1",
+      "accepted": false,
+      "message": "D1_ERROR: LIKE or GLOB pattern too complex: SQLITE_ERROR"
+    },
+    {
+      "name": "Unprotected raw input value 1990000B actual local D1",
+      "accepted": true,
+      "bytes": 1990000,
+      "success": true
+    },
+    {
+      "name": "Unprotected raw input value 2000001B actual local D1",
+      "accepted": true,
+      "bytes": 2000001,
+      "success": true
+    }
+  ],
+  "limits_boundary": "Local Miniflare is an actual local D1 binding/SQL dialect test. Acceptance of sizes/params above provider published limits means local simulator does not enforce that limit; strict wrapper is separate. No claim of cloud provider quota, billing, CPU, or sustained source collection.",
+  "script_sha256": "04294ba15f74a5625e297000a091b7dfb26385eb527c0d2fda00e64bd4b1c9cd"
+}

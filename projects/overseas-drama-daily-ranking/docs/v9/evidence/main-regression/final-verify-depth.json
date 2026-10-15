@@ -1,0 +1,84 @@
+{
+  "checks": 19,
+  "passed": 19,
+  "production_database_modified": false,
+  "synthetic_inputs": true,
+  "results": [
+    {
+      "name": "synopsis updates create independent immutable evidence while equal counters keep valid zero growth",
+      "passed": true
+    },
+    {
+      "name": "titles and genre tags alone never become plot judgments",
+      "passed": true
+    },
+    {
+      "name": "nonofficial prose cannot become an official analysis basis",
+      "passed": true
+    },
+    {
+      "name": "negative wording does not become an affirmative betrayal claim",
+      "passed": true
+    },
+    {
+      "name": "every rule finding quotes an exact substring of official prose",
+      "passed": true
+    },
+    {
+      "name": "duplicate secondary-source timestamps do not fabricate a new counter version",
+      "passed": true
+    },
+    {
+      "name": "discovery-only works cannot enter cumulative, change, search, CSV rows or rank candidate counts",
+      "passed": true
+    },
+    {
+      "name": "TOP source switches never use an old homepage count as an hourly baseline",
+      "passed": true
+    },
+    {
+      "name": "a discovery-only observation cannot become a baseline even with an identical metric version",
+      "passed": true
+    },
+    {
+      "name": "one canonical database lock rejects simultaneous server, collect or restore ownership",
+      "passed": true
+    },
+    {
+      "name": "offline backup is complete and cannot overwrite an existing target",
+      "passed": true
+    },
+    {
+      "name": "restore preserves an existing database and keeps exact historical counters and entry evidence",
+      "passed": true
+    },
+    {
+      "name": "corrupt backup or changed manifest cannot replace the target database",
+      "passed": true
+    },
+    {
+      "name": "restart revokes interrupted tokens, retains the job audit, and disables automation",
+      "passed": true
+    },
+    {
+      "name": "failure during final restore replacement rolls back the original target without changing records",
+      "passed": true
+    },
+    {
+      "name": "a backup with a wrong record-count manifest is refused before target replacement",
+      "passed": true
+    },
+    {
+      "name": "an existing foreign target is refused without renaming, installing or altering its records",
+      "passed": true
+    },
+    {
+      "name": "restoring into an empty directory is allowed and never needs a foreign target overwrite",
+      "passed": true
+    },
+    {
+      "name": "a concurrently created backup destination is atomically refused and its sentinel survives",
+      "passed": true
+    }
+  ]
+}

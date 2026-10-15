@@ -1,0 +1,21 @@
+{
+  "source_commit": "9327b87a80f5e3729d5a64106719598c0677792d",
+  "files": [
+    {
+      "file": "DramaPulse_v9_完整源码.zip",
+      "bytes": 5462021,
+      "sha256": "9710533e632e3c54dc1672e9d5959c6d5f7efd0d372ba1c124328290208eaac6"
+    },
+    {
+      "file": "DramaPulse_v9_Node24独立运行包.zip",
+      "bytes": 5147390,
+      "sha256": "80ffd979960a5d688491bcf096cafdaa1b82bc2bf712a5a4bd256f91f2bef2ff"
+    },
+    {
+      "file": "v9_待发布.tar",
+      "bytes": 5371217,
+      "sha256": "579e05c135eb2b80f3b9885889bf8371475cce4ddb8aecb360fd87ec57fd0c9e"
+    }
+  ],
+  "native_saved_archive_hash_is_separate": true
+}

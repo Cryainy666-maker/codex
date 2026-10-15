@@ -1,0 +1,76 @@
+{
+  "kind": "Independent actual LOCAL D1 meta.changes and post-error pointer audit",
+  "source_manifest_SHA256": "e6c9a47f5edc1a763a04717b739e202df739e8b16599a652fa3a4ea05a6d793d",
+  "failed_capture_3000_after_error": {
+    "meta": {
+      "platform": "dramabox",
+      "last_success_at": "2026-10-08T12:00:01.000Z",
+      "current_snapshot_id": "dramabox:58d75f1475da02b90141ebbc",
+      "current_observation_id": "04918bf5-35bc-400d-bf39-fe6b14d48f44",
+      "candidate_count": 3000,
+      "known_work_count": 3000,
+      "coverage": {
+        "kind": "offline_sizing_model",
+        "read_complete": true,
+        "candidate_count": 3000,
+        "declared_scope_count": 3000,
+        "declared_scope_complete": true,
+        "platform_catalogue_complete": false,
+        "public_directory_complete": false,
+        "field_span_seconds": 299.9
+      },
+      "last_status": "success",
+      "last_error": null
+    },
+    "observation_roots": 1,
+    "snapshot_roots": 1,
+    "projection_headers": 0,
+    "revision": "2"
+  },
+  "minimal_single_target_row_results": {
+    "unprotected_insert": {
+      "served_by": "miniflare.db",
+      "duration": 13,
+      "changes": 1,
+      "last_row_id": 1,
+      "changed_db": true,
+      "size_after": 249856,
+      "rows_read": 0,
+      "rows_written": 2
+    },
+    "protected_meta_insert": {
+      "served_by": "miniflare.db",
+      "duration": 1,
+      "changes": 3,
+      "last_row_id": 3,
+      "changed_db": true,
+      "size_after": 249856,
+      "rows_read": 10,
+      "rows_written": 5
+    },
+    "protected_meta_update": {
+      "served_by": "miniflare.db",
+      "duration": 17,
+      "changes": 2,
+      "last_row_id": 3,
+      "changed_db": true,
+      "size_after": 249856,
+      "rows_read": 8,
+      "rows_written": 2
+    },
+    "guarded_INSERT_SELECT_WHERE0": {
+      "served_by": "miniflare.db",
+      "duration": 13,
+      "changes": 0,
+      "last_row_id": 3,
+      "changed_db": false,
+      "size_after": 249856,
+      "rows_read": 1,
+      "rows_written": 0
+    }
+  },
+  "conclusion": "D1 meta.changes includes trigger mutations; exact===1 check rejects successful protected root publication after the transaction committed. In this3000 run current meta/observation/snapshot already exist but projection never built.",
+  "real_DB": false,
+  "source_network_requests": 0,
+  "cloud": false
+}

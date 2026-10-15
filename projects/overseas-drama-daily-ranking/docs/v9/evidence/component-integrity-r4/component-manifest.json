@@ -1,0 +1,79 @@
+{
+  "component": "projection-integrity-v9",
+  "revision": "R4",
+  "role": "component-author",
+  "generated_at": "2026-10-15T00:05:06.857Z",
+  "independent_review": false,
+  "d1_verified": false,
+  "d1_cloud_verified": false,
+  "total": 9,
+  "inputs": [
+    {
+      "path": "../component-integrity-r3/component-manifest.json",
+      "sha256": "48f28e91f105068c1c3a2b2c010749e499be31a7072943fa6552aa0362ed719e"
+    },
+    {
+      "path": "../component-integrity-r3/projection-integrity.mjs",
+      "sha256": "58bcf83484e9e61cee75dde81829e1f225ecf8df6b9ac323ab81a894eae5c418"
+    },
+    {
+      "path": "../component-codec/component-manifest.json",
+      "sha256": "92c4acdb06acdc9b4fe3961c3d6e830e8b193a40f3af39188181959ca9a196e3"
+    },
+    {
+      "path": "../strict-binding/strict-d1-binding.mjs",
+      "sha256": "2cc1cbf9d30d7a9835f3b413b67c6e87fc4734f855d0d9ff6d953d913b7225cc"
+    },
+    {
+      "path": "../durable-capacity-r3.json",
+      "sha256": "a132b70e9870fe7f4158469b2a3eaff3c9da3c966e583ddc705eb61f6acab0b8"
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 10188,
+      "sha256": "407a64f78103e2170962529b30b3ec71e890fc3e0deaf19099d305061bfc4a2d"
+    },
+    {
+      "path": "projection-integrity.mjs",
+      "bytes": 14954,
+      "sha256": "6b8e665a753357e264197774513a302ad161b19159c373b8f257459a29eef4ca"
+    },
+    {
+      "path": "r3-r4-structure-check.json",
+      "bytes": 1190,
+      "sha256": "bdd288298b58d1e081dfea605b7375ea38e7ad264bb3f150c932a9531019e66a"
+    },
+    {
+      "path": "r3-to-r4.diff",
+      "bytes": 2046,
+      "sha256": "2e32fa0f556f7a38b9dcaf9c6b643fea7732d4af6ef0b363546d7f4fcd861e6d"
+    },
+    {
+      "path": "self-test-results.json",
+      "bytes": 7037,
+      "sha256": "45ee96b4361b8b4408f15e8810397e4b243a8cf49358e7db9d7a0d3ddc1f8a72"
+    },
+    {
+      "path": "strict-test-results-r4.json",
+      "bytes": 7999,
+      "sha256": "1cf52f095a935fb99886cae969b4644938d2057506b5ee7bfc4c7d56e21b1924"
+    },
+    {
+      "path": "verify-projection-integrity.mjs",
+      "bytes": 34406,
+      "sha256": "6e18dc092bf119b4e2da7c0ce0af14a12926287342d5a9e0ac958ee90972a65d"
+    },
+    {
+      "path": "verify-r4-shape.mjs",
+      "bytes": 2537,
+      "sha256": "46d0deaa572ac181fc95c573e400eb4ff10c33a2c9038be713fd8b9beb79ab4a"
+    },
+    {
+      "path": "verify-strict-projection.mjs",
+      "bytes": 9260,
+      "sha256": "7a86a50ca3e669ad39a73d32f248f4d310a1658a8f771e34d4c4bd58c63da053"
+    }
+  ]
+}

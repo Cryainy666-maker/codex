@@ -1,0 +1,44 @@
+{
+  "kind": "component-author-R4-minimal-kind-additions",
+  "generated_at": "2026-10-15T00:04:56.077Z",
+  "r3_sha256": "58bcf83484e9e61cee75dde81829e1f225ecf8df6b9ac323ab81a894eae5c418",
+  "r4_sha256": "6b8e665a753357e264197774513a302ad161b19159c373b8f257459a29eef4ca",
+  "r3_unchanged": true,
+  "only_two_kind_list_additions": true,
+  "compound_wrappers_and_epoch_policies_unchanged": true,
+  "max_compound_terms": 4,
+  "rows": [
+    {
+      "name": "owned_projection_before_insert_v9",
+      "max_compound_terms": 4,
+      "sql_bytes": 72822
+    },
+    {
+      "name": "owned_projection_before_update_v9",
+      "max_compound_terms": 1,
+      "sql_bytes": 30650
+    },
+    {
+      "name": "owned_projection_before_delete_v9",
+      "max_compound_terms": 1,
+      "sql_bytes": 15347
+    },
+    {
+      "name": "owned_projection_update_v9",
+      "max_compound_terms": 4,
+      "sql_bytes": 60889
+    },
+    {
+      "name": "owned_projection_delete_v9",
+      "max_compound_terms": 4,
+      "sql_bytes": 30761
+    },
+    {
+      "name": "owned_projection_insert_v9",
+      "max_compound_terms": 4,
+      "sql_bytes": 32341
+    }
+  ],
+  "independent_review": false,
+  "d1_verified": false
+}

@@ -1,0 +1,1267 @@
+{
+  "kind": "Independent OFFLINE codec-component review; author19 tests excluded",
+  "scope": "Only copied frozen component and own strict binding; no v9 main source",
+  "runtime": "v24.19.0",
+  "source_network_requests": 0,
+  "production_DB": false,
+  "cloud_resources": false,
+  "author_manifest": {
+    "component": "bounded-json-v1",
+    "storage_version": 9,
+    "role": "component-author",
+    "generated_at": "2026-10-14T23:14:10.572Z",
+    "no_network": true,
+    "independent_review": false,
+    "total": 6,
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 8720,
+        "sha256": "fbcd982783a2e88099b78fc0ae96b65140940cfc894d6d57f3aa78bcd8882c96"
+      },
+      {
+        "path": "bounded-json-core.mjs",
+        "bytes": 14586,
+        "sha256": "f39f94e65c183007c8abccc75d5adc137a62ed61e140906ee04dacb490fbc075"
+      },
+      {
+        "path": "bounded-json-node.mjs",
+        "bytes": 2927,
+        "sha256": "aaaaf9817af43a31951521de049308943e36ecf5ab60721dc95e5a6663012692"
+      },
+      {
+        "path": "bounded-json.mjs",
+        "bytes": 11268,
+        "sha256": "2d0eb9caceaa6332537454b1650e7cd15eaa7c175ddc6b2dd696d648712aec92"
+      },
+      {
+        "path": "self-test-results.json",
+        "bytes": 4465,
+        "sha256": "385dcc9d580f081dc8ebda18fe5d3b54c0a98beda26aa223e20b79954e010ae1"
+      },
+      {
+        "path": "verify-codec.mjs",
+        "bytes": 18407,
+        "sha256": "dbd4c2b034cf3ba3ad2f289b152a4206b6469dff7b6948898e27fc0aa9de7cf3"
+      }
+    ]
+  },
+  "tests": [
+    {
+      "name": "Frozen copied modules match author manifest (not author tests)",
+      "status": "passed",
+      "checked": [
+        {
+          "path": "bounded-json-core.mjs",
+          "sha256": "f39f94e65c183007c8abccc75d5adc137a62ed61e140906ee04dacb490fbc075"
+        },
+        {
+          "path": "bounded-json.mjs",
+          "sha256": "2d0eb9caceaa6332537454b1650e7cd15eaa7c175ddc6b2dd696d648712aec92"
+        },
+        {
+          "path": "bounded-json-node.mjs",
+          "sha256": "aaaaf9817af43a31951521de049308943e36ecf5ab60721dc95e5a6663012692"
+        },
+        {
+          "path": "README.md",
+          "sha256": "fbcd982783a2e88099b78fc0ae96b65140940cfc894d6d57f3aa78bcd8882c96"
+        }
+      ],
+      "elapsed_ms": 2.4577000000000027
+    },
+    {
+      "name": "Legacy, forced protocol wrapping and JSON serialization semantics",
+      "status": "passed",
+      "legacy_preserved": true,
+      "logical_protocol_marker_wrapped": true,
+      "elapsed_ms": 14.7363
+    },
+    {
+      "name": "Odd Unicode properties/strings and distinct logical-key namespaces",
+      "status": "passed",
+      "logical_keys": 11,
+      "distinct_namespaces": 11,
+      "physical_records": 6,
+      "prototype_unchanged": true,
+      "elapsed_ms": 23.438100000000006
+    },
+    {
+      "name": "Valid gzip data roundtrips via async and sync paths",
+      "status": "passed",
+      "gzip_leaves": 2,
+      "physical_records": 6,
+      "elapsed_ms": 17.769199999999998
+    },
+    {
+      "name": "Exactly32MiB logical bytes encode/decode on both paths; larger legacy/new values refuse",
+      "status": "passed",
+      "accepted_logical_bytes": 33554432,
+      "rejected_logical_bytes": 33554433,
+      "unique_records": 7,
+      "max_physical_JSON_bytes": 65840,
+      "elapsed_ms": 1632.1672
+    },
+    {
+      "name": "JSON container depth64 accepts; depth65 refuses new and legacy inputs",
+      "status": "passed",
+      "accepted_depth": 64,
+      "rejected_depth": 65,
+      "elapsed_ms": 7.881200000000035
+    },
+    {
+      "name": "Root logical key/namespace/hash binding and selector-body disagreement reject",
+      "status": "passed",
+      "header_explicitly_not_body_verification": true,
+      "body_mismatch_refused": true,
+      "elapsed_ms": 1.9960000000000946
+    },
+    {
+      "name": "Missing chunk, cross namespace and physical corruption all reject",
+      "status": "passed",
+      "missing": true,
+      "cross_namespace": true,
+      "corruption": true,
+      "unknown_version": true,
+      "elapsed_ms": 6.913900000000012
+    },
+    {
+      "name": "Canonical JSON duplicate-property and invalid UTF8 bodies reject despite valid hashes",
+      "status": "passed",
+      "cryptographic_hashes_valid": true,
+      "ambiguous_or_invalid_body_rejected": true,
+      "elapsed_ms": 1.3592000000001008
+    },
+    {
+      "name": "Corrupt gzip and bounded decompression bomb reject on both runtimes",
+      "status": "passed",
+      "actual_bomb_bytes": 50000,
+      "declared_bomb_bytes": 1024,
+      "compressed_bytes": 86,
+      "actual_output_never_accepted": true,
+      "elapsed_ms": 4.17879999999991
+    },
+    {
+      "name": "Noncanonical base64 and unavailable Web gzip decoder refuse explicitly",
+      "status": "passed",
+      "noncanonical_base64_rejected": true,
+      "Web_decoder_restored": true,
+      "elapsed_ms": 0.7871000000000095
+    },
+    {
+      "name": "Oversized Merkle record graph refuses before missing leaf fetch",
+      "status": "passed",
+      "referenced_leaf_count": 32768,
+      "actual_loaded_branches": 111,
+      "unfetched_leaf_data": false,
+      "rejected_before_missing_leaf_reads": true,
+      "elapsed_ms": 276.7491
+    },
+    {
+      "name": "Deep Merkle path refuses at independent graph bound",
+      "status": "passed",
+      "path_depth": 258,
+      "allowed_path_depth": 256,
+      "elapsed_ms": 13.870699999999943
+    },
+    {
+      "name": "Structured32MiB >900keys: chunk SQL remains bounded; raw live_keys map explicitly refuses and keeps old root",
+      "status": "passed",
+      "logical_bytes": 33554432,
+      "physical_records": 1406,
+      "live_keys_count": 1406,
+      "raw_live_keys_map_bytes": 208813,
+      "raw_map_rejected": true,
+      "old_success_preserved": true,
+      "codec_callback_max_keys": 64,
+      "SQL_load_page_keys": 16,
+      "strict_metrics": {
+        "classification": "Offline Node SQLite application-SQL model; not D1 billing/CPU/network quotas",
+        "prepare_calls": 92,
+        "bind_calls": 1501,
+        "binding_calls": 116,
+        "binding_successes": 114,
+        "binding_failures": 2,
+        "batch_calls": 23,
+        "sql_statement_attempts": 1501,
+        "sql_statements_executed": 1501,
+        "sql_statements_completed": 1499,
+        "sql_statements_failed": 2,
+        "bound_parameters_total": 4290,
+        "max_bound_parameters": 64,
+        "max_sql_bytes": 178,
+        "returned_json_bytes": 45866764,
+        "produced_statement_result_bytes": 45865386,
+        "returned_rows": 1406,
+        "max_statement_result_bytes": 1030593,
+        "max_binding_result_bytes": 1030593,
+        "sqlite_executed_direct_changes": 1409,
+        "sqlite_executed_total_changes": 1409,
+        "sqlite_committed_direct_changes": 1408,
+        "sqlite_committed_total_changes": 1408,
+        "sqlite_rolled_back_direct_changes": 1,
+        "sqlite_rolled_back_total_changes": 1,
+        "administrative_sql": 234,
+        "measurement_sql": 3002,
+        "fault_injection_sql": 0,
+        "fault_injection_total_changes": 0,
+        "rejected_limits": {
+          "QUERY_RESULT_BYTES": 1,
+          "KV_VALUE_BYTES": 1
+        },
+        "sql_shapes": [
+          {
+            "sql": "INSERT INTO ranking_state(key,value) VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value",
+            "count": 1410
+          },
+          {
+            "sql": "SELECT key,value FROM ranking_state WHERE key IN (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            "count": 1
+          },
+          {
+            "sql": "SELECT key,value FROM ranking_state WHERE key IN (?)",
+            "count": 1
+          },
+          {
+            "sql": "SELECT key,value FROM ranking_state WHERE key IN (?,?,?,?)",
+            "count": 1
+          },
+          {
+            "sql": "SELECT key,value FROM ranking_state WHERE key IN (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            "count": 86
+          },
+          {
+            "sql": "SELECT key,value FROM ranking_state WHERE key IN (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            "count": 1
+          },
+          {
+            "sql": "SELECT key,value FROM ranking_state WHERE key IN (?,?,?,?,?,?,?,?,?,?,?,?)",
+            "count": 1
+          }
+        ],
+        "trace": [
+          {
+            "call": 1,
+            "index": 0,
+            "method": "run",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 2,
+            "index": 0,
+            "method": "run",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 0,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 1,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 2,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 3,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 4,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 5,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 6,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 7,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 8,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 9,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 10,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 11,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 12,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 13,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 14,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 15,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 16,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 17,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 18,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 19,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 20,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 21,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 22,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 23,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 24,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 25,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 26,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 27,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 28,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 29,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 30,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 31,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 32,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 33,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 34,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 35,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 36,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 37,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 38,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 39,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 40,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 41,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 42,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 43,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 44,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 45,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 46,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 47,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 48,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 49,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 50,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 51,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 52,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 53,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 54,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 55,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 56,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 57,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 58,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 59,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 60,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 61,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 62,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 3,
+            "index": 63,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 0,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 1,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 2,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 3,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 4,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 5,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 6,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 7,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 8,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 9,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 10,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 11,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 12,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 13,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 14,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 15,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 16,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 17,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 18,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 19,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 20,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 21,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 22,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 23,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 24,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 25,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 26,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 27,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 28,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 29,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 30,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 31,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 32,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          },
+          {
+            "call": 4,
+            "index": 33,
+            "method": "all",
+            "completed": true,
+            "sql_bytes": 100,
+            "params": 2,
+            "sqlite_direct_changes": 1,
+            "sqlite_total_changes": 1
+          }
+        ],
+        "limits": {
+          "newKVBytesExclusive": 131072,
+          "maxBindParams": 100,
+          "maxSQLBytes": 100000,
+          "maxQueryResultBytes": 2097152,
+          "maxBindingResultBytes": 2097152,
+          "maxLikePatternBytes": 50,
+          "traceLimit": 100,
+          "shapeLimit": 100
+        }
+      },
+      "elapsed_ms": 4418.849
+    }
+  ],
+  "passed": 14,
+  "failed": 0,
+  "findings": [],
+  "code_hash": "4163ffbcc628094b06b4144ec2cceef9d311ad3bcaf1cf5c015ae2bd67493409",
+  "integration_conditions": [
+    "PhysicalMany must bound query result bytes below2MiB even when codec requests64refs",
+    "Raw generic-map live_keys must stay below128KiB; explicit refusal and old success retention are acceptable; never encode the map to hide SQL references",
+    "Local Node tests are not D1/Workers/Sites/cloud acceptance"
+  ]
+}

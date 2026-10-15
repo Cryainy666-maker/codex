@@ -1,0 +1,148 @@
+{
+  "checks": 6,
+  "passed": 6,
+  "results": [
+    {
+      "name": "actual collector traverses 250 adjacent pages, resumes grouped staging and promotes all 3000 counters",
+      "passed": true,
+      "elapsed_ms": 68538.5793,
+      "evidence": {
+        "chunks": 7,
+        "source_requests": 3270,
+        "observed": 3000
+      }
+    },
+    {
+      "name": "first episode verification is a separate official URL per selected work and never a search fallback",
+      "passed": true,
+      "elapsed_ms": 11.809500000003027
+    },
+    {
+      "name": "manual next-hour capture preserves the complete cohort and supplies true per-work observed growth",
+      "passed": true,
+      "elapsed_ms": 29340.131200000003,
+      "evidence": {
+        "chunks": 6,
+        "new_source_requests": 3000,
+        "eligible": 3000
+      }
+    },
+    {
+      "name": "reserved request accounting remains a conservative upper bound within hour and day caps",
+      "passed": true,
+      "elapsed_ms": 0.7001000000018394,
+      "evidence": {
+        "hour_calls": 3000,
+        "hour_reserved": 3000,
+        "day_calls": 6270,
+        "day_reserved": 6272
+      }
+    },
+    {
+      "name": "changing a directory dependency outside the displayed twenty invalidates cached results and rejects the full version",
+      "passed": true,
+      "elapsed_ms": 1278.237300000008
+    },
+    {
+      "name": "completed temporary row groups are pruned while both immutable observation closures remain valid",
+      "passed": true,
+      "elapsed_ms": 2797.5246000000043,
+      "evidence": {
+        "records": 6508,
+        "storage_version": 9
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "phase": "first_full_collection",
+      "classification": "Offline Node SQLite application-SQL model; not D1 billing/CPU/network quotas",
+      "prepare_calls": 9030,
+      "bind_calls": 9030,
+      "binding_calls": 8229,
+      "binding_successes": 8229,
+      "binding_failures": 0,
+      "batch_calls": 644,
+      "sql_statement_attempts": 9030,
+      "sql_statements_executed": 9030,
+      "sql_statements_completed": 9030,
+      "sql_statements_failed": 0,
+      "bound_parameters_total": 49666,
+      "max_bound_parameters": 16,
+      "max_sql_bytes": 72822,
+      "returned_json_bytes": 126171945,
+      "produced_statement_result_bytes": 126169856,
+      "returned_rows": 38092,
+      "max_statement_result_bytes": 619569,
+      "max_binding_result_bytes": 619569,
+      "sqlite_executed_direct_changes": 12766,
+      "sqlite_executed_total_changes": 12769,
+      "sqlite_committed_direct_changes": 12766,
+      "sqlite_committed_total_changes": 12769,
+      "sqlite_rolled_back_direct_changes": 0,
+      "sqlite_rolled_back_total_changes": 0,
+      "administrative_sql": 16458,
+      "measurement_sql": 18060,
+      "fault_injection_sql": 0,
+      "fault_injection_total_changes": 0,
+      "rejected_limits": {},
+      "limits": {
+        "newKVBytesExclusive": 131072,
+        "maxBindParams": 100,
+        "maxSQLBytes": 100000,
+        "maxQueryResultBytes": 2097152,
+        "maxBindingResultBytes": 2097152,
+        "maxLikePatternBytes": 50,
+        "traceLimit": 100,
+        "shapeLimit": 100
+      }
+    },
+    {
+      "phase": "manual_next_hour",
+      "classification": "Offline Node SQLite application-SQL model; not D1 billing/CPU/network quotas",
+      "prepare_calls": 5479,
+      "bind_calls": 5479,
+      "binding_calls": 5044,
+      "binding_successes": 5044,
+      "binding_failures": 0,
+      "batch_calls": 146,
+      "sql_statement_attempts": 5479,
+      "sql_statements_executed": 5479,
+      "sql_statements_completed": 5479,
+      "sql_statements_failed": 0,
+      "bound_parameters_total": 32097,
+      "max_bound_parameters": 16,
+      "max_sql_bytes": 810,
+      "returned_json_bytes": 46582247,
+      "produced_statement_result_bytes": 46581520,
+      "returned_rows": 24506,
+      "max_statement_result_bytes": 619569,
+      "max_binding_result_bytes": 619569,
+      "sqlite_executed_direct_changes": 2323,
+      "sqlite_executed_total_changes": 2328,
+      "sqlite_committed_direct_changes": 2323,
+      "sqlite_committed_total_changes": 2328,
+      "sqlite_rolled_back_direct_changes": 0,
+      "sqlite_rolled_back_total_changes": 0,
+      "administrative_sql": 10088,
+      "measurement_sql": 10958,
+      "fault_injection_sql": 0,
+      "fault_injection_total_changes": 0,
+      "rejected_limits": {},
+      "limits": {
+        "newKVBytesExclusive": 131072,
+        "maxBindParams": 100,
+        "maxSQLBytes": 100000,
+        "maxQueryResultBytes": 2097152,
+        "maxBindingResultBytes": 2097152,
+        "maxLikePatternBytes": 50,
+        "traceLimit": 100,
+        "shapeLimit": 100
+      }
+    }
+  ],
+  "runDir": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\website\\data\\durable-capacity-verification\\run-V0eK2M",
+  "synthetic": true,
+  "network_requests": 0,
+  "actual_cloud_runtime_verified": false
+}

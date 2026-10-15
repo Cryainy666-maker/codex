@@ -1,0 +1,65 @@
+{
+  "kind": "R3 actual LOCAL Miniflare D1: independent individual DDL and first ensure",
+  "component_SHA256": "58bcf83484e9e61cee75dde81829e1f225ecf8df6b9ac323ab81a894eae5c418",
+  "triggers": [
+    {
+      "name": "owned_projection_before_insert_v9",
+      "SQL_bytes": 68998,
+      "accepted": true
+    },
+    {
+      "name": "owned_projection_before_update_v9",
+      "SQL_bytes": 29022,
+      "accepted": true
+    },
+    {
+      "name": "owned_projection_before_delete_v9",
+      "SQL_bytes": 14533,
+      "accepted": true
+    },
+    {
+      "name": "owned_projection_update_v9",
+      "SQL_bytes": 57711,
+      "accepted": true
+    },
+    {
+      "name": "owned_projection_delete_v9",
+      "SQL_bytes": 29172,
+      "accepted": true
+    },
+    {
+      "name": "owned_projection_insert_v9",
+      "SQL_bytes": 30752,
+      "accepted": true
+    }
+  ],
+  "first_ensure": {
+    "success": true,
+    "batch_results": 13,
+    "available": true,
+    "definitions": [
+      {
+        "name": "owned_projection_before_delete_v9"
+      },
+      {
+        "name": "owned_projection_before_insert_v9"
+      },
+      {
+        "name": "owned_projection_before_update_v9"
+      },
+      {
+        "name": "owned_projection_delete_v9"
+      },
+      {
+        "name": "owned_projection_insert_v9"
+      },
+      {
+        "name": "owned_projection_update_v9"
+      }
+    ]
+  },
+  "cloud": false,
+  "real_DB": false,
+  "source_network_requests": 0,
+  "author_tests_counted": 0
+}

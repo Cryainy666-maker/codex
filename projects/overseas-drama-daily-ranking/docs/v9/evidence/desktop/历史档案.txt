@@ -1,0 +1,386 @@
+Browser tab: 13, Title: "DramaPulse · 独立短剧观察台", URL: "http://127.0.0.1:5198/archive".
+1 AXWebArea DramaPulse · 独立短剧观察台, URL: 127.0.0.1:5198/archive
+	2 container root
+		3 container
+			4 link Description: ← 返回独立榜单, Value: 127.0.0.1:5198/
+			5 text 　历史参考档案；旧来源更新已停用。
+		6 container
+			7 link Description: DramaPulse 海外短剧每日榜单, Value: 127.0.0.1:5198/
+			8 link Description: 使用说明, Value: 127.0.0.1:5198/guide.html
+			9 link Description: 站长登录, Value: 127.0.0.1:5198/signin-with-chatgpt?return_to=/
+		10 container 平台榜单
+			11 checkbox TikTok播放, Value: 1
+			12 checkbox ReelShort播放, Value: 0
+			13 checkbox DramaBox播放, Value: 0
+			14 checkbox DramaWave播放, Value: 0
+			15 checkbox GoodShort播放, Value: 0
+			16 checkbox ShortMax播放, Value: 0
+			17 checkbox NetShort收藏, Value: 0
+			18 checkbox FreeReels收藏, Value: 0
+		19 container
+			20 heading TikTok 短剧播放增量日榜 Top 20, Value: 1
+				21 text TikTok  短剧 播放增量 日榜 
+				22 text Top 20
+			23 container
+				24 text 统计时间： 2026年10月13日
+			25 button 刷新榜单
+			26 tab group 榜单视图
+				27 tab (selected, settable, boolean) 每日榜单, Value: 1
+				28 tab (selectable, settable, boolean) 最近1小时, Value: 0
+			29 container 榜单范围
+				30 checkbox 完整 Top20, Value: 1
+				31 checkbox 最新公开5名, Value: 0
+			32 text 完整20名 · 据用户提供榜单录入
+			33 text field (settable) 搜索剧名、标签或账号
+			34 pop up button (collapsed, settable) Description: 筛选语言, Value: 全部语言, Secondary Actions: Expand
+				35 menu
+					36 (selected) 全部语言
+			37 pop up button (collapsed, settable) Description: 历史版本, Value: 2026-10-13 · 完整20名, Secondary Actions: Expand
+				38 menu
+					39 (selected) 2026-10-13 · 完整20名
+			40 button 导出当前榜单CSV
+			41 text 当前为  2026-10-13  的完整榜。最新公开数据为  2026-10-14  前5名，完整新榜尚未取得。
+			42 table
+				43 row
+					44 cell
+						45 text 排名
+					46 cell
+						47 text 剧名
+					48 cell
+						49 text 标签
+					50 cell
+						51 text 账号
+					52 cell
+						53 text 日播放增量
+					54 cell
+						55 text 播放量
+				56 row
+					57 cell
+						58 image
+						59 text 1
+					60 cell
+						61 button 我的秘密结婚对象
+						62 button 查找原片：我的秘密结婚对象
+							63 text 查找原片
+							64 image
+					65 cell
+						66 text 家庭伦理 / 都市 / 破镜重圆
+					67 cell
+						68 text StoryTideMedia
+					69 cell
+						70 text 2382.88万
+					71 cell
+						72 text 3339.16万
+				73 row
+					74 cell
+						75 image
+						76 text 2
+					77 cell
+						78 button 秋日之约
+						79 button 查找原片：秋日之约
+							80 text 查找原片
+							81 image
+					82 cell
+						83 text 情感纠葛 / 都市 / 破镜重圆
+					84 cell
+						85 text ly_shortdrama6
+					86 cell
+						87 text 1813.36万
+					88 cell
+						89 text 7877.62万
+				90 row
+					91 cell
+						92 image
+						93 text 3
+					94 cell
+						95 button 寻父归来一家人收获温暖
+						96 button 查找原片：寻父归来一家人收获温暖
+							97 text 查找原片
+							98 image
+					99 cell
+						100 text 家族纷争 / 情感纠葛 / 破镜重圆
+					101 cell
+						102 text StoryTideMedia
+					103 cell
+						104 text 1529.49万
+					105 cell
+						106 text 4582.41万
+				107 row
+					108 cell
+						109 text 4
+					110 cell
+						111 button 未被看见的真相
+						112 button 查找原片：未被看见的真相
+							113 text 查找原片
+							114 image
+					115 cell
+						116 text 契约恋人 / 家庭伦理 / 家族纷争
+					117 cell
+						118 text PYShort | Mini Drama
+					119 cell
+						120 text 717.12万
+					121 cell
+						122 text 3217.23万
+				123 row
+					124 cell
+						125 text 5
+					126 cell
+						127 button 主妇变女王：伤我孩子后果自负
+						128 button 查找原片：主妇变女王：伤我孩子后果自负
+							129 text 查找原片
+							130 image
+					131 cell
+						132 text 家族纷争 / 家庭伦理
+					133 cell
+						134 text Pure_Climax
+					135 cell
+						136 text 682.80万
+					137 cell
+						138 text 2801.42万
+				139 row
+					140 cell
+						141 text 6
+					142 cell
+						143 button 善心救老牛带领全村致富
+						144 button 查找原片：善心救老牛带领全村致富
+							145 text 查找原片
+							146 image
+					147 cell
+						148 text 乡村 / 家庭日常
+					149 cell
+						150 text GuangzhouJianglan
+					151 cell
+						152 text 590.13万
+					153 cell
+						154 text 2241.60万
+				155 row
+					156 cell
+						157 text 7
+					158 cell
+						159 button 亿万总裁家双胞换人生
+						160 button 查找原片：亿万总裁家双胞换人生
+							161 text 查找原片
+							162 image
+					163 cell
+						164 text 寻亲 / 家庭伦理 / 家族纷争
+					165 cell
+						166 text Pure_Climax
+					167 cell
+						168 text 557.46万
+					169 cell
+						170 text 2320.96万
+				171 row
+					172 cell
+						173 text 8
+					174 cell
+						175 button 小萌娃认总裁爹地
+						176 button 查找原片：小萌娃认总裁爹地
+							177 text 查找原片
+							178 image
+					179 cell
+						180 text 破镜重圆 / 情感纠葛 / 家族纷争
+					181 cell
+						182 text sy_shortdrama24
+					183 cell
+						184 text 527.50万
+					185 cell
+						186 text 3704.41万
+				187 row
+					188 cell
+						189 text 9
+					190 cell
+						191 button 离婚再嫁隐世富豪
+						192 button 查找原片：离婚再嫁隐世富豪
+							193 text 查找原片
+							194 image
+					195 cell
+						196 text 家族纷争 / 婚姻生活 / 先婚后爱
+					197 cell
+						198 text StoryTideMedia
+					199 cell
+						200 text 516.24万
+					201 cell
+						202 text 1687.01万
+				203 row
+					204 cell
+						205 text 10
+					206 cell
+						207 button 河畔渔家养女致富记
+						208 button 查找原片：河畔渔家养女致富记
+							209 text 查找原片
+							210 image
+					211 cell
+						212 text 寻亲 / 乡村 / 家庭伦理
+					213 cell
+						214 text StoryTideMedia
+					215 cell
+						216 text 501.28万
+					217 cell
+						218 text 4827.25万
+				219 row
+					220 cell
+						221 text 11
+					222 cell
+						223 button 黑道教父读心契约妻
+						224 button 查找原片：黑道教父读心契约妻
+							225 text 查找原片
+							226 image
+					227 cell
+						228 text 契约恋人 / 初恋替身 / 家族纷争
+					229 cell
+						230 text ly_shortdrama6
+					231 cell
+						232 text 477.55万
+					233 cell
+						234 text 1085.00万
+				235 row
+					236 cell
+						237 text 12
+					238 cell
+						239 button 护送黑帮公主的最后任务
+						240 button 查找原片：护送黑帮公主的最后任务
+							241 text 查找原片
+							242 image
+					243 cell
+						244 text 契约恋人 / 家族纷争 / 冒险
+					245 cell
+						246 text Heartbeat Story_Daily
+					247 cell
+						248 text 474.21万
+					249 cell
+						250 text 1.25亿
+				251 row
+					252 cell
+						253 text 13
+					254 cell
+						255 button 甜蜜骗局
+						256 button 查找原片：甜蜜骗局
+							257 text 查找原片
+							258 image
+					259 cell
+						260 text 平凡爱情 / 奇幻
+					261 cell
+						262 text MuffinDrama
+					263 cell
+						264 text 462.03万
+					265 cell
+						266 text 1503.79万
+				267 row
+					268 cell
+						269 text 14
+					270 cell
+						271 button 咖啡女王的逆袭
+						272 button 查找原片：咖啡女王的逆袭
+							273 text 查找原片
+							274 image
+					275 cell
+						276 text 商战 / 乡村
+					277 cell
+						278 text YowantDrama
+					279 cell
+						280 text 452.44万
+					281 cell
+						282 text 3358.34万
+				283 row
+					284 cell
+						285 text 15
+					286 cell
+						287 button 透视眼暴富复仇记
+						288 button 查找原片：透视眼暴富复仇记
+							289 text 查找原片
+							290 image
+					291 cell
+						292 text 复仇 / 都市 / 三角恋
+					293 cell
+						294 text aurora_drama
+					295 cell
+						296 text 451.74万
+					297 cell
+						298 text 1516.77万
+				299 row
+					300 cell
+						301 text 16
+					302 cell
+						303 button 隐富与助理的反击之恋
+						304 button 查找原片：隐富与助理的反击之恋
+							305 text 查找原片
+							306 image
+					307 cell
+						308 text 上下级关系 / 都市
+					309 cell
+						310 text AnimeFlux Daily
+					311 cell
+						312 text 432.15万
+					313 cell
+						314 text 4931.11万
+				315 row
+					316 cell
+						317 text 17
+					318 cell
+						319 button 华尔街大亨手撕恶毒继母
+						320 button 查找原片：华尔街大亨手撕恶毒继母
+							321 text 查找原片
+							322 image
+					323 cell
+						324 text 家庭伦理 / 家族纷争 / 破镜重圆
+					325 cell
+						326 text Plot.obsessed
+					327 cell
+						328 text 413.04万
+					329 cell
+						330 text 7353.06万
+				331 row
+					332 cell
+						333 text 18
+					334 cell
+						335 button 贵妃娘娘她又在吃瓜摸鱼
+						336 button 查找原片：贵妃娘娘她又在吃瓜摸鱼
+							337 text 查找原片
+							338 image
+					339 cell
+						340 text 三角恋 / 躺平反套路 / 宫廷
+					341 cell
+						342 text ShortAnime TV
+					343 cell
+						344 text 408.98万
+					345 cell
+						346 text 1720.04万
+				347 row
+					348 cell
+						349 text 19
+					350 cell
+						351 button 萌宝找爹不说谎
+						352 button 查找原片：萌宝找爹不说谎
+							353 text 查找原片
+							354 image
+					355 cell
+						356 text 家族纷争 / 寻亲 / 家庭伦理
+					357 cell
+						358 text ly_shortdrama6
+					359 cell
+						360 text 398.21万
+					361 cell
+						362 text 7379.57万
+				363 row
+					364 cell
+						365 text 20
+					366 cell
+						367 button 驯服轮椅狼王
+						368 button 查找原片：驯服轮椅狼王
+							369 text 查找原片
+							370 image
+					371 cell
+						372 text 契约恋人 / 医疗 / 家族纷争
+					373 cell
+						374 text aurora_drama
+					375 cell
+						376 text 372.31万
+					377 cell
+						378 text 5900.52万
+			379 text 20  条排名
+			380 link Description: 核对原始截图 ↗, Value: 127.0.0.1:5198/sources/tiktok-20261013.png
+			381 link Description: 榜单数据来源 ↗, Value: manjuyoushu.com/tk-dramas?period=day&rank=play&platform=tiktok&date=2026-10-13&page=1&pageSize=20
+			382 text 榜单说明： TikTok 短剧 热播 日榜按当日新增 播放 量排序 数据来源：漫剧有数 · 统计日期为榜单日期， 播放 量按分集汇总 最近读取  13:40  · 每日采集 13:10（北京时间） ·  计划待登记 DramaPulse · 8个平台
+			383 link Description: 使用说明 ↗, Value: 127.0.0.1:5198/guide.html
+
+The focused UI element is 1 AXWebArea DramaPulse · 独立短剧观察台, URL: 127.0.0.1:5198/archive

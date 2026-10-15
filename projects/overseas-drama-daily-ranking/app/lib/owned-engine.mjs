@@ -47,10 +47,21 @@ export async function executeOwnedJob(store,job,options={}){
  const clock=options.clock||Date.now,startedAt=clock();
  if(!options.alreadyClaimed&&!await store.claimJob(job,clock()))return await store.get('own:job:'+job.id)||job;
  if(sourceById(job.platform)?.durable_catalog){
-  const baseFetch=options.fetcher||fetch,sourceBudget=options.sourceBudget;let reservation=Promise.resolve();
+  const baseFetch=options.fetcher||fetch,sourceBudget=options.sourceBudget;let reservation=Promise.resolve(),credit=null,lastHeartbeat=-Infinity;
   const sourceWrite=operation=>{const turn=reservation.then(operation);reservation=turn.catch(()=>{});return turn;};
-  options={...options,fetcher:async(...args)=>{await sourceWrite(()=>reserveSourceRequest(store,job,clock(),sourceBudget));const response=await baseFetch(...args);if([403,429].includes(response.status)){try{await sourceWrite(()=>restrictSource(store,job,{http_status:response.status,retry_after:response.headers.get('retry-after')},clock()));}catch(error){await response.body?.cancel().catch(()=>{});throw error;}}return response;},
-   passIO:{read:key=>store.get(key),save:(pass,records,expected)=>store.saveCatalogPass(job,pass,records,expected,clock()),heartbeat:async()=>{if(!await store.claimedWriter(job,clock())||!await store.renew(job.platform,job.token,clock()))throw new Error('持久采集写入权已失效');if(options.parentJob&&!await store.renew('all',options.parentJob.token,clock()))throw new Error('总任务写入权已失效');}}};
+  const reserve=()=>sourceWrite(async()=>{
+   const at=clock(),hour=Math.floor(at/3600000),day=Math.floor((at+8*3600000)/86400000);
+   if(!credit||credit.remaining===0||credit.hour!==hour||credit.day!==day||credit.expires<=at||credit.token!==job.token||credit.generation!==job.pass_generation){
+    // Unused reservations are deliberately not refunded. A crash, lost owner or
+    // time bucket change can consume capacity, but can never increase a quota.
+    const value=await reserveSourceRequest(store,job,at,sourceBudget,8);
+    credit={remaining:value.granted,hour,day,token:job.token,generation:job.pass_generation,expires:Math.min(at+60000,(hour+1)*3600000,(day+1)*86400000-8*3600000)};
+   }
+   else if(!await store.claimedWriter(job,at)){credit=null;throw new Error('来源读取写入权或代际已失效');}
+   credit.remaining--;
+  });
+  options={...options,fetcher:async(...args)=>{await reserve();const response=await baseFetch(...args);if([403,429].includes(response.status)){try{await sourceWrite(async()=>{credit=null;await restrictSource(store,job,{http_status:response.status,retry_after:response.headers.get('retry-after')},clock());});}catch(error){await response.body?.cancel().catch(()=>{});throw error;}}return response;},
+   passIO:{read:key=>store.get(key),readMany:keys=>store.multi(keys),save:(pass,records,expected)=>store.saveCatalogPass(job,pass,records,expected,clock()),heartbeat:async()=>{const at=clock();if(at-lastHeartbeat<20000)return;if(!await store.claimedWriter(job,at)||!await store.renew(job.platform,job.token,at))throw new Error('持久采集写入权已失效');if(options.parentJob&&!await store.renew('all',options.parentJob.token,at))throw new Error('总任务写入权已失效');lastHeartbeat=at;}}};
  }
  try{
   await store.attempt(job,clock());
@@ -59,7 +70,7 @@ export async function executeOwnedJob(store,job,options={}){
    const catalog=await collectOfficialCatalog(job.platform,{...options,catalogCheckpoint:job.catalog_checkpoint,catalogBudgetMs:Math.max(1000,(options.budgetMs||24000)-(clock()-startedAt)-2000)});
    if(!await store.renew(job.platform,job.token,clock()))throw new Error('任务写入权已过期，请重新采集');
    const {entries:sourceEntries,...catalogData}=catalog;
-   const capture=await store.capture(catalogData,clock(),job);job.observed_at=capture.observation.observed_at;await clearSourceBackoff(store,job,clock());
+    const capture=await store.capture(catalogData,clock(),job,{clock});job.observed_at=capture.observation.observed_at;job.projection_ready=capture.projection_ready;job.projection_warnings=capture.projection_warnings;job.maintenance_warnings=capture.maintenance_warnings;await clearSourceBackoff(store,job,clock());
    if(sourceById(job.platform).durable_catalog)await store.archiveCatalogPass(job,capture.observation,clock());
    if(sourceEntries?.length)await store.saveLinksOwned(job,sourceEntries,clock());
    const meta=await store.get('own:meta:'+job.platform);
@@ -157,7 +168,6 @@ export async function collectScheduledOnce(binding,options={}){
 export async function handleOwnedRequest(request,binding,options={}){
  const url=new URL(request.url),path=url.pathname,store=new OwnedStore(binding),clock=options.clock||Date.now;
  try{
-  await seedOwned(store);
   if(request.method==='POST'){
    if(!await authorizedWriter(request,options.access))return json({detail:'只有站长或本机采集器能启动更新'},403);
    if(request.headers.get('Sec-Fetch-Site')==='cross-site'||request.headers.get('Origin')&&request.headers.get('Origin')!==url.origin)return json({detail:'请通过本站操作'},403);
@@ -169,12 +179,14 @@ export async function handleOwnedRequest(request,binding,options={}){
    }
    if(path==='/api/owned/scheduler/tick'){
     if(!input||Array.isArray(input)||Object.keys(input).length)return json({detail:'计划触发不接收自定义来源或时钟'},400);
+     await seedOwned(store);
     const created=await createScheduledRun(store,options);if(!created.job)return json({skipped:created.skipped||'collection_busy',scheduler:await scheduleStatus(store,options.localRuntime?'local':'cloud',clock())});
     if(['queued','partial'].includes(created.job.status)){const promise=executeOwnedBatch(store,created.job,options);if(options.background)options.background(promise);else await promise;}
     return json({job:publicJob(created.job),reused:created.reused},202);
    }
    if(path==='/api/owned/jobs'){
     if(!input||typeof input!=='object'||Array.isArray(input)||Object.keys(input).some(k=>!['platform','mode'].includes(k))||input.platform!=='all'&&!sourceById(input.platform)?.enabled||input.mode&&!['manual','scheduled','local'].includes(input.mode))return json({detail:'采集来源或字段无效'},400);
+     await seedOwned(store);
     const created=await (input.platform==='all'?createOwnedBatch(store,{...options,mode:input.mode||'manual'}):createOwnedJob(store,input.platform,{...options,mode:input.mode||'manual'}));
     if(!created.job)return json({detail:'采集正在运行或处于短冷却',retry_after:20},429);
     if(!created.reused){const promise=(input.platform==='all'?executeOwnedBatch:executeOwnedJob)(store,created.job,options);if(options.background)options.background(promise);else await promise;}
@@ -216,9 +228,9 @@ export async function handleOwnedRequest(request,binding,options={}){
   if(path==='/api/owned/scheduler')return json(await scheduleStatus(store,options.localRuntime?'local':'cloud',clock()));
   if(path==='/api/owned/storage'){
    const summary=await store.db.prepare('SELECT COUNT(*) AS records,COALESCE(SUM(length(CAST(value AS BLOB))),0) AS stored_json_bytes FROM ranking_state').bind().first(),local=await options.storageStatus?.();
-   return json({...summary,...local,backup_limit_bytes:2147483648,storage_version:7,retention:'保留历史；不自动删除，容量有限。定期离线备份。',capacity_attention:Math.max(summary.stored_json_bytes,local?.database_file_bytes||0)>1610612736});
+    return json({...summary,...local,backup_limit_bytes:2147483648,storage_version:9,retention:'保留历史；不自动删除，容量有限。定期离线备份。',capacity_attention:Math.max(summary.stored_json_bytes,local?.database_file_bytes||0)>1610612736});
   }
-  if(path==='/api/owned/contract')return json({version:8,durable_detail_pass_max_seconds:1200,source_request_budget:{hour:5000,day:90000},durable_catalog_sources:['goodshort','dramabox'],sources:SOURCES,source_policy:'官方直接采集，第三方榜不参与更新',create_job:{path:'/api/owned/jobs',method:'POST',body:{platform:'all',mode:'manual'},platform_values:['all',...SOURCES.filter(s=>s.enabled).map(s=>s.id)]},read_job:'/api/owned/job?id={job.id}',resume_job:{path:'/api/owned/resume',method:'POST',body:{job_id:'返回的准确任务ID'}},read_board:'/api/owned/board?platform={source.id}&sort=24h',sorts:['24h','1h','168h','cumulative'],service_header:'X-Ranking-Service-Authorization',native_legacy_schedule_retired:true,writer_access:'平台站长或单独服务写入授权；本机仅127.0.0.1',interval_baselines:'1h±10分钟/24h±30分钟/168h±60分钟分别按同来源同字段同语义版本与实际字段读取时点；缩写和未公开指标均禁增量；缺失为null',catalogue_checkpoint_max_seconds:300,analysis_version:'official-evidence-rules-v2',analysis_basis:'所选观测绑定的官方简介或摘要；不代表逐集观片',source_health:'最近成功数据时间与最近尝试状态分别返回',ranking_scope:'rank_eligible=false仅发现，不进入榜单或增长基线',storage:{version:7,legacy_full_snapshots_readable:true,immutable_content_refs:true,immutable_evidence_sets:true,public_history:'metadata_only',recent_index_limit:80},local_backup:{mode:'offline_sqlite_backup',max_bytes:2147483648,manifest_required:true,active_writer_refused:true,previous_database_preserved:true}});
+  if(path==='/api/owned/contract')return json({version:9,durable_detail_pass_max_seconds:1200,source_request_budget:{hour:5000,day:90000},durable_catalog_sources:['goodshort','dramabox'],sources:SOURCES,source_policy:'官方直接采集，第三方榜不参与更新',create_job:{path:'/api/owned/jobs',method:'POST',body:{platform:'all',mode:'manual'},platform_values:['all',...SOURCES.filter(s=>s.enabled).map(s=>s.id)]},read_job:'/api/owned/job?id={job.id}',resume_job:{path:'/api/owned/resume',method:'POST',body:{job_id:'返回的准确任务ID'}},read_board:'/api/owned/board?platform={source.id}&sort=24h',sorts:['24h','1h','168h','cumulative'],service_header:'X-Ranking-Service-Authorization',native_legacy_schedule_retired:true,writer_access:'平台站长或单独服务写入授权；本机仅127.0.0.1',interval_baselines:'1h±10分钟/24h±30分钟/168h±60分钟分别按同来源同字段同语义版本与实际字段读取时点；缩写和未公开指标均禁增量；缺失为null',catalogue_checkpoint_max_seconds:300,analysis_version:'official-evidence-rules-v2',analysis_basis:'所选观测绑定的官方简介或摘要；不代表逐集观片',source_health:'最近成功数据时间与最近尝试状态分别返回',ranking_scope:'rank_eligible=false仅发现，不进入榜单或增长基线',storage:{version:9,logical_schema_version:7,bounded_values:true,read_only_get:true,optional_derived_rankings:true,legacy_full_snapshots_readable:true,immutable_content_refs:true,immutable_evidence_sets:true,public_history:'metadata_only',recent_index_limit:80},local_backup:{mode:'offline_sqlite_backup',max_bytes:2147483648,manifest_required:true,active_writer_refused:true,previous_database_preserved:true}});
   return json({detail:'接口不存在'},404);
  }catch(error){console.error('Owned ranking:',cleanError(error));return json({detail:'独立榜单暂时无法读取，成功历史已保留'},503);}
 }

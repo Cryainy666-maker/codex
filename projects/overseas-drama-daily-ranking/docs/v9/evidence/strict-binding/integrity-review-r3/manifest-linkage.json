@@ -1,0 +1,20 @@
+{
+  "kind": "Read-only linkage of tested R3 component and immutable whole-source freeze",
+  "component_manifest_SHA256": "48f28e91f105068c1c3a2b2c010749e499be31a7072943fa6552aa0362ed719e",
+  "component_files_verified": 9,
+  "tested_component_SHA256": "58bcf83484e9e61cee75dde81829e1f225ecf8df6b9ac323ab81a894eae5c418",
+  "R3_independent_results": {
+    "Node": 11,
+    "Miniflare_D1": 11,
+    "DDL": 6,
+    "first_ensure": true,
+    "author_tests_counted": 0
+  },
+  "source_manifest_SHA256": "e6c9a47f5edc1a763a04717b739e202df739e8b16599a652fa3a4ea05a6d793d",
+  "source_files_verified": 209,
+  "source_integrity_module_matches_independently_tested_component": true,
+  "source": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v9_云端有界存储_20261015\\source-review-r3-1",
+  "whole_source_run_not_yet_claimed": true,
+  "real_DB": false,
+  "cloud": false
+}

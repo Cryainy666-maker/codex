@@ -1,0 +1,30 @@
+diff --git "a/D:\\ai\\chatgpt\\\345\274\200\345\217\221\\\346\265\267\345\244\226\347\237\255\345\211\247\346\257\217\346\227\245\346\246\234\345\215\225\\work\\v9_\344\272\221\347\253\257\346\234\211\347\225\214\345\255\230\345\202\250_20261015\\component-integrity\\projection-integrity.mjs" "b/D:\\ai\\chatgpt\\\345\274\200\345\217\221\\\346\265\267\345\244\226\347\237\255\345\211\247\346\257\217\346\227\245\346\246\234\345\215\225\\work\\v9_\344\272\221\347\253\257\346\234\211\347\225\214\345\255\230\345\202\250_20261015\\component-integrity-r3\\projection-integrity.mjs"
+index e76acf8..e88de6f 100644
+--- "a/D:\\ai\\chatgpt\\\345\274\200\345\217\221\\\346\265\267\345\244\226\347\237\255\345\211\247\346\257\217\346\227\245\346\246\234\345\215\225\\work\\v9_\344\272\221\347\253\257\346\234\211\347\225\214\345\255\230\345\202\250_20261015\\component-integrity\\projection-integrity.mjs"
++++ "b/D:\\ai\\chatgpt\\\345\274\200\345\217\221\\\346\265\267\345\244\226\347\237\255\345\211\247\346\257\217\346\227\245\346\246\234\345\215\225\\work\\v9_\344\272\221\347\253\257\346\234\211\347\225\214\345\255\230\345\202\250_20261015\\component-integrity-r3\\projection-integrity.mjs"
+@@ -99,12 +99,14 @@ function applySignals(query) {
+ // BEFORE INSERT is deliberately owner-map-only for conflict invalidation. It
+ // captures the replaced OLD owner even when recursive_triggers is OFF.
+ const mapConflict = "EXISTS (SELECT 1 FROM ranking_state p WHERE p.key=NEW.key AND p.value IS NOT NEW.value)";
+-const mapConflictSignals = ownerSignal('p.key', 'p.value', 'FROM ranking_state p', 'p.key=NEW.key AND p.value IS NOT NEW.value') + ' UNION ALL ' + ownerSignal('NEW.key', 'NEW.value', '', mapConflict);
++// D1 limits each compound SELECT to five terms. Preserve each tested group.
++const groupedSignals = query => 'SELECT * FROM (' + query + ')';
++const mapConflictSignals = groupedSignals(ownerSignal('p.key', 'p.value', 'FROM ranking_state p', 'p.key=NEW.key AND p.value IS NOT NEW.value') + ' UNION ALL ' + ownerSignal('NEW.key', 'NEW.value', '', mapConflict));
+ // A recursive REPLACE can allocate its rowid before firing DELETE triggers.
+ // Creating a missing epoch in AFTER DELETE could take that reserved rowid.
+ // Seed only affected/newly-required epochs before allocation; increment remains
+ // solely in the mutation signals. Cold, new ordinary roots do not seed epochs.
+-const seedSignals = signals('NEW', true) + ' UNION ALL SELECT ' + platformSQL('NEW.key') + ' AS platform,1 AS bump WHERE ' + rootMatch('NEW.key') + ' AND EXISTS (SELECT 1 FROM ranking_state p WHERE p.key=NEW.key)' + ' UNION ALL ' + ownerSignal('p.key', 'p.value', 'FROM ranking_state p', 'p.key=NEW.key');
++const seedSignals = groupedSignals(signals('NEW', true)) + ' UNION ALL SELECT ' + platformSQL('NEW.key') + ' AS platform,1 AS bump WHERE ' + rootMatch('NEW.key') + ' AND EXISTS (SELECT 1 FROM ranking_state p WHERE p.key=NEW.key)' + ' UNION ALL ' + ownerSignal('p.key', 'p.value', 'FROM ranking_state p', 'p.key=NEW.key');
+ const seedEpochs = "INSERT INTO ranking_state(key,value) SELECT 'own:projection-revision:'||platform,'0' FROM (" + seedSignals + ") effects WHERE platform IS NOT NULL GROUP BY platform HAVING max(bump)=1 AND NOT EXISTS (SELECT 1 FROM ranking_state r WHERE r.key='own:projection-revision:'||effects.platform); ";
+ const beforeInsert = validateSide('NEW') +
+   ' SELECT CASE WHEN ' + ownerMatch('NEW.key') + ' AND EXISTS (SELECT 1 FROM ranking_state p WHERE p.key=NEW.key AND NOT COALESCE(' + mapValid('p.key', 'p.value') + ",0)) THEN RAISE(ABORT,'projection invalid replaced chunk owner') END; " +
+@@ -115,7 +117,7 @@ export const PROJECTION_TRIGGERS = Object.freeze([
+   { name: 'owned_projection_before_insert_v9', sql: 'CREATE TRIGGER IF NOT EXISTS owned_projection_before_insert_v9 BEFORE INSERT ON ranking_state WHEN ' + mutationMatch('NEW.key') + ' BEGIN ' + beforeInsert + ' END' },
+   { name: 'owned_projection_before_update_v9', sql: 'CREATE TRIGGER IF NOT EXISTS owned_projection_before_update_v9 BEFORE UPDATE ON ranking_state WHEN (OLD.value IS NOT NEW.value OR OLD.key IS NOT NEW.key) AND (' + mutationMatch('OLD.key') + ' OR ' + mutationMatch('NEW.key') + ') BEGIN ' + validateSide('OLD') + ' ' + validateSide('NEW') + ' END' },
+   { name: 'owned_projection_before_delete_v9', sql: 'CREATE TRIGGER IF NOT EXISTS owned_projection_before_delete_v9 BEFORE DELETE ON ranking_state WHEN ' + mutationMatch('OLD.key') + ' BEGIN ' + validateSide('OLD') + ' END' },
+-  { name: 'owned_projection_update_v9', sql: 'CREATE TRIGGER IF NOT EXISTS owned_projection_update_v9 AFTER UPDATE ON ranking_state WHEN (OLD.value IS NOT NEW.value OR OLD.key IS NOT NEW.key) AND (' + mutationMatch('OLD.key') + ' OR ' + mutationMatch('NEW.key') + ') BEGIN ' + applySignals(signals('OLD') + ' UNION ALL ' + signals('NEW')) + ' END' },
++  { name: 'owned_projection_update_v9', sql: 'CREATE TRIGGER IF NOT EXISTS owned_projection_update_v9 AFTER UPDATE ON ranking_state WHEN (OLD.value IS NOT NEW.value OR OLD.key IS NOT NEW.key) AND (' + mutationMatch('OLD.key') + ' OR ' + mutationMatch('NEW.key') + ') BEGIN ' + applySignals(groupedSignals(signals('OLD')) + ' UNION ALL ' + groupedSignals(signals('NEW'))) + ' END' },
+   { name: 'owned_projection_delete_v9', sql: 'CREATE TRIGGER IF NOT EXISTS owned_projection_delete_v9 AFTER DELETE ON ranking_state WHEN ' + mutationMatch('OLD.key') + ' BEGIN ' + applySignals(signals('OLD')) + ' END' },
+   { name: 'owned_projection_insert_v9', sql: 'CREATE TRIGGER IF NOT EXISTS owned_projection_insert_v9 AFTER INSERT ON ranking_state WHEN ' + mutationMatch('NEW.key') + ' BEGIN ' + applySignals(signals('NEW', true)) + ' END' },
+ ].map(trigger => Object.freeze(trigger)));

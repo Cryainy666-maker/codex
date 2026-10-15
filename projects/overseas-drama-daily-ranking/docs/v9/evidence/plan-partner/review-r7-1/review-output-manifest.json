@@ -1,0 +1,16 @@
+{
+  "created_at": "2026-10-15T00:23:12.626Z",
+  "reviewed_source_sha256": "3083d4985c652718caf9d6d9128b29c1f34bfb5299e8c8dc37106ebf9a49908e",
+  "outputs": [
+    {
+      "file": "independent-final-review-r7-1.json",
+      "bytes": 11076,
+      "sha256": "8252112e08b244ab15254c10e1b9ba0408b0bd1d4dbfbe800c3ecc6a6eb4d2c7"
+    },
+    {
+      "file": "ten-checkpoints-final.json",
+      "bytes": 4131,
+      "sha256": "c566a9c0ef1b69d5c5cc0af4a49e481340f4dfc51a1d3b80847449819a61bf3a"
+    }
+  ]
+}

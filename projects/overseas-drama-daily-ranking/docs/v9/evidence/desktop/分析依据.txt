@@ -1,0 +1,74 @@
+Browser tab: 13, Title: "DramaPulse · 独立短剧观察台", URL: "http://127.0.0.1:5198/".
+0 AXWebArea DramaPulse · 独立短剧观察台, URL: 127.0.0.1:5198/
+	1 container 圣诞捡到流浪亿万富翁老公
+		2 button 关闭作品详情
+		3 text ReelShort
+		4 text  · #
+		5 text 1
+		6 heading 圣诞捡到流浪亿万富翁老公, Value: 2, ID: own-detail-title
+			7 text 圣诞捡到流浪亿万富翁老公
+		8 text Found A Homeless Billionaire Husband for Christmas
+		9 text 中文参考译名
+		10 text  · 
+		11 text 英语
+		12 text  · 
+		13 text 71
+		14 text  集
+		15 container
+			16 heading 剧情线索与依据, Value: 3
+				17 text 剧情线索与依据
+			18 text 根据官方书架摘要整理，摘要可能截断；尚未逐集观片。
+			19 heading 背叛或关系破裂线索, Value: 4
+				20 text 背叛或关系破裂线索
+			21 text Victoria was set to return to Texas with her fiancé Carl to plan their wedding, but she was horrifically humiliated and betrayed b
+			22 link Description: 查看原文来源, Value: reelshort.com/shelf/top-short-movies-dramas-51003506
+			23 container
+				24 text 待验证： 这段关系受到什么影响，主角会如何回应？
+			25 heading 受辱或被贬低线索, Value: 4
+				26 text 受辱或被贬低线索
+			27 text Victoria was set to return to Texas with her fiancé Carl to plan their wedding, but she was horrifically humiliated and betrayed b
+			28 link Description: 查看原文来源, Value: reelshort.com/shelf/top-short-movies-dramas-51003506
+			29 container
+				30 text 待验证： 主角如何面对这种处境，是否会出现反击？
+			31 button (collapsed) 官方书架摘要原文, Secondary Actions: Expand
+				32 text 官方书架摘要原文
+			33 text 发行平台： ReelShort 制作公司待核验
+			34 button (collapsed) 查看平台公司依据, Secondary Actions: Expand
+				35 text 查看平台公司依据
+			36 text 原文证据时间： 2026/10/15 01:22:11
+		37 text read_count
+		38 text 7.02亿
+		39 text 官网公开收藏字段
+		40 text 668.57万
+		41 definition list
+			42 container 一小时变化
+				43 text 一小时变化
+			44 container
+				45 text —  · 尚无可比的一小时基线
+			46 container 24小时变化
+				47 text 24小时变化
+			48 container
+				49 text —  · 尚无可比的24小时基线
+			50 container 七天变化
+				51 text 七天变化
+			52 container
+				53 text —  · 尚无可比的七天基线
+			54 container 观测时间
+				55 text 观测时间
+			56 text 2026/10/15 01:22:11
+			57 container 字段读取时间
+				58 text 字段读取时间
+			59 text 2026/10/15 01:22:11
+			60 container 字段精度
+				61 text 字段精度
+			62 text 官网整数，不等同真实观看事件
+			63 container 作品ID
+				64 text 作品ID
+			65 text 6752885d3d9eb9334300b6ca
+			66 container 入口核对
+				67 text 入口核对
+			68 text 2026/10/14 18:53:18
+		69 link Description: 看第一集, Value: reelshort.com/episodes/episode-1-found-a-homeless-billionaire-husband-for-christmas-6752885d3d9eb9334300b6ca-94nhq0qcxr
+		70 text 官方入口已核对页面身份；平台对后续剧集的开放范围以实际页面为准。
+
+The focused UI element is 2 button 关闭作品详情

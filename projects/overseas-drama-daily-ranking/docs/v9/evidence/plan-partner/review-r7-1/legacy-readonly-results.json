@@ -1,0 +1,94 @@
+{
+  "created_at": "2026-10-15T00:21:01.545Z",
+  "freeze_manifest_sha256": "3083d4985c652718caf9d6d9128b29c1f34bfb5299e8c8dc37106ebf9a49908e",
+  "checks": 3,
+  "passed": 3,
+  "results": [
+    {
+      "name": "eight bundled historical top20 keep original IDs dates clocks with no DB writes",
+      "passed": true,
+      "evidence": {
+        "views": [
+          {
+            "board": "tiktok-play",
+            "id": "tiktok-play:2026-10-13:screenshot:3bbaae710e0268633bbb",
+            "date": "2026-10-13",
+            "captured_at": "2026-10-14T04:57:34.365Z",
+            "rows": 20
+          },
+          {
+            "board": "reelshort-play",
+            "id": "reelshort-play:2026-10-13:screenshot:d3453bd86cf8e7765c8e",
+            "date": "2026-10-13",
+            "captured_at": "2026-10-14T04:59:26.821Z",
+            "rows": 20
+          },
+          {
+            "board": "dramabox-play",
+            "id": "dramabox-play:2026-10-13:screenshot:495179eb02d1dc2446f8",
+            "date": "2026-10-13",
+            "captured_at": "2026-10-14T04:59:46.591Z",
+            "rows": 20
+          },
+          {
+            "board": "dramawave-play",
+            "id": "dramawave-play:2026-10-13:screenshot:da7d1642f9fc1192ceee",
+            "date": "2026-10-13",
+            "captured_at": "2026-10-14T04:59:34.556Z",
+            "rows": 20
+          },
+          {
+            "board": "goodshort-play",
+            "id": "goodshort-play:2026-10-13:screenshot:23552d2e85b15039a6ad",
+            "date": "2026-10-13",
+            "captured_at": "2026-10-14T05:00:00.732Z",
+            "rows": 20
+          },
+          {
+            "board": "shortmax-play",
+            "id": "shortmax-play:2026-10-13:screenshot:b23149ff25235994166b",
+            "date": "2026-10-13",
+            "captured_at": "2026-10-14T05:00:08.559Z",
+            "rows": 20
+          },
+          {
+            "board": "netshort-collection",
+            "id": "netshort-collection:2026-10-13:screenshot:743d35854554c157be34",
+            "date": "2026-10-13",
+            "captured_at": "2026-10-14T04:59:15.989Z",
+            "rows": 20
+          },
+          {
+            "board": "freereels-collection",
+            "id": "freereels-collection:2026-10-13:screenshot:da3ea33d514a327fbc42",
+            "date": "2026-10-13",
+            "captured_at": "2026-10-14T04:59:53.168Z",
+            "rows": 20
+          }
+        ],
+        "total_changes": 0
+      }
+    },
+    {
+      "name": "Owned namespace does not disable wholly uninitialized legacy archive",
+      "passed": true,
+      "evidence": {
+        "rows": 20,
+        "application_changes": 0,
+        "owned_record_preserved": true
+      }
+    },
+    {
+      "name": "persistent archive never restores a removed bundled link or missing snapshot",
+      "passed": true,
+      "evidence": {
+        "board": "reelshort-play",
+        "missing_link_stays_empty": true,
+        "missing_snapshot_status": 503,
+        "get_changes": 0
+      }
+    }
+  ],
+  "scope": "isolated Node SQLite read-only legacy probes; no production DB, browser, source network or cloud",
+  "network_requests": 0
+}

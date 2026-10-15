@@ -1,0 +1,2076 @@
+{
+  "kind": "Independent WHOLE FROZEN SOURCE direct-capture3000 four-observation-time-point test on actual LOCAL Miniflare D1",
+  "scope": "createOwnedJob → claimJob → guarded capture → complete persisted projection → default cumulative/1h/24h/168h board; search and language are full fallback",
+  "excluded": "Does NOT execute collector/discovery/archive source chain, real network, real24h/168h duration or cloud",
+  "input": {
+    "source": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v9_云端有界存储_20261015\\source-review-r5-1",
+    "source_manifest_SHA256": "a3434d91bf9262b23bce9da54fee34be0b9c8b2c1a58bc7c57a8fe22a26d7da5",
+    "source_files_verified": 210,
+    "integrity_component_SHA256": "6b8e665a753357e264197774513a302ad161b19159c373b8f257459a29eef4ca",
+    "prior_R3_failed_report_SHA256": "6347905a087b150fe099b190427e0003d873a2b37b89a1fb21c5ab3f34bc9f94",
+    "author_tests_counted": 0,
+    "source_read_only": true
+  },
+  "runtime": "v24.19.0",
+  "miniflare": "4.20260515.0",
+  "simulated_time_points": [
+    "t-168h",
+    "t-24h",
+    "t-1h",
+    "current"
+  ],
+  "cohort_count": 3000,
+  "source_fetch_attempts": 0,
+  "source_network_requests": 0,
+  "real_DB": false,
+  "cloud": false,
+  "independent_oracle": "Local code computes full input-cohort scores by same-ID fields and actual per-row clock distance/tolerances; no import/call of product renderBoardModel or observedGrowth",
+  "phases": [
+    {
+      "name": "Cold HTTP GET routes do not seed/repair/write",
+      "binding_calls": 29,
+      "SQL_statements": 29,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 210,
+      "returned_bytes": 5142,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 29
+      },
+      "important_statement_results": [
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "routes": [
+          {
+            "route": "/api/owned/board?platform=dramabox",
+            "status": 200,
+            "response_bytes": 1540
+          },
+          {
+            "route": "/api/owned/overview?platform=dramabox",
+            "status": 200,
+            "response_bytes": 4630
+          },
+          {
+            "route": "/api/owned/history?platform=dramabox",
+            "status": 200,
+            "response_bytes": 19
+          },
+          {
+            "route": "/api/owned/scheduler",
+            "status": 200,
+            "response_bytes": 1749
+          },
+          {
+            "route": "/api/owned/storage",
+            "status": 200,
+            "response_bytes": 198
+          },
+          {
+            "route": "/api/owned/contract",
+            "status": 200,
+            "response_bytes": 4133
+          },
+          {
+            "route": "/api/owned/job?id=missing",
+            "status": 404,
+            "response_bytes": 28
+          }
+        ],
+        "no_seed_records": true,
+        "no_automatic_trigger_install": true
+      },
+      "elapsed_ms": 235.6581000000001
+    },
+    {
+      "name": "t-168h createOwnedJob",
+      "binding_calls": 9,
+      "SQL_statements": 10,
+      "batch_calls": 1,
+      "max_batch_statements": 2,
+      "max_SQL_bytes": 255,
+      "max_parameters": 6,
+      "max_individual_parameter_bytes": 329,
+      "max_parameter_payload_bytes": 439,
+      "max_response_bytes": 351,
+      "returned_bytes": 1799,
+      "local_D1_reported_changes": 6,
+      "local_D1_reported_rows_written": 10,
+      "changed_DB_calls": 6,
+      "write_SQL_statements": 6,
+      "max_new_value_bytes": 328,
+      "native_changes_histogram": {
+        "0": 4,
+        "1": 6
+      },
+      "important_statement_results": [],
+      "status": "passed",
+      "detail": {
+        "job_id": "25b9c145-b461-48ae-b456-5a9d31caa56b"
+      },
+      "elapsed_ms": 115.6259
+    },
+    {
+      "name": "t-168h guarded capture and projection (3000)",
+      "binding_calls": 90,
+      "SQL_statements": 189,
+      "batch_calls": 12,
+      "max_batch_statements": 13,
+      "max_SQL_bytes": 72822,
+      "max_parameters": 14,
+      "max_individual_parameter_bytes": 98286,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 649748,
+      "returned_bytes": 7023310,
+      "local_D1_reported_changes": 6292,
+      "local_D1_reported_rows_written": 12587,
+      "changed_DB_calls": 106,
+      "write_SQL_statements": 113,
+      "max_new_value_bytes": 32002,
+      "native_changes_histogram": {
+        "0": 89,
+        "1": 21,
+        "2": 1,
+        "3": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "13": 2,
+        "14": 7,
+        "17": 1,
+        "19": 1,
+        "22": 1,
+        "23": 1,
+        "27": 1,
+        "65": 1,
+        "77": 38,
+        "148": 1,
+        "159": 18
+      },
+      "important_statement_results": [
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 2,
+          "local_rows_written": 3,
+          "changed_DB": true
+        },
+        {
+          "key": "own:projection-build:dramabox",
+          "native_D1_changes": 1,
+          "local_rows_written": 2,
+          "changed_DB": true
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 1,
+          "local_rows_written": 2,
+          "changed_DB": true
+        },
+        {
+          "key": "own:projection-build:dramabox",
+          "native_D1_changes": 1,
+          "local_rows_written": 1,
+          "changed_DB": true
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "observation_id": "ca9e8fc2-0403-4ec3-9ad0-90b8eb8a75bf",
+        "snapshot_id": "dramabox:58d75f1475da02b90141ebbc",
+        "projection_ready": true,
+        "physical": {
+          "records": 6292,
+          "max_value_bytes": 32002
+        }
+      },
+      "elapsed_ms": 2938.554
+    },
+    {
+      "name": "t-168h default board cumulative",
+      "binding_calls": 17,
+      "SQL_statements": 17,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 9572,
+      "returned_bytes": 20436,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 17
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "cumulative",
+        "language": "all",
+        "search": "",
+        "top_count": 20,
+        "cohort_count": 3000,
+        "eligible": 3000,
+        "filtered": 3000,
+        "independent_top_SHA256": "10884505d648388f51a5c629c8f2da96e7e2aec22f7f888b2ff3f8508e4d3180",
+        "observation_id": "ca9e8fc2-0403-4ec3-9ad0-90b8eb8a75bf"
+      },
+      "elapsed_ms": 117.38600000000042
+    },
+    {
+      "name": "t-168h default board 1h",
+      "binding_calls": 12,
+      "SQL_statements": 12,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 1926,
+      "returned_bytes": 6699,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 12
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "1h",
+        "language": "all",
+        "search": "",
+        "top_count": 0,
+        "cohort_count": 3000,
+        "eligible": 0,
+        "filtered": 3000,
+        "independent_top_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "observation_id": "ca9e8fc2-0403-4ec3-9ad0-90b8eb8a75bf"
+      },
+      "elapsed_ms": 79.58669999999984
+    },
+    {
+      "name": "t-168h default board 24h",
+      "binding_calls": 12,
+      "SQL_statements": 12,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 1926,
+      "returned_bytes": 6699,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 12
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "24h",
+        "language": "all",
+        "search": "",
+        "top_count": 0,
+        "cohort_count": 3000,
+        "eligible": 0,
+        "filtered": 3000,
+        "independent_top_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "observation_id": "ca9e8fc2-0403-4ec3-9ad0-90b8eb8a75bf"
+      },
+      "elapsed_ms": 83.3106000000007
+    },
+    {
+      "name": "t-168h default board 168h",
+      "binding_calls": 12,
+      "SQL_statements": 12,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 1924,
+      "returned_bytes": 6697,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 12
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "168h",
+        "language": "all",
+        "search": "",
+        "top_count": 0,
+        "cohort_count": 3000,
+        "eligible": 0,
+        "filtered": 3000,
+        "independent_top_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "observation_id": "ca9e8fc2-0403-4ec3-9ad0-90b8eb8a75bf"
+      },
+      "elapsed_ms": 79.10760000000028
+    },
+    {
+      "name": "t-24h createOwnedJob",
+      "binding_calls": 9,
+      "SQL_statements": 10,
+      "batch_calls": 1,
+      "max_batch_statements": 2,
+      "max_SQL_bytes": 255,
+      "max_parameters": 6,
+      "max_individual_parameter_bytes": 329,
+      "max_parameter_payload_bytes": 439,
+      "max_response_bytes": 363,
+      "returned_bytes": 1870,
+      "local_D1_reported_changes": 6,
+      "local_D1_reported_rows_written": 7,
+      "changed_DB_calls": 6,
+      "write_SQL_statements": 6,
+      "max_new_value_bytes": 328,
+      "native_changes_histogram": {
+        "0": 4,
+        "1": 6
+      },
+      "important_statement_results": [],
+      "status": "passed",
+      "detail": {
+        "job_id": "b003968c-67f8-4fa2-ae67-afa9979ab13d"
+      },
+      "elapsed_ms": 134.96510000000035
+    },
+    {
+      "name": "t-24h guarded capture and projection (3000)",
+      "binding_calls": 91,
+      "SQL_statements": 179,
+      "batch_calls": 10,
+      "max_batch_statements": 12,
+      "max_SQL_bytes": 810,
+      "max_parameters": 14,
+      "max_individual_parameter_bytes": 98297,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 649748,
+      "returned_bytes": 7913145,
+      "local_D1_reported_changes": 397,
+      "local_D1_reported_rows_written": 646,
+      "changed_DB_calls": 43,
+      "write_SQL_statements": 102,
+      "max_new_value_bytes": 32002,
+      "native_changes_histogram": {
+        "0": 136,
+        "1": 20,
+        "2": 3,
+        "6": 2,
+        "8": 2,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "13": 2,
+        "14": 6,
+        "15": 1,
+        "19": 1,
+        "23": 1,
+        "25": 1,
+        "121": 1
+      },
+      "important_statement_results": [
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 2,
+          "local_rows_written": 2,
+          "changed_DB": true
+        },
+        {
+          "key": "own:projection-build:dramabox",
+          "native_D1_changes": 1,
+          "local_rows_written": 2,
+          "changed_DB": true
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 1,
+          "local_rows_written": 2,
+          "changed_DB": true
+        },
+        {
+          "key": "own:projection-build:dramabox",
+          "native_D1_changes": 1,
+          "local_rows_written": 1,
+          "changed_DB": true
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "observation_id": "606f9e86-4470-40fa-b55f-bd0439180a56",
+        "snapshot_id": "dramabox:ea4ee504e05699b630a75030",
+        "projection_ready": true,
+        "physical": {
+          "records": 6413,
+          "max_value_bytes": 32002
+        }
+      },
+      "elapsed_ms": 2958.159999999999
+    },
+    {
+      "name": "t-24h default board cumulative",
+      "binding_calls": 17,
+      "SQL_statements": 17,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 9740,
+      "returned_bytes": 21120,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 17
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "cumulative",
+        "language": "all",
+        "search": "",
+        "top_count": 20,
+        "cohort_count": 3000,
+        "eligible": 3000,
+        "filtered": 3000,
+        "independent_top_SHA256": "692dbd0cc75750ac3fef4bbf751be0fa1032c277f394c67099df2d41ab6d087b",
+        "observation_id": "606f9e86-4470-40fa-b55f-bd0439180a56"
+      },
+      "elapsed_ms": 119.56340000000091
+    },
+    {
+      "name": "t-24h default board 1h",
+      "binding_calls": 12,
+      "SQL_statements": 12,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 1926,
+      "returned_bytes": 7215,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 12
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "1h",
+        "language": "all",
+        "search": "",
+        "top_count": 0,
+        "cohort_count": 3000,
+        "eligible": 0,
+        "filtered": 3000,
+        "independent_top_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "observation_id": "606f9e86-4470-40fa-b55f-bd0439180a56"
+      },
+      "elapsed_ms": 88.53850000000057
+    },
+    {
+      "name": "t-24h default board 24h",
+      "binding_calls": 12,
+      "SQL_statements": 12,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 1926,
+      "returned_bytes": 7215,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 12
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "24h",
+        "language": "all",
+        "search": "",
+        "top_count": 0,
+        "cohort_count": 3000,
+        "eligible": 0,
+        "filtered": 3000,
+        "independent_top_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "observation_id": "606f9e86-4470-40fa-b55f-bd0439180a56"
+      },
+      "elapsed_ms": 88.92220000000088
+    },
+    {
+      "name": "t-24h default board 168h",
+      "binding_calls": 12,
+      "SQL_statements": 12,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 1924,
+      "returned_bytes": 7213,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 12
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "168h",
+        "language": "all",
+        "search": "",
+        "top_count": 0,
+        "cohort_count": 3000,
+        "eligible": 0,
+        "filtered": 3000,
+        "independent_top_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "observation_id": "606f9e86-4470-40fa-b55f-bd0439180a56"
+      },
+      "elapsed_ms": 92.87039999999979
+    },
+    {
+      "name": "t-1h createOwnedJob",
+      "binding_calls": 9,
+      "SQL_statements": 10,
+      "batch_calls": 1,
+      "max_batch_statements": 2,
+      "max_SQL_bytes": 255,
+      "max_parameters": 6,
+      "max_individual_parameter_bytes": 329,
+      "max_parameter_payload_bytes": 439,
+      "max_response_bytes": 361,
+      "returned_bytes": 1865,
+      "local_D1_reported_changes": 6,
+      "local_D1_reported_rows_written": 7,
+      "changed_DB_calls": 6,
+      "write_SQL_statements": 6,
+      "max_new_value_bytes": 328,
+      "native_changes_histogram": {
+        "0": 4,
+        "1": 6
+      },
+      "important_statement_results": [],
+      "status": "passed",
+      "detail": {
+        "job_id": "0d18674f-16d8-40db-86ce-96faed2b12d7"
+      },
+      "elapsed_ms": 60.565599999999904
+    },
+    {
+      "name": "t-1h guarded capture and projection (3000)",
+      "binding_calls": 125,
+      "SQL_statements": 213,
+      "batch_calls": 10,
+      "max_batch_statements": 12,
+      "max_SQL_bytes": 810,
+      "max_parameters": 14,
+      "max_individual_parameter_bytes": 98218,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 649749,
+      "returned_bytes": 12550356,
+      "local_D1_reported_changes": 403,
+      "local_D1_reported_rows_written": 658,
+      "changed_DB_calls": 43,
+      "write_SQL_statements": 102,
+      "max_new_value_bytes": 32002,
+      "native_changes_histogram": {
+        "0": 170,
+        "1": 20,
+        "2": 3,
+        "6": 1,
+        "8": 1,
+        "9": 2,
+        "10": 2,
+        "12": 1,
+        "13": 2,
+        "14": 6,
+        "16": 1,
+        "18": 1,
+        "23": 1,
+        "25": 1,
+        "121": 1
+      },
+      "important_statement_results": [
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 2,
+          "local_rows_written": 2,
+          "changed_DB": true
+        },
+        {
+          "key": "own:projection-build:dramabox",
+          "native_D1_changes": 1,
+          "local_rows_written": 2,
+          "changed_DB": true
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 1,
+          "local_rows_written": 2,
+          "changed_DB": true
+        },
+        {
+          "key": "own:projection-build:dramabox",
+          "native_D1_changes": 1,
+          "local_rows_written": 1,
+          "changed_DB": true
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "observation_id": "df29b1a5-71fb-431c-9e67-34bdf50503c6",
+        "snapshot_id": "dramabox:083d4898abd9f6171c35207c",
+        "projection_ready": true,
+        "physical": {
+          "records": 6540,
+          "max_value_bytes": 32002
+        }
+      },
+      "elapsed_ms": 3438.6365000000005
+    },
+    {
+      "name": "t-1h default board cumulative",
+      "binding_calls": 17,
+      "SQL_statements": 17,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 11097,
+      "returned_bytes": 23012,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 17
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "cumulative",
+        "language": "all",
+        "search": "",
+        "top_count": 20,
+        "cohort_count": 3000,
+        "eligible": 3000,
+        "filtered": 3000,
+        "independent_top_SHA256": "46da653ff715f8a167cdd44211314a6b67c32e36dacb3a2b735ad8703002c64e",
+        "observation_id": "df29b1a5-71fb-431c-9e67-34bdf50503c6"
+      },
+      "elapsed_ms": 120.07780000000093
+    },
+    {
+      "name": "t-1h default board 1h",
+      "binding_calls": 12,
+      "SQL_statements": 12,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 1927,
+      "returned_bytes": 7746,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 12
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "1h",
+        "language": "all",
+        "search": "",
+        "top_count": 0,
+        "cohort_count": 3000,
+        "eligible": 0,
+        "filtered": 3000,
+        "independent_top_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "observation_id": "df29b1a5-71fb-431c-9e67-34bdf50503c6"
+      },
+      "elapsed_ms": 94.65079999999944
+    },
+    {
+      "name": "t-1h default board 24h",
+      "binding_calls": 12,
+      "SQL_statements": 12,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 1927,
+      "returned_bytes": 7746,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 12
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "24h",
+        "language": "all",
+        "search": "",
+        "top_count": 0,
+        "cohort_count": 3000,
+        "eligible": 0,
+        "filtered": 3000,
+        "independent_top_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "observation_id": "df29b1a5-71fb-431c-9e67-34bdf50503c6"
+      },
+      "elapsed_ms": 89.28930000000037
+    },
+    {
+      "name": "t-1h default board 168h",
+      "binding_calls": 17,
+      "SQL_statements": 17,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 13113,
+      "returned_bytes": 25090,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 17
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "168h",
+        "language": "all",
+        "search": "",
+        "top_count": 20,
+        "cohort_count": 3000,
+        "eligible": 3000,
+        "filtered": 3000,
+        "independent_top_SHA256": "1536073a678f7001f6cdace0136ea76ce27347e479d5a620482c265c9d56c677",
+        "observation_id": "df29b1a5-71fb-431c-9e67-34bdf50503c6"
+      },
+      "elapsed_ms": 116.60369999999966
+    },
+    {
+      "name": "current createOwnedJob",
+      "binding_calls": 9,
+      "SQL_statements": 10,
+      "batch_calls": 1,
+      "max_batch_statements": 2,
+      "max_SQL_bytes": 255,
+      "max_parameters": 6,
+      "max_individual_parameter_bytes": 329,
+      "max_parameter_payload_bytes": 439,
+      "max_response_bytes": 363,
+      "returned_bytes": 1875,
+      "local_D1_reported_changes": 6,
+      "local_D1_reported_rows_written": 7,
+      "changed_DB_calls": 6,
+      "write_SQL_statements": 6,
+      "max_new_value_bytes": 328,
+      "native_changes_histogram": {
+        "0": 4,
+        "1": 6
+      },
+      "important_statement_results": [],
+      "status": "passed",
+      "detail": {
+        "job_id": "4bea87ff-c8e3-4b27-98da-7fc17a255881"
+      },
+      "elapsed_ms": 64.53709999999955
+    },
+    {
+      "name": "current guarded capture and projection (3000)",
+      "binding_calls": 186,
+      "SQL_statements": 274,
+      "batch_calls": 10,
+      "max_batch_statements": 12,
+      "max_SQL_bytes": 810,
+      "max_parameters": 14,
+      "max_individual_parameter_bytes": 98242,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 649749,
+      "returned_bytes": 21841901,
+      "local_D1_reported_changes": 422,
+      "local_D1_reported_rows_written": 690,
+      "changed_DB_calls": 44,
+      "write_SQL_statements": 103,
+      "max_new_value_bytes": 32002,
+      "native_changes_histogram": {
+        "0": 230,
+        "1": 20,
+        "2": 3,
+        "6": 2,
+        "8": 1,
+        "9": 2,
+        "10": 2,
+        "13": 2,
+        "14": 6,
+        "16": 1,
+        "18": 1,
+        "23": 1,
+        "25": 2,
+        "121": 1
+      },
+      "important_statement_results": [
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 2,
+          "local_rows_written": 2,
+          "changed_DB": true
+        },
+        {
+          "key": "own:projection-build:dramabox",
+          "native_D1_changes": 1,
+          "local_rows_written": 2,
+          "changed_DB": true
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 1,
+          "local_rows_written": 2,
+          "changed_DB": true
+        },
+        {
+          "key": "own:projection-build:dramabox",
+          "native_D1_changes": 1,
+          "local_rows_written": 1,
+          "changed_DB": true
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942",
+        "snapshot_id": "dramabox:5be603d55ad95e8637587a03",
+        "projection_ready": true,
+        "physical": {
+          "records": 6674,
+          "max_value_bytes": 32002
+        }
+      },
+      "elapsed_ms": 4517.862000000001
+    },
+    {
+      "name": "current default board cumulative",
+      "binding_calls": 17,
+      "SQL_statements": 17,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 12877,
+      "returned_bytes": 25308,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 17
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "cumulative",
+        "language": "all",
+        "search": "",
+        "top_count": 20,
+        "cohort_count": 3000,
+        "eligible": 3000,
+        "filtered": 3000,
+        "independent_top_SHA256": "22fbf1e90506388688f3f803cc8e1c0f24d873d1bc3007a0ff885d06f59ea79a",
+        "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942"
+      },
+      "elapsed_ms": 309.4434000000001
+    },
+    {
+      "name": "current default board 1h",
+      "binding_calls": 17,
+      "SQL_statements": 17,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 14833,
+      "returned_bytes": 27322,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 17
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "1h",
+        "language": "all",
+        "search": "",
+        "top_count": 20,
+        "cohort_count": 3000,
+        "eligible": 3000,
+        "filtered": 3000,
+        "independent_top_SHA256": "0fa87cde8183011b7ead864b6b3a146e29def648c0605d4823bc0fe7e3ff8a70",
+        "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942"
+      },
+      "elapsed_ms": 159.6846000000005
+    },
+    {
+      "name": "current default board 24h",
+      "binding_calls": 17,
+      "SQL_statements": 17,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 14977,
+      "returned_bytes": 27466,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 17
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "24h",
+        "language": "all",
+        "search": "",
+        "top_count": 20,
+        "cohort_count": 3000,
+        "eligible": 3000,
+        "filtered": 3000,
+        "independent_top_SHA256": "8d44062f56e951945281c623d4bc632f6c099beaed7f3c000f60a727a37f0a76",
+        "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942"
+      },
+      "elapsed_ms": 115.66410000000178
+    },
+    {
+      "name": "current default board 168h",
+      "binding_calls": 17,
+      "SQL_statements": 17,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 17488,
+      "returned_bytes": 30257,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 17
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "168h",
+        "language": "all",
+        "search": "",
+        "top_count": 20,
+        "cohort_count": 3000,
+        "eligible": 3000,
+        "filtered": 3000,
+        "independent_top_SHA256": "964434cafe05e8dda7e31d78a74641bd8e49d565255262cec6e8daf509d6add1",
+        "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942"
+      },
+      "elapsed_ms": 116.05420000000231
+    },
+    {
+      "name": "Full-cohort search beyond cached Top20",
+      "binding_calls": 150,
+      "SQL_statements": 150,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 810,
+      "max_parameters": 5,
+      "max_individual_parameter_bytes": 45057,
+      "max_parameter_payload_bytes": 45064,
+      "max_response_bytes": 649749,
+      "returned_bytes": 20350988,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 150
+      },
+      "important_statement_results": [
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "24h",
+        "language": "all",
+        "search": "Capacity Story 0017",
+        "top_count": 1,
+        "cohort_count": 3000,
+        "eligible": 1,
+        "filtered": 1,
+        "independent_top_SHA256": "1421dac96f9750c8aba0fdaf45160c163622fcabd3c6ddbaa11895fa2f6c87c3",
+        "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942"
+      },
+      "elapsed_ms": 2567.4737999999998
+    },
+    {
+      "name": "Full-cohort Spanish filter keeps global denominator",
+      "binding_calls": 150,
+      "SQL_statements": 150,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 810,
+      "max_parameters": 5,
+      "max_individual_parameter_bytes": 45057,
+      "max_parameter_payload_bytes": 45064,
+      "max_response_bytes": 649749,
+      "returned_bytes": 20350988,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 150
+      },
+      "important_statement_results": [
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "24h",
+        "language": "es",
+        "search": "",
+        "top_count": 20,
+        "cohort_count": 3000,
+        "eligible": 1000,
+        "filtered": 1000,
+        "independent_top_SHA256": "e5accf1fbcee100ccbf6db9496cff03c088ef0f1a877bfa600095891c6401bbe",
+        "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942"
+      },
+      "elapsed_ms": 2545.1267000000007
+    },
+    {
+      "name": "Warm HTTP GET cumulative is read only",
+      "binding_calls": 24,
+      "SQL_statements": 24,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 12877,
+      "returned_bytes": 29460,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 24
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "cumulative",
+        "language": "all",
+        "search": "",
+        "top_count": 20,
+        "cohort_count": 3000,
+        "eligible": 3000,
+        "filtered": 3000,
+        "independent_top_SHA256": "22fbf1e90506388688f3f803cc8e1c0f24d873d1bc3007a0ff885d06f59ea79a",
+        "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942",
+        "outward_HTTP_response_bytes": 101456
+      },
+      "elapsed_ms": 164.9614999999976
+    },
+    {
+      "name": "Warm HTTP GET 1h is read only",
+      "binding_calls": 24,
+      "SQL_statements": 24,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 14833,
+      "returned_bytes": 31474,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 24
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "1h",
+        "language": "all",
+        "search": "",
+        "top_count": 20,
+        "cohort_count": 3000,
+        "eligible": 3000,
+        "filtered": 3000,
+        "independent_top_SHA256": "0fa87cde8183011b7ead864b6b3a146e29def648c0605d4823bc0fe7e3ff8a70",
+        "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942",
+        "outward_HTTP_response_bytes": 102413
+      },
+      "elapsed_ms": 173.29160000000047
+    },
+    {
+      "name": "Warm HTTP GET 24h is read only",
+      "binding_calls": 24,
+      "SQL_statements": 24,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 14977,
+      "returned_bytes": 31618,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 24
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "24h",
+        "language": "all",
+        "search": "",
+        "top_count": 20,
+        "cohort_count": 3000,
+        "eligible": 3000,
+        "filtered": 3000,
+        "independent_top_SHA256": "8d44062f56e951945281c623d4bc632f6c099beaed7f3c000f60a727a37f0a76",
+        "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942",
+        "outward_HTTP_response_bytes": 102503
+      },
+      "elapsed_ms": 172.95300000000134
+    },
+    {
+      "name": "Warm HTTP GET 168h is read only",
+      "binding_calls": 24,
+      "SQL_statements": 24,
+      "batch_calls": 0,
+      "max_batch_statements": 0,
+      "max_SQL_bytes": 470,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 72808,
+      "max_parameter_payload_bytes": 242903,
+      "max_response_bytes": 17488,
+      "returned_bytes": 34409,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 0,
+      "max_new_value_bytes": 0,
+      "native_changes_histogram": {
+        "0": 24
+      },
+      "important_statement_results": [
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "sort": "168h",
+        "language": "all",
+        "search": "",
+        "top_count": 20,
+        "cohort_count": 3000,
+        "eligible": 3000,
+        "filtered": 3000,
+        "independent_top_SHA256": "964434cafe05e8dda7e31d78a74641bd8e49d565255262cec6e8daf509d6add1",
+        "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942",
+        "outward_HTTP_response_bytes": 102664
+      },
+      "elapsed_ms": 188.8119000000006
+    },
+    {
+      "name": "Native D1 stale owner produces0 and cannot publish current success",
+      "binding_calls": 8,
+      "SQL_statements": 9,
+      "batch_calls": 1,
+      "max_batch_statements": 2,
+      "max_SQL_bytes": 297,
+      "max_parameters": 7,
+      "max_individual_parameter_bytes": 505,
+      "max_parameter_payload_bytes": 646,
+      "max_response_bytes": 243209,
+      "returned_bytes": 247882,
+      "local_D1_reported_changes": 0,
+      "local_D1_reported_rows_written": 0,
+      "changed_DB_calls": 0,
+      "write_SQL_statements": 3,
+      "max_new_value_bytes": 505,
+      "native_changes_histogram": {
+        "0": 9
+      },
+      "important_statement_results": [
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:meta:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        },
+        {
+          "key": "own:projection:dramabox",
+          "native_D1_changes": 0,
+          "local_rows_written": 0,
+          "changed_DB": false
+        }
+      ],
+      "status": "passed",
+      "detail": {
+        "native_rejected_changes": 0,
+        "local_rows_written": 0,
+        "old_meta_and_projection_preserved": true,
+        "writer_has_not_been_forged": true
+      },
+      "elapsed_ms": 59.292600000000675
+    }
+  ],
+  "checks": [
+    {
+      "sort": "cumulative",
+      "language": "all",
+      "search": "",
+      "top_count": 20,
+      "cohort_count": 3000,
+      "eligible": 3000,
+      "filtered": 3000,
+      "independent_top_SHA256": "10884505d648388f51a5c629c8f2da96e7e2aec22f7f888b2ff3f8508e4d3180",
+      "observation_id": "ca9e8fc2-0403-4ec3-9ad0-90b8eb8a75bf"
+    },
+    {
+      "sort": "1h",
+      "language": "all",
+      "search": "",
+      "top_count": 0,
+      "cohort_count": 3000,
+      "eligible": 0,
+      "filtered": 3000,
+      "independent_top_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "observation_id": "ca9e8fc2-0403-4ec3-9ad0-90b8eb8a75bf"
+    },
+    {
+      "sort": "24h",
+      "language": "all",
+      "search": "",
+      "top_count": 0,
+      "cohort_count": 3000,
+      "eligible": 0,
+      "filtered": 3000,
+      "independent_top_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "observation_id": "ca9e8fc2-0403-4ec3-9ad0-90b8eb8a75bf"
+    },
+    {
+      "sort": "168h",
+      "language": "all",
+      "search": "",
+      "top_count": 0,
+      "cohort_count": 3000,
+      "eligible": 0,
+      "filtered": 3000,
+      "independent_top_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "observation_id": "ca9e8fc2-0403-4ec3-9ad0-90b8eb8a75bf"
+    },
+    {
+      "sort": "cumulative",
+      "language": "all",
+      "search": "",
+      "top_count": 20,
+      "cohort_count": 3000,
+      "eligible": 3000,
+      "filtered": 3000,
+      "independent_top_SHA256": "692dbd0cc75750ac3fef4bbf751be0fa1032c277f394c67099df2d41ab6d087b",
+      "observation_id": "606f9e86-4470-40fa-b55f-bd0439180a56"
+    },
+    {
+      "sort": "1h",
+      "language": "all",
+      "search": "",
+      "top_count": 0,
+      "cohort_count": 3000,
+      "eligible": 0,
+      "filtered": 3000,
+      "independent_top_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "observation_id": "606f9e86-4470-40fa-b55f-bd0439180a56"
+    },
+    {
+      "sort": "24h",
+      "language": "all",
+      "search": "",
+      "top_count": 0,
+      "cohort_count": 3000,
+      "eligible": 0,
+      "filtered": 3000,
+      "independent_top_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "observation_id": "606f9e86-4470-40fa-b55f-bd0439180a56"
+    },
+    {
+      "sort": "168h",
+      "language": "all",
+      "search": "",
+      "top_count": 0,
+      "cohort_count": 3000,
+      "eligible": 0,
+      "filtered": 3000,
+      "independent_top_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "observation_id": "606f9e86-4470-40fa-b55f-bd0439180a56"
+    },
+    {
+      "sort": "cumulative",
+      "language": "all",
+      "search": "",
+      "top_count": 20,
+      "cohort_count": 3000,
+      "eligible": 3000,
+      "filtered": 3000,
+      "independent_top_SHA256": "46da653ff715f8a167cdd44211314a6b67c32e36dacb3a2b735ad8703002c64e",
+      "observation_id": "df29b1a5-71fb-431c-9e67-34bdf50503c6"
+    },
+    {
+      "sort": "1h",
+      "language": "all",
+      "search": "",
+      "top_count": 0,
+      "cohort_count": 3000,
+      "eligible": 0,
+      "filtered": 3000,
+      "independent_top_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "observation_id": "df29b1a5-71fb-431c-9e67-34bdf50503c6"
+    },
+    {
+      "sort": "24h",
+      "language": "all",
+      "search": "",
+      "top_count": 0,
+      "cohort_count": 3000,
+      "eligible": 0,
+      "filtered": 3000,
+      "independent_top_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "observation_id": "df29b1a5-71fb-431c-9e67-34bdf50503c6"
+    },
+    {
+      "sort": "168h",
+      "language": "all",
+      "search": "",
+      "top_count": 20,
+      "cohort_count": 3000,
+      "eligible": 3000,
+      "filtered": 3000,
+      "independent_top_SHA256": "1536073a678f7001f6cdace0136ea76ce27347e479d5a620482c265c9d56c677",
+      "observation_id": "df29b1a5-71fb-431c-9e67-34bdf50503c6"
+    },
+    {
+      "sort": "cumulative",
+      "language": "all",
+      "search": "",
+      "top_count": 20,
+      "cohort_count": 3000,
+      "eligible": 3000,
+      "filtered": 3000,
+      "independent_top_SHA256": "22fbf1e90506388688f3f803cc8e1c0f24d873d1bc3007a0ff885d06f59ea79a",
+      "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942"
+    },
+    {
+      "sort": "1h",
+      "language": "all",
+      "search": "",
+      "top_count": 20,
+      "cohort_count": 3000,
+      "eligible": 3000,
+      "filtered": 3000,
+      "independent_top_SHA256": "0fa87cde8183011b7ead864b6b3a146e29def648c0605d4823bc0fe7e3ff8a70",
+      "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942"
+    },
+    {
+      "sort": "24h",
+      "language": "all",
+      "search": "",
+      "top_count": 20,
+      "cohort_count": 3000,
+      "eligible": 3000,
+      "filtered": 3000,
+      "independent_top_SHA256": "8d44062f56e951945281c623d4bc632f6c099beaed7f3c000f60a727a37f0a76",
+      "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942"
+    },
+    {
+      "sort": "168h",
+      "language": "all",
+      "search": "",
+      "top_count": 20,
+      "cohort_count": 3000,
+      "eligible": 3000,
+      "filtered": 3000,
+      "independent_top_SHA256": "964434cafe05e8dda7e31d78a74641bd8e49d565255262cec6e8daf509d6add1",
+      "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942"
+    },
+    {
+      "sort": "24h",
+      "language": "all",
+      "search": "Capacity Story 0017",
+      "top_count": 1,
+      "cohort_count": 3000,
+      "eligible": 1,
+      "filtered": 1,
+      "independent_top_SHA256": "1421dac96f9750c8aba0fdaf45160c163622fcabd3c6ddbaa11895fa2f6c87c3",
+      "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942"
+    },
+    {
+      "sort": "24h",
+      "language": "es",
+      "search": "",
+      "top_count": 20,
+      "cohort_count": 3000,
+      "eligible": 1000,
+      "filtered": 1000,
+      "independent_top_SHA256": "e5accf1fbcee100ccbf6db9496cff03c088ef0f1a877bfa600095891c6401bbe",
+      "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942"
+    },
+    {
+      "sort": "cumulative",
+      "language": "all",
+      "search": "",
+      "top_count": 20,
+      "cohort_count": 3000,
+      "eligible": 3000,
+      "filtered": 3000,
+      "independent_top_SHA256": "22fbf1e90506388688f3f803cc8e1c0f24d873d1bc3007a0ff885d06f59ea79a",
+      "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942"
+    },
+    {
+      "sort": "1h",
+      "language": "all",
+      "search": "",
+      "top_count": 20,
+      "cohort_count": 3000,
+      "eligible": 3000,
+      "filtered": 3000,
+      "independent_top_SHA256": "0fa87cde8183011b7ead864b6b3a146e29def648c0605d4823bc0fe7e3ff8a70",
+      "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942"
+    },
+    {
+      "sort": "24h",
+      "language": "all",
+      "search": "",
+      "top_count": 20,
+      "cohort_count": 3000,
+      "eligible": 3000,
+      "filtered": 3000,
+      "independent_top_SHA256": "8d44062f56e951945281c623d4bc632f6c099beaed7f3c000f60a727a37f0a76",
+      "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942"
+    },
+    {
+      "sort": "168h",
+      "language": "all",
+      "search": "",
+      "top_count": 20,
+      "cohort_count": 3000,
+      "eligible": 3000,
+      "filtered": 3000,
+      "independent_top_SHA256": "964434cafe05e8dda7e31d78a74641bd8e49d565255262cec6e8daf509d6add1",
+      "observation_id": "5aeb9e5a-31b8-42c6-b098-a1fa0d55a942"
+    }
+  ],
+  "failure": null,
+  "passed_phases": 32,
+  "failed_phases": 0,
+  "completed_four_captures": true,
+  "core_test_passed": true,
+  "CPU_plan_billing_or_sustained_cloud_verified": false,
+  "author_tests_counted": 0,
+  "script_sha256": "16f7ce9873784c1e77393cc60cb2730eb797f874c50182042ea0dd5a001439cf"
+}

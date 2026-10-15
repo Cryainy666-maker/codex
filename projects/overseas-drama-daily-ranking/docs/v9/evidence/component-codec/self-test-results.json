@@ -1,0 +1,166 @@
+{
+  "kind": "component-author-offline-self-test",
+  "fixture_source": "synthetic business fields and adversarial JSON only",
+  "node": "v24.19.0",
+  "generated_at": "2026-10-14T23:14:00.728Z",
+  "no_network": true,
+  "independent_review": false,
+  "integration_or_cloud_verified": false,
+  "total": 19,
+  "passed": 19,
+  "failed": 0,
+  "elapsed_ms": 7124.4,
+  "checks": [
+    {
+      "name": "legacy JSON values and serialization semantics stay compatible",
+      "passed": true,
+      "ms": 7.66
+    },
+    {
+      "name": "inline thresholds are strict and configurable at 8 KiB",
+      "passed": true,
+      "ms": 18.38
+    },
+    {
+      "name": "large actual-byte object/array grouping, field order, numeric types and UTF-8 roundtrip",
+      "passed": true,
+      "ms": 99.27,
+      "detail": {
+        "records": 16,
+        "max_physical_bytes": 10652,
+        "total_physical_bytes": 74107
+      }
+    },
+    {
+      "name": "very long string, long object property name, escapes and split Unicode are lossless",
+      "passed": true,
+      "ms": 173.49,
+      "detail": {
+        "logical_bytes": 1270028,
+        "records": 18,
+        "max_physical_bytes": 65840,
+        "total_physical_bytes": 855452
+      }
+    },
+    {
+      "name": "depth 64 accepted, 65 rejected, values above 32 MiB rejected",
+      "passed": true,
+      "ms": 32.37
+    },
+    {
+      "name": "protocol-shaped logical values are escaped rather than misread",
+      "passed": true,
+      "ms": 7.13
+    },
+    {
+      "name": "large sibling references are fetched in layer batches, never per-reference awaits",
+      "passed": true,
+      "ms": 573.06,
+      "detail": {
+        "logical_bytes": 3225781,
+        "records": 67,
+        "max_physical_bytes": 65680,
+        "total_physical_bytes": 4339728,
+        "read_calls": 3,
+        "max_batch": 64
+      }
+    },
+    {
+      "name": "append grouping reuses completed prefix chunks within one logical namespace",
+      "passed": true,
+      "ms": 66.66,
+      "detail": {
+        "old_keys": 11,
+        "new_keys": 11,
+        "retained_prefix_keys": 9
+      }
+    },
+    {
+      "name": "missing blocks and wrong loader result types reject in both adapters",
+      "passed": true,
+      "ms": 1.6
+    },
+    {
+      "name": "root key binding and cross-namespace references reject before body reads",
+      "passed": true,
+      "ms": 1.95
+    },
+    {
+      "name": "root and selector checksum tampering rejects without loading chunks",
+      "passed": true,
+      "ms": 0.44
+    },
+    {
+      "name": "header checksum is not full-body verification; inconsistent selector/body rejects on decode",
+      "passed": true,
+      "ms": 31.88
+    },
+    {
+      "name": "chunk content or declared length tampering rejects in both adapters",
+      "passed": true,
+      "ms": 2.49
+    },
+    {
+      "name": "invalid base64, gzip byte overflow and gzip expansion ratio reject",
+      "passed": true,
+      "ms": 2.58
+    },
+    {
+      "name": "valid checksums cannot hide invalid UTF-8, noncanonical JSON or excessive depth",
+      "passed": true,
+      "ms": 1.13
+    },
+    {
+      "name": "unknown or damaged encoding is not silently treated as a legacy value",
+      "passed": true,
+      "ms": 0.11
+    },
+    {
+      "name": "selectors stay small and SQL range-index fields are preserved",
+      "passed": true,
+      "ms": 1.57
+    },
+    {
+      "name": "32 MiB exact logical boundary roundtrips with all physical values below 128 KiB",
+      "passed": true,
+      "ms": 1617.91,
+      "detail": {
+        "logical_bytes": 33554432,
+        "records": 7,
+        "max_physical_bytes": 65840,
+        "total_physical_bytes": 312177,
+        "ms": 1617.84
+      }
+    },
+    {
+      "name": "nonrepeating 32 MiB synthetic string uses multiple Merkle layers and bounded batched reads",
+      "passed": true,
+      "ms": 4484.42,
+      "detail": {
+        "logical_bytes": 33554432,
+        "records": 688,
+        "max_physical_bytes": 65840,
+        "total_physical_bytes": 45131459,
+        "read_calls": 13,
+        "ms": 4455.19
+      }
+    }
+  ],
+  "measurements": [
+    {
+      "logical_bytes": 33554432,
+      "records": 7,
+      "max_physical_bytes": 65840,
+      "total_physical_bytes": 312177,
+      "ms": 1617.84
+    },
+    {
+      "logical_bytes": 33554432,
+      "records": 688,
+      "max_physical_bytes": 65840,
+      "total_physical_bytes": 45131459,
+      "read_calls": 13,
+      "ms": 4455.19
+    }
+  ]
+}

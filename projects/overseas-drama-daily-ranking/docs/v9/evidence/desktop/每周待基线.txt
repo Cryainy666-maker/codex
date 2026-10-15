@@ -1,0 +1,44 @@
+Browser tab: 13, Title: "DramaPulse · 独立短剧观察台", URL: "http://127.0.0.1:5198/".
+The following is a diff from the previous accessibility tree with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 63-65, 74-97, 104, 108-503
+~				56 text 0  / 20
++			521 text 有效数据  2026/10/15 01:22:11 最近尝试  2026/10/15 01:22:06  ·  完成
++			522 button (collapsed) 查看采集范围与状态, Secondary Actions: Expand
++				523 text 查看采集范围与状态
+~			67 heading 每周爆火榜TOP 20, Value: 2
+~				68 text 每周爆火榜 TOP 20
+~				72 tab (selected, settable, boolean) 每周, Value: 1
+~				73 tab (selectable, settable, boolean) 累计, Value: 0
++			524 container
++				525 text 0 /20 条
++			526 text 0 / 200  部有可比基线 ·  滚动7天  · 容差± 60 分钟 历史正在积累，按实际数量展示
++			527 button (collapsed) 缺测原因, Secondary Actions: Expand
++				528 text 缺测原因
++					529 2026/10/15 01:22:11
+~			105 button (disabled) 导出当前榜单CSV
++			530 container
++				531 table
++					532 row
++						533 cell
++							534 text 排名
++						535 cell
++							536 text 短剧 · 中文参考译名
++						537 cell
++							538 text 公开累计量
++						539 cell
++							540 text 近1小时变化
++						541 cell
++							542 text 24小时变化
++						543 cell
++							544 text 七天变化
++						545 cell
++							546 text 官方入口
++				547 image
++				548 heading 七天基线正在积累, Value: 3
++					549 text 七天基线正在积累
++				550 text 需要同一作品两次有效读取，缺测保留为未知。
++				551 button 先看作品前20
++					552 text 先看作品前20
++					553 image
+~			504 text 0 条 · 按可比观测变化排序 观测于  2026/10/15 01:22:11  · 北京时间
+The focused UI element is 72 tab (selected, settable, boolean) 每周, Value: 1

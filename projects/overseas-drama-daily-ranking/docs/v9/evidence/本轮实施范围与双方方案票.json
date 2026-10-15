@@ -1,0 +1,72 @@
+{
+  "phase": "v9 bounded cloud data path",
+  "base_source": "3d0030e5e45808c5ec1f01c255b011e8226350b6",
+  "previous_goal_turn": "progress: v8 source and native version8 saved, 126 checks/runtime11, verified private GitHub080d851",
+  "mode": "main implementation, isolated codec component, independent offline strict-limit model and final review",
+  "owners": {
+    "main": "Only writer of website source, real data, Sites and GitHub refs",
+    "ranking_partner": "Frozen plan discussion and architecture review",
+    "ranking_final_review": "Isolated pure codec implementation in work/component-codec only",
+    "github_upload_check": "Strict-binding harness/model in work then independent final source review"
+  },
+  "main_design_votes": {
+    "agree": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "conditional": [
+      10
+    ]
+  },
+  "partner_design_votes": {
+    "agree": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "conditional": [
+      10
+    ],
+    "source": "plan-partner/v9_十项方案意见.json"
+  },
+  "joint_design_agreement": 0.9,
+  "implementation_authorized": true,
+  "implementation_acceptance_pending": true,
+  "full_goal_unchanged": true,
+  "publication": false,
+  "default_runtime": "Sites authoritative store, no Node bridge or cross-database synchronization",
+  "implementation_sequence": [
+    "Lossless bounded JSON codec and bounded bulk KV IO",
+    "Guarded staged records, batch persistence and conservative owner/time-bucket request credits",
+    "Segmented successful capture and complete-cohort materialized ranking/search projection",
+    "Compatible offline validation/restore and new version rejection by old tools",
+    "Actual limit-emulated3000-work cycle, HTTP/desktop and independent rework review",
+    "Save-only and authorized private GitHub upload after round acceptance"
+  ],
+  "critical_conditions": [
+    "All8 source scopes and exact semantics",
+    "Actual source throughput and any-click1h baseline",
+    "Real24h/168h histories",
+    "Actual Sites plan/CPU/read-write/storage and sustained cloud run"
+  ],
+  "preserve": [
+    "old formal history/IDs and clocks",
+    "all-cohort search/language denominators",
+    "existing audience and write auth",
+    "v7 canonical sampler PID25496 and real DB",
+    "no paid services/mobile design/old schedule resumption"
+  ]
+}

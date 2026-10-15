@@ -1,0 +1,2176 @@
+[
+  {
+    "read_at": "2026-10-15T00:27:52.024Z",
+    "platform": "reelshort",
+    "sort": "1h",
+    "observed_at": "2026-10-15T00:20:01.376Z",
+    "observation_id": "5e237e10-6707-4fc3-be8b-7cad7e802cb4",
+    "candidate_count": 200,
+    "eligible_count": 200,
+    "top_count": 20,
+    "verified_entries": 20,
+    "comparison": {
+      "hours": 1,
+      "tolerance_minutes": 10,
+      "comparable": 200,
+      "candidates": 200,
+      "top_count": 20,
+      "top_target": 20,
+      "complete_top20": true
+    },
+    "rows": [
+      {
+        "id": "reelshort:en:6aac622e968c52e4da007355",
+        "original_title": "Bound by Hatred",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 18185914,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 49776,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 18136138,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "6aac622e968c52e4da007355",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "Bound by Hatred",
+          "url": "https://www.reelshort.com/episodes/episode-1-bound-by-hatred-6aac622e968c52e4da007355-4dguo31paz",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-bound-by-hatred-6aac622e968c52e4da007355-4dguo31paz",
+          "evidence_title": "Episode 1 - Bound by Hatred Full Movie",
+          "method": "official_href",
+          "checked_at": "2026-10-14T10:53:20.729Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:6aac64819e2d618b790f0dd8",
+        "original_title": "Dream On",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 7172583,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 39770,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 7132813,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "6aac64819e2d618b790f0dd8",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "Dream On",
+          "url": "https://www.reelshort.com/episodes/episode-1-dream-on-6aac64819e2d618b790f0dd8-ucwrehmvwb",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-dream-on-6aac64819e2d618b790f0dd8-ucwrehmvwb",
+          "evidence_title": "Episode 1 - Dream On Full Movie",
+          "method": "official_href",
+          "checked_at": "2026-10-14T10:53:20.723Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:6a8752ac7c23cb02b40f062b",
+        "original_title": "Just One Kiss",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 30626266,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 27138,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 30599128,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "6a8752ac7c23cb02b40f062b",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "Just One Kiss",
+          "url": "https://www.reelshort.com/episodes/episode-1-just-one-kiss-6a8752ac7c23cb02b40f062b-md4uq8gmvu",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-just-one-kiss-6a8752ac7c23cb02b40f062b-md4uq8gmvu",
+          "evidence_title": "Episode 1 - Just One Kiss Full Movie",
+          "method": "source_identity_route_to_verify",
+          "checked_at": "2026-10-14T18:14:38.351Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:69b4ca382fa7f9e12b00f674",
+        "original_title": "Scandalous",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 169230081,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 22511,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 169207570,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "69b4ca382fa7f9e12b00f674",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "Scandalous",
+          "url": "https://www.reelshort.com/episodes/episode-1-scandalous-69b4ca382fa7f9e12b00f674-26vhq4emzf",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-scandalous-69b4ca382fa7f9e12b00f674-26vhq4emzf",
+          "evidence_title": "Episode 1 - Scandalous Full Movie",
+          "method": "source_identity_route_to_verify",
+          "checked_at": "2026-10-14T18:14:36.250Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:6a469b12d3f5c65f7f095b8a",
+        "original_title": "You've Been Replaced, First Love",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 198531501,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 21728,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 198509773,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "6a469b12d3f5c65f7f095b8a",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "You've Been Replaced, First Love",
+          "url": "https://www.reelshort.com/episodes/episode-1-you-ve-been-replaced-first-love-6a469b12d3f5c65f7f095b8a-rx53p6aert",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-you-ve-been-replaced-first-love-6a469b12d3f5c65f7f095b8a-rx53p6aert",
+          "evidence_title": "Episode 1 - You've Been Replaced, First Love Full Movie",
+          "method": "source_identity_route_to_verify",
+          "checked_at": "2026-10-14T10:53:18.300Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:69d91b111840476dfa0eba40",
+        "original_title": "Hate to Love You",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 140520282,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 19314,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 140500968,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "69d91b111840476dfa0eba40",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "Hate to Love You",
+          "url": "https://www.reelshort.com/episodes/episode-1-hate-to-love-you-69d91b111840476dfa0eba40-oirhmwned1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-hate-to-love-you-69d91b111840476dfa0eba40-oirhmwned1",
+          "evidence_title": "Episode 1 - Hate to Love You Full Movie",
+          "method": "source_identity_route_to_verify",
+          "checked_at": "2026-10-14T18:14:38.352Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:6a838595487d2558ff0a648a",
+        "original_title": "I Don't Need No Alpha Brothers",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 21591735,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 11700,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 21580035,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "6a838595487d2558ff0a648a",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "I Don't Need No Alpha Brothers",
+          "url": "https://www.reelshort.com/episodes/episode-1-i-don-t-need-no-alpha-brothers-6a838595487d2558ff0a648a-xm1ynrdffx",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-i-don-t-need-no-alpha-brothers-6a838595487d2558ff0a648a-xm1ynrdffx",
+          "evidence_title": "Episode 1 - I Don't Need No Alpha Brothers Full Movie",
+          "method": "official_href",
+          "checked_at": "2026-10-14T11:55:34.796Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:6a331cd1d5cb2422d00af359",
+        "original_title": "My X-Ray Vision Sees Right Through You",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 243682491,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 10761,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 243671730,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "6a331cd1d5cb2422d00af359",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "My X-Ray Vision Sees Right Through You",
+          "url": "https://www.reelshort.com/episodes/episode-1-my-x-ray-vision-sees-right-through-you-6a331cd1d5cb2422d00af359-j94ncw50lg",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-my-x-ray-vision-sees-right-through-you-6a331cd1d5cb2422d00af359-j94ncw50lg",
+          "evidence_title": "Episode 1 - My X-Ray Vision Sees Right Through You Full Movie",
+          "method": "source_identity_route_to_verify",
+          "checked_at": "2026-10-14T18:14:39.431Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:6a3321d8db2a78841b024cd9",
+        "original_title": "Nero: Made Men",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 102194562,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 10544,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 102184018,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "6a3321d8db2a78841b024cd9",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "Nero: Made Men",
+          "url": "https://www.reelshort.com/episodes/episode-1-nero-made-men-6a3321d8db2a78841b024cd9-i8uoal8uom",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-nero-made-men-6a3321d8db2a78841b024cd9-i8uoal8uom",
+          "evidence_title": "Episode 1 - Nero: Made Men Full Movie",
+          "method": "source_identity_route_to_verify",
+          "checked_at": "2026-10-14T18:14:40.520Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:69d91b3ee15105112e0dc022",
+        "original_title": "Bound by Love",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 142836846,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 10313,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 142826533,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "69d91b3ee15105112e0dc022",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "Bound by Love",
+          "url": "https://www.reelshort.com/episodes/episode-1-bound-by-love-69d91b3ee15105112e0dc022-dm57uhmdms",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-bound-by-love-69d91b3ee15105112e0dc022-dm57uhmdms",
+          "evidence_title": "Episode 1 - Bound by Love Full Movie",
+          "method": "source_identity_route_to_verify",
+          "checked_at": "2026-10-14T18:14:39.431Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:6ab37198011591995402da38",
+        "original_title": "The School for Bad Boys",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 5582833,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 8739,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 5574094,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "6ab37198011591995402da38",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "The School for Bad Boys",
+          "url": "https://www.reelshort.com/episodes/episode-1-the-school-for-bad-boys-6ab37198011591995402da38-p3h4jfaj6d",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-the-school-for-bad-boys-6ab37198011591995402da38-p3h4jfaj6d",
+          "evidence_title": "Episode 1 - The School for Bad Boys Full Movie",
+          "method": "source_identity_route_to_verify",
+          "checked_at": "2026-10-14T18:14:40.520Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:6a0f8432be29f7108105f4f8",
+        "original_title": "I Accidentally Sexted My Enemy",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 289942881,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 8012,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 289934869,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "6a0f8432be29f7108105f4f8",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "I Accidentally Sexted My Enemy",
+          "url": "https://www.reelshort.com/episodes/episode-1-i-accidentally-sexted-my-enemy-6a0f8432be29f7108105f4f8-myfmgrrtxa",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-i-accidentally-sexted-my-enemy-6a0f8432be29f7108105f4f8-myfmgrrtxa",
+          "evidence_title": "Episode 1 - I Accidentally Sexted My Enemy Full Movie",
+          "method": "source_identity_route_to_verify",
+          "checked_at": "2026-10-14T17:13:07.860Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:69c66c0c03e82c80ed093e46",
+        "original_title": "My Secret Lover Is His Brother",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 210724188,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 6290,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 210717898,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "69c66c0c03e82c80ed093e46",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "My Secret Lover Is His Brother",
+          "url": "https://www.reelshort.com/episodes/episode-1-my-secret-lover-is-his-brother-69c66c0c03e82c80ed093e46-fmj6bl3a86",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-my-secret-lover-is-his-brother-69c66c0c03e82c80ed093e46-fmj6bl3a86",
+          "evidence_title": "Episode 1 - My Secret Lover Is His Brother Full Movie",
+          "method": "source_identity_route_to_verify",
+          "checked_at": "2026-10-14T18:14:39.430Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:68ec5fc14bfbf35b930548ea",
+        "original_title": "Bound by Honor",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 654697164,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 6197,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 654690967,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "68ec5fc14bfbf35b930548ea",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "Bound by Honor",
+          "url": "https://www.reelshort.com/episodes/episode-1-bound-by-honor-68ec5fc14bfbf35b930548ea-3eu7ogg7ak",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-bound-by-honor-68ec5fc14bfbf35b930548ea-3eu7ogg7ak",
+          "evidence_title": "Episode 1 - Bound by Honor Full Movie",
+          "method": "source_identity_route_to_verify",
+          "checked_at": "2026-10-14T17:13:04.911Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:6825b313f981e578730e6174",
+        "original_title": "Pregnant by My Ex's Professor Dad",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 203538331,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 5872,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 203532459,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "6825b313f981e578730e6174",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "Pregnant by My Ex's Professor Dad",
+          "url": "https://www.reelshort.com/episodes/episode-1-pregnant-by-my-ex-s-professor-dad-6825b313f981e578730e6174-epzjow84b9",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-pregnant-by-my-ex-s-professor-dad-6825b313f981e578730e6174-epzjow84b9",
+          "evidence_title": "Episode 1 - Pregnant by My Ex's Professor Dad Full Movie",
+          "method": "source_identity_route_to_verify",
+          "checked_at": "2026-10-14T18:14:40.521Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:6937760c0dbba5e2ee0f4a43",
+        "original_title": "In Love with a Single Farmer-Daddy",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 437725398,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 5828,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 437719570,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "6937760c0dbba5e2ee0f4a43",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "In Love with a Single Farmer-Daddy",
+          "url": "https://www.reelshort.com/episodes/episode-1-in-love-with-a-single-farmer-daddy-6937760c0dbba5e2ee0f4a43-d1to5q89jm",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-in-love-with-a-single-farmer-daddy-6937760c0dbba5e2ee0f4a43-d1to5q89jm",
+          "evidence_title": "Episode 1 - In Love with a Single Farmer-Daddy Full Movie",
+          "method": "source_identity_route_to_verify",
+          "checked_at": "2026-10-14T17:13:05.168Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:6807570bacbfcb9dcc0c9bb4",
+        "original_title": "Swallow Me Whole",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 316744846,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 5701,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 316739145,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "6807570bacbfcb9dcc0c9bb4",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "Swallow Me Whole",
+          "url": "https://www.reelshort.com/episodes/episode-1-swallow-me-whole-6807570bacbfcb9dcc0c9bb4-qwobyi348e",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-swallow-me-whole-6807570bacbfcb9dcc0c9bb4-qwobyi348e",
+          "evidence_title": "Episode 1 - Swallow Me Whole Full Movie",
+          "method": "source_identity_route_to_verify",
+          "checked_at": "2026-10-14T17:13:07.866Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:6aafa66280208b713c0e08c9",
+        "original_title": "The Husband She Took for Granted",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 7190286,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 5411,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 7184875,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "6aafa66280208b713c0e08c9",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "The Husband She Took for Granted",
+          "url": "https://www.reelshort.com/episodes/episode-1-the-husband-she-took-for-granted-6aafa66280208b713c0e08c9-5usvrawxzu",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-the-husband-she-took-for-granted-6aafa66280208b713c0e08c9-5usvrawxzu",
+          "evidence_title": "Episode 1 - The Husband She Took for Granted Full Movie",
+          "method": "source_identity_route_to_verify",
+          "checked_at": "2026-10-14T18:14:41.592Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:6a67cca11ec24d81c80639bc",
+        "original_title": "Bound by Duty",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 24732441,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 4982,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 24727459,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "6a67cca11ec24d81c80639bc",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "Bound by Duty",
+          "url": "https://www.reelshort.com/episodes/episode-1-bound-by-duty-6a67cca11ec24d81c80639bc-m4r1m7cbjt",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-bound-by-duty-6a67cca11ec24d81c80639bc-m4r1m7cbjt",
+          "evidence_title": "Episode 1 - Bound by Duty Full Movie",
+          "method": "source_identity_route_to_verify",
+          "checked_at": "2026-10-14T18:14:41.592Z",
+          "playback_verified": false
+        }
+      },
+      {
+        "id": "reelshort:en:6a4bde37cdb434b20e085b0a",
+        "original_title": "Faking It with My Ex's Best Friend",
+        "source_read_at": "2026-10-15T00:20:01.375Z",
+        "counter": {
+          "field": "read_count",
+          "value": 113899354,
+          "precision": "public_integer",
+          "semantic_version": "reelshort.read_count.top-shelf-v2",
+          "scope": "official_top_shelf_public_json"
+        },
+        "growth_1h": {
+          "value": 4677,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:02.374Z",
+          "baseline_observation_id": "39f82e16-5de5-4c3e-86a0-abd49f2e7393",
+          "baseline_snapshot_id": "reelshort:2f5f1e477521ced876cac4bb",
+          "baseline_value": 113894677,
+          "window_hours": 0.9997225,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "6a4bde37cdb434b20e085b0a",
+          "platform": "reelshort",
+          "language": "en",
+          "original_title": "Faking It with My Ex's Best Friend",
+          "url": "https://www.reelshort.com/episodes/episode-1-faking-it-with-my-ex-s-best-friend-6a4bde37cdb434b20e085b0a-5qiq0lcdja",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "chapter_scope": null,
+          "verification_version": "official-entry-v2",
+          "evidence_url": "https://www.reelshort.com/episodes/episode-1-faking-it-with-my-ex-s-best-friend-6a4bde37cdb434b20e085b0a-5qiq0lcdja",
+          "evidence_title": "Episode 1 - Faking It with My Ex's Best Friend Full Movie",
+          "method": "source_identity_route_to_verify",
+          "checked_at": "2026-10-14T22:20:01.953Z",
+          "playback_verified": false
+        }
+      }
+    ],
+    "all_platforms_proven": false
+  },
+  {
+    "read_at": "2026-10-15T00:27:52.124Z",
+    "platform": "reelshort",
+    "sort": "24h",
+    "observed_at": "2026-10-15T00:20:01.376Z",
+    "observation_id": "5e237e10-6707-4fc3-be8b-7cad7e802cb4",
+    "candidate_count": 200,
+    "eligible_count": 0,
+    "top_count": 0,
+    "verified_entries": 0,
+    "comparison": {
+      "hours": 24,
+      "tolerance_minutes": 30,
+      "comparable": 0,
+      "candidates": 200,
+      "top_count": 0,
+      "top_target": 20,
+      "complete_top20": false
+    },
+    "rows": [],
+    "all_platforms_proven": false
+  },
+  {
+    "read_at": "2026-10-15T00:27:52.224Z",
+    "platform": "reelshort",
+    "sort": "168h",
+    "observed_at": "2026-10-15T00:20:01.376Z",
+    "observation_id": "5e237e10-6707-4fc3-be8b-7cad7e802cb4",
+    "candidate_count": 200,
+    "eligible_count": 0,
+    "top_count": 0,
+    "verified_entries": 0,
+    "comparison": {
+      "hours": 168,
+      "tolerance_minutes": 60,
+      "comparable": 0,
+      "candidates": 200,
+      "top_count": 0,
+      "top_target": 20,
+      "complete_top20": false
+    },
+    "rows": [],
+    "all_platforms_proven": false
+  },
+  {
+    "read_at": "2026-10-15T00:27:52.256Z",
+    "platform": "shortmax",
+    "sort": "1h",
+    "observed_at": "2026-10-15T00:20:43.813Z",
+    "observation_id": "555b92fe-8862-4bd4-b3a8-0ed7ba6fb66a",
+    "candidate_count": 88,
+    "eligible_count": 87,
+    "top_count": 20,
+    "verified_entries": 20,
+    "comparison": {
+      "hours": 1,
+      "tolerance_minutes": 10,
+      "comparable": 87,
+      "candidates": 88,
+      "top_count": 20,
+      "top_target": 20,
+      "complete_top20": true
+    },
+    "rows": [
+      {
+        "id": "shortmax:unknown:42274",
+        "original_title": "Replace the Mafia Heiress? Not A Chance!",
+        "source_read_at": "2026-10-15T00:20:07.391Z",
+        "counter": {
+          "field": "playNum",
+          "value": 277554,
+          "raw_display": "278K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 195,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:13.219Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 277359,
+          "window_hours": 0.9983811111111112,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "42274",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "Replace the Mafia Heiress? Not A Chance!",
+          "url": "https://www.shorttv.live/episode/replace-the-mafia-heiress-not-a-chance-42274-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/replace-the-mafia-heiress-not-a-chance-42274-1",
+          "evidence_title": "Replace the Mafia Heiress? Not A Chance! - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:07.391Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:40716",
+        "original_title": "My Boyfriend’s Brother Calls Me Baby",
+        "source_read_at": "2026-10-15T00:20:06.757Z",
+        "counter": {
+          "field": "playNum",
+          "value": 186165,
+          "raw_display": "186K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 141,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:12.122Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 186024,
+          "window_hours": 0.9985097222222222,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "40716",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "My Boyfriend’s Brother Calls Me Baby",
+          "url": "https://www.shorttv.live/episode/my-boyfriend%E2%80%99s-brother-calls-me-baby-40716-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/my-boyfriend%E2%80%99s-brother-calls-me-baby-40716-1",
+          "evidence_title": "My Boyfriend’s Brother Calls Me Baby - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:06.757Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:40416",
+        "original_title": "I Left On My Wedding Day: My Revenge Begins",
+        "source_read_at": "2026-10-15T00:20:06.009Z",
+        "counter": {
+          "field": "playNum",
+          "value": 297624,
+          "raw_display": "298K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 120,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:09.962Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 297504,
+          "window_hours": 0.9989019444444445,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "40416",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "I Left On My Wedding Day: My Revenge Begins",
+          "url": "https://www.shorttv.live/episode/i-left-on-my-wedding-day-my-revenge-begins-40416-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/i-left-on-my-wedding-day-my-revenge-begins-40416-1",
+          "evidence_title": "I Left On My Wedding Day: My Revenge Begins - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:06.009Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:33375",
+        "original_title": "Loved Twice by the Hockey Star",
+        "source_read_at": "2026-10-15T00:20:06.031Z",
+        "counter": {
+          "field": "playNum",
+          "value": 190545,
+          "raw_display": "191K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 87,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:09.963Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 190458,
+          "window_hours": 0.9989077777777777,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "33375",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "Loved Twice by the Hockey Star",
+          "url": "https://www.shorttv.live/episode/loved-twice-by-the-hockey-star-33375-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/loved-twice-by-the-hockey-star-33375-1",
+          "evidence_title": "Loved Twice by the Hockey Star - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:06.031Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:42835",
+        "original_title": "The Hockey Captain’s XXL Dream Girl",
+        "source_read_at": "2026-10-15T00:20:40.251Z",
+        "counter": {
+          "field": "playNum",
+          "value": 264996,
+          "raw_display": "265K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 84,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:31.961Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 264912,
+          "window_hours": 1.0023027777777778,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "42835",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "The Hockey Captain’s XXL Dream Girl",
+          "url": "https://www.shorttv.live/episode/the-hockey-captain%E2%80%99s-xxl-dream-girl-42835-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/the-hockey-captain%E2%80%99s-xxl-dream-girl-42835-1",
+          "evidence_title": "The Hockey Captain’s XXL Dream Girl - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:40.251Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:41002",
+        "original_title": "The Ninth Time I Lost My Memory, I Chose His Best Friend",
+        "source_read_at": "2026-10-15T00:20:06.739Z",
+        "counter": {
+          "field": "playNum",
+          "value": 79260,
+          "raw_display": "79.3K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 78,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:12.121Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 79182,
+          "window_hours": 0.998505,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "41002",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "The Ninth Time I Lost My Memory, I Chose His Best Friend",
+          "url": "https://www.shorttv.live/episode/the-ninth-time-i-lost-my-memory-i-chose-his-best-friend-41002-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/the-ninth-time-i-lost-my-memory-i-chose-his-best-friend-41002-1",
+          "evidence_title": "The Ninth Time I Lost My Memory, I Chose His Best Friend - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:06.739Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:31764",
+        "original_title": "The Mafia Lost His Queen",
+        "source_read_at": "2026-10-15T00:20:06.722Z",
+        "counter": {
+          "field": "playNum",
+          "value": 293133,
+          "raw_display": "293K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 60,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:10.903Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 293073,
+          "window_hours": 0.9988386111111112,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "31764",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "The Mafia Lost His Queen",
+          "url": "https://www.shorttv.live/episode/the-mafia-lost-his-queen-31764-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/the-mafia-lost-his-queen-31764-1",
+          "evidence_title": "The Mafia Lost His Queen - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:06.722Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:40896",
+        "original_title": "The Menace of Ravenswood Hall",
+        "source_read_at": "2026-10-15T00:20:35.987Z",
+        "counter": {
+          "field": "playNum",
+          "value": 48480,
+          "raw_display": "48.5K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 51,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:31.164Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 48429,
+          "window_hours": 1.0013397222222222,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "40896",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "The Menace of Ravenswood Hall",
+          "url": "https://www.shorttv.live/episode/the-menace-of-ravenswood-hall-40896-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/the-menace-of-ravenswood-hall-40896-1",
+          "evidence_title": "The Menace of Ravenswood Hall - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:35.987Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:28706",
+        "original_title": "The Heir Who Quit Luxury",
+        "source_read_at": "2026-10-15T00:20:07.313Z",
+        "counter": {
+          "field": "playNum",
+          "value": 249123,
+          "raw_display": "249K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 45,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:13.222Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 249078,
+          "window_hours": 0.9983586111111111,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "28706",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "The Heir Who Quit Luxury",
+          "url": "https://www.shorttv.live/episode/the-heir-who-quit-luxury-28706-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/the-heir-who-quit-luxury-28706-1",
+          "evidence_title": "The Heir Who Quit Luxury - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:07.313Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:19718",
+        "original_title": "Back With Baby, Ex Regrets Deeply",
+        "source_read_at": "2026-10-15T00:20:06.262Z",
+        "counter": {
+          "field": "playNum",
+          "value": 784857,
+          "raw_display": "785K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 30,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:09.710Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 784827,
+          "window_hours": 0.9990422222222223,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "19718",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "Back With Baby, Ex Regrets Deeply",
+          "url": "https://www.shorttv.live/episode/back-with-baby-ex-regrets-deeply-19718-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/back-with-baby-ex-regrets-deeply-19718-1",
+          "evidence_title": "Back With Baby, Ex Regrets Deeply - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:06.262Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:18550",
+        "original_title": "Mommy I'm not lying（updating）",
+        "source_read_at": "2026-10-15T00:20:06.011Z",
+        "counter": {
+          "field": "playNum",
+          "value": 841743,
+          "raw_display": "842K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 24,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:09.703Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 841719,
+          "window_hours": 0.9989744444444445,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "18550",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "Mommy I'm not lying（updating）",
+          "url": "https://www.shorttv.live/episode/mommy-im-not-lyingupdating-18550-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/mommy-im-not-lyingupdating-18550-1",
+          "evidence_title": "Mommy I'm not lying（updating） - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:06.011Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:11168",
+        "original_title": "Medical Genius Is Not Someone to Mess with",
+        "source_read_at": "2026-10-15T00:20:05.176Z",
+        "counter": {
+          "field": "playNum",
+          "value": 1670217,
+          "raw_display": "1.7M",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 18,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:06.939Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 1670199,
+          "window_hours": 0.9995102777777778,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "11168",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "Medical Genius Is Not Someone to Mess with",
+          "url": "https://www.shorttv.live/episode/medical-genius-is-not-someone-to-mess-with-11168-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/medical-genius-is-not-someone-to-mess-with-11168-1",
+          "evidence_title": "Medical Genius Is Not Someone to Mess with - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:05.176Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:25956",
+        "original_title": "The Heiress They Called Ugly",
+        "source_read_at": "2026-10-15T00:20:40.277Z",
+        "counter": {
+          "field": "playNum",
+          "value": 293583,
+          "raw_display": "294K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 18,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:31.959Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 293565,
+          "window_hours": 1.0023105555555556,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "25956",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "The Heiress They Called Ugly",
+          "url": "https://www.shorttv.live/episode/the-heiress-they-called-ugly-25956-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/the-heiress-they-called-ugly-25956-1",
+          "evidence_title": "The Heiress They Called Ugly - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:40.277Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:32527",
+        "original_title": "The Son Who Returned to Expose Their Shame",
+        "source_read_at": "2026-10-15T00:20:06.790Z",
+        "counter": {
+          "field": "playNum",
+          "value": 222471,
+          "raw_display": "222K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 18,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:11.165Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 222453,
+          "window_hours": 0.9987847222222223,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "32527",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "The Son Who Returned to Expose Their Shame",
+          "url": "https://www.shorttv.live/episode/the-son-who-returned-to-expose-their-shame-32527-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/the-son-who-returned-to-expose-their-shame-32527-1",
+          "evidence_title": "The Son Who Returned to Expose Their Shame - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:06.790Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:26072",
+        "original_title": "Too Late: His Lost Princess",
+        "source_read_at": "2026-10-15T00:20:09.384Z",
+        "counter": {
+          "field": "playNum",
+          "value": 46503,
+          "raw_display": "46.5K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 15,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:18.600Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 46488,
+          "window_hours": 0.99744,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "26072",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "Too Late: His Lost Princess",
+          "url": "https://www.shorttv.live/episode/too-late-his-lost-princess-26072-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/too-late-his-lost-princess-26072-1",
+          "evidence_title": "Too Late: His Lost Princess - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:09.384Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:35887",
+        "original_title": "She Framed the Wrong Girl — That 7-Figure Bike Belongs to Her Campus Boss Brother",
+        "source_read_at": "2026-10-15T00:20:39.117Z",
+        "counter": {
+          "field": "playNum",
+          "value": 168414,
+          "raw_display": "168K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 15,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:31.507Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 168399,
+          "window_hours": 1.002113888888889,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "35887",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "She Framed the Wrong Girl — That 7-Figure Bike Belongs to Her Campus Boss Brother",
+          "url": "https://www.shorttv.live/episode/she-framed-the-wrong-girl-that-7-figure-bike-belongs-to-her-campus-boss-brother-35887-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/she-framed-the-wrong-girl-that-7-figure-bike-belongs-to-her-campus-boss-brother-35887-1",
+          "evidence_title": "She Framed the Wrong Girl — That 7-Figure Bike Belongs to Her Campus Boss Brother - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:39.117Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:26524",
+        "original_title": "Fake Dating The Quarterback",
+        "source_read_at": "2026-10-15T00:20:42.340Z",
+        "counter": {
+          "field": "playNum",
+          "value": 293187,
+          "raw_display": "293K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 9,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:32.689Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 293178,
+          "window_hours": 1.0026808333333332,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "26524",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "Fake Dating The Quarterback",
+          "url": "https://www.shorttv.live/episode/fake-dating-the-quarterback-26524-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/fake-dating-the-quarterback-26524-1",
+          "evidence_title": "Fake Dating The Quarterback - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:42.340Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:27359",
+        "original_title": "After Bullied,My 108 Mafia Dads Showed Up",
+        "source_read_at": "2026-10-15T00:20:40.252Z",
+        "counter": {
+          "field": "playNum",
+          "value": 174693,
+          "raw_display": "175K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 9,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:31.943Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 174684,
+          "window_hours": 1.0023080555555555,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "27359",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "After Bullied,My 108 Mafia Dads Showed Up",
+          "url": "https://www.shorttv.live/episode/after-bulliedmy-108-mafia-dads-showed-up-27359-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/after-bulliedmy-108-mafia-dads-showed-up-27359-1",
+          "evidence_title": "After Bullied,My 108 Mafia Dads Showed Up - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:40.252Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:30216",
+        "original_title": "The Eight-Year-Old Captain",
+        "source_read_at": "2026-10-15T00:20:08.375Z",
+        "counter": {
+          "field": "playNum",
+          "value": 43932,
+          "raw_display": "43.9K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 6,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:16.706Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 43926,
+          "window_hours": 0.9976858333333334,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "30216",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "The Eight-Year-Old Captain",
+          "url": "https://www.shorttv.live/episode/the-eight-year-old-captain-30216-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/the-eight-year-old-captain-30216-1",
+          "evidence_title": "The Eight-Year-Old Captain - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:08.375Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      },
+      {
+        "id": "shortmax:unknown:11266",
+        "original_title": "[Dubbed]Destined Reunion",
+        "source_read_at": "2026-10-15T00:20:05.272Z",
+        "counter": {
+          "field": "playNum",
+          "value": 160104,
+          "raw_display": "160K",
+          "precision": "public_integer",
+          "growth_supported": true,
+          "semantic_version": "shortmax.playNum.en-page-v1",
+          "scope": "official_public_field"
+        },
+        "growth_1h": {
+          "value": 3,
+          "reason": null,
+          "baseline_at": "2026-10-14T23:20:07.715Z",
+          "baseline_observation_id": "876ef7af-dfae-4082-8358-359fa1b143ef",
+          "baseline_snapshot_id": "shortmax:d0336c835f6fbbf48b3eace6",
+          "baseline_value": 160101,
+          "window_hours": 0.9993213888888889,
+          "scope": "公开字段观测变化"
+        },
+        "growth_24h": {
+          "value": null,
+          "reason": "尚无可比的24小时基线",
+          "baseline_at": null
+        },
+        "growth_168h": {
+          "value": null,
+          "reason": "尚无可比的七天基线",
+          "baseline_at": null
+        },
+        "entry": {
+          "work_id": "11266",
+          "platform": "shortmax",
+          "language": "unknown",
+          "original_title": "[Dubbed]Destined Reunion",
+          "url": "https://www.shorttv.live/episode/dubbeddestined-reunion-11266-1",
+          "status": "verified",
+          "kind": "platform_episode",
+          "availability": "platform",
+          "verification_version": "official-entry-v5",
+          "evidence_url": "https://www.shorttv.live/episode/dubbeddestined-reunion-11266-1",
+          "evidence_title": "[Dubbed]Destined Reunion - Episode 1",
+          "method": "official_first_episode_ssr_identity_checked",
+          "checked_at": "2026-10-15T00:20:05.272Z",
+          "playback_verified": false,
+          "audio_language": "unknown",
+          "directory_locale": "en",
+          "episode_number": 1
+        }
+      }
+    ],
+    "all_platforms_proven": false
+  },
+  {
+    "read_at": "2026-10-15T00:27:52.290Z",
+    "platform": "shortmax",
+    "sort": "24h",
+    "observed_at": "2026-10-15T00:20:43.813Z",
+    "observation_id": "555b92fe-8862-4bd4-b3a8-0ed7ba6fb66a",
+    "candidate_count": 88,
+    "eligible_count": 0,
+    "top_count": 0,
+    "verified_entries": 0,
+    "comparison": {
+      "hours": 24,
+      "tolerance_minutes": 30,
+      "comparable": 0,
+      "candidates": 88,
+      "top_count": 0,
+      "top_target": 20,
+      "complete_top20": false
+    },
+    "rows": [],
+    "all_platforms_proven": false
+  },
+  {
+    "read_at": "2026-10-15T00:27:52.333Z",
+    "platform": "shortmax",
+    "sort": "168h",
+    "observed_at": "2026-10-15T00:20:43.813Z",
+    "observation_id": "555b92fe-8862-4bd4-b3a8-0ed7ba6fb66a",
+    "candidate_count": 88,
+    "eligible_count": 0,
+    "top_count": 0,
+    "verified_entries": 0,
+    "comparison": {
+      "hours": 168,
+      "tolerance_minutes": 60,
+      "comparable": 0,
+      "candidates": 88,
+      "top_count": 0,
+      "top_target": 20,
+      "complete_top20": false
+    },
+    "rows": [],
+    "all_platforms_proven": false
+  }
+]

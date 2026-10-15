@@ -1,0 +1,63 @@
+{
+  "kind": "component-author-R3-syntactic-grouping-check",
+  "generated_at": "2026-10-15T00:00:57.898Z",
+  "r2_sha256": "86a26287fb0eb5f44ecd8068656d5442fb82f3f76ccf53c74b80565fdc19ebbf",
+  "r3_sha256": "58bcf83484e9e61cee75dde81829e1f225ecf8df6b9ac323ab81a894eae5c418",
+  "r2_unchanged": true,
+  "signals_and_applySignals_unchanged": true,
+  "public_API_and_ensure_unchanged": true,
+  "changed_trigger_count": 2,
+  "rows": [
+    {
+      "name": "owned_projection_before_insert_v9",
+      "changed": true,
+      "r2_max_compound_terms": 6,
+      "r3_max_compound_terms": 4,
+      "r2_sql_bytes": 68950,
+      "r3_sql_bytes": 68998
+    },
+    {
+      "name": "owned_projection_before_update_v9",
+      "changed": false,
+      "r2_max_compound_terms": 1,
+      "r3_max_compound_terms": 1,
+      "r2_sql_bytes": 29022,
+      "r3_sql_bytes": 29022
+    },
+    {
+      "name": "owned_projection_before_delete_v9",
+      "changed": false,
+      "r2_max_compound_terms": 1,
+      "r3_max_compound_terms": 1,
+      "r2_sql_bytes": 14533,
+      "r3_sql_bytes": 14533
+    },
+    {
+      "name": "owned_projection_update_v9",
+      "changed": true,
+      "r2_max_compound_terms": 8,
+      "r3_max_compound_terms": 4,
+      "r2_sql_bytes": 57647,
+      "r3_sql_bytes": 57711
+    },
+    {
+      "name": "owned_projection_delete_v9",
+      "changed": false,
+      "r2_max_compound_terms": 4,
+      "r3_max_compound_terms": 4,
+      "r2_sql_bytes": 29172,
+      "r3_sql_bytes": 29172
+    },
+    {
+      "name": "owned_projection_insert_v9",
+      "changed": false,
+      "r2_max_compound_terms": 4,
+      "r3_max_compound_terms": 4,
+      "r2_sql_bytes": 30752,
+      "r3_sql_bytes": 30752
+    }
+  ],
+  "max_compound_terms": 4,
+  "optimizer_or_d1_verified": false,
+  "production_or_cloud_used": false
+}

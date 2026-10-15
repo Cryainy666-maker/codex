@@ -1,0 +1,226 @@
+{
+  "kind": "Independent integrity R3 behavior on strict NodeSQLite and actual LOCAL Miniflare D1",
+  "component_SHA256": "58bcf83484e9e61cee75dde81829e1f225ecf8df6b9ac323ab81a894eae5c418",
+  "manifest_status": "Author manifest pending at initial execution; supplied code SHA verified",
+  "Node": "v24.19.0",
+  "miniflare": "4.20260515.0",
+  "author_tests_counted": 0,
+  "source_network_requests": 0,
+  "real_DB_access": false,
+  "cloud_resources": false,
+  "tests": [
+    {
+      "engine": "native",
+      "name": "Formal UPDATE without header invalidates key platform, not contradictory body platform",
+      "status": "passed",
+      "without_header": true,
+      "key_platform_epoch": 2,
+      "body_platform_epoch": 0,
+      "elapsed_ms": 60.556200000000004
+    },
+    {
+      "engine": "native",
+      "name": "Same-platform rename bumps once; cross-platform rename bumps both",
+      "status": "passed",
+      "same_platform_delta": 1,
+      "cross_old_delta": 1,
+      "cross_new_delta": 1,
+      "elapsed_ms": 65.03320000000001
+    },
+    {
+      "engine": "native",
+      "name": "REPLACE recursive OFF preserves OLD owner platform invalidation",
+      "status": "passed",
+      "recursive_triggers": false,
+      "old_and_new_protected_platforms_invalidated": true,
+      "old_owner_to_progress_invalidated": true,
+      "elapsed_ms": 117.31360000000001
+    },
+    {
+      "engine": "native",
+      "name": "REPLACE recursive ON preserves OLD owner platform invalidation",
+      "status": "passed",
+      "recursive_triggers": true,
+      "old_and_new_protected_platforms_invalidated": true,
+      "old_owner_to_progress_invalidated": true,
+      "elapsed_ms": 112.45210000000003
+    },
+    {
+      "engine": "native",
+      "name": "Latch existence protects INSERT/REPLACE even when expired or malformed and header absent",
+      "status": "passed",
+      "latch_body_not_trusted": true,
+      "INSERT_and_REPLACE_invalidated": true,
+      "elapsed_ms": 64.07349999999997
+    },
+    {
+      "engine": "native",
+      "name": "Live protected chunks invalidate without header; orphan keys remain inert",
+      "status": "passed",
+      "protected_live_mutations": 3,
+      "orphan_mutation_epoch_delta": 0,
+      "elapsed_ms": 91.86460000000005
+    },
+    {
+      "engine": "native",
+      "name": "Cache-owner live chunk mutation clears header without formal epoch increment",
+      "status": "passed",
+      "header_cleared": true,
+      "formal_epoch_delta": 0,
+      "elapsed_ms": 69.98079999999993
+    },
+    {
+      "engine": "native",
+      "name": "Invalid mapping classification/platform/namespace and wrapped live_keys reject atomically",
+      "status": "passed",
+      "invalid_attempts": 5,
+      "owner_and_epoch_unchanged": true,
+      "elapsed_ms": 106.44659999999999
+    },
+    {
+      "engine": "native",
+      "name": "Availability is fresh read-only; explicit repair clears header+latch and preserves formal state",
+      "status": "passed",
+      "GET_checks": 3,
+      "GET_only_SELECT": true,
+      "repair_cleared_header_and_latch": true,
+      "formal_and_epoch_preserved": true,
+      "elapsed_ms": 91.47000000000003
+    },
+    {
+      "engine": "native",
+      "name": "Unknown definition blocks repair; missing-definition batch failure retains old latch and schema",
+      "status": "passed",
+      "unknown_not_overwritten": true,
+      "repair_failure_atomic": true,
+      "latch_and_header_retained": true,
+      "elapsed_ms": 56.93349999999998
+    },
+    {
+      "engine": "native",
+      "name": "Invalid/exhausted epoch aborts formal mutation rather than wrapping or deleting header",
+      "status": "passed",
+      "invalid_epoch_inputs": 4,
+      "formal_source_and_header_retained": true,
+      "elapsed_ms": 124.52639999999997
+    },
+    {
+      "engine": "d1",
+      "name": "Formal UPDATE without header invalidates key platform, not contradictory body platform",
+      "status": "passed",
+      "without_header": true,
+      "key_platform_epoch": 2,
+      "body_platform_epoch": 0,
+      "elapsed_ms": 417.9776999999999
+    },
+    {
+      "engine": "d1",
+      "name": "Same-platform rename bumps once; cross-platform rename bumps both",
+      "status": "passed",
+      "same_platform_delta": 1,
+      "cross_old_delta": 1,
+      "cross_new_delta": 1,
+      "elapsed_ms": 206.26440000000002
+    },
+    {
+      "engine": "d1",
+      "name": "REPLACE recursive OFF preserves OLD owner platform invalidation",
+      "status": "passed",
+      "recursive_triggers": false,
+      "old_and_new_protected_platforms_invalidated": true,
+      "old_owner_to_progress_invalidated": true,
+      "elapsed_ms": 562.1277
+    },
+    {
+      "engine": "d1",
+      "name": "REPLACE recursive ON preserves OLD owner platform invalidation",
+      "status": "passed",
+      "recursive_triggers": true,
+      "old_and_new_protected_platforms_invalidated": true,
+      "old_owner_to_progress_invalidated": true,
+      "elapsed_ms": 432.8568
+    },
+    {
+      "engine": "d1",
+      "name": "Latch existence protects INSERT/REPLACE even when expired or malformed and header absent",
+      "status": "passed",
+      "latch_body_not_trusted": true,
+      "INSERT_and_REPLACE_invalidated": true,
+      "elapsed_ms": 320.6868000000004
+    },
+    {
+      "engine": "d1",
+      "name": "Live protected chunks invalidate without header; orphan keys remain inert",
+      "status": "passed",
+      "protected_live_mutations": 3,
+      "orphan_mutation_epoch_delta": 0,
+      "elapsed_ms": 278.46010000000024
+    },
+    {
+      "engine": "d1",
+      "name": "Cache-owner live chunk mutation clears header without formal epoch increment",
+      "status": "passed",
+      "header_cleared": true,
+      "formal_epoch_delta": 0,
+      "elapsed_ms": 204.64980000000014
+    },
+    {
+      "engine": "d1",
+      "name": "Invalid mapping classification/platform/namespace and wrapped live_keys reject atomically",
+      "status": "passed",
+      "invalid_attempts": 5,
+      "owner_and_epoch_unchanged": true,
+      "elapsed_ms": 449.2952
+    },
+    {
+      "engine": "d1",
+      "name": "Availability is fresh read-only; explicit repair clears header+latch and preserves formal state",
+      "status": "passed",
+      "GET_checks": 3,
+      "GET_only_SELECT": true,
+      "repair_cleared_header_and_latch": true,
+      "formal_and_epoch_preserved": true,
+      "elapsed_ms": 490.8184000000001
+    },
+    {
+      "engine": "d1",
+      "name": "Unknown definition blocks repair; missing-definition batch failure retains old latch and schema",
+      "status": "passed",
+      "unknown_not_overwritten": true,
+      "repair_failure_atomic": true,
+      "latch_and_header_retained": true,
+      "elapsed_ms": 356.0413000000008
+    },
+    {
+      "engine": "d1",
+      "name": "Invalid/exhausted epoch aborts formal mutation rather than wrapping or deleting header",
+      "status": "passed",
+      "invalid_epoch_inputs": 4,
+      "formal_source_and_header_retained": true,
+      "elapsed_ms": 328.4243999999999
+    }
+  ],
+  "passed": 22,
+  "failed": 0,
+  "metrics": {
+    "native": {
+      "binding_calls": 185,
+      "application_SQL_statements": 342,
+      "max_SQL_bytes": 68998,
+      "max_bound_params": 12,
+      "max_parameter_payload_bytes": 230281,
+      "definition_GET_calls": 19
+    },
+    "d1": {
+      "binding_calls": 185,
+      "application_SQL_statements": 342,
+      "max_SQL_bytes": 68998,
+      "max_bound_params": 12,
+      "max_parameter_payload_bytes": 230281,
+      "definition_GET_calls": 19
+    }
+  },
+  "actual_local_D1_limit_observations": [],
+  "limits_boundary": "Local Miniflare is an actual local D1 binding/SQL dialect test. Acceptance of sizes/params above provider published limits means local simulator does not enforce that limit; strict wrapper is separate. No claim of cloud provider quota, billing, CPU, or sustained source collection.",
+  "script_sha256": "4d34d864a894cd2b3555a7314ab0631c51e70359b813f7800ce741899f9eaecf"
+}

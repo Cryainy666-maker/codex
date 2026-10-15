@@ -1,0 +1,113 @@
+{
+  "checks": 26,
+  "passed": 26,
+  "results": [
+    {
+      "name": "both public channels traverse actual page links, measure all36, verify20 E1 pages and close staging refs",
+      "passed": true
+    },
+    {
+      "name": "missing next href never causes synthesized pagination and leaves prior observation intact",
+      "passed": true
+    },
+    {
+      "name": "empty primary directory fails even when recommendation data has36 and never inserts research counts",
+      "passed": true
+    },
+    {
+      "name": "unsafe or wrong-identity detail fields and non-first chapter metadata are not accepted",
+      "passed": true
+    },
+    {
+      "name": "a job older than120s is reused with a current renewed lease; a later generation cannot write old rows",
+      "passed": true
+    },
+    {
+      "name": "partial detail failure saves independent successes and next job retries only the missing read",
+      "passed": true
+    },
+    {
+      "name": "serial quota reservations within four-way requests cannot overshoot budget or manufacture fresh capture",
+      "passed": true
+    },
+    {
+      "name": "new hour after budget wait rereads expired staging and preserves honest discarded-pass audit",
+      "passed": true
+    },
+    {
+      "name": "unchanged counter content reuses static refs but current observation owns its coverage and read trace",
+      "passed": true
+    },
+    {
+      "name": "source total movement remains explicit after terminal page and does not certify public directory completeness",
+      "passed": true
+    },
+    {
+      "name": "cross-page duplicates without a published total are movement evidence, not proof of complete discovery",
+      "passed": true
+    },
+    {
+      "name": "scheduled pause during HTTP response revokes generation writes and does not promote a partial cohort",
+      "passed": true
+    },
+    {
+      "name": "new source schedule is hourly and HTTP clients cannot choose budgets, credentials or clocks",
+      "passed": true
+    },
+    {
+      "name": "row-time range intersection finds valid50-minute baselines even when batch times fall outside old coarse search",
+      "passed": true
+    },
+    {
+      "name": "missing or corrupt per-work traces are refused and a21-minute staged pass restarts every field read",
+      "passed": true
+    },
+    {
+      "name": "actual SQLite closure validates archived directory, trace, completed stage cleanup and backup tamper refusal",
+      "passed": true
+    },
+    {
+      "name": "same-length substituted cohort with recomputed scope hash cannot pass archive closure validation",
+      "passed": true
+    },
+    {
+      "name": "corrupt archival coarse bounds do not hide valid baselines and backup rejects the wrong clock index",
+      "passed": true
+    },
+    {
+      "name": "changed actual first-episode href is rechecked independently of unchanged counter fingerprint",
+      "passed": true
+    },
+    {
+      "name": "aliased range pointer or independently corrupt canonical bounds cannot silently remove baseline rows",
+      "passed": true
+    },
+    {
+      "name": "403 cancels its body, checkpoints actual progress, and repeated manual clicks emit no new source request",
+      "passed": true
+    },
+    {
+      "name": "429 honors a longer Retry-After and older403 failures receive the same no-request migration guard",
+      "passed": true
+    },
+    {
+      "name": "first-episode403 keeps the full counter observation and ends verification after its active batch",
+      "passed": true
+    },
+    {
+      "name": "a later parallel429 survives an earlier503 and does not promote incomplete counts",
+      "passed": true
+    },
+    {
+      "name": "parallel source restrictions preserve the longest wait in either response order",
+      "passed": true
+    },
+    {
+      "name": "changed unverified first-episode href never inherits a verified old cached address after a refusal",
+      "passed": true
+    }
+  ],
+  "synthetic_clocks": true,
+  "live_all_platform_hour_day_week_proven": false,
+  "directory": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\website\\data\\durable-verification\\run-nnc5u6"
+}

@@ -1,0 +1,223 @@
+{
+  "kind": "component-author-isolated-node-sqlite-self-test",
+  "independent_review": false,
+  "network_used": false,
+  "production_db_used": false,
+  "d1_cloud_verified": false,
+  "node": "v24.19.0",
+  "generated_at": "2026-10-14T23:59:58.295Z",
+  "total": 28,
+  "passed": 28,
+  "failed": 0,
+  "elapsed_ms": 4712.38,
+  "checks": [
+    {
+      "name": "helper identity, formal/cache/progress classes and namespace validation",
+      "passed": true,
+      "ms": 0.7
+    },
+    {
+      "name": "fresh install, every availability read is readonly, matching ensure preserves headers and latches",
+      "passed": true,
+      "ms": 42.23
+    },
+    {
+      "name": "all generated trigger, availability and repair LIKE/GLOB patterns are literal and shorter than 50 bytes",
+      "passed": true,
+      "ms": 28.22,
+      "detail": {
+        "statements": 15,
+        "pattern_occurrences": 1481,
+        "max_pattern_bytes": 24,
+        "unique_patterns": [
+          "*[^a-f0-9]*",
+          "*[^a-z]*",
+          "own:catalog-pass-batch:*",
+          "own:catalog-pass:*",
+          "own:catalog:*",
+          "own:chunk-owner9:*",
+          "own:chunk9:*",
+          "own:clock-index:*",
+          "own:content-index:*",
+          "own:content:*",
+          "own:count-index:*",
+          "own:evidence-set:*",
+          "own:evidence:*",
+          "own:invalid:*",
+          "own:meta:*",
+          "own:observation-range:*",
+          "own:observation:*",
+          "own:observations:*",
+          "own:projection-build:*",
+          "own:projection:*",
+          "own:snapshot:*",
+          "own:view:*",
+          "owned_projection_*"
+        ]
+      }
+    },
+    {
+      "name": "dropped or changed trigger returns false without GET repair; explicit repair clears only headers and build latches",
+      "passed": true,
+      "ms": 140.25
+    },
+    {
+      "name": "unknown owned trigger fails closed; unrelated audit trigger does not hide matching definitions",
+      "passed": true,
+      "ms": 29.2
+    },
+    {
+      "name": "all existing formal roots UPDATE and DELETE advance one key-derived epoch without header or latch",
+      "passed": true,
+      "ms": 430.27
+    },
+    {
+      "name": "root no-op, same-platform rename, cross-platform rename and formal/progress transitions deduplicate correctly",
+      "passed": true,
+      "ms": 120.71
+    },
+    {
+      "name": "new observation/invalid/meta always signal; other new roots only signal when header or build latch exists",
+      "passed": true,
+      "ms": 652.9
+    },
+    {
+      "name": "INSERT OR IGNORE formal roots is not mistaken for an actual INSERT",
+      "passed": true,
+      "ms": 574.63
+    },
+    {
+      "name": "INSERT OR REPLACE root invalidates with recursive triggers OFF and ON while a build is active",
+      "passed": true,
+      "ms": 124.56
+    },
+    {
+      "name": "first-ever live chunk REPLACE with recursive triggers ON cannot collide with an epoch rowid",
+      "passed": true,
+      "ms": 40.33
+    },
+    {
+      "name": "real codec formal live chunks INSERT/UPDATE/DELETE persist epochs without headers; stale chunk keys do not signal",
+      "passed": true,
+      "ms": 236.37,
+      "detail": {
+        "encoded_live_keys": 9
+      }
+    },
+    {
+      "name": "chunk key rename signals OLD and NEW live owners, once per platform",
+      "passed": true,
+      "ms": 99.84
+    },
+    {
+      "name": "cache maps, views and live chunks invalidate headers while never incrementing formal epochs",
+      "passed": true,
+      "ms": 255.8
+    },
+    {
+      "name": "progress owner maps and chunks do not dirty projection state",
+      "passed": true,
+      "ms": 91.39
+    },
+    {
+      "name": "formal owner UPDATE/DELETE and key rename signal OLD plus NEW platforms with no header",
+      "passed": true,
+      "ms": 62.97
+    },
+    {
+      "name": "owner-map REPLACE cannot lose the old formal owner when recursive triggers are OFF",
+      "passed": true,
+      "ms": 197.59
+    },
+    {
+      "name": "identical owner-map REPLACE with recursive triggers ON also preallocates the first epoch safely",
+      "passed": true,
+      "ms": 54.76
+    },
+    {
+      "name": "owner conflict IGNORE is conservatively invalidated; UPSERT can advance twice but does not leave stale headers",
+      "passed": true,
+      "ms": 94.38,
+      "detail": {
+        "changed_upsert_epoch_steps": 2
+      }
+    },
+    {
+      "name": "bad owner-map JSON, classification, cross-namespace live keys and fake platforms reject atomically",
+      "passed": true,
+      "ms": 103.19
+    },
+    {
+      "name": "preexisting corrupt owner cannot throw a JSON exception or poison another platform; referenced edits fail closed",
+      "passed": true,
+      "ms": 113.16
+    },
+    {
+      "name": "malformed formal JSON still invalidates its key platform; malformed platform keys reject",
+      "passed": true,
+      "ms": 96.8
+    },
+    {
+      "name": "revision values are JSON safe integers; malformed/exhausted epochs abort the whole source statement",
+      "passed": true,
+      "ms": 406.41
+    },
+    {
+      "name": "multirow write rolls back all source/epoch/header changes if one platform epoch is invalid",
+      "passed": true,
+      "ms": 77.43
+    },
+    {
+      "name": "explicit trigger repair is atomic and retryable after a staged DDL failure",
+      "passed": true,
+      "ms": 71.91
+    },
+    {
+      "name": "3000 cold content INSERTs do not blanket-increment epochs; a running build activates the next INSERT",
+      "passed": true,
+      "ms": 181.69,
+      "detail": {
+        "rows": 3001,
+        "node_sqlite_ms": 161.64
+      }
+    },
+    {
+      "name": "epoch plus build latch prevents publishing a projection after an unseen formal edit",
+      "passed": true,
+      "ms": 57.13
+    },
+    {
+      "name": "real file-backed SQLite retains epochs and definitions across close/reopen",
+      "passed": true,
+      "ms": 50.13
+    }
+  ],
+  "details": {
+    "trigger_sql_bytes": [
+      {
+        "name": "owned_projection_before_insert_v9",
+        "bytes": 68998
+      },
+      {
+        "name": "owned_projection_before_update_v9",
+        "bytes": 29022
+      },
+      {
+        "name": "owned_projection_before_delete_v9",
+        "bytes": 14533
+      },
+      {
+        "name": "owned_projection_update_v9",
+        "bytes": 57711
+      },
+      {
+        "name": "owned_projection_delete_v9",
+        "bytes": 29172
+      },
+      {
+        "name": "owned_projection_insert_v9",
+        "bytes": 30752
+      }
+    ]
+  }
+}

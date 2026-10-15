@@ -63,3 +63,10 @@
 - coverage、逐作品read_trace和实际首集元数据绑定每次observation；计数指纹复用时不得继承旧覆盖和旧href。首集变更重新核页；核页与实际视频播放分项验收。
 - 观测时间范围由row_times复算，独立时间索引用于归档粗筛并核引用闭包，旧记录无索引可读。备份核scope精确身份集合、目录证据、观测/快照、逐行时钟与临时游标，不能仅数行数。
 - 方案设计9/10同意仅允许实施；最终实施仍须独立返修复核与真实端到端。全平台来源覆盖、真实24h/168h和云端运行条件继续单列；未满足前不发布。完成这轮后再上传私有GitHub，不改原生受众或恢复旧任务。
+
+## v9 有界存储与校验（2026-10-15）
+- 延续完整成品目标、九成共识、唯一写入者和不发布范围。物理新值严格小于128KiB，批量参数/结果按UTF-8与JSON转义后的实际字节限制；逻辑值、完整cohort和正式历史不得为省空间截断。旧6/7/8兼容及2GiB离线备份恢复保留。
+- 计数/时钟索引和Top20属于派生数据；正式观测先独立原子提交，然后完整核对候选及基线闭包再以当前meta、epoch、build latch、owner/generation CAS发布可选缓存。GET绝不创建或修复触发器、不导入seed、不迁移数据；合法授权POST初始化/CLI写路径负责。
+- 正式root、discovery-pass及其live chunks/owner map变更必须失效缓存；非Top20依赖缺失或错hash拒绝整版。progress含catalog-pass-row和分组暂存，与正式历史分开。缺触发器/未知定义时GET完整计算，不相信旧header。正式closure错误不能作为普通cache warning吞掉。
+- 派生write/prune/latch cleanup失败及正式提交后的临时缓存清理失败只记录phase/code，不能把已保存成功的source capture误报为源失败或启动退避。真实D1 meta.changes包含trigger side effects；守卫非ignore upsert成功以该条结果>0判断，WHERE0仍拒绝，不能用整batch累计数冒充。
+- 作者、独立Node严格模型、本地Miniflare D1 proxy、实际Worker环境与生产云端分开报告。合成四时点不等于等过1h/24h/168h；未验证真实云CPU/配额/全源可持续前不发布、不付费、不缩小用户目标。

@@ -1,0 +1,225 @@
+{
+  "created_at": "2026-10-15T00:12:18.537Z",
+  "author": "ranking_partner",
+  "freeze": "source-review-r3-1",
+  "manifest_sha256": "e6c9a47f5edc1a763a04717b739e202df739e8b16599a652fa3a4ea05a6d793d",
+  "verified_source_files": 209,
+  "status": "R3_1_independent_review_requires_fixes_not_product_pass",
+  "conclusion": "R3-1有2项独立复现的已知P1及1项新P2，另冷GET既有写入边界已接受本轮返修；尚不达9/10。增量修复后仅复核受影响路径，不重复全部原有效矩阵。",
+  "findings": [
+    {
+      "id": "P1-DISCOVERY-KIND",
+      "priority": 1,
+      "status": "reproduced_in_r3_1_known_parent_fix_pending",
+      "file": "app/lib/projection-integrity.mjs",
+      "line": 3,
+      "title": "分块目录证据缺少注册类别，完整大目录无法入库",
+      "detail": "FORMAL_KINDS/ALL_KINDS未含discovery-pass；101473字节正常形态的目录证据需要分块，owner映射platform/类别不被接受，报projection invalid chunk owner，正式目录根未生成。",
+      "probe": "bounded_discovery_pass_owner_kind_missing",
+      "fix": "将discovery-pass作为正式根纳入平台提取、映射与触发器；旧catalog-pass-row作为进度类型兼容。不能降小候选范围规避。"
+    },
+    {
+      "id": "P1-DISCOVERY-CLOSURE",
+      "priority": 1,
+      "status": "reproduced_in_r3_1_known_parent_fix_pending",
+      "file": "app/lib/owned-store.mjs",
+      "line": 129,
+      "title": "榜单读取没有验证durable目录证据闭包",
+      "detail": "24条离线完整采集后删除coverage.discovery_pass_id所指目录证据，派生header仍存活；默认20行和limit21完整fallback都继续成功。备份检查有这条闭包，board路径缺少。",
+      "probe": "missing_discovery_dependency_not_rejected",
+      "fix": "正式观测decode核目录证据hash、platform/id、complete及seen_ids精确集合/scope_count/scope_version；依赖纳入缓存保护，缺错拒整版。"
+    },
+    {
+      "id": "P2-OPTIONAL-CACHE-FAILURE",
+      "priority": 2,
+      "status": "reproduced_in_r3_1_parent_accepted_fix_pending",
+      "file": "app/lib/owned-store.mjs",
+      "line": 233,
+      "title": "派生缓存写失败把已提交正式采集误报失败",
+      "detail": "仅对最终own:view:dramabox:cumulative写注入一次异常，正式obs已有1、last_success已推进且完整fallback可读21行；job却failed/catalog、observed_at为null、meta.last_status=failed。buildLatestProjection只吞PROJECTION_STALE，其他优化阶段异常逃逸。",
+      "probe": "projection_write_failure_after_formal_commit",
+      "fix": "按phase区分正式闭包验证与可选cache/mapping/render/write/prune/cleanup；优化故障返回projection_ready=false并记录warning。finally不盖原结果，正式闭包缺错仍拒绝。"
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": 1,
+      "title": "目标及完整cohort不缩减",
+      "opinion": "agree",
+      "evidence": "独立3000×四窗口及第21名外关键词/语言筛选通过；26条durable测试覆盖正常目录链。"
+    },
+    {
+      "id": 2,
+      "title": "实际字节有界与无损编码",
+      "opinion": "agree",
+      "evidence": "最大新value32002B，<128KiB；原始计数与逐条clock恢复、引用损坏和缺块拒绝均通过。标准Free实际CPU/内存另归第10项。"
+    },
+    {
+      "id": 3,
+      "title": "批量stage/引用读取与默认快路径",
+      "opinion": "agree",
+      "evidence": "stage64与JSON批量路径替代逐作品单读；默认四sort各17binding、约22–24KB，0写。完整搜索/历史继续全cohort计算。缓存构建的184binding/21.7MB并未被视为云端全路径已完成。"
+    },
+    {
+      "id": 4,
+      "title": "分段所有权与来源预算",
+      "opinion": "agree",
+      "evidence": "独立26/26 durable测试含四并发配额不超、跨时段暂存重读、代际失效、暂停撤销、403/429最长等待与不重复请求。D1 barrier差异为主侧新报告待增量复核。"
+    },
+    {
+      "id": 5,
+      "title": "正式依赖完整闭包与触发器",
+      "opinion": "disagree",
+      "evidence": "R3-1中discovery-pass类别和读取闭包两处已独立复现P1；未因现有11项通过而计整体同意。"
+    },
+    {
+      "id": 6,
+      "title": "计数语义、基线及时钟",
+      "opinion": "agree",
+      "evidence": "三窗口各用不同真实row_time基线；0与null、未知平台全集、字段跨度及回退边界保持，离线矩阵/26条durable通过。真实24h/168h不计通过。"
+    },
+    {
+      "id": 7,
+      "title": "旧格式读取及备份恢复",
+      "opinion": "agree",
+      "evidence": "独立6/7/8 manifest形态恢复3/3，均保留25身份/逐条clock且计划关闭；另11项矩阵含v9备份恢复与损坏拒绝。6/7为明确合成形态，8由冻结v8代码生成，非生产档案迁移。"
+    },
+    {
+      "id": 8,
+      "title": "GET只读和初始化隔离",
+      "opinion": "conditional",
+      "evidence": "已初始化缓存GET为0写；冷GET contract仍写1270条且安装6触发器，属于既有seed边界。主侧接受改到已授权有效POST，需等新冻结验证。"
+    },
+    {
+      "id": 9,
+      "title": "两阶段缓存CAS及失败隔离",
+      "opinion": "disagree",
+      "evidence": "竞争失效、缺保护fallback与E1重验已通过，但派生写失败把正式成功报失败的P2仍在R3-1。主侧修复方向认可，未把方案回复当代码通过。"
+    },
+    {
+      "id": 10,
+      "title": "实际云端、全源和真实时窗",
+      "opinion": "conditional",
+      "evidence": "本搭档没有执行D1/Worker云端；完整四窗口cache构建为184binding/21.7MB模型，实际计划/CPU/成本不明。八源全集、真实24h/168h与任意手动小时完整覆盖未证明，不计同意。"
+    }
+  ],
+  "opinions": {
+    "agree": 6,
+    "conditional": 2,
+    "disagree": 2,
+    "both_sides_consensus_claimed": false
+  },
+  "independent_tests": {
+    "storage_matrix": {
+      "checks": 11,
+      "passed": 11,
+      "report": "source/data/storage-v9-verification/run-R9kNY6/verification.json"
+    },
+    "durable": {
+      "checks": 26,
+      "passed": 26,
+      "report": "durable-verify.log"
+    },
+    "legacy_restore": {
+      "checks": 3,
+      "passed": 3,
+      "report": "legacy-restore-results.json"
+    },
+    "fault_probes": {
+      "report": "independent-probe-results.json",
+      "production_DB_accesses": 0,
+      "source_network_requests": 0
+    }
+  },
+  "model_metrics": [
+    {
+      "step": "capture_168h",
+      "elapsed_ms": 2897.5077,
+      "binding_calls": 88,
+      "sql_statements": 188,
+      "returned_json_bytes": 6956785,
+      "committed_total_changes": 6292
+    },
+    {
+      "step": "capture_24h",
+      "elapsed_ms": 2975.1982,
+      "binding_calls": 89,
+      "sql_statements": 177,
+      "returned_json_bytes": 7868644,
+      "committed_total_changes": 397
+    },
+    {
+      "step": "capture_1h",
+      "elapsed_ms": 3279.6053999999995,
+      "binding_calls": 123,
+      "sql_statements": 211,
+      "returned_json_bytes": 12486474,
+      "committed_total_changes": 403
+    },
+    {
+      "step": "capture_0h",
+      "elapsed_ms": 3885.3621999999996,
+      "binding_calls": 184,
+      "sql_statements": 271,
+      "returned_json_bytes": 21714173,
+      "committed_total_changes": 421
+    },
+    {
+      "step": "warm_cumulative",
+      "elapsed_ms": 14.326599999998507,
+      "binding_calls": 17,
+      "sql_statements": 17,
+      "returned_json_bytes": 22040,
+      "committed_total_changes": 0
+    },
+    {
+      "step": "warm_1h",
+      "elapsed_ms": 13.046800000000076,
+      "binding_calls": 17,
+      "sql_statements": 17,
+      "returned_json_bytes": 24158,
+      "committed_total_changes": 0
+    },
+    {
+      "step": "warm_24h",
+      "elapsed_ms": 12.684100000000399,
+      "binding_calls": 17,
+      "sql_statements": 17,
+      "returned_json_bytes": 24170,
+      "committed_total_changes": 0
+    },
+    {
+      "step": "warm_168h",
+      "elapsed_ms": 11.99330000000009,
+      "binding_calls": 17,
+      "sql_statements": 17,
+      "returned_json_bytes": 24110,
+      "committed_total_changes": 0
+    }
+  ],
+  "nonregression_boundaries": [
+    "冷GET seed是v8既有行为；本报告因当前GET只读要求列待修，不冒称新增回归。",
+    "来源公开计数、候选范围、原片实际播放和全平台全集均未重新访问或认证。",
+    "Node严格模型不是D1计费、Worker CPU或云运行证明。",
+    "主侧报告D1 meta.changes含触发器修改：现有barrier ===1会误拒成功，主侧拟改>0且保留WHERE0拒绝；本搭档未独立实跑该D1差异，增量中核SQL与回归。"
+  ],
+  "review_input_files": [
+    "app/lib/bounded-kv.mjs",
+    "app/lib/bounded-json.mjs",
+    "app/lib/bounded-json-core.mjs",
+    "app/lib/owned-store.mjs",
+    "app/lib/durable-catalog.mjs",
+    "app/lib/owned-engine.mjs",
+    "app/lib/projection-integrity.mjs",
+    "scripts/data-backup.mjs"
+  ],
+  "actions": {
+    "main_source_writes": 0,
+    "freeze_writes": 0,
+    "production_DB_accesses": 0,
+    "source_requests": 0,
+    "browser_operations": 0,
+    "cloud_changes": 0,
+    "isolated_local_tests_only": true
+  }
+}

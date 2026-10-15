@@ -1,0 +1,99 @@
+{
+  "kind": "Independent WHOLE FROZEN SOURCE direct-capture3000 four-observation-time-point test on actual LOCAL Miniflare D1",
+  "scope": "createOwnedJob → claimJob → guarded capture → complete persisted projection → default cumulative/1h/24h/168h board; search and language are full fallback",
+  "excluded": "Does NOT execute collector/discovery/archive source chain, real network, real24h/168h duration or cloud",
+  "input": {
+    "kind": "Read-only linkage of tested R3 component and immutable whole-source freeze",
+    "component_manifest_SHA256": "48f28e91f105068c1c3a2b2c010749e499be31a7072943fa6552aa0362ed719e",
+    "component_files_verified": 9,
+    "tested_component_SHA256": "58bcf83484e9e61cee75dde81829e1f225ecf8df6b9ac323ab81a894eae5c418",
+    "R3_independent_results": {
+      "Node": 11,
+      "Miniflare_D1": 11,
+      "DDL": 6,
+      "first_ensure": true,
+      "author_tests_counted": 0
+    },
+    "source_manifest_SHA256": "e6c9a47f5edc1a763a04717b739e202df739e8b16599a652fa3a4ea05a6d793d",
+    "source_files_verified": 209,
+    "source_integrity_module_matches_independently_tested_component": true,
+    "source": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v9_云端有界存储_20261015\\source-review-r3-1",
+    "whole_source_run_not_yet_claimed": true,
+    "real_DB": false,
+    "cloud": false
+  },
+  "runtime": "v24.19.0",
+  "miniflare": "4.20260515.0",
+  "simulated_time_points": [
+    "t-168h",
+    "t-24h",
+    "t-1h",
+    "current"
+  ],
+  "cohort_count": 3000,
+  "source_fetch_attempts": 0,
+  "source_network_requests": 0,
+  "real_DB": false,
+  "cloud": false,
+  "independent_oracle": "Local code computes full input-cohort scores by same-ID fields and actual per-row clock distance/tolerances; no import/call of product renderBoardModel or observedGrowth",
+  "phases": [
+    {
+      "name": "t-168h createOwnedJob",
+      "binding_calls": 9,
+      "SQL_statements": 10,
+      "batch_calls": 1,
+      "max_batch_statements": 2,
+      "max_SQL_bytes": 255,
+      "max_parameters": 6,
+      "max_individual_parameter_bytes": 329,
+      "max_parameter_payload_bytes": 439,
+      "max_response_bytes": 351,
+      "returned_bytes": 1799,
+      "local_D1_reported_changes": 6,
+      "local_D1_reported_rows_written": 10,
+      "changed_DB_calls": 6,
+      "write_SQL_statements": 6,
+      "max_new_value_bytes": 328,
+      "status": "passed",
+      "detail": {
+        "job_id": "90760c71-f112-4e6b-ac60-f2e7564f16c8"
+      },
+      "elapsed_ms": 84.85030000000006
+    },
+    {
+      "name": "t-168h guarded capture and projection (3000)",
+      "binding_calls": 17,
+      "SQL_statements": 107,
+      "batch_calls": 10,
+      "max_batch_statements": 13,
+      "max_SQL_bytes": 68998,
+      "max_parameters": 12,
+      "max_individual_parameter_bytes": 98286,
+      "max_parameter_payload_bytes": 230281,
+      "max_response_bytes": 230582,
+      "returned_bytes": 250040,
+      "local_D1_reported_changes": 6274,
+      "local_D1_reported_rows_written": 12552,
+      "changed_DB_calls": 93,
+      "write_SQL_statements": 100,
+      "max_new_value_bytes": 32002,
+      "status": "failed",
+      "message": "发布写入权或采集代际已失效，保留上次成功观测",
+      "elapsed_ms": 1583.5167999999999
+    }
+  ],
+  "checks": [],
+  "failure": {
+    "name": "Error",
+    "message": "发布写入权或采集代际已失效，保留上次成功观测",
+    "stack": "Error: 发布写入权或采集代际已失效，保留上次成功观测\n    at writeLogicalRecords (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/source-review-r3-1/app/lib/bounded-kv.mjs:119:75)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async OwnedStore.capture (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/source-review-r3-1/app/lib/owned-store.mjs:231:17)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/whole-source-D1-r3/verify-whole-d1.mjs:59:100\n    at async measure (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/whole-source-D1-r3/verify-whole-d1.mjs:32:147)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v9_%E4%BA%91%E7%AB%AF%E6%9C%89%E7%95%8C%E5%AD%98%E5%82%A8_20261015/strict-binding/whole-source-D1-r3/verify-whole-d1.mjs:59:3",
+    "last_failed_SQL": null
+  },
+  "passed_phases": 1,
+  "failed_phases": 1,
+  "completed_four_captures": false,
+  "core_test_passed": false,
+  "CPU_plan_billing_or_sustained_cloud_verified": false,
+  "author_tests_counted": 0,
+  "script_sha256": "d8623b3e8e061db2f9066f8812f687d305f31a3477eaca9d8d0b0dbadfdfe665"
+}

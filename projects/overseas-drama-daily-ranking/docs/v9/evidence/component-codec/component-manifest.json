@@ -1,0 +1,41 @@
+{
+  "component": "bounded-json-v1",
+  "storage_version": 9,
+  "role": "component-author",
+  "generated_at": "2026-10-14T23:14:10.572Z",
+  "no_network": true,
+  "independent_review": false,
+  "total": 6,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 8720,
+      "sha256": "fbcd982783a2e88099b78fc0ae96b65140940cfc894d6d57f3aa78bcd8882c96"
+    },
+    {
+      "path": "bounded-json-core.mjs",
+      "bytes": 14586,
+      "sha256": "f39f94e65c183007c8abccc75d5adc137a62ed61e140906ee04dacb490fbc075"
+    },
+    {
+      "path": "bounded-json-node.mjs",
+      "bytes": 2927,
+      "sha256": "aaaaf9817af43a31951521de049308943e36ecf5ab60721dc95e5a6663012692"
+    },
+    {
+      "path": "bounded-json.mjs",
+      "bytes": 11268,
+      "sha256": "2d0eb9caceaa6332537454b1650e7cd15eaa7c175ddc6b2dd696d648712aec92"
+    },
+    {
+      "path": "self-test-results.json",
+      "bytes": 4465,
+      "sha256": "385dcc9d580f081dc8ebda18fe5d3b54c0a98beda26aa223e20b79954e010ae1"
+    },
+    {
+      "path": "verify-codec.mjs",
+      "bytes": 18407,
+      "sha256": "dbd4c2b034cf3ba3ad2f289b152a4206b6469dff7b6948898e27fc0aa9de7cf3"
+    }
+  ]
+}

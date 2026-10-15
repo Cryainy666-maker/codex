@@ -1,0 +1,87 @@
+{
+  "checks": 9,
+  "passed": 9,
+  "results": [
+    {
+      "name": "optional write fault does not turn a committed source observation into failure",
+      "passed": true,
+      "evidence": {
+        "formal_observations": 1,
+        "projection_ready": false,
+        "projection_warnings": [
+          {
+            "phase": "write",
+            "code": "OFFLINE_CACHE_FAULT"
+          }
+        ],
+        "maintenance_warnings": []
+      }
+    },
+    {
+      "name": "optional cleanup fault does not turn a committed source observation into failure",
+      "passed": true,
+      "evidence": {
+        "formal_observations": 1,
+        "projection_ready": true,
+        "projection_warnings": [
+          {
+            "phase": "cleanup",
+            "code": "OFFLINE_CACHE_FAULT"
+          }
+        ],
+        "maintenance_warnings": []
+      }
+    },
+    {
+      "name": "optional pool_prune fault does not turn a committed source observation into failure",
+      "passed": true,
+      "evidence": {
+        "formal_observations": 1,
+        "projection_ready": true,
+        "projection_warnings": [],
+        "maintenance_warnings": [
+          {
+            "phase": "catalog_prune",
+            "code": "OPTIONAL_CLEANUP_UNAVAILABLE"
+          }
+        ]
+      }
+    },
+    {
+      "name": "confirmed non-displayed formal corruption still fails full validation rather than becoming an optional warning",
+      "passed": true
+    },
+    {
+      "name": "trigger-inclusive D1 change counts accept a guarded commit and still refuse a zero-change expired owner",
+      "passed": true,
+      "evidence": {
+        "barrier_changes": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "all cold GET endpoints are read-only and never install triggers or import historical seeds",
+      "passed": true
+    },
+    {
+      "name": "unauthorized, cross-site and invalid POST requests do not initialize or mutate a cold database",
+      "passed": true
+    },
+    {
+      "name": "retired archive renders all eight bundled historical Top20 boards without initializing a cold database",
+      "passed": true
+    },
+    {
+      "name": "persisted legacy metadata with a missing snapshot is refused instead of being patched from bundled history",
+      "passed": true
+    }
+  ],
+  "synthetic": true,
+  "network_requests": 0,
+  "actual_cloud_runtime_verified": false
+}

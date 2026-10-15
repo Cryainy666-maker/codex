@@ -1,0 +1,96 @@
+{
+  "version": 9,
+  "source_commit": "9327b87a80f5e3729d5a64106719598c0677792d",
+  "freeze": "source-review-r7-1",
+  "manifest_sha256": "3083d4985c652718caf9d6d9128b29c1f34bfb5299e8c8dc37106ebf9a49908e",
+  "created_at": "2026-10-15T00:27:51.522Z",
+  "meaning": "Ten engineering checkpoints only; not product completion, probability or accuracy.",
+  "checkpoints": [
+    {
+      "id": 1,
+      "title": "八平台目标与完整cohort",
+      "opinion": "agree",
+      "basis": "不缩固定20/40池；3000身份和全范围筛选保持。目录遍历、当前监测范围、窗口合格与平台全集分开。",
+      "main_opinion": "agree",
+      "partner_opinion": "agree"
+    },
+    {
+      "id": 2,
+      "title": "字节有界且原始数据无损",
+      "opinion": "agree",
+      "basis": "新物理值<128KiB，编码/参数/结果受字节限制；正式计数、字段顺序、source_fields、证据、clock不为节流裁剪。核心codec与已验R3/R5同hash。",
+      "main_opinion": "agree",
+      "partner_opinion": "agree"
+    },
+    {
+      "id": 3,
+      "title": "批量stage与默认四榜读取",
+      "opinion": "agree",
+      "basis": "stage64、8请求保守预留、批量引用读取；默认缓存与完整算法等价，搜索/语种/历史仍全cohort，完整统计不退化为Top20统计。完整构建/筛选云成本仍列第10项。",
+      "main_opinion": "agree",
+      "partner_opinion": "agree"
+    },
+    {
+      "id": 4,
+      "title": "写入权、时段预算与阶段恢复",
+      "opinion": "agree",
+      "basis": "原lease/pass generation/active及暂停guard不放宽；D1 barrier正数接受、WHERE0拒绝。独立Node模型负例通过，另一搭档真实本地D1证据已核hash。",
+      "main_opinion": "agree",
+      "partner_opinion": "agree"
+    },
+    {
+      "id": 5,
+      "title": "正式依赖闭包及缓存失效",
+      "opinion": "agree",
+      "basis": "discovery-pass纳入正式保护与精确scope校验；缺archive、坏root、缺chunk、自洽hash但scope改变、obs scope改变及非Top20坏引用都拒绝，缓存不遮蔽。",
+      "main_opinion": "agree",
+      "partner_opinion": "agree"
+    },
+    {
+      "id": 6,
+      "title": "三时窗的计数与clock口径",
+      "opinion": "agree",
+      "basis": "1h/24h/168h各用同身份/字段/语义真实row_time基线；缺测null、相同有效计数才0。离线/模拟时点验证不称真实经过24h或7天。",
+      "main_opinion": "agree",
+      "partner_opinion": "agree"
+    },
+    {
+      "id": 7,
+      "title": "旧6/7/8兼容及备份恢复",
+      "opinion": "agree",
+      "basis": "继承R3独立3种旧格式/manifest形态恢复及v9完整矩阵；R5仅新增durable发现闭包分支并由增量备份测试验证。旧格式生产档案跨机迁移未实测。",
+      "main_opinion": "agree",
+      "partner_opinion": "agree"
+    },
+    {
+      "id": 8,
+      "title": "全站GET只读与旧档证据边界",
+      "opinion": "agree",
+      "basis": "Owned冷7GET与非法POST零写；legacy冷8×20仅整namespace内存历史，无seed/trigger/新核验时间；已有持久旧档缺snapshot拒绝，已移除DB链接不由bundle复活。外部legacy POST仍410。",
+      "main_opinion": "agree",
+      "partner_opinion": "agree"
+    },
+    {
+      "id": 9,
+      "title": "两阶段缓存CAS与可选失败隔离",
+      "opinion": "agree",
+      "basis": "正式capture先提交，闭包核验后按current obs/snapshot/epoch/latch/owner CAS派生；缓存write/prune/cleanup故障只warning，不反转成功或触发来源退避，正式闭包错误仍硬拒。",
+      "main_opinion": "agree",
+      "partner_opinion": "agree"
+    },
+    {
+      "id": 10,
+      "title": "实际Worker、全源与真实持续时窗",
+      "opinion": "conditional",
+      "basis": "本地D1 proxy已验证应用/SQL，但非实际Sites Worker CPU、套餐配额、免费持续成本或完整实源采集。八源稳定覆盖、全平台全集、任意手动1h与真实24h/168h仍待证明，不计同意。",
+      "main_opinion": "conditional",
+      "partner_opinion": "conditional"
+    }
+  ],
+  "joint_agree": 9,
+  "conditional": 1,
+  "agreement_rate": 0.9,
+  "allows_saved_version_and_private_github": true,
+  "allows_publication": false,
+  "whole_goal_complete": false
+}

@@ -1,0 +1,248 @@
+{
+  "created_at": "2026-10-15T00:23:12.626Z",
+  "author": "ranking_partner",
+  "reviewed_freeze": "source-review-r7-1",
+  "manifest_sha256": "3083d4985c652718caf9d6d9128b29c1f34bfb5299e8c8dc37106ebf9a49908e",
+  "verified_source_files": 210,
+  "conclusion": "本轮有界存储/完整性/只读与缓存失败隔离工程复核：9项agree、1项conditional。已知R3 P1/P2在本次冻结范围内关闭，未发现新的可重现P1/P2。允许保存并按已授权流程上传；不等于成品完成、生产云运行或网站发布通过。",
+  "opinions": {
+    "agree": 9,
+    "conditional": 1,
+    "disagree": 0,
+    "unknown": 0,
+    "meaning": "本搭档工程检查点意见；不伪造双方共识、人群支持率或成品完成率。"
+  },
+  "checkpoints": [
+    {
+      "id": 1,
+      "title": "八平台目标与完整cohort",
+      "opinion": "agree",
+      "basis": "不缩固定20/40池；3000身份和全范围筛选保持。目录遍历、当前监测范围、窗口合格与平台全集分开。"
+    },
+    {
+      "id": 2,
+      "title": "字节有界且原始数据无损",
+      "opinion": "agree",
+      "basis": "新物理值<128KiB，编码/参数/结果受字节限制；正式计数、字段顺序、source_fields、证据、clock不为节流裁剪。核心codec与已验R3/R5同hash。"
+    },
+    {
+      "id": 3,
+      "title": "批量stage与默认四榜读取",
+      "opinion": "agree",
+      "basis": "stage64、8请求保守预留、批量引用读取；默认缓存与完整算法等价，搜索/语种/历史仍全cohort，完整统计不退化为Top20统计。完整构建/筛选云成本仍列第10项。"
+    },
+    {
+      "id": 4,
+      "title": "写入权、时段预算与阶段恢复",
+      "opinion": "agree",
+      "basis": "原lease/pass generation/active及暂停guard不放宽；D1 barrier正数接受、WHERE0拒绝。独立Node模型负例通过，另一搭档真实本地D1证据已核hash。"
+    },
+    {
+      "id": 5,
+      "title": "正式依赖闭包及缓存失效",
+      "opinion": "agree",
+      "basis": "discovery-pass纳入正式保护与精确scope校验；缺archive、坏root、缺chunk、自洽hash但scope改变、obs scope改变及非Top20坏引用都拒绝，缓存不遮蔽。"
+    },
+    {
+      "id": 6,
+      "title": "三时窗的计数与clock口径",
+      "opinion": "agree",
+      "basis": "1h/24h/168h各用同身份/字段/语义真实row_time基线；缺测null、相同有效计数才0。离线/模拟时点验证不称真实经过24h或7天。"
+    },
+    {
+      "id": 7,
+      "title": "旧6/7/8兼容及备份恢复",
+      "opinion": "agree",
+      "basis": "继承R3独立3种旧格式/manifest形态恢复及v9完整矩阵；R5仅新增durable发现闭包分支并由增量备份测试验证。旧格式生产档案跨机迁移未实测。"
+    },
+    {
+      "id": 8,
+      "title": "全站GET只读与旧档证据边界",
+      "opinion": "agree",
+      "basis": "Owned冷7GET与非法POST零写；legacy冷8×20仅整namespace内存历史，无seed/trigger/新核验时间；已有持久旧档缺snapshot拒绝，已移除DB链接不由bundle复活。外部legacy POST仍410。"
+    },
+    {
+      "id": 9,
+      "title": "两阶段缓存CAS与可选失败隔离",
+      "opinion": "agree",
+      "basis": "正式capture先提交，闭包核验后按current obs/snapshot/epoch/latch/owner CAS派生；缓存write/prune/cleanup故障只warning，不反转成功或触发来源退避，正式闭包错误仍硬拒。"
+    },
+    {
+      "id": 10,
+      "title": "实际Worker、全源与真实持续时窗",
+      "opinion": "conditional",
+      "basis": "本地D1 proxy已验证应用/SQL，但非实际Sites Worker CPU、套餐配额、免费持续成本或完整实源采集。八源稳定覆盖、全平台全集、任意手动1h与真实24h/168h仍待证明，不计同意。"
+    }
+  ],
+  "source_chain": {
+    "r3_manifest": "e6c9a47f5edc1a763a04717b739e202df739e8b16599a652fa3a4ea05a6d793d",
+    "r5_manifest": "a3434d91bf9262b23bce9da54fee34be0b9c8b2c1a58bc7c57a8fe22a26d7da5",
+    "r6_manifest": "0511a0820ef9360bb4261eb7ac60c6c30517eb063c27e347e38550f0cc2e2b2a",
+    "r7_manifest": "3083d4985c652718caf9d6d9128b29c1f34bfb5299e8c8dc37106ebf9a49908e",
+    "r5_changed_files": [
+      "app/lib/bounded-kv.mjs",
+      "app/lib/owned-engine.mjs",
+      "app/lib/owned-store.mjs",
+      "app/lib/projection-integrity.mjs",
+      "scripts/data-backup.mjs",
+      "scripts/verify-durable-capacity.mjs",
+      "scripts/verify-owned.mjs",
+      "scripts/verify-write-boundaries.mjs"
+    ],
+    "r6_changed_files": [
+      "AGENTS.md",
+      "GOAL.md",
+      "README.md",
+      "app/lib/rankings.mjs",
+      "public/guide.html",
+      "scripts/verify-write-boundaries.mjs"
+    ],
+    "r6_changed_count": 6,
+    "r7_changed_files": [
+      "app/lib/rankings.mjs",
+      "scripts/verify-write-boundaries.mjs"
+    ],
+    "r7_changed_count": 2,
+    "criticalUnchanged": [
+      {
+        "path": "app/lib/bounded-kv.mjs",
+        "sha256": "7f1ed8a6b0d70283ddad3f723b58c35dc14af6930e50629a3b091120838604c1",
+        "unchanged_from_r5": true
+      },
+      {
+        "path": "app/lib/bounded-json.mjs",
+        "sha256": "2d0eb9caceaa6332537454b1650e7cd15eaa7c175ddc6b2dd696d648712aec92",
+        "unchanged_from_r5": true
+      },
+      {
+        "path": "app/lib/bounded-json-core.mjs",
+        "sha256": "f39f94e65c183007c8abccc75d5adc137a62ed61e140906ee04dacb490fbc075",
+        "unchanged_from_r5": true
+      },
+      {
+        "path": "app/lib/owned-store.mjs",
+        "sha256": "64b257ca6c5a85b1b748ef494f48bac46ec5018c66e7b83e4a2cb1d292d0d440",
+        "unchanged_from_r5": true
+      },
+      {
+        "path": "app/lib/durable-catalog.mjs",
+        "sha256": "ee40d67939e1d26cfb535c3e6f5d416ca5008104dca28b10e69016524664a9a3",
+        "unchanged_from_r5": true
+      },
+      {
+        "path": "app/lib/owned-engine.mjs",
+        "sha256": "ec04b49db7e53ecaca13b09822e2adb6a2540e78ff179ffc2f12ecace5714664",
+        "unchanged_from_r5": true
+      },
+      {
+        "path": "app/lib/projection-integrity.mjs",
+        "sha256": "6b8e665a753357e264197774513a302ad161b19159c373b8f257459a29eef4ca",
+        "unchanged_from_r5": true
+      },
+      {
+        "path": "scripts/data-backup.mjs",
+        "sha256": "a5a26827e7a45ae8045ee2b9f8769d60d613530cd1ceda143ef2da51000b4a98",
+        "unchanged_from_r5": true
+      }
+    ]
+  },
+  "closed_findings": [
+    {
+      "id": "P1-DISCOVERY-KIND",
+      "evidence": "101473B发现归档已成功分块、受保护owner注册且可往返还原。"
+    },
+    {
+      "id": "P1-DISCOVERY-CLOSURE",
+      "evidence": "发现归档缺失/根/块/精确scope与观测scope变更均失效header，默认和完整fallback拒绝；备份使用同一validateDiscoveryClosure并独立验证。"
+    },
+    {
+      "id": "P2-OPTIONAL-CACHE-FAILURE",
+      "evidence": "注入最终view写故障，job completed、meta success、projection_ready=false且write warning可回读；consecutive_failures=0。pool prune/latch cleanup故障同样保留成功。"
+    },
+    {
+      "id": "COLD-GET-WRITE-BOUNDARY",
+      "evidence": "Owned冷GET不seed；legacy冷8榜保留原2026-10-13日期、captured_at与未知核验时刻null，0写；不逐key补持久库缺洞。"
+    },
+    {
+      "id": "D1-BARRIER-CHANGES",
+      "evidence": "不再要求changes===1，仍要求受保护barrier changes>0；trigger-inclusive Node模型与另一独立本地D1实证均保留WHERE0拒绝。"
+    }
+  ],
+  "newly_executed_independent_tests": {
+    "r5_incremental": {
+      "checks": 13,
+      "passed": 13,
+      "files": [
+        "../review-r5-1/incremental-results.json",
+        "../review-r5-1/incremental-results-targeted.json",
+        "../review-r5-1/incremental-results-shared-discovery.json"
+      ],
+      "test_harness_correction": "初轮测试将不存在的独立recent路径当200；只修探针改为实际job?id=missing的404，再定向验证冷7GET+6非法POST为0写。原失败记录保留，不当产品缺陷。"
+    },
+    "r7_write_boundaries": {
+      "checks": 9,
+      "passed": 9,
+      "file": "write-boundaries-results.json",
+      "raw_log": "write-boundaries.log",
+      "expected_error_log_lines": 1
+    },
+    "r7_legacy": {
+      "checks": 3,
+      "passed": 3,
+      "file": "legacy-readonly-results.json"
+    }
+  },
+  "inherited_results": {
+    "r3_storage": {
+      "checks": 11,
+      "passed": 11,
+      "scope": "3000身份×4模拟观测、完整搜索、基线/引用/链接与v9恢复；不变codec及算法范围继承，返修路径用R5/R7定向覆盖。"
+    },
+    "r3_durable": {
+      "checks": 26,
+      "passed": 26,
+      "scope": "保留未变化请求预算/读取/失权/退避/阶段恢复逻辑结果，不冒称R7整套重跑。"
+    },
+    "legacy_manifest_restore": {
+      "checks": 3,
+      "passed": 3,
+      "scope": "6/7为明确合成兼容形态，8由冻结v8代码生成；均保留25身份与clock且恢复关闭计划。restore主体及这些非durable分支未变，非生产档案/跨机验收。"
+    }
+  },
+  "reviewed_peer_D1_evidence": {
+    "path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v9_云端有界存储_20261015\\strict-binding\\whole-source-D1-r5\\independent-whole-D1-r5.json",
+    "sha256": "8f32207ba5f024f257ca0cb18f1455d0b8643a719e619c95023408cb66930510",
+    "passed_phases": 32,
+    "failed_phases": 0,
+    "completed_four_captures": true,
+    "core_test_passed": true,
+    "scope": "createOwnedJob → claimJob → guarded capture → complete persisted projection → default cumulative/1h/24h/168h board; search and language are full fallback",
+    "CPU_plan_billing_or_sustained_cloud_verified": false,
+    "execution": "由另一搭档运行，本搭档读取回执并核hash；不冒认亲自运行。"
+  },
+  "remaining_conditions": [
+    "大目录完整cache构建及全范围筛选仍可能90–186或150次绑定；默认快路径改善不证明实际Worker CPU/免费配额够用。",
+    "真实来源八平台覆盖、公开目录与全平台全集、实际首集播放、无人值守持续运行和真实24h/168h仍分别验收。",
+    "每小时全目录推进不能保证任意点击均有1h±10分钟基线；免费来源/请求保护线和长期正式历史容量未被本轮工程票解决。",
+    "网站仍不发布；不启用收费、不改变受众、不暗同步云/本机、不恢复旧第三方任务。"
+  ],
+  "documentation_review": {
+    "files": [
+      "AGENTS.md",
+      "GOAL.md",
+      "README.md",
+      "public/guide.html"
+    ],
+    "result": "准确区分历史快照、空冷库、合法POST初始化、只读旧档、Node模型/本地D1/真实Worker及全源时窗；没有把工程9/10写成成品通过。"
+  },
+  "actions": {
+    "main_source_writes": 0,
+    "original_freeze_writes": 0,
+    "production_DB_accesses": 0,
+    "source_network_requests": 0,
+    "browser_operations": 0,
+    "cloud_resource_changes": 0,
+    "deployment": 0,
+    "local_synthetic_testing_only": true
+  }
+}

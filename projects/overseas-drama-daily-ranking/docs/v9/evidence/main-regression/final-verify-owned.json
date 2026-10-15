@@ -1,0 +1,111 @@
+{
+  "checks": 26,
+  "passed": 26,
+  "results": [
+    {
+      "name": "saved official SSR parses full candidate sample and rejects structural truncation",
+      "passed": true
+    },
+    {
+      "name": "first episode checks chapter, language, name and work identity; 404 never becomes direct",
+      "passed": true
+    },
+    {
+      "name": "interactive work page and trailer-only scope checked on two official identities",
+      "passed": true
+    },
+    {
+      "name": "encoded canonical chapter URL and official host boundary",
+      "passed": true
+    },
+    {
+      "name": "initial capture has 20 distinct verified exact-identity entries",
+      "passed": true
+    },
+    {
+      "name": "cold seed preserves real capture time and genuine source range",
+      "passed": true
+    },
+    {
+      "name": "deduplicated content still records two real times and valid zero growth",
+      "passed": true
+    },
+    {
+      "name": "one-hour and 24-hour windows use independent true baselines",
+      "passed": true
+    },
+    {
+      "name": "missing, new, changed precision/semantic and reset counters remain null",
+      "passed": true
+    },
+    {
+      "name": "failed and undersized capture retains last successful observation",
+      "passed": true
+    },
+    {
+      "name": "normal catalogue churn retains old history and union discovery pool",
+      "passed": true
+    },
+    {
+      "name": "link cache and URL changes cannot alter metric fingerprint",
+      "passed": true
+    },
+    {
+      "name": "queries above D1 parameter limit split safely",
+      "passed": true
+    },
+    {
+      "name": "single writer lease and atomic partial resume",
+      "passed": true
+    },
+    {
+      "name": "API rejects unauthorised, cross-site, and arbitrary source requests",
+      "passed": true
+    },
+    {
+      "name": "read-only endpoints never fetch source and never start a job",
+      "passed": true
+    },
+    {
+      "name": "source failure cannot publish an empty replacement",
+      "passed": true
+    },
+    {
+      "name": "official HTTP reader refuses redirects and untrusted hosts",
+      "passed": true
+    },
+    {
+      "name": "concurrent cold reads return empty state without importing observations or creating triggers",
+      "passed": true
+    },
+    {
+      "name": "named shelf with missing books fails rather than publishing a reduced catalogue",
+      "passed": true
+    },
+    {
+      "name": "archived observations survive the recent-index retention window",
+      "passed": true
+    },
+    {
+      "name": "stale job failure cannot clear the newer active pointer or lease",
+      "passed": true
+    },
+    {
+      "name": "local partial resume and HTTP resume share one atomic writer claim",
+      "passed": true
+    },
+    {
+      "name": "search without matches does not claim baseline is missing",
+      "passed": true
+    },
+    {
+      "name": "multi-page trailer first page cannot prove trailer-only availability",
+      "passed": true
+    },
+    {
+      "name": "an expired link read cannot overwrite the newer writer cache",
+      "passed": true
+    }
+  ],
+  "real_playback_claimed": false
+}
