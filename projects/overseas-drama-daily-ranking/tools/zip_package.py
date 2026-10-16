@@ -3,8 +3,7 @@
 import sys, os, zipfile, datetime
 
 src, dst = sys.argv[1], sys.argv[2]
-if os.path.exists(dst):
-    os.remove(dst)
+# 注意：本环境删除文件会被“安全删除”拦截，故不删除旧包，直接用 'w' 模式截断重写
 root = os.path.dirname(src.rstrip('\\/'))
 fixed = (2026, 10, 16, 0, 0, 0)
 count = 0

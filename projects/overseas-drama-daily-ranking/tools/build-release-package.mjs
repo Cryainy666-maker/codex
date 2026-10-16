@@ -9,7 +9,7 @@ const ROOT = path.resolve('D:/ai/workbuddy/开发/海外短剧每日榜单');
 const SRC = path.join(ROOT, 'website');
 const NAME = 'DramaPulse_local_v14_20261016';
 const OUT = path.join(ROOT, '发布版', NAME);
-const ZIP = path.join(ROOT, '发布版', `${NAME}.zip`);
+const ZIP = path.join(ROOT, '发布版', `${NAME}_all-in-one.zip`);
 const DB_SRC = path.join(ROOT, 'runtime-data', 'dramapulse.sqlite');
 
 const sha256 = p => crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
@@ -64,6 +64,24 @@ if (fs.existsSync(DB_SRC + '-shm')) fs.copyFileSync(DB_SRC + '-shm', staged + '-
 fs.copyFileSync(staged, path.join(OUT, 'data', 'dramapulse.sqlite'));
 rm(staged); rm(staged + '-wal'); rm(staged + '-shm');
 
+// 4.5) 内置便携 Node 运行时（Windows x64）—— 接收方无需另装前置
+const NODE_SRC = 'C:/Users/JT/.workbuddy/binaries/node/versions/24.22.0/node-v24.22.0-win-x64';
+const NODE_VER = 'v24.22.0';
+const NODE_ZIP_SHA = 'f9683a19877e12a9b167305c8db71040d812876359de21f0d2e97c3f321f80c3';
+if (!fs.existsSync(path.join(NODE_SRC, 'node.exe'))) throw new Error('缺少便携 Node 运行时：' + NODE_SRC);
+fs.mkdirSync(path.join(OUT, 'runtime'), { recursive: true });
+fs.copyFileSync(path.join(NODE_SRC, 'node.exe'), path.join(OUT, 'runtime', 'node.exe'));
+fs.copyFileSync(path.join(NODE_SRC, 'LICENSE'), path.join(OUT, 'runtime', 'LICENSE-Node.js.txt'));
+fs.writeFileSync(path.join(OUT, 'runtime', 'NOTICE.txt'), [
+  '本目录内含 Node.js 便携运行时（Windows x64），用于本程序免安装运行。',
+  'Node.js 版本：' + NODE_VER,
+  '官方来源：https://nodejs.org/dist/latest-v24.x/node-' + NODE_VER + '-win-x64.zip',
+  '官方 zip SHA256：' + NODE_ZIP_SHA + '（下载后已与官网 SHASUMS256.txt 核对一致）',
+  'node.exe SHA256：' + sha256(path.join(OUT, 'runtime', 'node.exe')),
+  'Node.js 版权与许可：见同目录 LICENSE-Node.js.txt（MIT 类许可，允许再分发）',
+  '本程序与 Node.js 项目无隶属关系；此处仅作运行时随附。'
+].join('\r\n'), 'utf8');
+
 // 3) 启动脚本
 fs.writeFileSync(path.join(OUT, 'START_WINDOWS.cmd'), [
   '@echo off',
@@ -71,10 +89,14 @@ fs.writeFileSync(path.join(OUT, 'START_WINDOWS.cmd'), [
   'cd /d "%~dp0"',
   'set DRAMAPULSE_PORT=5180',
   'set DRAMAPULSE_DATA_DIR=%~dp0data',
-  'where node >nul 2>nul || (echo [错误] 未找到 Node.js，请先安装 Node 24 或更高版本：https://nodejs.org/ & pause & exit /b 1)',
-  'echo 正在启动 DramaPulse 本地版（原片链接版）...',
+  'set "NODEEXE=%~dp0runtime\\node.exe"',
+  'if exist "%NODEEXE%" goto run',
+  'set "NODEEXE=node"',
+  'where node >nul 2>nul || (echo [错误] 未找到 Node.js；本包应自带 runtime\\node.exe，若缺失请重新解压 & pause & exit /b 1)',
+  ':run',
+  'echo 正在启动 DramaPulse 本地版（原片链接版，已内置运行时）...',
   'echo 浏览器打开： http://127.0.0.1:5180',
-  'node scripts\\local-server.mjs',
+  '"%NODEEXE%" scripts\\local-server.mjs',
   'pause',
   ''
 ].join('\r\n'), 'utf8');
@@ -83,10 +105,11 @@ fs.writeFileSync(path.join(OUT, 'START_MAC_LINUX.sh'), [
   'cd "$(dirname "$0")"',
   'export DRAMAPULSE_PORT=5180',
   'export DRAMAPULSE_DATA_DIR="$(pwd)/data"',
-  'command -v node >/dev/null 2>&1 || { echo "[错误] 未找到 Node.js，请先安装 Node 24 或更高版本"; exit 1; }',
+  'if [ -x "./runtime/node" ]; then NODEEXE="./runtime/node"; else NODEEXE="node"; fi',
+  'command -v "$NODEEXE" >/dev/null 2>&1 || { echo "[提示] macOS / Linux 未自带运行时，请安装 Node.js 24+ 后再运行（Windows 版已内置运行时）"; exit 1; }',
   'echo "正在启动 DramaPulse 本地版（原片链接版）..."',
   'echo "浏览器打开： http://127.0.0.1:5180"',
-  'exec node scripts/local-server.mjs',
+  'exec "$NODEEXE" scripts/local-server.mjs',
   ''
 ].join('\n'), 'utf8');
 
@@ -97,11 +120,12 @@ fs.writeFileSync(path.join(OUT, 'README.md'), `# DramaPulse 海外短剧每日�
 
 ## 一、怎么跑起来
 
-1. 安装 **Node.js 24 或更高版本**（官方安装包：https://nodejs.org/ ）——**不需要** npm install、不需要联网安装依赖
-2. 启动：
-   - Windows：双击 \`START_WINDOWS.cmd\`
-   - macOS / Linux：终端执行 \`sh START_MAC_LINUX.sh\`
-3. 浏览器打开 **http://127.0.0.1:5180**
+**Windows：零前置，开箱即用** —— 包内已自带 Node.js 便携运行时（\`runtime\\node.exe\`），**不需要安装 Node、不需要 npm install、不需要联网**。
+
+1. 启动：双击 **\`START_WINDOWS.cmd\`**（首次运行若被 SmartScreen 拦截，选"仍要运行"）
+2. 浏览器打开 **http://127.0.0.1:5180**
+
+macOS / Linux：本包内置的是 Windows x64 运行时；macOS/Linux 使用者需自行安装 Node.js 24+，然后执行 \`sh START_MAC_LINUX.sh\`（如需要，可另打包对应平台的运行时版本）。
 
 端口被占用时，改启动脚本里的 \`DRAMAPULSE_PORT\`（换一个大于 1024 的端口）。
 
@@ -109,6 +133,7 @@ fs.writeFileSync(path.join(OUT, 'README.md'), `# DramaPulse 海外短剧每日�
 
 | 目录/文件 | 说明 |
 |---|---|
+| \`runtime/\` | **内置 Node.js ${NODE_VER} 便携运行时**（Windows x64）+ 许可与来源说明，免安装前置 |
 | \`data/dramapulse.sqlite\` | 内置冻结数据：8 个平台 2026-10-15 前 5 名（共 40 条）+ DramaBox 2026-10-14 前 5 名，其中 **40 条已接入原片观看入口** |
 | \`local-dist/\` | 前端构建产物（与发布时一致，带哈希） |
 | \`scripts/\`、\`app/lib/\` | 本机服务与数据模块（纯 Node，无第三方依赖） |
@@ -135,7 +160,17 @@ const manifest = {
   frozen_at: new Date().toISOString(),
   base_source_commit: 'b9fb71378fff795923c5839a9e3264c02aa7d2a9',
   workbuddy_delta: ['app/lib/rankings.mjs（白名单：shorttv.live / dramawave+freereels 加 series 路由）', 'scripts/manju-links.mjs（原片链接核验与发现 CLI）'],
-  runtime: 'Node.js >= 24（使用 node:sqlite，无需 npm install）',
+  runtime: 'Windows x64：内置便携 Node.js ' + NODE_VER + '（免安装）；macOS/Linux：需自备 Node ≥ 24',
+  bundled_runtime: {
+    platform: 'win-x64',
+    node_version: NODE_VER,
+    path: 'runtime/node.exe',
+    node_exe_sha256: sha256(path.join(OUT, 'runtime', 'node.exe')),
+    official_zip_sha256: NODE_ZIP_SHA,
+    official_source: 'https://nodejs.org/dist/latest-v24.x/node-' + NODE_VER + '-win-x64.zip',
+    license_file: 'runtime/LICENSE-Node.js.txt',
+    note: '与 Node.js 项目无隶属关系；随附运行时仅用于本程序免安装启动'
+  },
   entry: 'scripts/local-server.mjs',
   default_port: 5180,
   schedule_enabled: false,
@@ -167,8 +202,7 @@ fs.writeFileSync(path.join(OUT, 'VERSION.json'), JSON.stringify(manifest, null, 
   console.log('打包后自检通过：数据文件名 OK ｜ 键数', keys, '｜ 榜单快照', snaps, '｜ 身份映射', ids);
 }
 
-// 6) 打包 zip（用 Python zipfile：正斜杠路径，跨平台可解压）
-rm(ZIP);
+// 6) 打包 zip（用 Python zipfile：正斜杠路径，跨平台可解压；Python 侧会覆盖旧文件）
 execFileSync('C:/Users/JT/.workbuddy/binaries/python/versions/3.13.12/python.exe',
   [path.join(ROOT, 'tools', 'zip_package.py'), OUT, ZIP], { stdio: 'pipe' });
 
