@@ -1,0 +1,197 @@
+{
+  "generated_at": "2026-10-16T02:04:58.987Z",
+  "platform": "reelshort",
+  "mode": "dry-run",
+  "db": "runtime-data/dramapulse.sqlite",
+  "integrated": 0,
+  "pending": 5,
+  "results": [
+    {
+      "board_id": "reelshort-play",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "เมื่อน้องสาวเติบใหญ่",
+      "language_code": "th",
+      "work_id": "6ab9d8076be62717d10c2d6e",
+      "slug": "",
+      "tried": [],
+      "status": "slug_unavailable_留空"
+    },
+    {
+      "board_id": "reelshort-play",
+      "source_date": "2026-10-15",
+      "rank": 2,
+      "title": "The Triplets' Final Regret",
+      "language_code": "en",
+      "work_id": "6aafa7fc530d47585a054f74",
+      "slug": "the-triplets-final-regret",
+      "tried": [
+        {
+          "url": "https://www.reelshort.com/full-episodes/the-triplets-final-regret-6aafa7fc530d47585a054f74",
+          "status": 200
+        }
+      ],
+      "work_page": "https://www.reelshort.com/full-episodes/the-triplets-final-regret-6aafa7fc530d47585a054f74",
+      "work_assert": {
+        "ok": true,
+        "via": "h1"
+      },
+      "first_episode": "https://www.reelshort.com/episodes/episode-1-the-triplets-final-regret-6aafa7fc530d47585a054f74-aqthox3d16",
+      "http_status": 200,
+      "episode_asserts": {
+        "title": {
+          "ok": true,
+          "via": "h1"
+        },
+        "episode1": {
+          "path_ep1": true,
+          "heading_ep1": true,
+          "ok": true
+        }
+      },
+      "asserts": {
+        "work_title": true,
+        "episode_url_pattern": true,
+        "episode1": true
+      },
+      "signals": {
+        "h1": "Episode 1 - The Triplets' Final Regret Full Movie"
+      },
+      "evidence_page": "https://www.reelshort.com/episodes/episode-1-the-triplets-final-regret-6aafa7fc530d47585a054f74-aqthox3d16",
+      "discovery_directory": "https://www.reelshort.com/full-episodes/the-triplets-final-regret-6aafa7fc530d47585a054f74",
+      "status": "dry_pass"
+    },
+    {
+      "board_id": "reelshort-play",
+      "source_date": "2026-10-15",
+      "rank": 3,
+      "title": "Roaming the World Untamed",
+      "language_code": "en",
+      "work_id": "6ab48e7290a90172fe09635f",
+      "slug": "roaming-the-world-untamed",
+      "tried": [
+        {
+          "url": "https://www.reelshort.com/full-episodes/roaming-the-world-untamed-6ab48e7290a90172fe09635f",
+          "status": 200
+        }
+      ],
+      "work_page": "https://www.reelshort.com/full-episodes/roaming-the-world-untamed-6ab48e7290a90172fe09635f",
+      "work_assert": {
+        "ok": true,
+        "via": "h1"
+      },
+      "first_episode": "https://www.reelshort.com/episodes/episode-1-roaming-the-world-untamed-6ab48e7290a90172fe09635f-l53fvn4n6x",
+      "http_status": 200,
+      "episode_asserts": {
+        "title": {
+          "ok": true,
+          "via": "h1"
+        },
+        "episode1": {
+          "path_ep1": true,
+          "heading_ep1": true,
+          "ok": true
+        }
+      },
+      "asserts": {
+        "work_title": true,
+        "episode_url_pattern": true,
+        "episode1": true
+      },
+      "signals": {
+        "h1": "Episode 1 - Roaming the World Untamed Full Movie"
+      },
+      "evidence_page": "https://www.reelshort.com/episodes/episode-1-roaming-the-world-untamed-6ab48e7290a90172fe09635f-l53fvn4n6x",
+      "discovery_directory": "https://www.reelshort.com/full-episodes/roaming-the-world-untamed-6ab48e7290a90172fe09635f",
+      "status": "dry_pass"
+    },
+    {
+      "board_id": "reelshort-play",
+      "source_date": "2026-10-15",
+      "rank": 4,
+      "title": "The Great and Powerful Genie",
+      "language_code": "en",
+      "work_id": "6a5191d8fa9f9f7a09081789",
+      "slug": "the-great-and-powerful-genie",
+      "tried": [
+        {
+          "url": "https://www.reelshort.com/full-episodes/the-great-and-powerful-genie-6a5191d8fa9f9f7a09081789",
+          "status": 200
+        }
+      ],
+      "work_page": "https://www.reelshort.com/full-episodes/the-great-and-powerful-genie-6a5191d8fa9f9f7a09081789",
+      "work_assert": {
+        "ok": true,
+        "via": "h1"
+      },
+      "first_episode": "https://www.reelshort.com/episodes/episode-1-the-great-and-powerful-genie-6a5191d8fa9f9f7a09081789-1gv8oeozxn",
+      "http_status": 200,
+      "episode_asserts": {
+        "title": {
+          "ok": true,
+          "via": "h1"
+        },
+        "episode1": {
+          "path_ep1": true,
+          "heading_ep1": true,
+          "ok": true
+        }
+      },
+      "asserts": {
+        "work_title": true,
+        "episode_url_pattern": true,
+        "episode1": true
+      },
+      "signals": {
+        "h1": "Episode 1 - The Great and Powerful Genie Full Movie"
+      },
+      "evidence_page": "https://www.reelshort.com/episodes/episode-1-the-great-and-powerful-genie-6a5191d8fa9f9f7a09081789-1gv8oeozxn",
+      "discovery_directory": "https://www.reelshort.com/full-episodes/the-great-and-powerful-genie-6a5191d8fa9f9f7a09081789",
+      "status": "dry_pass"
+    },
+    {
+      "board_id": "reelshort-play",
+      "source_date": "2026-10-15",
+      "rank": 5,
+      "title": "Shattered Bonds of the Fae Brothers",
+      "language_code": "en",
+      "work_id": "6abe6c1169b6823c7c0e53f9",
+      "slug": "shattered-bonds-of-the-fae-brothers",
+      "tried": [
+        {
+          "url": "https://www.reelshort.com/full-episodes/shattered-bonds-of-the-fae-brothers-6abe6c1169b6823c7c0e53f9",
+          "status": 200
+        }
+      ],
+      "work_page": "https://www.reelshort.com/full-episodes/shattered-bonds-of-the-fae-brothers-6abe6c1169b6823c7c0e53f9",
+      "work_assert": {
+        "ok": true,
+        "via": "h1"
+      },
+      "first_episode": "https://www.reelshort.com/episodes/episode-1-shattered-bonds-of-the-fae-brothers-6abe6c1169b6823c7c0e53f9-els2w8sxcv",
+      "http_status": 200,
+      "episode_asserts": {
+        "title": {
+          "ok": true,
+          "via": "h1"
+        },
+        "episode1": {
+          "path_ep1": true,
+          "heading_ep1": true,
+          "ok": true
+        }
+      },
+      "asserts": {
+        "work_title": true,
+        "episode_url_pattern": true,
+        "episode1": true
+      },
+      "signals": {
+        "h1": "Episode 1 - Shattered Bonds of the Fae Brothers Full Movie"
+      },
+      "evidence_page": "https://www.reelshort.com/episodes/episode-1-shattered-bonds-of-the-fae-brothers-6abe6c1169b6823c7c0e53f9-els2w8sxcv",
+      "discovery_directory": "https://www.reelshort.com/full-episodes/shattered-bonds-of-the-fae-brothers-6abe6c1169b6823c7c0e53f9",
+      "status": "dry_pass"
+    }
+  ]
+}

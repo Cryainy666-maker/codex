@@ -1,0 +1,129 @@
+{
+  "generated_at": "2026-10-16T01:52:24.463Z",
+  "platform": "shortmax",
+  "mode": "dry-run",
+  "db": "runtime-data/dramapulse.sqlite",
+  "integrated": 0,
+  "pending": 5,
+  "results": [
+    {
+      "board_id": "shortmax-play",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "Ibu Tiriku Gendut dan Kejam",
+      "language_code": "id",
+      "work_id": "44416",
+      "tried": [
+        {
+          "dir": "https://www.shorttv.live/",
+          "status": 200
+        },
+        {
+          "dir": "https://www.shorttv.live/id",
+          "status": 200
+        }
+      ],
+      "status": "not_found_in_public_directory_留空"
+    },
+    {
+      "board_id": "shortmax-play",
+      "source_date": "2026-10-15",
+      "rank": 2,
+      "title": "Pacar Onlineku Don Mafia",
+      "language_code": "id",
+      "work_id": "44857",
+      "tried": [
+        {
+          "dir": "https://www.shorttv.live/",
+          "status": 200
+        },
+        {
+          "dir": "https://www.shorttv.live/id",
+          "status": 200
+        }
+      ],
+      "status": "not_found_in_public_directory_留空"
+    },
+    {
+      "board_id": "shortmax-play",
+      "source_date": "2026-10-15",
+      "rank": 3,
+      "title": "I Left On My Wedding Day: My Revenge Begins",
+      "language_code": "en",
+      "work_id": "40416",
+      "tried": [
+        {
+          "dir": "https://www.shorttv.live/",
+          "status": 200
+        }
+      ],
+      "directory": "https://www.shorttv.live/",
+      "first_episode": "https://www.shorttv.live/episode/i-left-on-my-wedding-day-my-revenge-begins-40416-1",
+      "http_status": 200,
+      "asserts": {
+        "episode_url_pattern": true,
+        "nuxt_shortplay_identity": true,
+        "episode1_payload": true,
+        "heading": "I Left On My Wedding Day: My Revenge Begins - Episode 1"
+      },
+      "signals": {
+        "h1": "I Left On My Wedding Day: My Revenge Begins - Episode 1"
+      },
+      "status": "dry_pass"
+    },
+    {
+      "board_id": "shortmax-play",
+      "source_date": "2026-10-15",
+      "rank": 4,
+      "title": "Replace the Mafia Heiress? Not A Chance!",
+      "language_code": "en",
+      "work_id": "42274",
+      "tried": [
+        {
+          "dir": "https://www.shorttv.live/",
+          "status": 200
+        }
+      ],
+      "directory": "https://www.shorttv.live/",
+      "first_episode": "https://www.shorttv.live/episode/replace-the-mafia-heiress-not-a-chance-42274-1",
+      "http_status": 200,
+      "asserts": {
+        "episode_url_pattern": true,
+        "nuxt_shortplay_identity": true,
+        "episode1_payload": true,
+        "heading": "Replace the Mafia Heiress? Not A Chance! - Episode 1"
+      },
+      "signals": {
+        "h1": "Replace the Mafia Heiress? Not A Chance! - Episode 1"
+      },
+      "status": "dry_pass"
+    },
+    {
+      "board_id": "shortmax-play",
+      "source_date": "2026-10-15",
+      "rank": 5,
+      "title": "The Heir Who Quit Luxury",
+      "language_code": "en",
+      "work_id": "28706",
+      "tried": [
+        {
+          "dir": "https://www.shorttv.live/",
+          "status": 200
+        }
+      ],
+      "directory": "https://www.shorttv.live/",
+      "first_episode": "https://www.shorttv.live/episode/the-heir-who-quit-luxury-28706-1",
+      "http_status": 200,
+      "asserts": {
+        "episode_url_pattern": true,
+        "nuxt_shortplay_identity": true,
+        "episode1_payload": true,
+        "heading": "The Heir Who Quit Luxury - Episode 1"
+      },
+      "signals": {
+        "h1": "The Heir Who Quit Luxury - Episode 1"
+      },
+      "status": "dry_pass"
+    }
+  ]
+}

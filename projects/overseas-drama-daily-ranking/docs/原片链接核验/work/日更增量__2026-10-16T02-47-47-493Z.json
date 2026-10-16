@@ -1,0 +1,282 @@
+{
+  "generated_at": "2026-10-16T02:47:47.491Z",
+  "date": "2026-10-15",
+  "db": "runtime-data/dramapulse.sqlite",
+  "mode": "report-only",
+  "matched_with_entry": 35,
+  "newly_resolved": 0,
+  "queue_total": 5,
+  "queue_by_platform": {
+    "tiktok": 5
+  },
+  "reused": [
+    {
+      "board_id": "dramabox-play",
+      "rank": 1,
+      "title": "The Husband Swap Party",
+      "url": "https://www.dramabox.com/video/42000028173_Love-Is-A-Dangerous-Game/701673570_Episode-1"
+    },
+    {
+      "board_id": "dramabox-play",
+      "rank": 2,
+      "title": "The Substitute Bride Was The Mafia King's Long-Lost Love",
+      "url": "https://www.dramabox.com/video/42000030224_The-Substitute-Bride-Was-The-Mafia-King-s-Long-Lost-Love/701754128_Episode-1"
+    },
+    {
+      "board_id": "dramabox-play",
+      "rank": 3,
+      "title": "Too Ugly To Marry, She's a Hidden Beauty!",
+      "url": "https://www.dramabox.com/video/42000029145_Too-Ugly-to-Marry-She-s-a-Hidden-Beauty/701710302_Episode-1"
+    },
+    {
+      "board_id": "dramabox-play",
+      "rank": 4,
+      "title": "Too Wet For Yoga",
+      "url": "https://www.dramabox.com/video/42000029963_Too-Wet-For-Yoga/701749614_Episode-1"
+    },
+    {
+      "board_id": "dramabox-play",
+      "rank": 5,
+      "title": "Chosen by the Dragon Baby: His Human Mate",
+      "url": "https://www.dramabox.com/video/42000028905_Chosen-by-the-Dragon-Baby-His-Human-Mate/701708729_Episode-1"
+    },
+    {
+      "board_id": "dramawave-play",
+      "rank": 1,
+      "title": "Married to the Hidden Dragon King",
+      "url": "https://www.mydramawave.com/series/ico5tD77Pb/Y9JBh9JU0h"
+    },
+    {
+      "board_id": "dramawave-play",
+      "rank": 2,
+      "title": "My CEO Is My Gynecologist",
+      "url": "https://www.mydramawave.com/series/WDJEinjtGm/4BnJvCk4Cf"
+    },
+    {
+      "board_id": "dramawave-play",
+      "rank": 3,
+      "title": "Uncle Simon, Please Stop",
+      "url": "https://www.mydramawave.com/series/PYphkuHiRn/s3NvnetJjt"
+    },
+    {
+      "board_id": "dramawave-play",
+      "rank": 4,
+      "title": "My Accidental Billionaire Husband",
+      "url": "https://www.mydramawave.com/series/TTcEKHsHEx/FEshwZgHrp"
+    },
+    {
+      "board_id": "dramawave-play",
+      "rank": 5,
+      "title": "Faking Forever with My Frenemy",
+      "url": "https://www.mydramawave.com/series/nlh5CxOixD/exiOC4YVw0"
+    },
+    {
+      "board_id": "freereels-collection",
+      "rank": 1,
+      "title": "Apocalipsis: Invertir en Mujeres Da Poder(Doblado)",
+      "url": "https://www.free-reels.com/series/4rsOfsssTW/rD1WfNEkoV"
+    },
+    {
+      "board_id": "freereels-collection",
+      "rank": 2,
+      "title": "Era Titan: Kebangkitan Sepuluh Buas(Sulih Suara)",
+      "url": "https://www.free-reels.com/series/a81GwzZ1oI/aXizQ5EaRA"
+    },
+    {
+      "board_id": "freereels-collection",
+      "rank": 3,
+      "title": "Mi Poder Proviene de Mis Amantes(Doblado)",
+      "url": "https://www.free-reels.com/series/XjnbnPMy1E/6GPTeKLUV8"
+    },
+    {
+      "board_id": "freereels-collection",
+      "rank": 4,
+      "title": "Perampas Atribut: Penguasa Undead(Sulih Suara)",
+      "url": "https://www.free-reels.com/series/Lqjq7d3fUz/6ONxfFKjFw"
+    },
+    {
+      "board_id": "freereels-collection",
+      "rank": 5,
+      "title": "Ladrón de Atributos: Señor Supremo No Muerto(Doblado)",
+      "url": "https://www.free-reels.com/series/oQ0mA0QfH0/hEpttJnT9X"
+    },
+    {
+      "board_id": "goodshort-play",
+      "rank": 1,
+      "title": "Married My Sister's Groom and Make Him Regret",
+      "url": "https://www.goodshort.com/episode/married-my-sister-s-groom-and-make-him-regret-31001710549/001-63031539"
+    },
+    {
+      "board_id": "goodshort-play",
+      "rank": 2,
+      "title": "Guardian to Groom",
+      "url": "https://www.goodshort.com/episode/guardian-to-groom-31001814981/001-68007589"
+    },
+    {
+      "board_id": "goodshort-play",
+      "rank": 3,
+      "title": "[Doblado]Juicio final en el banquete",
+      "url": "https://www.goodshort.com/episode/doblado-juicio-final-en-el-banquete-31001370569/001-18112426"
+    },
+    {
+      "board_id": "goodshort-play",
+      "rank": 4,
+      "title": "My Brothers Loved Me Three Days After I Died",
+      "url": "https://www.goodshort.com/episode/my-brothers-loved-me-three-days-after-i-died-31001813258/001-67878246"
+    },
+    {
+      "board_id": "goodshort-play",
+      "rank": 5,
+      "title": "Swapped to Be the Don's Queen",
+      "url": "https://www.goodshort.com/episode/swapped-to-be-the-don-s-queen-31001792509/001-67150415"
+    },
+    {
+      "board_id": "netshort-collection",
+      "rank": 1,
+      "title": "Horror Game: She’s a Monster, I See a Hottie",
+      "url": "https://netshort.com/episode/horror-game-shes-a-monster-i-see-a-hottie-2103784897595645954"
+    },
+    {
+      "board_id": "netshort-collection",
+      "rank": 2,
+      "title": "The Slave Who Became Dragon King",
+      "url": "https://netshort.com/episode/the-slave-who-became-dragon-king-2099785083490373633"
+    },
+    {
+      "board_id": "netshort-collection",
+      "rank": 3,
+      "title": "Don't Let The Blind Heiress's Dog Die",
+      "url": "https://netshort.com/episode/dont-let-the-blind-heiresss-dog-die-2104831753931599874"
+    },
+    {
+      "board_id": "netshort-collection",
+      "rank": 4,
+      "title": "The Don's Hired Muscle Stepmom",
+      "url": "https://netshort.com/episode/the-dons-hired-muscle-stepmom-2102973763153952769"
+    },
+    {
+      "board_id": "netshort-collection",
+      "rank": 5,
+      "title": "Para sobrevivir, debo amarla",
+      "url": "https://netshort.com/es/episode/para-sobrevivir-debo-amarla-2103784897671143426"
+    },
+    {
+      "board_id": "reelshort-play",
+      "rank": 1,
+      "title": "เมื่อน้องสาวเติบใหญ่",
+      "url": "https://www.reelshort.com/th/episodes/episode-1-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%9A%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88-6ab9d8076be62717d10c2d6e-8xpbezyqem"
+    },
+    {
+      "board_id": "reelshort-play",
+      "rank": 2,
+      "title": "The Triplets' Final Regret",
+      "url": "https://www.reelshort.com/episodes/episode-1-the-triplets-final-regret-6aafa7fc530d47585a054f74-aqthox3d16"
+    },
+    {
+      "board_id": "reelshort-play",
+      "rank": 3,
+      "title": "Roaming the World Untamed",
+      "url": "https://www.reelshort.com/episodes/episode-1-roaming-the-world-untamed-6ab48e7290a90172fe09635f-l53fvn4n6x"
+    },
+    {
+      "board_id": "reelshort-play",
+      "rank": 4,
+      "title": "The Great and Powerful Genie",
+      "url": "https://www.reelshort.com/episodes/episode-1-the-great-and-powerful-genie-6a5191d8fa9f9f7a09081789-1gv8oeozxn"
+    },
+    {
+      "board_id": "reelshort-play",
+      "rank": 5,
+      "title": "Shattered Bonds of the Fae Brothers",
+      "url": "https://www.reelshort.com/episodes/episode-1-shattered-bonds-of-the-fae-brothers-6abe6c1169b6823c7c0e53f9-els2w8sxcv"
+    },
+    {
+      "board_id": "shortmax-play",
+      "rank": 1,
+      "title": "Ibu Tiriku Gendut dan Kejam",
+      "url": "https://www.shorttv.live/id/episode/ibu-tiriku-gendut-dan-kejam-44416-1"
+    },
+    {
+      "board_id": "shortmax-play",
+      "rank": 2,
+      "title": "Pacar Onlineku Don Mafia",
+      "url": "https://www.shorttv.live/id/episode/pacar-onlineku-don-mafia-44857-1"
+    },
+    {
+      "board_id": "shortmax-play",
+      "rank": 3,
+      "title": "I Left On My Wedding Day: My Revenge Begins",
+      "url": "https://www.shorttv.live/episode/i-left-on-my-wedding-day-my-revenge-begins-40416-1"
+    },
+    {
+      "board_id": "shortmax-play",
+      "rank": 4,
+      "title": "Replace the Mafia Heiress? Not A Chance!",
+      "url": "https://www.shorttv.live/episode/replace-the-mafia-heiress-not-a-chance-42274-1"
+    },
+    {
+      "board_id": "shortmax-play",
+      "rank": 5,
+      "title": "The Heir Who Quit Luxury",
+      "url": "https://www.shorttv.live/episode/the-heir-who-quit-luxury-28706-1"
+    }
+  ],
+  "newly_resolved_rows": [],
+  "queue": [
+    {
+      "board_id": "tiktok-play",
+      "rank": 1,
+      "title": "淨身出戶99天成莫雷蒂夫人",
+      "language_code": null,
+      "platform": "tiktok",
+      "work_id": null,
+      "reason": "no_identity",
+      "hint_consistent": false,
+      "next": "留空：漫剧原始数据无账号名、ID 非可寻址 URL（/video|/drama/<id> 实测 404）、TikTok 搜索需签名；且 AGENTS v5 未接入"
+    },
+    {
+      "board_id": "tiktok-play",
+      "rank": 2,
+      "title": "流浪女孩竟是億萬富豪親生女兒",
+      "language_code": null,
+      "platform": "tiktok",
+      "work_id": null,
+      "reason": "no_identity",
+      "hint_consistent": false,
+      "next": "留空：漫剧原始数据无账号名、ID 非可寻址 URL（/video|/drama/<id> 实测 404）、TikTok 搜索需签名；且 AGENTS v5 未接入"
+    },
+    {
+      "board_id": "tiktok-play",
+      "rank": 3,
+      "title": "大小姐狠辣無雙，老子專治大小姐",
+      "language_code": null,
+      "platform": "tiktok",
+      "work_id": null,
+      "reason": "no_identity",
+      "hint_consistent": false,
+      "next": "留空：漫剧原始数据无账号名、ID 非可寻址 URL（/video|/drama/<id> 实测 404）、TikTok 搜索需签名；且 AGENTS v5 未接入"
+    },
+    {
+      "board_id": "tiktok-play",
+      "rank": 4,
+      "title": "重生後假名媛不奉陪了",
+      "language_code": null,
+      "platform": "tiktok",
+      "work_id": null,
+      "reason": "no_identity",
+      "hint_consistent": false,
+      "next": "留空：漫剧原始数据无账号名、ID 非可寻址 URL（/video|/drama/<id> 实测 404）、TikTok 搜索需签名；且 AGENTS v5 未接入"
+    },
+    {
+      "board_id": "tiktok-play",
+      "rank": 5,
+      "title": "總裁前妻的復仇",
+      "language_code": null,
+      "platform": "tiktok",
+      "work_id": null,
+      "reason": "no_identity",
+      "hint_consistent": false,
+      "next": "留空：漫剧原始数据无账号名、ID 非可寻址 URL（/video|/drama/<id> 实测 404）、TikTok 搜索需签名；且 AGENTS v5 未接入"
+    }
+  ]
+}

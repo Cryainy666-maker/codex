@@ -1,0 +1,854 @@
+{
+  "generated_at": "2026-10-15T14:08:46.534Z",
+  "source_db": "runtime-data/dramapulse.sqlite (copy of real-backup-restored, sha256 fd78deeb26f1ec73b7bc2a21a68103a307ddde0cca9187aca6d892afbe153c4a)",
+  "note": "冻结输入：每榜/日取最新快照；entry_url 现状全为 null；本文件只读，不做任何改写",
+  "boards": [
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-14",
+      "snapshot_id": "dramabox-play:2026-10-14:2026-10-15T12:50:22.069Z:b7c55d3b-4554-4333-84ef-0585897ae803",
+      "captured_at": "2026-10-15T12:50:22.069Z",
+      "integrity_sha256": "3fd9bcb4d8b5852824f4533f984cb8a419149d5ecc84107ef3443e6943684cc1",
+      "rows": [
+        {
+          "rank": 1,
+          "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjkxNDV8ZW4",
+          "original_title": "Too Ugly To Marry, She's a Hidden Beauty!",
+          "language_code": "en",
+          "delta": {
+            "raw": "280.00万",
+            "value": 2800000,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "2000.00万",
+            "value": 20000000,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 2,
+          "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjgxNzN8ZW4",
+          "original_title": "The Husband Swap Party",
+          "language_code": "en",
+          "delta": {
+            "raw": "260.00万",
+            "value": 2600000,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "5610.00万",
+            "value": 56100000,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 3,
+          "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjUyMjZ8ZW4",
+          "original_title": "Poisoned by His Love",
+          "language_code": "en",
+          "delta": {
+            "raw": "200.00万",
+            "value": 2000000,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "1.56亿",
+            "value": 156000000,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 4,
+          "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjU5Nzh8ZW4",
+          "original_title": "Forbidden Fling With My Bestie's Dad",
+          "language_code": "en",
+          "delta": {
+            "raw": "200.00万",
+            "value": 2000000,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "1.24亿",
+            "value": 124000000,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 5,
+          "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjk2NzB8ZXM",
+          "original_title": "El traicionado sin lobo es el rey licántropo (Doblado)",
+          "language_code": "es",
+          "delta": {
+            "raw": "190.00万",
+            "value": 1900000,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "830.00万",
+            "value": 8300000,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        }
+      ]
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-15",
+      "snapshot_id": "dramabox-play:2026-10-15:2026-10-15T12:48:14.691Z:5ecb56a9-f343-428b-be09-2302913233ce",
+      "captured_at": "2026-10-15T12:48:14.691Z",
+      "integrity_sha256": "8530455ebf4fc2a8f57d7c48f57ec51a4234e34ed637b0ab60e2c21578046da9",
+      "rows": [
+        {
+          "rank": 1,
+          "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjgxNzN8ZW4",
+          "original_title": "The Husband Swap Party",
+          "language_code": "en",
+          "delta": {
+            "raw": "230.00万",
+            "value": 2300000,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "5840.00万",
+            "value": 58400000,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 2,
+          "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMzAyMjR8ZW4",
+          "original_title": "The Substitute Bride Was The Mafia King's Long-Lost Love",
+          "language_code": "en",
+          "delta": {
+            "raw": "230.00万",
+            "value": 2300000,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "340.00万",
+            "value": 3400000,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 3,
+          "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjkxNDV8ZW4",
+          "original_title": "Too Ugly To Marry, She's a Hidden Beauty!",
+          "language_code": "en",
+          "delta": {
+            "raw": "220.00万",
+            "value": 2200000,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "2220.00万",
+            "value": 22200000,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 4,
+          "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjk5NjN8ZW4",
+          "original_title": "Too Wet For Yoga",
+          "language_code": "en",
+          "delta": {
+            "raw": "180.00万",
+            "value": 1800000,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "390.00万",
+            "value": 3900000,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 5,
+          "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjg5MDV8ZW4",
+          "original_title": "Chosen by the Dragon Baby: His Human Mate",
+          "language_code": "en",
+          "delta": {
+            "raw": "130.00万",
+            "value": 1300000,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "2430.00万",
+            "value": 24300000,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        }
+      ]
+    },
+    {
+      "board_id": "dramawave-play",
+      "source_date": "2026-10-15",
+      "snapshot_id": "dramawave-play:2026-10-15:2026-10-15T12:52:20.329Z:3149210a-89d1-431f-ac2d-e88ef2d41a7f",
+      "captured_at": "2026-10-15T12:52:20.329Z",
+      "integrity_sha256": "2b0aebf013b637de58878ca776998243f1f9941f766a2e04310fcd01e87d098c",
+      "rows": [
+        {
+          "rank": 1,
+          "manju_row_id": "ZHJhbWF3YXZlfGljbzV0RDc3UGJ8ZW4tVVM",
+          "original_title": "Married to the Hidden Dragon King",
+          "language_code": "en-US",
+          "delta": {
+            "raw": "41.62万",
+            "value": 416246,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "6731.49万",
+            "value": 67314886,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 2,
+          "manju_row_id": "ZHJhbWF3YXZlfFdESkVpbmp0R218ZW4tVVM",
+          "original_title": "My CEO Is My Gynecologist",
+          "language_code": "en-US",
+          "delta": {
+            "raw": "40.12万",
+            "value": 401158,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "3602.16万",
+            "value": 36021567,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 3,
+          "manju_row_id": "ZHJhbWF3YXZlfFBZcGhrdUhpUm58ZW4tVVM",
+          "original_title": "Uncle Simon, Please Stop",
+          "language_code": "en-US",
+          "delta": {
+            "raw": "32.13万",
+            "value": 321287,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "2114.55万",
+            "value": 21145490,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 4,
+          "manju_row_id": "ZHJhbWF3YXZlfFRUY0VLSHNIRXh8ZW4tVVM",
+          "original_title": "My Accidental Billionaire Husband",
+          "language_code": "en-US",
+          "delta": {
+            "raw": "30.36万",
+            "value": 303638,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "2491.46万",
+            "value": 24914599,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 5,
+          "manju_row_id": "ZHJhbWF3YXZlfG5saDVDeE9peER8ZW4tVVM",
+          "original_title": "Faking Forever with My Frenemy",
+          "language_code": "en-US",
+          "delta": {
+            "raw": "27.08万",
+            "value": 270802,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "2835.90万",
+            "value": 28358982,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        }
+      ]
+    },
+    {
+      "board_id": "freereels-collection",
+      "source_date": "2026-10-15",
+      "snapshot_id": "freereels-collection:2026-10-15:2026-10-15T12:53:42.149Z:d07a613b-e459-4b59-92f5-2a389a8bc0fc",
+      "captured_at": "2026-10-15T12:53:42.149Z",
+      "integrity_sha256": "a096ea97e55038af7febb6308c552ce2cae851f875309eadfe1d66bc507e693a",
+      "rows": [
+        {
+          "rank": 1,
+          "manju_row_id": "ZnJlZXJlZWxzfDRyc09mc3NzVFd8ZXMtTVg",
+          "original_title": "Apocalipsis: Invertir en Mujeres Da Poder(Doblado)",
+          "language_code": "es-MX",
+          "delta": {
+            "raw": "44",
+            "value": 44,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "3.53万",
+            "value": 35283,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 2,
+          "manju_row_id": "ZnJlZXJlZWxzfGE4MUd3eloxb0l8aWQtSUQ",
+          "original_title": "Era Titan: Kebangkitan Sepuluh Buas(Sulih Suara)",
+          "language_code": "id-ID",
+          "delta": {
+            "raw": "33",
+            "value": 33,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "3.80万",
+            "value": 38011,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 3,
+          "manju_row_id": "ZnJlZXJlZWxzfFhqbmJuUE15MUV8ZXMtTVg",
+          "original_title": "Mi Poder Proviene de Mis Amantes(Doblado)",
+          "language_code": "es-MX",
+          "delta": {
+            "raw": "33",
+            "value": 33,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "6,497",
+            "value": 6497,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 4,
+          "manju_row_id": "ZnJlZXJlZWxzfExxanE3ZDNmVXp8aWQtSUQ",
+          "original_title": "Perampas Atribut: Penguasa Undead(Sulih Suara)",
+          "language_code": "id-ID",
+          "delta": {
+            "raw": "27",
+            "value": 27,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "7.63万",
+            "value": 76334,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 5,
+          "manju_row_id": "ZnJlZXJlZWxzfG9RMG1BMFFmSDB8ZXMtTVg",
+          "original_title": "Ladrón de Atributos: Señor Supremo No Muerto(Doblado)",
+          "language_code": "es-MX",
+          "delta": {
+            "raw": "22",
+            "value": 22,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "3.39万",
+            "value": 33917,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        }
+      ]
+    },
+    {
+      "board_id": "goodshort-play",
+      "source_date": "2026-10-15",
+      "snapshot_id": "goodshort-play:2026-10-15:2026-10-15T12:52:40.859Z:e4cd510f-68da-4405-940f-9084bbe128df",
+      "captured_at": "2026-10-15T12:52:40.859Z",
+      "integrity_sha256": "82d314aff397dfc35ee7fd1a3459ea660ef65e509b57db4e0e20413ec2b71dfe",
+      "rows": [
+        {
+          "rank": 1,
+          "manju_row_id": "Z29vZHNob3J0fDMxMDAxNzEwNTQ5fEVOR0xJU0g",
+          "original_title": "Married My Sister's Groom and Make Him Regret",
+          "language_code": "ENGLISH",
+          "delta": {
+            "raw": "3.21万",
+            "value": 32141,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "130.19万",
+            "value": 1301872,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 2,
+          "manju_row_id": "Z29vZHNob3J0fDMxMDAxODE0OTgxfEVOR0xJU0g",
+          "original_title": "Guardian to Groom",
+          "language_code": "ENGLISH",
+          "delta": {
+            "raw": "3.18万",
+            "value": 31807,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "23.06万",
+            "value": 230564,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 3,
+          "manju_row_id": "Z29vZHNob3J0fDMxMDAxMzcwNTY5fFNQQU5JU0g",
+          "original_title": "[Doblado]Juicio final en el banquete",
+          "language_code": "SPANISH",
+          "delta": {
+            "raw": "2.00万",
+            "value": 20050,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "69.84万",
+            "value": 698424,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 4,
+          "manju_row_id": "Z29vZHNob3J0fDMxMDAxODEzMjU4fEVOR0xJU0g",
+          "original_title": "My Brothers Loved Me Three Days After I Died",
+          "language_code": "ENGLISH",
+          "delta": {
+            "raw": "1.99万",
+            "value": 19906,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "17.93万",
+            "value": 179307,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 5,
+          "manju_row_id": "Z29vZHNob3J0fDMxMDAxNzkyNTA5fEVOR0xJU0g",
+          "original_title": "Swapped to Be the Don's Queen",
+          "language_code": "ENGLISH",
+          "delta": {
+            "raw": "1.94万",
+            "value": 19424,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "47.69万",
+            "value": 476887,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        }
+      ]
+    },
+    {
+      "board_id": "netshort-collection",
+      "source_date": "2026-10-15",
+      "snapshot_id": "netshort-collection:2026-10-15:2026-10-15T12:53:21.864Z:724c909b-2ce6-44ca-a94a-178e7fcc431e",
+      "captured_at": "2026-10-15T12:53:21.864Z",
+      "integrity_sha256": "9504b7d894de48e860aa3fe514c51069fe1359da008f87e552220924e690cdd5",
+      "rows": [
+        {
+          "rank": 1,
+          "manju_row_id": "bmV0c2hvcnR8MjEwMzc4NDg5NzU5NTY0NTk1NHxlbl9VUw",
+          "original_title": "Horror Game: She’s a Monster, I See a Hottie",
+          "language_code": "en_US",
+          "delta": {
+            "raw": "7.58万",
+            "value": 75800,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "134.02万",
+            "value": 1340200,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 2,
+          "manju_row_id": "bmV0c2hvcnR8MjA5OTc4NTA4MzQ5MDM3MzYzM3xlbl9VUw",
+          "original_title": "The Slave Who Became Dragon King",
+          "language_code": "en_US",
+          "delta": {
+            "raw": "6.21万",
+            "value": 62100,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "201.94万",
+            "value": 2019400,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 3,
+          "manju_row_id": "bmV0c2hvcnR8MjEwNDgzMTc1MzkzMTU5OTg3NHxlbl9VUw",
+          "original_title": "Don't Let The Blind Heiress's Dog Die",
+          "language_code": "en_US",
+          "delta": {
+            "raw": "5.94万",
+            "value": 59400,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "68.75万",
+            "value": 687500,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 4,
+          "manju_row_id": "bmV0c2hvcnR8MjEwMjk3Mzc2MzE1Mzk1Mjc2OXxlbl9VUw",
+          "original_title": "The Don's Hired Muscle Stepmom",
+          "language_code": "en_US",
+          "delta": {
+            "raw": "5.26万",
+            "value": 52600,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "78.78万",
+            "value": 787800,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 5,
+          "manju_row_id": "bmV0c2hvcnR8MjEwMzc4NDg5NzY3MTE0MzQyNnxlc19FUw",
+          "original_title": "Para sobrevivir, debo amarla",
+          "language_code": "es_ES",
+          "delta": {
+            "raw": "4.33万",
+            "value": 43300,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "46.14万",
+            "value": 461400,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        }
+      ]
+    },
+    {
+      "board_id": "reelshort-play",
+      "source_date": "2026-10-15",
+      "snapshot_id": "reelshort-play:2026-10-15:2026-10-15T12:51:59.987Z:2e04daf5-c41a-420e-b444-bc00ecda34b4",
+      "captured_at": "2026-10-15T12:51:59.987Z",
+      "integrity_sha256": "acd4dd2fab420b46bb1aae914a71ca84d9ffd651fd051f7de8712c7abca61a1f",
+      "rows": [
+        {
+          "rank": 1,
+          "manju_row_id": "cmVlbHNob3J0fDZhYjlkODA3NmJlNjI3MTdkMTBjMmQ2ZXx0aA",
+          "original_title": "เมื่อน้องสาวเติบใหญ่",
+          "language_code": "th",
+          "delta": {
+            "raw": "481.54万",
+            "value": 4815398,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "1995.44万",
+            "value": 19954383,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 2,
+          "manju_row_id": "cmVlbHNob3J0fDZhYWZhN2ZjNTMwZDQ3NTg1YTA1NGY3NHxlbg",
+          "original_title": "The Triplets' Final Regret",
+          "language_code": "en",
+          "delta": {
+            "raw": "383.70万",
+            "value": 3837042,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "9513.16万",
+            "value": 95131603,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 3,
+          "manju_row_id": "cmVlbHNob3J0fDZhYjQ4ZTcyOTBhOTAxNzJmZTA5NjM1Znxlbg",
+          "original_title": "Roaming the World Untamed",
+          "language_code": "en",
+          "delta": {
+            "raw": "229.72万",
+            "value": 2297151,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "2322.45万",
+            "value": 23224474,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 4,
+          "manju_row_id": "cmVlbHNob3J0fDZhNTE5MWQ4ZmE5ZjlmN2EwOTA4MTc4OXxlbg",
+          "original_title": "The Great and Powerful Genie",
+          "language_code": "en",
+          "delta": {
+            "raw": "215.52万",
+            "value": 2155164,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "5.65亿",
+            "value": 564988533,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 5,
+          "manju_row_id": "cmVlbHNob3J0fDZhYmU2YzExNjliNjgyM2M3YzBlNTNmOXxlbg",
+          "original_title": "Shattered Bonds of the Fae Brothers",
+          "language_code": "en",
+          "delta": {
+            "raw": "182.05万",
+            "value": 1820488,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "280.37万",
+            "value": 2803714,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        }
+      ]
+    },
+    {
+      "board_id": "shortmax-play",
+      "source_date": "2026-10-15",
+      "snapshot_id": "shortmax-play:2026-10-15:2026-10-15T12:53:01.318Z:66d5ed2d-fe68-4522-a833-ffd0cb30f30a",
+      "captured_at": "2026-10-15T12:53:01.318Z",
+      "integrity_sha256": "18b781dfbcdeea5fd6fc9476bdb86bc50e66a97e69f54ba6725cf03efd64837b",
+      "rows": [
+        {
+          "rank": 1,
+          "manju_row_id": "c2hvcnRtYXh8NDQ0MTZ8aWQ",
+          "original_title": "Ibu Tiriku Gendut dan Kejam",
+          "language_code": "id",
+          "delta": {
+            "raw": "2.15万",
+            "value": 21546,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "34.14万",
+            "value": 341409,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 2,
+          "manju_row_id": "c2hvcnRtYXh8NDQ4NTd8aWQ",
+          "original_title": "Pacar Onlineku Don Mafia",
+          "language_code": "id",
+          "delta": {
+            "raw": "1.24万",
+            "value": 12408,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "50.50万",
+            "value": 504966,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 3,
+          "manju_row_id": "c2hvcnRtYXh8NDA0MTZ8ZW4",
+          "original_title": "I Left On My Wedding Day: My Revenge Begins",
+          "language_code": "en",
+          "delta": {
+            "raw": "4,971",
+            "value": 4971,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "29.73万",
+            "value": 297273,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 4,
+          "manju_row_id": "c2hvcnRtYXh8NDIyNzR8ZW4",
+          "original_title": "Replace the Mafia Heiress? Not A Chance!",
+          "language_code": "en",
+          "delta": {
+            "raw": "4,431",
+            "value": 4431,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "27.70万",
+            "value": 277014,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 5,
+          "manju_row_id": "c2hvcnRtYXh8Mjg3MDZ8ZW4",
+          "original_title": "The Heir Who Quit Luxury",
+          "language_code": "en",
+          "delta": {
+            "raw": "4,110",
+            "value": 4110,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "24.90万",
+            "value": 248994,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        }
+      ]
+    },
+    {
+      "board_id": "tiktok-play",
+      "source_date": "2026-10-15",
+      "snapshot_id": "tiktok-play:2026-10-15:2026-10-15T13:03:20.753Z:b238b53c-5753-4082-bc94-039042ccfcb6",
+      "captured_at": "2026-10-15T13:03:20.753Z",
+      "integrity_sha256": "c578e17dd14dfd2bba89b650341cae9f378c1219ac25590c60a7faa89ef32bfc",
+      "rows": [
+        {
+          "rank": 1,
+          "manju_row_id": "7694916256919098388",
+          "original_title": "淨身出戶99天成莫雷蒂夫人",
+          "language_code": null,
+          "delta": {
+            "raw": "1069.86万",
+            "value": 10698600,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "4056.10万",
+            "value": 40561000,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 2,
+          "manju_row_id": "7694214101765411848",
+          "original_title": "流浪女孩竟是億萬富豪親生女兒",
+          "language_code": null,
+          "delta": {
+            "raw": "775.40万",
+            "value": 7754000,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "3483.88万",
+            "value": 34838800,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 3,
+          "manju_row_id": "7694613687897986066",
+          "original_title": "大小姐狠辣無雙，老子專治大小姐",
+          "language_code": null,
+          "delta": {
+            "raw": "683.18万",
+            "value": 6831800,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "2275.65万",
+            "value": 22756500,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 4,
+          "manju_row_id": "7683218089949008897",
+          "original_title": "重生後假名媛不奉陪了",
+          "language_code": null,
+          "delta": {
+            "raw": "676.12万",
+            "value": 6761200,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "1207.52万",
+            "value": 12075200,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        },
+        {
+          "rank": 5,
+          "manju_row_id": "7696033670850761780",
+          "original_title": "總裁前妻的復仇",
+          "language_code": null,
+          "delta": {
+            "raw": "630.43万",
+            "value": 6304300,
+            "precision": "publisher_numeric"
+          },
+          "total": {
+            "raw": "1123.84万",
+            "value": 11238400,
+            "precision": "publisher_numeric"
+          },
+          "entry_url": null
+        }
+      ]
+    }
+  ],
+  "total_rows": 45
+}

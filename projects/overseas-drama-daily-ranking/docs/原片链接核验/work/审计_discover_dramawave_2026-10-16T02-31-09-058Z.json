@@ -1,0 +1,160 @@
+{
+  "generated_at": "2026-10-16T02:31:09.056Z",
+  "platform": "dramawave",
+  "mode": "dry-run",
+  "db": "runtime-data/dramapulse.sqlite",
+  "integrated": 0,
+  "pending": 5,
+  "results": [
+    {
+      "board_id": "dramawave-play",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "Married to the Hidden Dragon King",
+      "language_code": "en-US",
+      "work_id": "ico5tD77Pb",
+      "api_url": "https://api.mydramawave.com/dm-api/drama/share/series_info?series_id=ico5tD77Pb",
+      "http_status": 200,
+      "series": {
+        "id": "ico5tD77Pb",
+        "name": "Married to the Hidden Dragon King",
+        "original_audio_language": "en-US",
+        "episode_count": 45
+      },
+      "asserts": {
+        "code_ok": true,
+        "id": true,
+        "title": true,
+        "language": true,
+        "episode_url_pattern": true
+      },
+      "first_episode": "https://www.mydramawave.com/series/ico5tD77Pb/Y9JBh9JU0h",
+      "signals": {
+        "h1": "series:Married to the Hidden Dragon King / first_ep:Y9JBh9JU0h"
+      },
+      "evidence_page": "https://api.mydramawave.com/dm-api/drama/share/series_info?series_id=ico5tD77Pb",
+      "discovery_directory": "platform-bundle:/series/<seriesId>/<episodeId>",
+      "status": "dry_pass"
+    },
+    {
+      "board_id": "dramawave-play",
+      "source_date": "2026-10-15",
+      "rank": 2,
+      "title": "My CEO Is My Gynecologist",
+      "language_code": "en-US",
+      "work_id": "WDJEinjtGm",
+      "api_url": "https://api.mydramawave.com/dm-api/drama/share/series_info?series_id=WDJEinjtGm",
+      "http_status": 200,
+      "series": {
+        "id": "WDJEinjtGm",
+        "name": "My CEO Is My Gynecologist",
+        "original_audio_language": "en-US",
+        "episode_count": 52
+      },
+      "asserts": {
+        "code_ok": true,
+        "id": true,
+        "title": true,
+        "language": true,
+        "episode_url_pattern": true
+      },
+      "first_episode": "https://www.mydramawave.com/series/WDJEinjtGm/4BnJvCk4Cf",
+      "signals": {
+        "h1": "series:My CEO Is My Gynecologist / first_ep:4BnJvCk4Cf"
+      },
+      "evidence_page": "https://api.mydramawave.com/dm-api/drama/share/series_info?series_id=WDJEinjtGm",
+      "discovery_directory": "platform-bundle:/series/<seriesId>/<episodeId>",
+      "status": "dry_pass"
+    },
+    {
+      "board_id": "dramawave-play",
+      "source_date": "2026-10-15",
+      "rank": 3,
+      "title": "Uncle Simon, Please Stop",
+      "language_code": "en-US",
+      "work_id": "PYphkuHiRn",
+      "api_url": "https://api.mydramawave.com/dm-api/drama/share/series_info?series_id=PYphkuHiRn",
+      "http_status": 200,
+      "series": {
+        "id": "PYphkuHiRn",
+        "name": "Uncle Simon, Please Stop",
+        "original_audio_language": "en-US",
+        "episode_count": 51
+      },
+      "asserts": {
+        "code_ok": true,
+        "id": true,
+        "title": true,
+        "language": true,
+        "episode_url_pattern": true
+      },
+      "first_episode": "https://www.mydramawave.com/series/PYphkuHiRn/s3NvnetJjt",
+      "signals": {
+        "h1": "series:Uncle Simon, Please Stop / first_ep:s3NvnetJjt"
+      },
+      "evidence_page": "https://api.mydramawave.com/dm-api/drama/share/series_info?series_id=PYphkuHiRn",
+      "discovery_directory": "platform-bundle:/series/<seriesId>/<episodeId>",
+      "status": "dry_pass"
+    },
+    {
+      "board_id": "dramawave-play",
+      "source_date": "2026-10-15",
+      "rank": 4,
+      "title": "My Accidental Billionaire Husband",
+      "language_code": "en-US",
+      "work_id": "TTcEKHsHEx",
+      "api_url": "https://api.mydramawave.com/dm-api/drama/share/series_info?series_id=TTcEKHsHEx",
+      "http_status": 200,
+      "series": {
+        "id": "TTcEKHsHEx",
+        "name": "My Accidental Billionaire Husband",
+        "original_audio_language": "en-US",
+        "episode_count": 80
+      },
+      "asserts": {
+        "code_ok": true,
+        "id": true,
+        "title": true,
+        "language": true,
+        "episode_url_pattern": true
+      },
+      "first_episode": "https://www.mydramawave.com/series/TTcEKHsHEx/FEshwZgHrp",
+      "signals": {
+        "h1": "series:My Accidental Billionaire Husband / first_ep:FEshwZgHrp"
+      },
+      "evidence_page": "https://api.mydramawave.com/dm-api/drama/share/series_info?series_id=TTcEKHsHEx",
+      "discovery_directory": "platform-bundle:/series/<seriesId>/<episodeId>",
+      "status": "dry_pass"
+    },
+    {
+      "board_id": "dramawave-play",
+      "source_date": "2026-10-15",
+      "rank": 5,
+      "title": "Faking Forever with My Frenemy",
+      "language_code": "en-US",
+      "work_id": "nlh5CxOixD",
+      "api_url": "https://api.mydramawave.com/dm-api/drama/share/series_info?series_id=nlh5CxOixD",
+      "http_status": 200,
+      "series": {
+        "id": "nlh5CxOixD",
+        "name": "Faking Forever with My Frenemy",
+        "original_audio_language": "en-US",
+        "episode_count": 65
+      },
+      "asserts": {
+        "code_ok": true,
+        "id": true,
+        "title": true,
+        "language": true,
+        "episode_url_pattern": true
+      },
+      "first_episode": "https://www.mydramawave.com/series/nlh5CxOixD/exiOC4YVw0",
+      "signals": {
+        "h1": "series:Faking Forever with My Frenemy / first_ep:exiOC4YVw0"
+      },
+      "evidence_page": "https://api.mydramawave.com/dm-api/drama/share/series_info?series_id=nlh5CxOixD",
+      "discovery_directory": "platform-bundle:/series/<seriesId>/<episodeId>",
+      "status": "dry_pass"
+    }
+  ]
+}

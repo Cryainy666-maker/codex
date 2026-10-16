@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-10-16T02:17:20.454Z",
+  "db": "隔离测试库/dramapulse.sqlite",
+  "result": {
+    "board_id": "dramabox-play",
+    "source_date": "2026-10-15",
+    "rank": 1,
+    "title": "The Husband Swap Party",
+    "language_code": "en",
+    "work_id": "42000028173",
+    "adjudicated": true,
+    "alias_evidence": {
+      "evidence_url": "https://dramflx.com/drama/the-husband-swap-party/",
+      "http_status": 200
+    },
+    "reason": "独立搭档裁决成立；记为别名，改名方向未核实",
+    "check": {
+      "url": "https://www.dramabox.com/video/42000028173_Love-Is-A-Dangerous-Game/701673570_Episode-1",
+      "http_status": 200,
+      "error": null,
+      "native_ok": true,
+      "work_id_in_path": true,
+      "title": {
+        "ok": false,
+        "why": "title_not_found"
+      },
+      "episode1": {
+        "path_ep1": false,
+        "heading_ep1": true,
+        "ok": true
+      },
+      "pass": false,
+      "signals": {
+        "h1": "Love Is A Dangerous Game Episode 1",
+        "title": "Episode 1-Love Is A Dangerous Game episode 1 watch online-DramaBox"
+      }
+    },
+    "status": "integrated",
+    "written": {
+      "entry_key": "own:link:dramabox:en:42000028173",
+      "identity_key": "manju5:identity:dramabox-play:ZHJhbWFib3h8NDIwMDAwMjgxNzN8ZW4"
+    }
+  }
+}

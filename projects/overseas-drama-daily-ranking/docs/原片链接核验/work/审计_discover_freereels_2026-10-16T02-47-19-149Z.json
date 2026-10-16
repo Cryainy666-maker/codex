@@ -1,0 +1,210 @@
+{
+  "generated_at": "2026-10-16T02:47:19.148Z",
+  "platform": "freereels",
+  "mode": "write",
+  "db": "隔离测试库/dramapulse.sqlite",
+  "integrated": 5,
+  "pending": 0,
+  "results": [
+    {
+      "board_id": "freereels-collection",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "Apocalipsis: Invertir en Mujeres Da Poder(Doblado)",
+      "language_code": "es-MX",
+      "work_id": "4rsOfsssTW",
+      "api_url": "https://apiv2.free-reels.com/frv2-api/drama/share/series_info?series_id=4rsOfsssTW",
+      "http_status": 200,
+      "series": {
+        "id": "4rsOfsssTW",
+        "name": "Apocalipsis: Invertir en Mujeres Da Poder(Doblado)",
+        "original_audio_language": "es-MX",
+        "episode_count": 51
+      },
+      "asserts": {
+        "code_ok": true,
+        "id": true,
+        "title": true,
+        "language": true,
+        "episode_url_pattern": true
+      },
+      "first_episode": "https://www.free-reels.com/series/4rsOfsssTW/rD1WfNEkoV",
+      "signals": {
+        "h1": "series:Apocalipsis: Invertir en Mujeres Da Poder(Doblado) / first_ep:rD1WfNEkoV"
+      },
+      "evidence_page": "https://apiv2.free-reels.com/frv2-api/drama/share/series_info?series_id=4rsOfsssTW",
+      "discovery_directory": "platform-bundle:/series/<seriesId>/<episodeId>",
+      "status": "integrated",
+      "proof": {
+        "identity_proof": "platform_share_api:series_info",
+        "page_proof": {
+          "http_status": 200,
+          "kind": "spa_shell",
+          "render_verified": false
+        },
+        "route_template_evidence": "platform bundle: series-page-*.js chunk + \"fr-api/drama/share/series_info\"; /series/ route not literal in bundle",
+        "note": "身份由平台自身公开分享接口证明（id+名称+语种+首集id 四断言）；入口页为首屏壳，未做浏览器首播验证"
+      }
+    },
+    {
+      "board_id": "freereels-collection",
+      "source_date": "2026-10-15",
+      "rank": 2,
+      "title": "Era Titan: Kebangkitan Sepuluh Buas(Sulih Suara)",
+      "language_code": "id-ID",
+      "work_id": "a81GwzZ1oI",
+      "api_url": "https://apiv2.free-reels.com/frv2-api/drama/share/series_info?series_id=a81GwzZ1oI",
+      "http_status": 200,
+      "series": {
+        "id": "a81GwzZ1oI",
+        "name": "Era Titan: Kebangkitan Sepuluh Buas(Sulih Suara)",
+        "original_audio_language": "id-ID",
+        "episode_count": 60
+      },
+      "asserts": {
+        "code_ok": true,
+        "id": true,
+        "title": true,
+        "language": true,
+        "episode_url_pattern": true
+      },
+      "first_episode": "https://www.free-reels.com/series/a81GwzZ1oI/aXizQ5EaRA",
+      "signals": {
+        "h1": "series:Era Titan: Kebangkitan Sepuluh Buas(Sulih Suara) / first_ep:aXizQ5EaRA"
+      },
+      "evidence_page": "https://apiv2.free-reels.com/frv2-api/drama/share/series_info?series_id=a81GwzZ1oI",
+      "discovery_directory": "platform-bundle:/series/<seriesId>/<episodeId>",
+      "status": "integrated",
+      "proof": {
+        "identity_proof": "platform_share_api:series_info",
+        "page_proof": {
+          "http_status": 200,
+          "kind": "spa_shell",
+          "render_verified": false
+        },
+        "route_template_evidence": "platform bundle: series-page-*.js chunk + \"fr-api/drama/share/series_info\"; /series/ route not literal in bundle",
+        "note": "身份由平台自身公开分享接口证明（id+名称+语种+首集id 四断言）；入口页为首屏壳，未做浏览器首播验证"
+      }
+    },
+    {
+      "board_id": "freereels-collection",
+      "source_date": "2026-10-15",
+      "rank": 3,
+      "title": "Mi Poder Proviene de Mis Amantes(Doblado)",
+      "language_code": "es-MX",
+      "work_id": "XjnbnPMy1E",
+      "api_url": "https://apiv2.free-reels.com/frv2-api/drama/share/series_info?series_id=XjnbnPMy1E",
+      "http_status": 200,
+      "series": {
+        "id": "XjnbnPMy1E",
+        "name": "Mi Poder Proviene de Mis Amantes(Doblado)",
+        "original_audio_language": "es-MX",
+        "episode_count": 75
+      },
+      "asserts": {
+        "code_ok": true,
+        "id": true,
+        "title": true,
+        "language": true,
+        "episode_url_pattern": true
+      },
+      "first_episode": "https://www.free-reels.com/series/XjnbnPMy1E/6GPTeKLUV8",
+      "signals": {
+        "h1": "series:Mi Poder Proviene de Mis Amantes(Doblado) / first_ep:6GPTeKLUV8"
+      },
+      "evidence_page": "https://apiv2.free-reels.com/frv2-api/drama/share/series_info?series_id=XjnbnPMy1E",
+      "discovery_directory": "platform-bundle:/series/<seriesId>/<episodeId>",
+      "status": "integrated",
+      "proof": {
+        "identity_proof": "platform_share_api:series_info",
+        "page_proof": {
+          "http_status": 200,
+          "kind": "spa_shell",
+          "render_verified": false
+        },
+        "route_template_evidence": "platform bundle: series-page-*.js chunk + \"fr-api/drama/share/series_info\"; /series/ route not literal in bundle",
+        "note": "身份由平台自身公开分享接口证明（id+名称+语种+首集id 四断言）；入口页为首屏壳，未做浏览器首播验证"
+      }
+    },
+    {
+      "board_id": "freereels-collection",
+      "source_date": "2026-10-15",
+      "rank": 4,
+      "title": "Perampas Atribut: Penguasa Undead(Sulih Suara)",
+      "language_code": "id-ID",
+      "work_id": "Lqjq7d3fUz",
+      "api_url": "https://apiv2.free-reels.com/frv2-api/drama/share/series_info?series_id=Lqjq7d3fUz",
+      "http_status": 200,
+      "series": {
+        "id": "Lqjq7d3fUz",
+        "name": "Perampas Atribut: Penguasa Undead(Sulih Suara)",
+        "original_audio_language": "id-ID",
+        "episode_count": 53
+      },
+      "asserts": {
+        "code_ok": true,
+        "id": true,
+        "title": true,
+        "language": true,
+        "episode_url_pattern": true
+      },
+      "first_episode": "https://www.free-reels.com/series/Lqjq7d3fUz/6ONxfFKjFw",
+      "signals": {
+        "h1": "series:Perampas Atribut: Penguasa Undead(Sulih Suara) / first_ep:6ONxfFKjFw"
+      },
+      "evidence_page": "https://apiv2.free-reels.com/frv2-api/drama/share/series_info?series_id=Lqjq7d3fUz",
+      "discovery_directory": "platform-bundle:/series/<seriesId>/<episodeId>",
+      "status": "integrated",
+      "proof": {
+        "identity_proof": "platform_share_api:series_info",
+        "page_proof": {
+          "http_status": 200,
+          "kind": "spa_shell",
+          "render_verified": false
+        },
+        "route_template_evidence": "platform bundle: series-page-*.js chunk + \"fr-api/drama/share/series_info\"; /series/ route not literal in bundle",
+        "note": "身份由平台自身公开分享接口证明（id+名称+语种+首集id 四断言）；入口页为首屏壳，未做浏览器首播验证"
+      }
+    },
+    {
+      "board_id": "freereels-collection",
+      "source_date": "2026-10-15",
+      "rank": 5,
+      "title": "Ladrón de Atributos: Señor Supremo No Muerto(Doblado)",
+      "language_code": "es-MX",
+      "work_id": "oQ0mA0QfH0",
+      "api_url": "https://apiv2.free-reels.com/frv2-api/drama/share/series_info?series_id=oQ0mA0QfH0",
+      "http_status": 200,
+      "series": {
+        "id": "oQ0mA0QfH0",
+        "name": "Ladrón de Atributos: Señor Supremo No Muerto(Doblado)",
+        "original_audio_language": "es-MX",
+        "episode_count": 53
+      },
+      "asserts": {
+        "code_ok": true,
+        "id": true,
+        "title": true,
+        "language": true,
+        "episode_url_pattern": true
+      },
+      "first_episode": "https://www.free-reels.com/series/oQ0mA0QfH0/hEpttJnT9X",
+      "signals": {
+        "h1": "series:Ladrón de Atributos: Señor Supremo No Muerto(Doblado) / first_ep:hEpttJnT9X"
+      },
+      "evidence_page": "https://apiv2.free-reels.com/frv2-api/drama/share/series_info?series_id=oQ0mA0QfH0",
+      "discovery_directory": "platform-bundle:/series/<seriesId>/<episodeId>",
+      "status": "integrated",
+      "proof": {
+        "identity_proof": "platform_share_api:series_info",
+        "page_proof": {
+          "http_status": 200,
+          "kind": "spa_shell",
+          "render_verified": false
+        },
+        "route_template_evidence": "platform bundle: series-page-*.js chunk + \"fr-api/drama/share/series_info\"; /series/ route not literal in bundle",
+        "note": "身份由平台自身公开分享接口证明（id+名称+语种+首集id 四断言）；入口页为首屏壳，未做浏览器首播验证"
+      }
+    }
+  ]
+}

@@ -1,0 +1,805 @@
+{
+  "generated_at": "2026-10-16T01:04:56.596Z",
+  "db": "隔离测试库/dramapulse.sqlite",
+  "total": 45,
+  "summary": {
+    "DISCOVER": 32,
+    "INTEGRATE_SEED": 7,
+    "INTEGRATE_SEED_MERGE": 1,
+    "SKIP_TIKTOK": 5
+  },
+  "rows": [
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-14",
+      "rank": 1,
+      "title": "Too Ugly To Marry, She's a Hidden Beauty!",
+      "lang": "en",
+      "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjkxNDV8ZW4",
+      "hint": {
+        "platform": "dramabox",
+        "work_id": "42000029145",
+        "lang": "en",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-14",
+      "rank": 2,
+      "title": "The Husband Swap Party",
+      "lang": "en",
+      "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjgxNzN8ZW4",
+      "hint": {
+        "platform": "dramabox",
+        "work_id": "42000028173",
+        "lang": "en",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-14",
+      "rank": 3,
+      "title": "Poisoned by His Love",
+      "lang": "en",
+      "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjUyMjZ8ZW4",
+      "hint": {
+        "platform": "dramabox",
+        "work_id": "42000025226",
+        "lang": "en",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-14",
+      "rank": 4,
+      "title": "Forbidden Fling With My Bestie's Dad",
+      "lang": "en",
+      "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjU5Nzh8ZW4",
+      "hint": {
+        "platform": "dramabox",
+        "work_id": "42000025978",
+        "lang": "en",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-14",
+      "rank": 5,
+      "title": "El traicionado sin lobo es el rey licántropo (Doblado)",
+      "lang": "es",
+      "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjk2NzB8ZXM",
+      "hint": {
+        "platform": "dramabox",
+        "work_id": "42000029670",
+        "lang": "es",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "The Husband Swap Party",
+      "lang": "en",
+      "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjgxNzN8ZW4",
+      "hint": {
+        "platform": "dramabox",
+        "work_id": "42000028173",
+        "lang": "en",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-15",
+      "rank": 2,
+      "title": "The Substitute Bride Was The Mafia King's Long-Lost Love",
+      "lang": "en",
+      "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMzAyMjR8ZW4",
+      "hint": {
+        "platform": "dramabox",
+        "work_id": "42000030224",
+        "lang": "en",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-15",
+      "rank": 3,
+      "title": "Too Ugly To Marry, She's a Hidden Beauty!",
+      "lang": "en",
+      "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjkxNDV8ZW4",
+      "hint": {
+        "platform": "dramabox",
+        "work_id": "42000029145",
+        "lang": "en",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-15",
+      "rank": 4,
+      "title": "Too Wet For Yoga",
+      "lang": "en",
+      "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjk5NjN8ZW4",
+      "hint": {
+        "platform": "dramabox",
+        "work_id": "42000029963",
+        "lang": "en",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-15",
+      "rank": 5,
+      "title": "Chosen by the Dragon Baby: His Human Mate",
+      "lang": "en",
+      "manju_row_id": "ZHJhbWFib3h8NDIwMDAwMjg5MDV8ZW4",
+      "hint": {
+        "platform": "dramabox",
+        "work_id": "42000028905",
+        "lang": "en",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "dramawave-play",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "Married to the Hidden Dragon King",
+      "lang": "en-US",
+      "manju_row_id": "ZHJhbWF3YXZlfGljbzV0RDc3UGJ8ZW4tVVM",
+      "hint": {
+        "platform": "dramawave",
+        "work_id": "ico5tD77Pb",
+        "lang": "en-US",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "dramawave-play",
+      "source_date": "2026-10-15",
+      "rank": 2,
+      "title": "My CEO Is My Gynecologist",
+      "lang": "en-US",
+      "manju_row_id": "ZHJhbWF3YXZlfFdESkVpbmp0R218ZW4tVVM",
+      "hint": {
+        "platform": "dramawave",
+        "work_id": "WDJEinjtGm",
+        "lang": "en-US",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "dramawave-play",
+      "source_date": "2026-10-15",
+      "rank": 3,
+      "title": "Uncle Simon, Please Stop",
+      "lang": "en-US",
+      "manju_row_id": "ZHJhbWF3YXZlfFBZcGhrdUhpUm58ZW4tVVM",
+      "hint": {
+        "platform": "dramawave",
+        "work_id": "PYphkuHiRn",
+        "lang": "en-US",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "dramawave-play",
+      "source_date": "2026-10-15",
+      "rank": 4,
+      "title": "My Accidental Billionaire Husband",
+      "lang": "en-US",
+      "manju_row_id": "ZHJhbWF3YXZlfFRUY0VLSHNIRXh8ZW4tVVM",
+      "hint": {
+        "platform": "dramawave",
+        "work_id": "TTcEKHsHEx",
+        "lang": "en-US",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "dramawave-play",
+      "source_date": "2026-10-15",
+      "rank": 5,
+      "title": "Faking Forever with My Frenemy",
+      "lang": "en-US",
+      "manju_row_id": "ZHJhbWF3YXZlfG5saDVDeE9peER8ZW4tVVM",
+      "hint": {
+        "platform": "dramawave",
+        "work_id": "nlh5CxOixD",
+        "lang": "en-US",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "freereels-collection",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "Apocalipsis: Invertir en Mujeres Da Poder(Doblado)",
+      "lang": "es-MX",
+      "manju_row_id": "ZnJlZXJlZWxzfDRyc09mc3NzVFd8ZXMtTVg",
+      "hint": {
+        "platform": "freereels",
+        "work_id": "4rsOfsssTW",
+        "lang": "es-MX",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "freereels-collection",
+      "source_date": "2026-10-15",
+      "rank": 2,
+      "title": "Era Titan: Kebangkitan Sepuluh Buas(Sulih Suara)",
+      "lang": "id-ID",
+      "manju_row_id": "ZnJlZXJlZWxzfGE4MUd3eloxb0l8aWQtSUQ",
+      "hint": {
+        "platform": "freereels",
+        "work_id": "a81GwzZ1oI",
+        "lang": "id-ID",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "freereels-collection",
+      "source_date": "2026-10-15",
+      "rank": 3,
+      "title": "Mi Poder Proviene de Mis Amantes(Doblado)",
+      "lang": "es-MX",
+      "manju_row_id": "ZnJlZXJlZWxzfFhqbmJuUE15MUV8ZXMtTVg",
+      "hint": {
+        "platform": "freereels",
+        "work_id": "XjnbnPMy1E",
+        "lang": "es-MX",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "freereels-collection",
+      "source_date": "2026-10-15",
+      "rank": 4,
+      "title": "Perampas Atribut: Penguasa Undead(Sulih Suara)",
+      "lang": "id-ID",
+      "manju_row_id": "ZnJlZXJlZWxzfExxanE3ZDNmVXp8aWQtSUQ",
+      "hint": {
+        "platform": "freereels",
+        "work_id": "Lqjq7d3fUz",
+        "lang": "id-ID",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "freereels-collection",
+      "source_date": "2026-10-15",
+      "rank": 5,
+      "title": "Ladrón de Atributos: Señor Supremo No Muerto(Doblado)",
+      "lang": "es-MX",
+      "manju_row_id": "ZnJlZXJlZWxzfG9RMG1BMFFmSDB8ZXMtTVg",
+      "hint": {
+        "platform": "freereels",
+        "work_id": "oQ0mA0QfH0",
+        "lang": "es-MX",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "goodshort-play",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "Married My Sister's Groom and Make Him Regret",
+      "lang": "ENGLISH",
+      "manju_row_id": "Z29vZHNob3J0fDMxMDAxNzEwNTQ5fEVOR0xJU0g",
+      "hint": {
+        "platform": "goodshort",
+        "work_id": "31001710549",
+        "lang": "ENGLISH",
+        "consistent": true
+      },
+      "seed": {
+        "url": "https://www.goodshort.com/episode/married-my-sister-s-groom-and-make-him-regret-31001710549/001-63031539",
+        "evidence_url": "https://www.goodshort.com/episode/married-my-sister-s-groom-and-make-him-regret-31001710549/001-63031539",
+        "verified_title": "Married My Sister's Groom and Make Him Regret - Episode 1"
+      },
+      "existing_entry": null,
+      "action": "INTEGRATE_SEED"
+    },
+    {
+      "board_id": "goodshort-play",
+      "source_date": "2026-10-15",
+      "rank": 2,
+      "title": "Guardian to Groom",
+      "lang": "ENGLISH",
+      "manju_row_id": "Z29vZHNob3J0fDMxMDAxODE0OTgxfEVOR0xJU0g",
+      "hint": {
+        "platform": "goodshort",
+        "work_id": "31001814981",
+        "lang": "ENGLISH",
+        "consistent": true
+      },
+      "seed": {
+        "url": "https://www.goodshort.com/episode/guardian-to-groom-31001814981/001-68007589",
+        "evidence_url": "https://www.goodshort.com/episode/guardian-to-groom-31001814981/001-68007589",
+        "verified_title": "Guardian to Groom - Episode 1"
+      },
+      "existing_entry": null,
+      "action": "INTEGRATE_SEED"
+    },
+    {
+      "board_id": "goodshort-play",
+      "source_date": "2026-10-15",
+      "rank": 3,
+      "title": "[Doblado]Juicio final en el banquete",
+      "lang": "SPANISH",
+      "manju_row_id": "Z29vZHNob3J0fDMxMDAxMzcwNTY5fFNQQU5JU0g",
+      "hint": {
+        "platform": "goodshort",
+        "work_id": "31001370569",
+        "lang": "SPANISH",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "goodshort-play",
+      "source_date": "2026-10-15",
+      "rank": 4,
+      "title": "My Brothers Loved Me Three Days After I Died",
+      "lang": "ENGLISH",
+      "manju_row_id": "Z29vZHNob3J0fDMxMDAxODEzMjU4fEVOR0xJU0g",
+      "hint": {
+        "platform": "goodshort",
+        "work_id": "31001813258",
+        "lang": "ENGLISH",
+        "consistent": true
+      },
+      "seed": {
+        "url": "https://www.goodshort.com/episode/my-brothers-loved-me-three-days-after-i-died-31001813258/001-67878246",
+        "evidence_url": "https://www.goodshort.com/episode/my-brothers-loved-me-three-days-after-i-died-31001813258/001-67878246",
+        "verified_title": "My Brothers Loved Me Three Days After I Died - Episode 1"
+      },
+      "existing_entry": null,
+      "action": "INTEGRATE_SEED"
+    },
+    {
+      "board_id": "goodshort-play",
+      "source_date": "2026-10-15",
+      "rank": 5,
+      "title": "Swapped to Be the Don's Queen",
+      "lang": "ENGLISH",
+      "manju_row_id": "Z29vZHNob3J0fDMxMDAxNzkyNTA5fEVOR0xJU0g",
+      "hint": {
+        "platform": "goodshort",
+        "work_id": "31001792509",
+        "lang": "ENGLISH",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "netshort-collection",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "Horror Game: She’s a Monster, I See a Hottie",
+      "lang": "en_US",
+      "manju_row_id": "bmV0c2hvcnR8MjEwMzc4NDg5NzU5NTY0NTk1NHxlbl9VUw",
+      "hint": {
+        "platform": "netshort",
+        "work_id": "2103784897595645954",
+        "lang": "en_US",
+        "consistent": true
+      },
+      "seed": {
+        "url": "https://netshort.com/episode/horror-game-shes-a-monster-i-see-a-hottie-2103784897595645954",
+        "evidence_url": "https://netshort.com/episode/horror-game-shes-a-monster-i-see-a-hottie-2103784897595645954",
+        "verified_title": "Horror Game: She’s a Monster, I See a Hottie EP 1"
+      },
+      "existing_entry": null,
+      "action": "INTEGRATE_SEED"
+    },
+    {
+      "board_id": "netshort-collection",
+      "source_date": "2026-10-15",
+      "rank": 2,
+      "title": "The Slave Who Became Dragon King",
+      "lang": "en_US",
+      "manju_row_id": "bmV0c2hvcnR8MjA5OTc4NTA4MzQ5MDM3MzYzM3xlbl9VUw",
+      "hint": {
+        "platform": "netshort",
+        "work_id": "2099785083490373633",
+        "lang": "en_US",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "netshort-collection",
+      "source_date": "2026-10-15",
+      "rank": 3,
+      "title": "Don't Let The Blind Heiress's Dog Die",
+      "lang": "en_US",
+      "manju_row_id": "bmV0c2hvcnR8MjEwNDgzMTc1MzkzMTU5OTg3NHxlbl9VUw",
+      "hint": {
+        "platform": "netshort",
+        "work_id": "2104831753931599874",
+        "lang": "en_US",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "netshort-collection",
+      "source_date": "2026-10-15",
+      "rank": 4,
+      "title": "The Don's Hired Muscle Stepmom",
+      "lang": "en_US",
+      "manju_row_id": "bmV0c2hvcnR8MjEwMjk3Mzc2MzE1Mzk1Mjc2OXxlbl9VUw",
+      "hint": {
+        "platform": "netshort",
+        "work_id": "2102973763153952769",
+        "lang": "en_US",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "netshort-collection",
+      "source_date": "2026-10-15",
+      "rank": 5,
+      "title": "Para sobrevivir, debo amarla",
+      "lang": "es_ES",
+      "manju_row_id": "bmV0c2hvcnR8MjEwMzc4NDg5NzY3MTE0MzQyNnxlc19FUw",
+      "hint": {
+        "platform": "netshort",
+        "work_id": "2103784897671143426",
+        "lang": "es_ES",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "reelshort-play",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "เมื่อน้องสาวเติบใหญ่",
+      "lang": "th",
+      "manju_row_id": "cmVlbHNob3J0fDZhYjlkODA3NmJlNjI3MTdkMTBjMmQ2ZXx0aA",
+      "hint": {
+        "platform": "reelshort",
+        "work_id": "6ab9d8076be62717d10c2d6e",
+        "lang": "th",
+        "consistent": true
+      },
+      "seed": {
+        "url": "https://www.reelshort.com/th/episodes/episode-1-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%9A%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88-6ab9d8076be62717d10c2d6e-8xpbezyqem",
+        "evidence_url": "https://www.reelshort.com/th/full-episodes/%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%9A%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88-6ab9d8076be62717d10c2d6e",
+        "verified_title": "ตอน1-ภาพยนตร์ เมื่อน้องสาวเติบใหญ่ เต็มเรื่อง ภาพยนตร์เต็มเรื่อง"
+      },
+      "existing_entry": null,
+      "action": "INTEGRATE_SEED"
+    },
+    {
+      "board_id": "reelshort-play",
+      "source_date": "2026-10-15",
+      "rank": 2,
+      "title": "The Triplets' Final Regret",
+      "lang": "en",
+      "manju_row_id": "cmVlbHNob3J0fDZhYWZhN2ZjNTMwZDQ3NTg1YTA1NGY3NHxlbg",
+      "hint": {
+        "platform": "reelshort",
+        "work_id": "6aafa7fc530d47585a054f74",
+        "lang": "en",
+        "consistent": true
+      },
+      "seed": {
+        "url": "https://www.reelshort.com/episodes/episode-1-the-triplets-final-regret-6aafa7fc530d47585a054f74-aqthox3d16?playTime=1",
+        "evidence_url": "https://www.reelshort.com/shelf/young-love-short-movies-dramas-119170",
+        "verified_title": "Episode 1 - The Triplets' Final Regret Full Movie"
+      },
+      "existing_entry": null,
+      "action": "INTEGRATE_SEED"
+    },
+    {
+      "board_id": "reelshort-play",
+      "source_date": "2026-10-15",
+      "rank": 3,
+      "title": "Roaming the World Untamed",
+      "lang": "en",
+      "manju_row_id": "cmVlbHNob3J0fDZhYjQ4ZTcyOTBhOTAxNzJmZTA5NjM1Znxlbg",
+      "hint": {
+        "platform": "reelshort",
+        "work_id": "6ab48e7290a90172fe09635f",
+        "lang": "en",
+        "consistent": true
+      },
+      "seed": {
+        "url": "https://www.reelshort.com/episodes/episode-1-roaming-the-world-untamed-6ab48e7290a90172fe09635f-l53fvn4n6x",
+        "evidence_url": "https://www.reelshort.com/fandom/roaming-the-world-untamed-ending-01-9-cea241a9a221/",
+        "verified_title": "Episode 1 - Roaming the World Untamed Full Movie"
+      },
+      "existing_entry": {
+        "key": "own:link:reelshort:en:6ab48e7290a90172fe09635f",
+        "episode_number": null,
+        "status": "verified",
+        "url": "https://www.reelshort.com/episodes/episode-1-roaming-the-world-untamed-6ab48e7290a90172fe09635f-l53fvn4n6x"
+      },
+      "action": "INTEGRATE_SEED_MERGE"
+    },
+    {
+      "board_id": "reelshort-play",
+      "source_date": "2026-10-15",
+      "rank": 4,
+      "title": "The Great and Powerful Genie",
+      "lang": "en",
+      "manju_row_id": "cmVlbHNob3J0fDZhNTE5MWQ4ZmE5ZjlmN2EwOTA4MTc4OXxlbg",
+      "hint": {
+        "platform": "reelshort",
+        "work_id": "6a5191d8fa9f9f7a09081789",
+        "lang": "en",
+        "consistent": true
+      },
+      "seed": {
+        "url": "https://www.reelshort.com/episodes/episode-1-the-great-and-powerful-genie-6a5191d8fa9f9f7a09081789-1gv8oeozxn",
+        "evidence_url": "https://www.reelshort.com/full-episodes/the-great-and-powerful-genie-6a5191d8fa9f9f7a09081789",
+        "verified_title": "Episode 1 - The Great and Powerful Genie Full Movie"
+      },
+      "existing_entry": null,
+      "action": "INTEGRATE_SEED"
+    },
+    {
+      "board_id": "reelshort-play",
+      "source_date": "2026-10-15",
+      "rank": 5,
+      "title": "Shattered Bonds of the Fae Brothers",
+      "lang": "en",
+      "manju_row_id": "cmVlbHNob3J0fDZhYmU2YzExNjliNjgyM2M3YzBlNTNmOXxlbg",
+      "hint": {
+        "platform": "reelshort",
+        "work_id": "6abe6c1169b6823c7c0e53f9",
+        "lang": "en",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "shortmax-play",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "Ibu Tiriku Gendut dan Kejam",
+      "lang": "id",
+      "manju_row_id": "c2hvcnRtYXh8NDQ0MTZ8aWQ",
+      "hint": {
+        "platform": "shortmax",
+        "work_id": "44416",
+        "lang": "id",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "shortmax-play",
+      "source_date": "2026-10-15",
+      "rank": 2,
+      "title": "Pacar Onlineku Don Mafia",
+      "lang": "id",
+      "manju_row_id": "c2hvcnRtYXh8NDQ4NTd8aWQ",
+      "hint": {
+        "platform": "shortmax",
+        "work_id": "44857",
+        "lang": "id",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "shortmax-play",
+      "source_date": "2026-10-15",
+      "rank": 3,
+      "title": "I Left On My Wedding Day: My Revenge Begins",
+      "lang": "en",
+      "manju_row_id": "c2hvcnRtYXh8NDA0MTZ8ZW4",
+      "hint": {
+        "platform": "shortmax",
+        "work_id": "40416",
+        "lang": "en",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "shortmax-play",
+      "source_date": "2026-10-15",
+      "rank": 4,
+      "title": "Replace the Mafia Heiress? Not A Chance!",
+      "lang": "en",
+      "manju_row_id": "c2hvcnRtYXh8NDIyNzR8ZW4",
+      "hint": {
+        "platform": "shortmax",
+        "work_id": "42274",
+        "lang": "en",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "shortmax-play",
+      "source_date": "2026-10-15",
+      "rank": 5,
+      "title": "The Heir Who Quit Luxury",
+      "lang": "en",
+      "manju_row_id": "c2hvcnRtYXh8Mjg3MDZ8ZW4",
+      "hint": {
+        "platform": "shortmax",
+        "work_id": "28706",
+        "lang": "en",
+        "consistent": true
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "DISCOVER"
+    },
+    {
+      "board_id": "tiktok-play",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "淨身出戶99天成莫雷蒂夫人",
+      "lang": null,
+      "manju_row_id": "7694916256919098388",
+      "hint": {
+        "ok": false,
+        "reason": "roundtrip"
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "SKIP_TIKTOK"
+    },
+    {
+      "board_id": "tiktok-play",
+      "source_date": "2026-10-15",
+      "rank": 2,
+      "title": "流浪女孩竟是億萬富豪親生女兒",
+      "lang": null,
+      "manju_row_id": "7694214101765411848",
+      "hint": {
+        "ok": false,
+        "reason": "roundtrip"
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "SKIP_TIKTOK"
+    },
+    {
+      "board_id": "tiktok-play",
+      "source_date": "2026-10-15",
+      "rank": 3,
+      "title": "大小姐狠辣無雙，老子專治大小姐",
+      "lang": null,
+      "manju_row_id": "7694613687897986066",
+      "hint": {
+        "ok": false,
+        "reason": "roundtrip"
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "SKIP_TIKTOK"
+    },
+    {
+      "board_id": "tiktok-play",
+      "source_date": "2026-10-15",
+      "rank": 4,
+      "title": "重生後假名媛不奉陪了",
+      "lang": null,
+      "manju_row_id": "7683218089949008897",
+      "hint": {
+        "ok": false,
+        "reason": "roundtrip"
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "SKIP_TIKTOK"
+    },
+    {
+      "board_id": "tiktok-play",
+      "source_date": "2026-10-15",
+      "rank": 5,
+      "title": "總裁前妻的復仇",
+      "lang": null,
+      "manju_row_id": "7696033670850761780",
+      "hint": {
+        "ok": false,
+        "reason": "roundtrip"
+      },
+      "seed": null,
+      "existing_entry": null,
+      "action": "SKIP_TIKTOK"
+    }
+  ]
+}

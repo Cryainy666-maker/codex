@@ -1,0 +1,145 @@
+{
+  "generated_at": "2026-10-16T02:02:24.984Z",
+  "platform": "netshort",
+  "mode": "write",
+  "db": "隔离测试库/dramapulse.sqlite",
+  "integrated": 4,
+  "pending": 1,
+  "results": [
+    {
+      "board_id": "netshort-collection",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "Horror Game: She’s a Monster, I See a Hottie",
+      "language_code": "en_US",
+      "work_id": "2103784897595645954",
+      "tried": [
+        {
+          "dir": "https://netshort.com/",
+          "status": 200
+        }
+      ],
+      "directory": "https://netshort.com/",
+      "first_episode": "https://netshort.com/episode/horror-game-shes-a-monster-i-see-a-hottie-2103784897595645954",
+      "http_status": 200,
+      "asserts": {
+        "episode_url_pattern": true,
+        "shortplay_identity": true,
+        "title": true,
+        "language": true
+      },
+      "signals": {
+        "h1": "Horror Game: She’s a Monster, I See a Hottie EP 1"
+      },
+      "evidence_page": "https://netshort.com/episode/horror-game-shes-a-monster-i-see-a-hottie-2103784897595645954",
+      "discovery_directory": "https://netshort.com/",
+      "status": "integrated"
+    },
+    {
+      "board_id": "netshort-collection",
+      "source_date": "2026-10-15",
+      "rank": 2,
+      "title": "The Slave Who Became Dragon King",
+      "language_code": "en_US",
+      "work_id": "2099785083490373633",
+      "tried": [
+        {
+          "dir": "https://netshort.com/",
+          "status": 200
+        }
+      ],
+      "directory": "https://netshort.com/",
+      "first_episode": "https://netshort.com/episode/the-slave-who-became-dragon-king-2099785083490373633",
+      "http_status": 200,
+      "asserts": {
+        "episode_url_pattern": true,
+        "shortplay_identity": true,
+        "title": true,
+        "language": true
+      },
+      "signals": {
+        "h1": "The Slave Who Became Dragon King EP 1"
+      },
+      "evidence_page": "https://netshort.com/episode/the-slave-who-became-dragon-king-2099785083490373633",
+      "discovery_directory": "https://netshort.com/",
+      "status": "integrated"
+    },
+    {
+      "board_id": "netshort-collection",
+      "source_date": "2026-10-15",
+      "rank": 3,
+      "title": "Don't Let The Blind Heiress's Dog Die",
+      "language_code": "en_US",
+      "work_id": "2104831753931599874",
+      "tried": [
+        {
+          "dir": "https://netshort.com/",
+          "status": 200
+        }
+      ],
+      "directory": "https://netshort.com/",
+      "first_episode": "https://netshort.com/episode/dont-let-the-blind-heiresss-dog-die-2104831753931599874",
+      "http_status": 200,
+      "asserts": {
+        "episode_url_pattern": true,
+        "shortplay_identity": true,
+        "title": true,
+        "language": true
+      },
+      "signals": {
+        "h1": "Don't Let The Blind Heiress's Dog Die EP 1"
+      },
+      "evidence_page": "https://netshort.com/episode/dont-let-the-blind-heiresss-dog-die-2104831753931599874",
+      "discovery_directory": "https://netshort.com/",
+      "status": "integrated"
+    },
+    {
+      "board_id": "netshort-collection",
+      "source_date": "2026-10-15",
+      "rank": 4,
+      "title": "The Don's Hired Muscle Stepmom",
+      "language_code": "en_US",
+      "work_id": "2102973763153952769",
+      "tried": [
+        {
+          "dir": "https://netshort.com/",
+          "status": 200
+        }
+      ],
+      "directory": "https://netshort.com/",
+      "first_episode": "https://netshort.com/episode/the-dons-hired-muscle-stepmom-2102973763153952769",
+      "http_status": 200,
+      "asserts": {
+        "episode_url_pattern": true,
+        "shortplay_identity": true,
+        "title": true,
+        "language": true
+      },
+      "signals": {
+        "h1": "The Don's Hired Muscle Stepmom EP 1"
+      },
+      "evidence_page": "https://netshort.com/episode/the-dons-hired-muscle-stepmom-2102973763153952769",
+      "discovery_directory": "https://netshort.com/",
+      "status": "integrated"
+    },
+    {
+      "board_id": "netshort-collection",
+      "source_date": "2026-10-15",
+      "rank": 5,
+      "title": "Para sobrevivir, debo amarla",
+      "language_code": "es_ES",
+      "work_id": "2103784897671143426",
+      "tried": [
+        {
+          "dir": "https://netshort.com/",
+          "status": 200
+        },
+        {
+          "dir": "https://netshort.com/hotseries",
+          "status": 200
+        }
+      ],
+      "status": "not_found_in_public_directory_留空"
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "generated_at": "2026-10-16T01:08:26.814Z",
+  "mode": "write",
+  "db": "隔离测试库/dramapulse.sqlite",
+  "seed_matched_integrated": 8,
+  "failed": 0,
+  "skipped_no_seed": 32,
+  "results": [
+    {
+      "board_id": "goodshort-play",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "Married My Sister's Groom and Make Him Regret",
+      "language_code": "ENGLISH",
+      "work_id": "31001710549",
+      "seed_url": "https://www.goodshort.com/episode/married-my-sister-s-groom-and-make-him-regret-31001710549/001-63031539",
+      "seed_evidence": "https://www.goodshort.com/episode/married-my-sister-s-groom-and-make-him-regret-31001710549/001-63031539",
+      "check": {
+        "url": "https://www.goodshort.com/episode/married-my-sister-s-groom-and-make-him-regret-31001710549/001-63031539",
+        "http_status": 200,
+        "error": null,
+        "native_ok": true,
+        "work_id_in_path": true,
+        "title": {
+          "ok": true,
+          "via": "h1"
+        },
+        "episode1": {
+          "path_ep1": true,
+          "heading_ep1": true,
+          "ok": true
+        },
+        "pass": true,
+        "signals": {
+          "h1": "Married My Sister's Groom and Make Him Regret - Episode 1",
+          "title": "Married My Sister's Groom and Make Him Regret - Episode 1 Drama & Playlet Online | Watch Romance Short Film by Episode for Free - GoodShort"
+        }
+      },
+      "written": {
+        "entry_key": "own:link:goodshort:ENGLISH:31001710549",
+        "identity_key": "manju5:identity:goodshort-play:Z29vZHNob3J0fDMxMDAxNzEwNTQ5fEVOR0xJU0g",
+        "preserved_prev": []
+      },
+      "status": "integrated"
+    },
+    {
+      "board_id": "goodshort-play",
+      "source_date": "2026-10-15",
+      "rank": 2,
+      "title": "Guardian to Groom",
+      "language_code": "ENGLISH",
+      "work_id": "31001814981",
+      "seed_url": "https://www.goodshort.com/episode/guardian-to-groom-31001814981/001-68007589",
+      "seed_evidence": "https://www.goodshort.com/episode/guardian-to-groom-31001814981/001-68007589",
+      "check": {
+        "url": "https://www.goodshort.com/episode/guardian-to-groom-31001814981/001-68007589",
+        "http_status": 200,
+        "error": null,
+        "native_ok": true,
+        "work_id_in_path": true,
+        "title": {
+          "ok": true,
+          "via": "h1"
+        },
+        "episode1": {
+          "path_ep1": true,
+          "heading_ep1": true,
+          "ok": true
+        },
+        "pass": true,
+        "signals": {
+          "h1": "Guardian to Groom - Episode 1",
+          "title": "Guardian to Groom - Episode 1 Drama & Playlet Online | Watch Romance Short Film by Episode for Free - GoodShort"
+        }
+      },
+      "written": {
+        "entry_key": "own:link:goodshort:ENGLISH:31001814981",
+        "identity_key": "manju5:identity:goodshort-play:Z29vZHNob3J0fDMxMDAxODE0OTgxfEVOR0xJU0g",
+        "preserved_prev": []
+      },
+      "status": "integrated"
+    },
+    {
+      "board_id": "goodshort-play",
+      "source_date": "2026-10-15",
+      "rank": 4,
+      "title": "My Brothers Loved Me Three Days After I Died",
+      "language_code": "ENGLISH",
+      "work_id": "31001813258",
+      "seed_url": "https://www.goodshort.com/episode/my-brothers-loved-me-three-days-after-i-died-31001813258/001-67878246",
+      "seed_evidence": "https://www.goodshort.com/episode/my-brothers-loved-me-three-days-after-i-died-31001813258/001-67878246",
+      "check": {
+        "url": "https://www.goodshort.com/episode/my-brothers-loved-me-three-days-after-i-died-31001813258/001-67878246",
+        "http_status": 200,
+        "error": null,
+        "native_ok": true,
+        "work_id_in_path": true,
+        "title": {
+          "ok": true,
+          "via": "h1"
+        },
+        "episode1": {
+          "path_ep1": true,
+          "heading_ep1": true,
+          "ok": true
+        },
+        "pass": true,
+        "signals": {
+          "h1": "My Brothers Loved Me Three Days After I Died - Episode 1",
+          "title": "My Brothers Loved Me Three Days After I Died - Episode 1 Drama & Playlet Online | Watch Romance Short Film by Episode for Free - GoodShort"
+        }
+      },
+      "written": {
+        "entry_key": "own:link:goodshort:ENGLISH:31001813258",
+        "identity_key": "manju5:identity:goodshort-play:Z29vZHNob3J0fDMxMDAxODEzMjU4fEVOR0xJU0g",
+        "preserved_prev": []
+      },
+      "status": "integrated"
+    },
+    {
+      "board_id": "netshort-collection",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "Horror Game: She’s a Monster, I See a Hottie",
+      "language_code": "en_US",
+      "work_id": "2103784897595645954",
+      "seed_url": "https://netshort.com/episode/horror-game-shes-a-monster-i-see-a-hottie-2103784897595645954",
+      "seed_evidence": "https://netshort.com/episode/horror-game-shes-a-monster-i-see-a-hottie-2103784897595645954",
+      "check": {
+        "url": "https://netshort.com/episode/horror-game-shes-a-monster-i-see-a-hottie-2103784897595645954",
+        "http_status": 200,
+        "error": null,
+        "native_ok": true,
+        "work_id_in_path": true,
+        "title": {
+          "ok": true,
+          "via": "h1"
+        },
+        "episode1": {
+          "path_ep1": false,
+          "heading_ep1": true,
+          "ok": true
+        },
+        "pass": true,
+        "signals": {
+          "h1": "Horror Game: She’s a Monster, I See a Hottie EP 1",
+          "title": "Horror Game: She’s a Monster, I See a Hottie Online Watch - NetShort"
+        }
+      },
+      "written": {
+        "entry_key": "own:link:netshort:en_US:2103784897595645954",
+        "identity_key": "manju5:identity:netshort-collection:bmV0c2hvcnR8MjEwMzc4NDg5NzU5NTY0NTk1NHxlbl9VUw",
+        "preserved_prev": [
+          "work_id",
+          "platform",
+          "language",
+          "original_title",
+          "url",
+          "status",
+          "kind",
+          "episode_number",
+          "availability",
+          "verification_version",
+          "evidence_url",
+          "evidence_title",
+          "method",
+          "checked_at",
+          "playback_verified"
+        ]
+      },
+      "status": "integrated"
+    },
+    {
+      "board_id": "reelshort-play",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "เมื่อน้องสาวเติบใหญ่",
+      "language_code": "th",
+      "work_id": "6ab9d8076be62717d10c2d6e",
+      "seed_url": "https://www.reelshort.com/th/episodes/episode-1-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%9A%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88-6ab9d8076be62717d10c2d6e-8xpbezyqem",
+      "seed_evidence": "https://www.reelshort.com/th/full-episodes/%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%9A%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88-6ab9d8076be62717d10c2d6e",
+      "check": {
+        "url": "https://www.reelshort.com/th/episodes/episode-1-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%9A%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88-6ab9d8076be62717d10c2d6e-8xpbezyqem",
+        "http_status": 200,
+        "error": null,
+        "native_ok": true,
+        "work_id_in_path": true,
+        "title": {
+          "ok": true,
+          "via": "h1"
+        },
+        "episode1": {
+          "path_ep1": true,
+          "heading_ep1": true,
+          "ok": true
+        },
+        "pass": true,
+        "signals": {
+          "h1": "ตอน1-ภาพยนตร์ เมื่อน้องสาวเติบใหญ่ เต็มเรื่อง ภาพยนตร์เต็มเรื่อง",
+          "title": "ตอน1-ภาพยนตร์ เมื่อน้องสาวเติบใหญ่ เต็มเรื่อง | ReelShort"
+        }
+      },
+      "written": {
+        "entry_key": "own:link:reelshort:th:6ab9d8076be62717d10c2d6e",
+        "identity_key": "manju5:identity:reelshort-play:cmVlbHNob3J0fDZhYjlkODA3NmJlNjI3MTdkMTBjMmQ2ZXx0aA",
+        "preserved_prev": [
+          "work_id",
+          "platform",
+          "language",
+          "original_title",
+          "url",
+          "status",
+          "kind",
+          "episode_number",
+          "availability",
+          "verification_version",
+          "evidence_url",
+          "evidence_title",
+          "method",
+          "checked_at",
+          "playback_verified"
+        ]
+      },
+      "status": "integrated"
+    },
+    {
+      "board_id": "reelshort-play",
+      "source_date": "2026-10-15",
+      "rank": 2,
+      "title": "The Triplets' Final Regret",
+      "language_code": "en",
+      "work_id": "6aafa7fc530d47585a054f74",
+      "seed_url": "https://www.reelshort.com/episodes/episode-1-the-triplets-final-regret-6aafa7fc530d47585a054f74-aqthox3d16?playTime=1",
+      "seed_evidence": "https://www.reelshort.com/shelf/young-love-short-movies-dramas-119170",
+      "check": {
+        "url": "https://www.reelshort.com/episodes/episode-1-the-triplets-final-regret-6aafa7fc530d47585a054f74-aqthox3d16?playTime=1",
+        "http_status": 200,
+        "error": null,
+        "native_ok": true,
+        "work_id_in_path": true,
+        "title": {
+          "ok": true,
+          "via": "h1"
+        },
+        "episode1": {
+          "path_ep1": true,
+          "heading_ep1": true,
+          "ok": true
+        },
+        "pass": true,
+        "signals": {
+          "h1": "Episode 1 - The Triplets' Final Regret Full Movie",
+          "title": "Episode 1 - The Triplets' Final Regret | ReelShort"
+        }
+      },
+      "written": {
+        "entry_key": "own:link:reelshort:en:6aafa7fc530d47585a054f74",
+        "identity_key": "manju5:identity:reelshort-play:cmVlbHNob3J0fDZhYWZhN2ZjNTMwZDQ3NTg1YTA1NGY3NHxlbg",
+        "preserved_prev": [
+          "work_id",
+          "platform",
+          "language",
+          "original_title",
+          "url",
+          "status",
+          "kind",
+          "episode_number",
+          "availability",
+          "verification_version",
+          "evidence_url",
+          "evidence_title",
+          "method",
+          "checked_at",
+          "playback_verified"
+        ]
+      },
+      "status": "integrated"
+    },
+    {
+      "board_id": "reelshort-play",
+      "source_date": "2026-10-15",
+      "rank": 3,
+      "title": "Roaming the World Untamed",
+      "language_code": "en",
+      "work_id": "6ab48e7290a90172fe09635f",
+      "seed_url": "https://www.reelshort.com/episodes/episode-1-roaming-the-world-untamed-6ab48e7290a90172fe09635f-l53fvn4n6x",
+      "seed_evidence": "https://www.reelshort.com/fandom/roaming-the-world-untamed-ending-01-9-cea241a9a221/",
+      "check": {
+        "url": "https://www.reelshort.com/episodes/episode-1-roaming-the-world-untamed-6ab48e7290a90172fe09635f-l53fvn4n6x",
+        "http_status": 200,
+        "error": null,
+        "native_ok": true,
+        "work_id_in_path": true,
+        "title": {
+          "ok": true,
+          "via": "h1"
+        },
+        "episode1": {
+          "path_ep1": true,
+          "heading_ep1": true,
+          "ok": true
+        },
+        "pass": true,
+        "signals": {
+          "h1": "Episode 1 - Roaming the World Untamed Full Movie",
+          "title": "Episode 1 - Roaming the World Untamed | ReelShort"
+        }
+      },
+      "written": {
+        "entry_key": "own:link:reelshort:en:6ab48e7290a90172fe09635f",
+        "identity_key": "manju5:identity:reelshort-play:cmVlbHNob3J0fDZhYjQ4ZTcyOTBhOTAxNzJmZTA5NjM1Znxlbg",
+        "preserved_prev": [
+          "work_id",
+          "platform",
+          "language",
+          "original_title",
+          "url",
+          "status",
+          "kind",
+          "availability",
+          "chapter_scope",
+          "verification_version",
+          "evidence_url",
+          "evidence_title",
+          "method",
+          "checked_at",
+          "playback_verified",
+          "episode_number"
+        ]
+      },
+      "status": "integrated"
+    },
+    {
+      "board_id": "reelshort-play",
+      "source_date": "2026-10-15",
+      "rank": 4,
+      "title": "The Great and Powerful Genie",
+      "language_code": "en",
+      "work_id": "6a5191d8fa9f9f7a09081789",
+      "seed_url": "https://www.reelshort.com/episodes/episode-1-the-great-and-powerful-genie-6a5191d8fa9f9f7a09081789-1gv8oeozxn",
+      "seed_evidence": "https://www.reelshort.com/full-episodes/the-great-and-powerful-genie-6a5191d8fa9f9f7a09081789",
+      "check": {
+        "url": "https://www.reelshort.com/episodes/episode-1-the-great-and-powerful-genie-6a5191d8fa9f9f7a09081789-1gv8oeozxn",
+        "http_status": 200,
+        "error": null,
+        "native_ok": true,
+        "work_id_in_path": true,
+        "title": {
+          "ok": true,
+          "via": "h1"
+        },
+        "episode1": {
+          "path_ep1": true,
+          "heading_ep1": true,
+          "ok": true
+        },
+        "pass": true,
+        "signals": {
+          "h1": "Episode 1 - The Great and Powerful Genie Full Movie",
+          "title": "Episode 1 - The Great and Powerful Genie | ReelShort"
+        }
+      },
+      "written": {
+        "entry_key": "own:link:reelshort:en:6a5191d8fa9f9f7a09081789",
+        "identity_key": "manju5:identity:reelshort-play:cmVlbHNob3J0fDZhNTE5MWQ4ZmE5ZjlmN2EwOTA4MTc4OXxlbg",
+        "preserved_prev": [
+          "work_id",
+          "platform",
+          "language",
+          "original_title",
+          "url",
+          "status",
+          "kind",
+          "episode_number",
+          "availability",
+          "verification_version",
+          "evidence_url",
+          "evidence_title",
+          "method",
+          "checked_at",
+          "playback_verified"
+        ]
+      },
+      "status": "integrated"
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "generated_at": "2026-10-16T02:05:46.321Z",
+  "platform": "goodshort",
+  "mode": "write",
+  "db": "隔离测试库/dramapulse.sqlite",
+  "integrated": 5,
+  "pending": 0,
+  "results": [
+    {
+      "board_id": "goodshort-play",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "Married My Sister's Groom and Make Him Regret",
+      "language_code": "ENGLISH",
+      "work_id": "31001710549",
+      "slug": "married-my-sister-s-groom-and-make-him-regret",
+      "tried": [
+        {
+          "url": "https://www.goodshort.com/drama/married-my-sister-s-groom-and-make-him-regret-31001710549",
+          "status": 200
+        }
+      ],
+      "work_assert": {
+        "ok": true,
+        "via": "h1"
+      },
+      "work_page": "https://www.goodshort.com/drama/married-my-sister-s-groom-and-make-him-regret-31001710549",
+      "book_check": {
+        "book_id": true,
+        "title": true
+      },
+      "first_episode": "https://www.goodshort.com/episode/married-my-sister-s-groom-and-make-him-regret-31001710549/001-63031539",
+      "http_status": 200,
+      "episode_asserts": {
+        "title": {
+          "ok": true,
+          "via": "h1"
+        },
+        "episode1_path": true,
+        "chapter1": true
+      },
+      "asserts": {
+        "work_title": true,
+        "ssr_book_identity": true,
+        "episode_url_pattern": true,
+        "chapter1": true
+      },
+      "signals": {
+        "h1": "Married My Sister's Groom and Make Him Regret - Episode 1"
+      },
+      "evidence_page": "https://www.goodshort.com/episode/married-my-sister-s-groom-and-make-him-regret-31001710549/001-63031539",
+      "discovery_directory": "https://www.goodshort.com/drama/married-my-sister-s-groom-and-make-him-regret-31001710549",
+      "status": "integrated"
+    },
+    {
+      "board_id": "goodshort-play",
+      "source_date": "2026-10-15",
+      "rank": 2,
+      "title": "Guardian to Groom",
+      "language_code": "ENGLISH",
+      "work_id": "31001814981",
+      "slug": "guardian-to-groom",
+      "tried": [
+        {
+          "url": "https://www.goodshort.com/drama/guardian-to-groom-31001814981",
+          "status": 200
+        }
+      ],
+      "work_assert": {
+        "ok": true,
+        "via": "h1"
+      },
+      "work_page": "https://www.goodshort.com/drama/guardian-to-groom-31001814981",
+      "book_check": {
+        "book_id": true,
+        "title": true
+      },
+      "first_episode": "https://www.goodshort.com/episode/guardian-to-groom-31001814981/001-68007589",
+      "http_status": 200,
+      "episode_asserts": {
+        "title": {
+          "ok": true,
+          "via": "h1"
+        },
+        "episode1_path": true,
+        "chapter1": true
+      },
+      "asserts": {
+        "work_title": true,
+        "ssr_book_identity": true,
+        "episode_url_pattern": true,
+        "chapter1": true
+      },
+      "signals": {
+        "h1": "Guardian to Groom - Episode 1"
+      },
+      "evidence_page": "https://www.goodshort.com/episode/guardian-to-groom-31001814981/001-68007589",
+      "discovery_directory": "https://www.goodshort.com/drama/guardian-to-groom-31001814981",
+      "status": "integrated"
+    },
+    {
+      "board_id": "goodshort-play",
+      "source_date": "2026-10-15",
+      "rank": 3,
+      "title": "[Doblado]Juicio final en el banquete",
+      "language_code": "SPANISH",
+      "work_id": "31001370569",
+      "slug": "doblado-juicio-final-en-el-banquete",
+      "tried": [
+        {
+          "url": "https://www.goodshort.com/drama/doblado-juicio-final-en-el-banquete-31001370569",
+          "status": 200
+        }
+      ],
+      "work_assert": {
+        "ok": true,
+        "via": "h1"
+      },
+      "work_page": "https://www.goodshort.com/drama/doblado-juicio-final-en-el-banquete-31001370569",
+      "book_check": {
+        "book_id": true,
+        "title": true
+      },
+      "first_episode": "https://www.goodshort.com/episode/doblado-juicio-final-en-el-banquete-31001370569/001-18112426",
+      "http_status": 200,
+      "episode_asserts": {
+        "title": {
+          "ok": true,
+          "via": "h1"
+        },
+        "episode1_path": true,
+        "chapter1": true
+      },
+      "asserts": {
+        "work_title": true,
+        "ssr_book_identity": true,
+        "episode_url_pattern": true,
+        "chapter1": true
+      },
+      "signals": {
+        "h1": "[Doblado]Juicio final en el banquete - Episodio 1"
+      },
+      "evidence_page": "https://www.goodshort.com/episode/doblado-juicio-final-en-el-banquete-31001370569/001-18112426",
+      "discovery_directory": "https://www.goodshort.com/drama/doblado-juicio-final-en-el-banquete-31001370569",
+      "status": "integrated"
+    },
+    {
+      "board_id": "goodshort-play",
+      "source_date": "2026-10-15",
+      "rank": 4,
+      "title": "My Brothers Loved Me Three Days After I Died",
+      "language_code": "ENGLISH",
+      "work_id": "31001813258",
+      "slug": "my-brothers-loved-me-three-days-after-i-died",
+      "tried": [
+        {
+          "url": "https://www.goodshort.com/drama/my-brothers-loved-me-three-days-after-i-died-31001813258",
+          "status": 200
+        }
+      ],
+      "work_assert": {
+        "ok": true,
+        "via": "h1"
+      },
+      "work_page": "https://www.goodshort.com/drama/my-brothers-loved-me-three-days-after-i-died-31001813258",
+      "book_check": {
+        "book_id": true,
+        "title": true
+      },
+      "first_episode": "https://www.goodshort.com/episode/my-brothers-loved-me-three-days-after-i-died-31001813258/001-67878246",
+      "http_status": 200,
+      "episode_asserts": {
+        "title": {
+          "ok": true,
+          "via": "h1"
+        },
+        "episode1_path": true,
+        "chapter1": true
+      },
+      "asserts": {
+        "work_title": true,
+        "ssr_book_identity": true,
+        "episode_url_pattern": true,
+        "chapter1": true
+      },
+      "signals": {
+        "h1": "My Brothers Loved Me Three Days After I Died - Episode 1"
+      },
+      "evidence_page": "https://www.goodshort.com/episode/my-brothers-loved-me-three-days-after-i-died-31001813258/001-67878246",
+      "discovery_directory": "https://www.goodshort.com/drama/my-brothers-loved-me-three-days-after-i-died-31001813258",
+      "status": "integrated"
+    },
+    {
+      "board_id": "goodshort-play",
+      "source_date": "2026-10-15",
+      "rank": 5,
+      "title": "Swapped to Be the Don's Queen",
+      "language_code": "ENGLISH",
+      "work_id": "31001792509",
+      "slug": "swapped-to-be-the-don-s-queen",
+      "tried": [
+        {
+          "url": "https://www.goodshort.com/drama/swapped-to-be-the-don-s-queen-31001792509",
+          "status": 200
+        }
+      ],
+      "work_assert": {
+        "ok": true,
+        "via": "h1"
+      },
+      "work_page": "https://www.goodshort.com/drama/swapped-to-be-the-don-s-queen-31001792509",
+      "book_check": {
+        "book_id": true,
+        "title": true
+      },
+      "first_episode": "https://www.goodshort.com/episode/swapped-to-be-the-don-s-queen-31001792509/001-67150415",
+      "http_status": 200,
+      "episode_asserts": {
+        "title": {
+          "ok": true,
+          "via": "h1"
+        },
+        "episode1_path": true,
+        "chapter1": true
+      },
+      "asserts": {
+        "work_title": true,
+        "ssr_book_identity": true,
+        "episode_url_pattern": true,
+        "chapter1": true
+      },
+      "signals": {
+        "h1": "Swapped to Be the Don's Queen - Episode 1"
+      },
+      "evidence_page": "https://www.goodshort.com/episode/swapped-to-be-the-don-s-queen-31001792509/001-67150415",
+      "discovery_directory": "https://www.goodshort.com/drama/swapped-to-be-the-don-s-queen-31001792509",
+      "status": "integrated"
+    }
+  ]
+}

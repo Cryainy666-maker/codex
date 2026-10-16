@@ -1,0 +1,310 @@
+{
+  "generated_at": "2026-10-16T01:12:13.354Z",
+  "platform": "dramabox",
+  "mode": "write",
+  "db": "runtime-data/dramapulse.sqlite",
+  "integrated": 8,
+  "pending": 2,
+  "results": [
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-14",
+      "rank": 1,
+      "title": "Too Ugly To Marry, She's a Hidden Beauty!",
+      "language_code": "en",
+      "work_id": "42000029145",
+      "work_page": "https://www.dramabox.com/drama/42000029145",
+      "http_status": 200,
+      "book": {
+        "bookId": "42000029145",
+        "bookName": "Too Ugly to Marry, She's a Hidden Beauty!",
+        "language": "ENGLISH",
+        "normalized_language": "en"
+      },
+      "asserts": {
+        "book_id": true,
+        "title": true,
+        "language": true
+      },
+      "first_episode": "https://www.dramabox.com/video/42000029145_Too-Ugly-to-Marry-She-s-a-Hidden-Beauty/701710302_Episode-1",
+      "episode_http_status": 200,
+      "episode_asserts": {
+        "book_id": true,
+        "title": true,
+        "episode1": true
+      },
+      "signals": {
+        "h1": "Too Ugly to Marry, She's a Hidden Beauty! Episode 1"
+      },
+      "status": "integrated"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-14",
+      "rank": 2,
+      "title": "The Husband Swap Party",
+      "language_code": "en",
+      "work_id": "42000028173",
+      "work_page": "https://www.dramabox.com/drama/42000028173",
+      "http_status": 200,
+      "book": {
+        "bookId": "42000028173",
+        "bookName": "Love Is A Dangerous Game",
+        "language": "ENGLISH",
+        "normalized_language": "en"
+      },
+      "asserts": {
+        "book_id": true,
+        "title": false,
+        "language": true
+      },
+      "status": "identity_mismatch_留空"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-14",
+      "rank": 3,
+      "title": "Poisoned by His Love",
+      "language_code": "en",
+      "work_id": "42000025226",
+      "work_page": "https://www.dramabox.com/drama/42000025226",
+      "http_status": 200,
+      "book": {
+        "bookId": "42000025226",
+        "bookName": "Poisoned by His Love",
+        "language": "ENGLISH",
+        "normalized_language": "en"
+      },
+      "asserts": {
+        "book_id": true,
+        "title": true,
+        "language": true
+      },
+      "first_episode": "https://www.dramabox.com/video/42000025226_Poisoned-by-His-Love/701510581_Episode-1",
+      "episode_http_status": 200,
+      "episode_asserts": {
+        "book_id": true,
+        "title": true,
+        "episode1": true
+      },
+      "signals": {
+        "h1": "Poisoned by His Love Episode 1"
+      },
+      "status": "integrated"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-14",
+      "rank": 4,
+      "title": "Forbidden Fling With My Bestie's Dad",
+      "language_code": "en",
+      "work_id": "42000025978",
+      "work_page": "https://www.dramabox.com/drama/42000025978",
+      "http_status": 200,
+      "book": {
+        "bookId": "42000025978",
+        "bookName": "Forbidden Fling With My Bestie's Dad",
+        "language": "ENGLISH",
+        "normalized_language": "en"
+      },
+      "asserts": {
+        "book_id": true,
+        "title": true,
+        "language": true
+      },
+      "first_episode": "https://www.dramabox.com/video/42000025978_Forbidden-Fling-With-My-Bestie-s-Dad/701554126_Episode-1",
+      "episode_http_status": 200,
+      "episode_asserts": {
+        "book_id": true,
+        "title": true,
+        "episode1": true
+      },
+      "signals": {
+        "h1": "Forbidden Fling With My Bestie's Dad Episode 1"
+      },
+      "status": "integrated"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-14",
+      "rank": 5,
+      "title": "El traicionado sin lobo es el rey licántropo (Doblado)",
+      "language_code": "es",
+      "work_id": "42000029670",
+      "work_page": "https://www.dramabox.com/drama/42000029670",
+      "http_status": 200,
+      "book": {
+        "bookId": "42000029670",
+        "bookName": "El traicionado sin lobo es el rey licántropo (Doblado)",
+        "language": "SPANISH",
+        "normalized_language": "es"
+      },
+      "asserts": {
+        "book_id": true,
+        "title": true,
+        "language": true
+      },
+      "first_episode": "https://www.dramabox.com/video/42000029670_El-traicionado-sin-lobo-es-el-rey-lic%C3%A1ntropo-Doblado/701730862_Episode-1",
+      "episode_http_status": 200,
+      "episode_asserts": {
+        "book_id": true,
+        "title": true,
+        "episode1": true
+      },
+      "signals": {
+        "h1": "El traicionado sin lobo es el rey licántropo (Doblado) Episode 1"
+      },
+      "status": "integrated"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-15",
+      "rank": 1,
+      "title": "The Husband Swap Party",
+      "language_code": "en",
+      "work_id": "42000028173",
+      "work_page": "https://www.dramabox.com/drama/42000028173",
+      "http_status": 200,
+      "book": {
+        "bookId": "42000028173",
+        "bookName": "Love Is A Dangerous Game",
+        "language": "ENGLISH",
+        "normalized_language": "en"
+      },
+      "asserts": {
+        "book_id": true,
+        "title": false,
+        "language": true
+      },
+      "status": "identity_mismatch_留空"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-15",
+      "rank": 2,
+      "title": "The Substitute Bride Was The Mafia King's Long-Lost Love",
+      "language_code": "en",
+      "work_id": "42000030224",
+      "work_page": "https://www.dramabox.com/drama/42000030224",
+      "http_status": 200,
+      "book": {
+        "bookId": "42000030224",
+        "bookName": "The Substitute Bride Was The Mafia King's Long-Lost Love",
+        "language": "ENGLISH",
+        "normalized_language": "en"
+      },
+      "asserts": {
+        "book_id": true,
+        "title": true,
+        "language": true
+      },
+      "first_episode": "https://www.dramabox.com/video/42000030224_The-Substitute-Bride-Was-The-Mafia-King-s-Long-Lost-Love/701754128_Episode-1",
+      "episode_http_status": 200,
+      "episode_asserts": {
+        "book_id": true,
+        "title": true,
+        "episode1": true
+      },
+      "signals": {
+        "h1": "The Substitute Bride Was The Mafia King's Long-Lost Love Episode 1"
+      },
+      "status": "integrated"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-15",
+      "rank": 3,
+      "title": "Too Ugly To Marry, She's a Hidden Beauty!",
+      "language_code": "en",
+      "work_id": "42000029145",
+      "work_page": "https://www.dramabox.com/drama/42000029145",
+      "http_status": 200,
+      "book": {
+        "bookId": "42000029145",
+        "bookName": "Too Ugly to Marry, She's a Hidden Beauty!",
+        "language": "ENGLISH",
+        "normalized_language": "en"
+      },
+      "asserts": {
+        "book_id": true,
+        "title": true,
+        "language": true
+      },
+      "first_episode": "https://www.dramabox.com/video/42000029145_Too-Ugly-to-Marry-She-s-a-Hidden-Beauty/701710302_Episode-1",
+      "episode_http_status": 200,
+      "episode_asserts": {
+        "book_id": true,
+        "title": true,
+        "episode1": true
+      },
+      "signals": {
+        "h1": "Too Ugly to Marry, She's a Hidden Beauty! Episode 1"
+      },
+      "status": "integrated"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-15",
+      "rank": 4,
+      "title": "Too Wet For Yoga",
+      "language_code": "en",
+      "work_id": "42000029963",
+      "work_page": "https://www.dramabox.com/drama/42000029963",
+      "http_status": 200,
+      "book": {
+        "bookId": "42000029963",
+        "bookName": "Too Wet For Yoga",
+        "language": "ENGLISH",
+        "normalized_language": "en"
+      },
+      "asserts": {
+        "book_id": true,
+        "title": true,
+        "language": true
+      },
+      "first_episode": "https://www.dramabox.com/video/42000029963_Too-Wet-For-Yoga/701749614_Episode-1",
+      "episode_http_status": 200,
+      "episode_asserts": {
+        "book_id": true,
+        "title": true,
+        "episode1": true
+      },
+      "signals": {
+        "h1": "Too Wet For Yoga Episode 1"
+      },
+      "status": "integrated"
+    },
+    {
+      "board_id": "dramabox-play",
+      "source_date": "2026-10-15",
+      "rank": 5,
+      "title": "Chosen by the Dragon Baby: His Human Mate",
+      "language_code": "en",
+      "work_id": "42000028905",
+      "work_page": "https://www.dramabox.com/drama/42000028905",
+      "http_status": 200,
+      "book": {
+        "bookId": "42000028905",
+        "bookName": "Chosen by the Dragon Baby: His Human Mate",
+        "language": "ENGLISH",
+        "normalized_language": "en"
+      },
+      "asserts": {
+        "book_id": true,
+        "title": true,
+        "language": true
+      },
+      "first_episode": "https://www.dramabox.com/video/42000028905_Chosen-by-the-Dragon-Baby-His-Human-Mate/701708729_Episode-1",
+      "episode_http_status": 200,
+      "episode_asserts": {
+        "book_id": true,
+        "title": true,
+        "episode1": true
+      },
+      "signals": {
+        "h1": "Chosen by the Dragon Baby: His Human Mate Episode 1"
+      },
+      "status": "integrated"
+    }
+  ]
+}

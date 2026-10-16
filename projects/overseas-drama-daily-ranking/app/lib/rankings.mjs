@@ -99,16 +99,16 @@ export async function fetchPublicBoard(board,date,{fetcher=fetch}={}){
 const response=(value,status=200,headers={})=>new Response(JSON.stringify(value),{status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store',...headers}});
 const digest=async value=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(value))))).map(n=>n.toString(16).padStart(2,'0')).join('');
 const snapshotMeta=s=>({id:s.id,date:s.board_date,kind:s.source_kind,count:s.rows.length,captured_at:s.captured_at,coverage:s.coverage});
-const OFFICIAL_HOSTS={tiktok:['tiktok.com'],netshort:['netshort.com'],reelshort:['reelshort.com'],goodshort:['goodshort.com'],dramabox:['dramabox.com','dramaboxdb.com'],dramawave:['mydramawave.com'],shortmax:['shortmax.app'],freereels:['free-reels.com']};
+const OFFICIAL_HOSTS={tiktok:['tiktok.com'],netshort:['netshort.com'],reelshort:['reelshort.com'],goodshort:['goodshort.com'],dramabox:['dramabox.com','dramaboxdb.com'],dramawave:['mydramawave.com'],shortmax:['shortmax.app','shorttv.live'],freereels:['free-reels.com']};
 const WORK_PATHS={
   tiktok:/^\/@[^/]+\/video\/\d+\/?$/,
   netshort:/^\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?episode\/[^/]+(?:\/[^/]+)?\/?$/i,
   reelshort:/^\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?(?:episodes\/episode-\d+-[^/]+|movie\/[^/]+)\/?$/i,
   goodshort:/^\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?(?:episode\/[^/]+\/\d+[-\w]*|drama\/[^/]+)\/?$/i,
   dramabox:/^\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?(?:drama|video|episode)\/[^/]+(?:\/[^/]+)?\/?$/i,
-  dramawave:/^\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?(?:drama|video|episode)\/[^/]+(?:\/[^/]+)?\/?$/i,
+  dramawave:/^\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?(?:drama|video|episode|series)\/[^/]+(?:\/[^/]+)?\/?$/i,
   shortmax:/^\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?(?:drama|video|episode)\/[^/]+(?:\/[^/]+)?\/?$/i,
-  freereels:/^\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?(?:drama|video|episode)\/[^/]+(?:\/[^/]+)?\/?$/i
+  freereels:/^\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?(?:drama|video|episode|series)\/[^/]+(?:\/[^/]+)?\/?$/i
 };
 export function nativeEntryUrl(board,value){
   const safe=safeLink(value);if(!safe||!board)return null;
