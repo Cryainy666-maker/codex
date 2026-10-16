@@ -83,7 +83,8 @@ fs.writeFileSync(path.join(OUT, 'runtime', 'NOTICE.txt'), [
 ].join('\r\n'), 'utf8');
 
 // 3) 启动脚本
-fs.writeFileSync(path.join(OUT, 'START_WINDOWS.cmd'), [
+// 3) 启动脚本：START_HERE.cmd 为唯一入口（双击即用，自动开浏览器）
+const winLauncher = [
   '@echo off',
   'chcp 65001 >nul',
   'cd /d "%~dp0"',
@@ -94,12 +95,26 @@ fs.writeFileSync(path.join(OUT, 'START_WINDOWS.cmd'), [
   'set "NODEEXE=node"',
   'where node >nul 2>nul || (echo [错误] 未找到 Node.js；本包应自带 runtime\\node.exe，若缺失请重新解压 & pause & exit /b 1)',
   ':run',
-  'echo 正在启动 DramaPulse 本地版（原片链接版，已内置运行时）...',
-  'echo 浏览器打开： http://127.0.0.1:5180',
+  'echo ============================================================',
+  'echo   DramaPulse 海外短剧每日榜单 - 本地版（原片链接版）',
+  'echo.',
+  'echo   正在启动... 启动完成后浏览器会自动打开下面的地址：',
+  'echo      http://127.0.0.1:5180',
+  'echo.',
+  'echo   * 没自动打开？手动把上面这行地址复制到浏览器里即可。',
+  'echo   * 关掉这个黑色窗口 = 关闭网站。',
+  'echo ============================================================',
+  'if "%DRAMAPULSE_NO_OPEN%"=="1" goto skipopen',
+  'start "" "http://127.0.0.1:5180"',
+  ':skipopen',
   '"%NODEEXE%" scripts\\local-server.mjs',
+  'echo.',
+  'echo 服务已停止。按任意键关闭窗口。',
   'pause',
   ''
-].join('\r\n'), 'utf8');
+].join('\r\n');
+fs.writeFileSync(path.join(OUT, 'START_HERE.cmd'), winLauncher, 'utf8');
+fs.writeFileSync(path.join(OUT, 'START_WINDOWS.cmd'), winLauncher, 'utf8');
 fs.writeFileSync(path.join(OUT, 'START_MAC_LINUX.sh'), [
   '#!/bin/sh',
   'cd "$(dirname "$0")"',
@@ -114,45 +129,12 @@ fs.writeFileSync(path.join(OUT, 'START_MAC_LINUX.sh'), [
 ].join('\n'), 'utf8');
 
 // 4) 使用说明
-fs.writeFileSync(path.join(OUT, 'README.md'), `# DramaPulse 海外短剧每日榜单 · 本地部署版（原片链接版）
-
-**版本**：${NAME} ｜ **冻结时间**：2026-10-16 ｜ **源码基线**：b9fb713 + WorkBuddy 原片链接改动
-
-## 一、怎么跑起来
-
-**Windows：零前置，开箱即用** —— 包内已自带 Node.js 便携运行时（\`runtime\\node.exe\`），**不需要安装 Node、不需要 npm install、不需要联网**。
-
-1. 启动：双击 **\`START_WINDOWS.cmd\`**（首次运行若被 SmartScreen 拦截，选"仍要运行"）
-2. 浏览器打开 **http://127.0.0.1:5180**
-
-macOS / Linux：本包内置的是 Windows x64 运行时；macOS/Linux 使用者需自行安装 Node.js 24+，然后执行 \`sh START_MAC_LINUX.sh\`（如需要，可另打包对应平台的运行时版本）。
-
-端口被占用时，改启动脚本里的 \`DRAMAPULSE_PORT\`（换一个大于 1024 的端口）。
-
-## 二、包里有什么
-
-| 目录/文件 | 说明 |
-|---|---|
-| \`runtime/\` | **内置 Node.js ${NODE_VER} 便携运行时**（Windows x64）+ 许可与来源说明，免安装前置 |
-| \`data/dramapulse.sqlite\` | 内置冻结数据：8 个平台 2026-10-15 前 5 名（共 40 条）+ DramaBox 2026-10-14 前 5 名，其中 **40 条已接入原片观看入口** |
-| \`local-dist/\` | 前端构建产物（与发布时一致，带哈希） |
-| \`scripts/\`、\`app/lib/\` | 本机服务与数据模块（纯 Node，无第三方依赖） |
-| \`VERSION.json\` | 版本信息与关键文件 SHA256，可用于校验包完整性 |
-
-## 三、行为说明（重要）
-
-- **自动采集默认关闭**：本包不会自动联网抓取任何平台；\`own:official:schedule.enabled = false\`
-- **只在本机可访问**：服务只监听 127.0.0.1，且校验 Host 头；不对局域网/外网开放
-- **不含任何账号、令牌或真实凭据**
-- 手动"读取"按钮只在具备本机写入权限时可用；数据来源为公开页面/公开接口
-- 观看入口指向平台官方剧集页（首集直达）；标记为"待核"的作品**故意留空**，不猜不补
-
-## 四、常见问题
-
-- **打开是空白/报错**：确认 Node ≥ 24（\`node -v\`），并用启动脚本启动（脚本会设置数据目录与端口）
-- **想看某天的榜**：页面顶部可选日期（最近 30 个纽约自然日，取决于库里已保存的观测）
-- **数据是否会变**：不会自动变；这是冻结版。要更新需要本机具备更新条件（见项目 \`AGENTS.md\`）
-`);
+// 4) 使用说明：中文纯文本（带 BOM，记事本直接可读）+ README.md
+// 说明文档：读模板文件 + 占位符替换（避免在 JS 模板字符串里处理反引号）
+const renderTemplate = (rel, vars = {}) => fs.readFileSync(path.join(ROOT, 'tools', 'templates', rel), 'utf8')
+  .replace(/\{\{(\w+)\}\}/g, (m, k) => (k in vars ? String(vars[k]) : m));
+fs.writeFileSync(path.join(OUT, '如何打开网站_先看我.txt'), '\uFEFF' + renderTemplate('QUICKSTART.txt').replace(/\n/g, '\r\n'), 'utf8');
+fs.writeFileSync(path.join(OUT, 'README.md'), renderTemplate('README.md', { NAME, NODE_VER }), 'utf8');
 
 // 5) 版本与文件核对
 const manifest = {
