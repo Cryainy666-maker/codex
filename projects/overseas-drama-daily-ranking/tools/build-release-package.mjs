@@ -40,10 +40,21 @@ for (const rel of closure) {
   fs.copyFileSync(path.join(SRC, rel), dst);
 }
 fs.cpSync(path.join(SRC, 'local-dist'), path.join(OUT, 'local-dist'), { recursive: true });
-// 2.5) 自助更新所需文件：链接核验 CLI + 更新入口
+// 2.5) 自助/自动更新所需文件
 fs.copyFileSync(path.join(SRC, 'scripts', 'manju-links.mjs'), path.join(OUT, 'scripts', 'manju-links.mjs'));
 fs.mkdirSync(path.join(OUT, 'tools'), { recursive: true });
 fs.copyFileSync(path.join(ROOT, 'tools', 'update-data-and-links.mjs'), path.join(OUT, 'tools', 'update-data-and-links.mjs'));
+for (const f of ['unattended-update.cmd', 'start-site-silent.cmd']) {
+  fs.copyFileSync(path.join(ROOT, 'tools', 'templates', f), path.join(OUT, 'tools', f));
+}
+// .ps1 必须带 UTF-8 BOM：Windows PowerShell 5.1 对无 BOM 文件按本地代码页解码，中文注释会导致语法错误
+for (const f of ['install-auto-update.ps1', 'uninstall-auto-update.ps1', 'install-autostart-site.ps1']) {
+  const text = fs.readFileSync(path.join(ROOT, 'tools', 'templates', f), 'utf8');
+  fs.writeFileSync(path.join(OUT, 'tools', f), '\uFEFF' + text, 'utf8');
+}
+for (const f of ['INSTALL_AUTO_UPDATE.cmd', 'UNINSTALL_AUTO_UPDATE.cmd', 'INSTALL_AUTOSTART_SITE.cmd']) {
+  fs.copyFileSync(path.join(ROOT, 'tools', 'templates', f), path.join(OUT, f));
+}
 
 fs.mkdirSync(path.join(OUT, 'data'), { recursive: true });
 // 先做一次一致性 checkpoint，让发布库成为单文件（不含 -wal/-shm 残留）

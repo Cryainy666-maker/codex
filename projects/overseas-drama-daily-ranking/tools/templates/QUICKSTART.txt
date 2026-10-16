@@ -22,26 +22,41 @@
   * macOS / Linux：包内运行时是 Windows 版，需自行安装 Node 20+ 后执行 sh START_MAC_LINUX.sh
 
 三、想自己更新（可选）
-  双击  UPDATE_LINKS.cmd  即可，它会：
-    1) 抓取当天 8 个平台的榜前五（源端在北京时间晚上才发布当日榜，白天跑会提示"今天还没有数据"）
-    2) 自动为新上榜的作品补齐原片观看入口（核对作品身份与首集页；核不过的一律留空）
-    3) 完成后回到浏览器刷新即可看到最新榜单与入口
+  A. 手动更新一次：双击  UPDATE_LINKS.cmd
+     - 抓取当天 8 个平台的榜前五（源端在北京时间晚上才发布当日榜，白天跑会提示"今天还没有数据"，不会破坏已有数据）
+     - 自动为新上榜的作品补齐原片观看入口（核对作品身份与首集页；核不过的一律留空）
+     - 完成后回到浏览器刷新 http://127.0.0.1:5180 即可看到最新内容
+
+  B. 让它每天都自己更新（装了就不用管）：双击  INSTALL_AUTO_UPDATE.cmd
+     - 会注册一个 Windows 计划任务，默认每天 22:30 自动执行上面那套更新
+     - 换时间：在该文件上右键→编辑，把 22:30 改成你想要的时间；或命令行：
+         INSTALL_AUTO_UPDATE.cmd 21:30
+     - 运行日志：data\logs\update-日期.log
+     - 取消：双击  UNINSTALL_AUTO_UPDATE.cmd
+     - 安装后请勿移动或改名本文件夹
+
+  C. 想让网站也随开机自动运行（可选）：双击  INSTALL_AUTOSTART_SITE.cmd
+     - 登录后网站自动在后台跑，直接打开 http://127.0.0.1:5180 即可
+
   说明与边界：
-    * 需要联网；过程约 1-3 分钟；期间不要重复双击
+    * 更新需要联网；只读各平台的公开页面/公开接口，不需要注册或账号
     * 新上榜但没通过身份核对的作品会显示"待核"并保持空白（不猜、不补）
     * TikTok 榜没有可公开核实的来源，始终留空
-    * 更新只写本机的 data 目录，不影响别人；也不需要注册或账号
+    * 更新只写本机的 data 目录，不影响别人
 
 四、这个包里有什么
-  START_HERE.cmd          启动入口（双击它）
-  UPDATE_LINKS.cmd        更新数据与原片入口（可选，双击它）
-  runtime\node.exe        内置 Node 运行时（免安装前置）
-  data\dramapulse.sqlite  数据（8 平台前五名，含已核实的原片入口）
-  local-dist\             网页文件
-  app\ scripts\ tools\    程序与更新工具
-  VERSION.json            版本与文件校验值
+  START_HERE.cmd            启动入口（双击它）
+  UPDATE_LINKS.cmd          手动更新一次
+  INSTALL_AUTO_UPDATE.cmd   安装每日自动更新（可选）
+  UNINSTALL_AUTO_UPDATE.cmd 取消每日自动更新
+  INSTALL_AUTOSTART_SITE.cmd 登录自动启动网站（可选）
+  runtime\node.exe          内置 Node 运行时（免安装前置）
+  data\dramapulse.sqlite    数据（各平台前五名，含已核实的原片入口）
+  local-dist\               网页文件
+  app\ scripts\ tools\      程序与更新工具
+  VERSION.json              版本与文件校验值
 
 五、说明
-  * 自动采集默认关闭：本程序不会在后台自动联网抓取；只有你主动双击 UPDATE_LINKS.cmd 才会去读公开页面
-  * 不含任何账号 / 令牌 / 凭据；网站未对外发布（只监听本机）
+  * 默认不联网：除非你双击更新，或自己安装了自动更新任务，否则程序不会主动访问网络
+  * 不含任何账号 / 令牌 / 凭据；网站只监听本机（127.0.0.1），未对外发布
   * 观看入口指向平台官方剧集页（首集直达）
