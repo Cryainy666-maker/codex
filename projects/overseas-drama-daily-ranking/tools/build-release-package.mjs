@@ -40,6 +40,11 @@ for (const rel of closure) {
   fs.copyFileSync(path.join(SRC, rel), dst);
 }
 fs.cpSync(path.join(SRC, 'local-dist'), path.join(OUT, 'local-dist'), { recursive: true });
+// 2.5) 自助更新所需文件：链接核验 CLI + 更新入口
+fs.copyFileSync(path.join(SRC, 'scripts', 'manju-links.mjs'), path.join(OUT, 'scripts', 'manju-links.mjs'));
+fs.mkdirSync(path.join(OUT, 'tools'), { recursive: true });
+fs.copyFileSync(path.join(ROOT, 'tools', 'update-data-and-links.mjs'), path.join(OUT, 'tools', 'update-data-and-links.mjs'));
+
 fs.mkdirSync(path.join(OUT, 'data'), { recursive: true });
 // 先做一次一致性 checkpoint，让发布库成为单文件（不含 -wal/-shm 残留）
 const staged = path.join(ROOT, '发布版', '_stage.sqlite');
@@ -84,6 +89,24 @@ fs.writeFileSync(path.join(OUT, 'runtime', 'NOTICE.txt'), [
 
 // 3) 启动脚本
 // 3) 启动脚本：START_HERE.cmd 为唯一入口（双击即用，自动开浏览器）
+fs.writeFileSync(path.join(OUT, 'UPDATE_LINKS.cmd'), [
+  '@echo off',
+  'chcp 65001 >nul',
+  'cd /d "%~dp0"',
+  'set DRAMAPULSE_PORT=5180',
+  'set DRAMAPULSE_DATA_DIR=%~dp0data',
+  'set "NODEEXE=%~dp0runtime\\node.exe"',
+  'if exist "%NODEEXE%" goto run',
+  'set "NODEEXE=node"',
+  'where node >nul 2>nul || (echo [错误] 未找到运行时，请重新解压 & pause & exit /b 1)',
+  ':run',
+  'echo 正在更新榜单数据并补齐原片入口，过程约 1-3 分钟，请勿关闭窗口...',
+  '"%NODEEXE%" tools\\update-data-and-links.mjs',
+  'echo.',
+  'echo 完成后回到浏览器刷新 http://127.0.0.1:5180 即可看到最新内容。',
+  'pause',
+  ''
+].join('\r\n'), 'utf8');
 const winLauncher = [
   '@echo off',
   'chcp 65001 >nul',

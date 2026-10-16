@@ -22,6 +22,7 @@ macOS / Linux：本包内置的是 Windows x64 运行时；请自行安装 Node.
 | 目录/文件 | 说明 |
 |---|---|
 | START_HERE.cmd | **启动入口，双击这个**（等价文件：START_WINDOWS.cmd） |
+| UPDATE_LINKS.cmd | **更新入口（可选）**：抓当天榜前五 + 自动补齐新作品原片入口；源端晚上才发布当日榜 |
 | 如何打开网站_先看我.txt | 中文图文步骤 + 故障处理 |
 | runtime/ | 内置 Node.js {{NODE_VER}} 便携运行时（Windows x64）+ 许可与来源说明 |
 | data/dramapulse.sqlite | 冻结数据：8 平台 2026-10-15 前 5 名（40 条）+ DramaBox 2026-10-14 前 5 名；其中 40 条已接入原片观看入口 |
