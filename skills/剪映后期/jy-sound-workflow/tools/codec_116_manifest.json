@@ -1,0 +1,161 @@
+{
+  "files": {
+    "audioeffect.dll": {
+      "sha256": "85f0781343b8b97d6b108bf0a84301b208cf3e99e6722ab0b8861f5ae347ffd2",
+      "size": 14006808
+    },
+    "avcodec-61.dll": {
+      "sha256": "4fb9cee7a2b9c96975e0e228dcd1c6537067bf0b4eace3512935bb7648f1fa87",
+      "size": 19721752
+    },
+    "avdevice-61.dll": {
+      "sha256": "456b8c97002991fe5eed259b5c4aa5cc0e6e3f477e4dc1c9a30fe36c819f0f8d",
+      "size": 177176
+    },
+    "avfilter-10.dll": {
+      "sha256": "114ae4772fc116e13ff9328c3e56af8dcf92b1ab67c39831712f54e7c0e77d0c",
+      "size": 5626904
+    },
+    "avformat-61.dll": {
+      "sha256": "8333237d91efa837de81b95983093b555f4061722f6e47a6648a557024160df5",
+      "size": 3366936
+    },
+    "avutil-59.dll": {
+      "sha256": "d540cc8b0bb6bb88d9e56f21df6266f6b3f89df947d5f21ba4ae65b721c087f4",
+      "size": 1449496
+    },
+    "brotlicommon.dll": {
+      "sha256": "32d9c8cea65a7b438d6973a33d47487286237ba4f46a91690ad9a0212b5c88b5",
+      "size": 157208
+    },
+    "brotlienc.dll": {
+      "sha256": "9c955e2a62a8dba2b0cd156547d892e11330157a051ad606b932717681cce689",
+      "size": 689176
+    },
+    "bytevc1_dec.dll": {
+      "sha256": "1de34c1d3b697cff395992fde8fab108b7395d7b8b3a792cda60973b49ab7652",
+      "size": 948248
+    },
+    "cccreator.dll": {
+      "sha256": "6446a467249f9d85b2027f920b4dd8bf366b38ca7c79fc5210b052130021c728",
+      "size": 158499608
+    },
+    "clipflow_sdk.dll": {
+      "sha256": "647db5c48c8b23309aed80422a4ed0e24df7f356f8d2e94d11eb842f9d9903fd",
+      "size": 3352600
+    },
+    "concrt140.dll": {
+      "sha256": "9cf4daab4be31421f958b0c7f93b3c42ff116debc55d5aa0a390c71eaaf225c4",
+      "size": 316440
+    },
+    "d3dcompiler_47.dll": {
+      "sha256": "c2d6ca31cc46ec60218eb6fa09fa97b164de248eff86ce1a8b13e712f8561caa",
+      "size": 4486168
+    },
+    "dav1d.dll": {
+      "sha256": "339c2889d93f5d7482281a441bb53f6cd6ed23f4c43149c42b77ac97c9fd3cbf",
+      "size": 1031704
+    },
+    "dbghelp.dll": {
+      "sha256": "c07b883a46d2987c72af06d550fb498c91dab216084fa8d12345d38988c28c54",
+      "size": 1916440
+    },
+    "fastcv.dll": {
+      "sha256": "649433be1ad5e0777c0e348fe7e39686ea2a981b6edaceeefb4da0d6dda7ab1b",
+      "size": 699928
+    },
+    "ffmpeg.dll": {
+      "sha256": "010c2a0de9290d48c1a84fb7b00261a156ea300748fb38f91b9fcc81df9c6f85",
+      "size": 469528
+    },
+    "jazz.dll": {
+      "sha256": "2f2e4a7409d821827b91c6f0b73aea271813f94b03742da336f3e2f096395998",
+      "size": 1415192
+    },
+    "jxl.dll": {
+      "sha256": "e29dcd30485d13f7b25e7baadb75c40fdba800361a593cafd72734593f1fd7f2",
+      "size": 3261976
+    },
+    "jxl_cms.dll": {
+      "sha256": "f67826712c271cb03043b5f596b53d1f721d59dee3332b86d3f768fc5d82c5ec",
+      "size": 159768
+    },
+    "jxl_threads.dll": {
+      "sha256": "6d71cef096bc7c2e394410aa10d78a553138237c048634988dde6bab013a80af",
+      "size": 42520
+    },
+    "lcms2.dll": {
+      "sha256": "7a69264df770d042abf6b66379231015c10d86f8f65d8962797d797eccce9c50",
+      "size": 584728
+    },
+    "lens.dll": {
+      "sha256": "67d2417672b1195d8fabb71ed6737911ca71f65cabd9b947dcf817e85770f157",
+      "size": 88471832
+    },
+    "libmp3lame-0.dll": {
+      "sha256": "9ce26bcd3aa1c99131b78059e75adc95f3700a246becf892681c20075645a53a",
+      "size": 598200
+    },
+    "libraw.dll": {
+      "sha256": "cf6947ba6805025995479bbed127209255d57393c754e1ebb4974b1ce5bad14f",
+      "size": 1128472
+    },
+    "libvecrptor.dll": {
+      "sha256": "8a13a67f824b219fbd351e74ff48d59da87094bf38cfc0087aff0d40fd16d83d",
+      "size": 106008
+    },
+    "libvpl.dll": {
+      "sha256": "d8d82eb922554fca4b39bb2cfe8fb3091714e974b8b4c19889cad5a97aebb0f4",
+      "size": 495128
+    },
+    "msvcp140.dll": {
+      "sha256": "bc295ce005537d71ab6f14ca4bd57dca85f3d01e6b1bed644e9448a73b3298f8",
+      "size": 549912
+    },
+    "msvcp140_codecvt_ids.dll": {
+      "sha256": "973018cc5276238f72c42a0584c01215c8bb405b9c6e5f5a7a9ecd662ffea5f1",
+      "size": 24088
+    },
+    "msvcrt.dll": {
+      "sha256": "ffc4162e7e688b5718784e1fb5a7aa08fd00d851552bb7024ccbb75330a76c20",
+      "size": 773656
+    },
+    "pthreadvc2.dll": {
+      "sha256": "701262e5ec14f97622be99010f2bf8b0abba4b186355195392d5f9581a54d7fd",
+      "size": 97304
+    },
+    "sscronet.dll": {
+      "sha256": "5dc12f00f6bb8e8c176448d42357e9c3f4a7a3827c4b36d3c199ad88b2529269",
+      "size": 9341208
+    },
+    "svtav1enc.dll": {
+      "sha256": "be52795a27c9312a714e99d2a1fd217c65a35c41b03341c7d4d6696c65083865",
+      "size": 7440920
+    },
+    "swresample-5.dll": {
+      "sha256": "34c9a2679d6be16e21184b1c07834c39e27c6d15f22f1916a4e22a9752af9dbf",
+      "size": 200728
+    },
+    "swscale-8.dll": {
+      "sha256": "8fb1604c2ca48f5deacc8fef9835c39b408444a66d7264b8fe6f7ca9c11d28d4",
+      "size": 854552
+    },
+    "ttheif_dec.dll": {
+      "sha256": "7980eacad369370b5e039a7df91cce97010e8e20720ed83078a0581d78d6490a",
+      "size": 1308696
+    },
+    "vcruntime140.dll": {
+      "sha256": "2408c1b7d98e673380dc50b050666cc9e83305540520807f22a73508bfc79b53",
+      "size": 116760
+    },
+    "vcruntime140_1.dll": {
+      "sha256": "9659e7cc64481a3b7207cd5e05fbe76a10900073b4b40059030c0592659a5735",
+      "size": 42008
+    },
+    "videoeditor.dll": {
+      "sha256": "8cfcbb612ccd946df974428977b1902736c1de0ae561e20c26cbd4ea86099cb1",
+      "size": 72547608
+    }
+  },
+  "version": "11.6.0.14552"
+}

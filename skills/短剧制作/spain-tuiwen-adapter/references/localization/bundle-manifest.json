@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "package_name": "neutral-spanish-localization",
+  "version": "1.4.0",
+  "entrypoint": "SKILL.md",
+  "skill_entrypoint": "SKILL.md",
+  "files": [
+    {
+      "path": "references/concepts.md",
+      "sha256": "3bd2110a234895b8f9a5da0704d4dab963d51ac5dccc1ca939ad78176414b16c",
+      "bytes": 6181
+    },
+    {
+      "path": "references/language.md",
+      "sha256": "0853b8aebdc6d225c69425712197e673456a255499e525296f4b57d3db917c1c",
+      "bytes": 4897
+    },
+    {
+      "path": "references/markets.md",
+      "sha256": "d9bcc48819986a4a439b1a3cf5a7da91118e6d7919936dbfc9b7f7a56fdce1fd",
+      "bytes": 3139
+    },
+    {
+      "path": "references/regions.md",
+      "sha256": "f7c374d32ea8bfc7030522a13e779487bba67e46170e2a5db4e95a1956f0058f",
+      "bytes": 6393
+    },
+    {
+      "path": "references/workflow.md",
+      "sha256": "cd9d624897deb0c129130ffc6b27936f910870923fc0858a8e53b7cbaab4ea27",
+      "bytes": 5324
+    },
+    {
+      "path": "scripts/check_localization.py",
+      "sha256": "169744c3a855934eb23853085faef2833073caaec8d37884034556f9c4ec4718",
+      "bytes": 70101
+    },
+    {
+      "path": "scripts/test_localization.py",
+      "sha256": "43370939fb2c47b0ea23dfbbbe9fc034183de831fef16c41d47fa3390f8d28dc",
+      "bytes": 11288
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "618a1efd890777decab1f3c1415b6423ef3fc05219a12c140901d3377524c9da",
+      "bytes": 3802
+    },
+    {
+      "path": "templates/plan-example.json",
+      "sha256": "0c39f3a53168cdd78734515fc99ba1bc1aafaa4474eaa61bfd15d663ffa82264",
+      "bytes": 1744
+    },
+    {
+      "path": "templates/project-profile.json",
+      "sha256": "0d448787d5a84a068594b91e96fe284058474c4879594733f993292d16697b23",
+      "bytes": 932
+    },
+    {
+      "path": "references/sources.json",
+      "sha256": "66a1d03fb5c7e6c8c88f25c584518c19b45f75a50225801e8ed1ed9af4b7ae05",
+      "bytes": 70742
+    }
+  ],
+  "note": "Local 1.4 method; the legacy 1.0 research library is retained separately and is not current or default evidence.",
+  "distribution_profile": "local-with-historical-reference/1",
+  "local_only": [
+    {
+      "path": "references/sources.json",
+      "sha256": "66a1d03fb5c7e6c8c88f25c584518c19b45f75a50225801e8ed1ed9af4b7ae05",
+      "reason": "Legacy 1.0 local research library; historical, not 1.4 research and not read by default."
+    }
+  ],
+  "local_profile_note": "Current 1.4 method; retained legacy 1.0 data is separate and non-default."
+}

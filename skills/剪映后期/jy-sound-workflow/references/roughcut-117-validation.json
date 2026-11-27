@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-27",
+  "scope": "Source-bound 1x roughcut of native registered copies only",
+  "editor_version": "11.7.0.14639",
+  "codec_version": "11.6.0.14552",
+  "codec_components": 39,
+  "editor_or_codec_modified": false,
+  "source_drafts_modified": false,
+  "test_video": {
+    "fps": "60",
+    "before_duration_us": 6000000,
+    "after_duration_us": 4000000,
+    "source_windows_us": [
+      [
+        0,
+        2000000
+      ],
+      [
+        4000000,
+        6000000
+      ]
+    ],
+    "video_segments": 2,
+    "independent_audio_segments": 2,
+    "plain_text_segments": 1,
+    "text_duration_us": 1016666
+  },
+  "background_commit": "BACKGROUND_ROUGHCUT_COPY_READBACK_PASS",
+  "after_native_save": "NATIVE_SAVED_PROJECTION_PASS",
+  "native_gui": {
+    "source": "Observed Windows MCP native editor and home screenshots during the final 2026-10-27 v2 copy test.",
+    "open_after_background_write": true,
+    "save_return_home": true,
+    "reopen_after_save": true,
+    "save_return_home_again": true,
+    "red_first_and_blue_second_preview": true,
+    "editable_video_audio_and_text_tracks_visible": true,
+    "note": "GUI observations are separate from verifier, which deliberately does not assert GUI or hearing."
+  },
+  "sound_handoff": "HANDOFF_READY_NOT_MEDIA_APPROVAL",
+  "handoff_schema": 2,
+  "saved_mirrors": [
+    {
+      "relative_path": "Timelines\\57E809C1-2175-4bf8-BE52-7767CE7FD345\\draft_content.json",
+      "sha256": "dd97277c4e995a749c7f35c438829dace1e59c2aba5bf987b39b8d038760300b"
+    },
+    {
+      "relative_path": "Timelines\\57E809C1-2175-4bf8-BE52-7767CE7FD345\\template-2.tmp",
+      "sha256": "dd97277c4e995a749c7f35c438829dace1e59c2aba5bf987b39b8d038760300b"
+    },
+    {
+      "relative_path": "draft_content.json",
+      "sha256": "dd97277c4e995a749c7f35c438829dace1e59c2aba5bf987b39b8d038760300b"
+    },
+    {
+      "relative_path": "template-2.tmp",
+      "sha256": "dd97277c4e995a749c7f35c438829dace1e59c2aba5bf987b39b8d038760300b"
+    }
+  ],
+  "protected_roots": 6,
+  "protected_files": 287,
+  "protected_status": "ALL_PROTECTED_DRAFTS_UNCHANGED",
+  "fixed_tests": {
+    "unified_and_backend": 432,
+    "new_roughcut_regressions_included": 68,
+    "roughcut_existing": 22,
+    "library": 41,
+    "total": 495,
+    "failures": 0,
+    "skips": 0
+  },
+  "readonly_export_identity_refresh": "PASS_FIXED_SYNTHETIC_TEST_AND_REAL_SAVED_METADATA_HANDOFF_CONTRACT",
+  "native_writer_functions_after_export_fix": "AST_IDENTICAL_TO_NATIVE_SAVE_REOPEN_TEST",
+  "source_hashes": {
+    "01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\native_roughcut.py": "30809a8a74c82d14368111bd26176838c341c6a6a2e3253a5f22afe7094cd8b2",
+    "01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\transaction.py": "693348c681ab6719ca8b2f4c6e10e885b035dee5e5ac3356296ff48279c2c3b9",
+    "01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\picture_contract.py": "24f6bbe8b08007ea58ca1d0065e3aac7ca0f53f959a1f4e73a3fa70271066833",
+    "tests\\test_native_roughcut.py": "b25cd153a35d8940ed8ee9e848f18fc4780822b785d2ecd278274a03f8517051"
+  },
+  "pre_test_package_manifest_sha256": "52322576e219179a5cffe8805f4c121d2bdb1406927cd6d8bf4f737f11ab8703",
+  "other_machine_11_7_0_14627": "NOT_RUN_REQUIRES_LOCAL_COPY_TEST",
+  "actual_listening": "NOT_RUN",
+  "unsupported": [
+    "retime/reverse",
+    "multiple video tracks",
+    "compound clips",
+    "active keyframes/animations/fades/beats",
+    "partially cut text",
+    "new or rewritten subtitles"
+  ],
+  "sound_library_in_bundle": false,
+  "drafts_or_media_in_bundle": false,
+  "jianying_dll_in_bundle": false
+}

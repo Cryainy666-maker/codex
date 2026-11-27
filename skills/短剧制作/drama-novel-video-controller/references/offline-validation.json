@@ -1,0 +1,5 @@
+{
+  "status": "NOT_MIGRATED",
+  "synthetic_only": true,
+  "reason": "Historical machine-specific evidence is not portable. Run the doctor offline_test_command locally; a test run does not establish production acceptance."
+}

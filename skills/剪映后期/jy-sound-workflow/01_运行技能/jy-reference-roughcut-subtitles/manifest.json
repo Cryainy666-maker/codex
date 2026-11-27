@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "name": "jy-reference-roughcut-subtitles",
+  "entry": "scripts/sound_handoff.py",
+  "native_or_media_quality_verified_by_program": false,
+  "production_draft_write_in_this_update": false,
+  "version": "1.2.1-narrative",
+  "files_sha256": {
+    "SKILL.md": "9c4cda7687ece465ed786cc7b37c42310f7e657677a50ec24ddd56c048bf699b",
+    "agents/openai.yaml": "1263e1687e154766f2b5cc6cff1da673c022d9958fd7901e82390356b0645f13",
+    "references/narration-mouth-review.md": "37d5c9c76860b17cf5b4c3fdc64e3dc776033eb80d1d4f857ea8d654c5a72a62",
+    "references/native-write.md": "a759fd9898048732b89ea0948416e607f9948dd46019be9b67e5f117b362381d",
+    "references/sound-handoff.md": "f2c8ea8a7e5a3aed550a1f357c3660b9d07c7359e496c2105839e232ffe69669",
+    "references/two-line-profile.example.json": "c4dfdbf5971a16041aa3615772e7e3d1a88a8e1c2d1a7a556652e3434dbefad9",
+    "references/usage.md": "3305b1973f293bd5056efc79a5a163264e6ded4b9f336819fbdf5c4da8c3cef2",
+    "scripts/captions.py": "b200747425e38ee894647832d783fe92e39f627cf32057cc94d2f47ed059b8c4",
+    "scripts/edl.py": "696f4651daaa0ef267724e7896b671852fadf6e2631d7a83fbe531c33bf48771",
+    "scripts/native_captions.py": "5fa2a13794367d2cf64885aa94486a905ba552cd69400f984bc99aad60f39805",
+    "scripts/native_roughcut.py": "30809a8a74c82d14368111bd26176838c341c6a6a2e3253a5f22afe7094cd8b2",
+    "scripts/picture_contract.py": "24f6bbe8b08007ea58ca1d0065e3aac7ca0f53f959a1f4e73a3fa70271066833",
+    "scripts/preflight.py": "b48e524823e10dcd77c6b2d355828c9da0a6cdd15a100ca22dd95799d6739649",
+    "scripts/sound_handoff.py": "0ea35d48fc7bc975a651f4ec1b0cca63217c2be5ef88d6a98f807d9976212684",
+    "scripts/transaction.py": "693348c681ab6719ca8b2f4c6e10e885b035dee5e5ac3356296ff48279c2c3b9",
+    "tests/test_native_rounding.py": "08524d5b5ff8c98d917ebcfcfddd46915122f25df210ee3dc1fc0239ed65a188",
+    "tests/test_sound_handoff.py": "52f07de2a51fc38fa336c651286f5fb76a1dd6adc9f4524a2f0b4bd04fbdbc69"
+  },
+  "workflow_role": "roughcut_module",
+  "primary_entry_skill": "jy-sound-workflow",
+  "share_copy": true,
+  "status": "SOURCE_BOUND_BACKGROUND_COPY_ONLY"
+}

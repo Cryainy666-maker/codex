@@ -1,0 +1,12 @@
+{
+  "kind": "metadata_seed_import",
+  "created_date": "2026-10-21",
+  "source_sha256": "293a1aa7ce5abc9ffb5cf2c3ab758df1bf1ada278951d64122777a8f023514d0",
+  "source_observed_date": "2026-10-21",
+  "imported_fields": "Library track metadata and pool membership/conditions only; no timeline copied",
+  "new_current_snapshot_sha256": "b40e93dfe3f31a235e6891a4e8237ca8389da421790f9136cc23b5efc75a602b",
+  "library_usage_requires_source_project_files": false,
+  "actual_audio_audition_pass_count": 0,
+  "source_record_hash_encoding": "sha256(json.dumps(original_track, ensure_ascii=False, sort_keys=True).encode(utf-8))",
+  "share_provenance_note": "保留原始记录哈希和采集日期；来源项目名称、路径与项目产物不随包分享。数据未重新试听或核许可。"
+}

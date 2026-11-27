@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "profile": "local-only/1",
+  "note": "Existing user-adopted originals; not included in portable distribution.",
+  "local_only": [
+    {
+      "path": "references/user-constraints/source.json",
+      "sha256": "b1fb534d5767c8ada0e2dabf3cc44717adf1f392b79b9ad0669bb66ab6005bac",
+      "bytes": 375
+    },
+    {
+      "path": "references/user-constraints/小语种推文制作.docx",
+      "sha256": "34766bb27bc6920f3ad4f03dadaa43bfc52d9862cb60de7986f278832c9a1631",
+      "bytes": 5945
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "version": "1.8.6-narrative",
+  "baseline_version": "1.8.5-bgm-scope",
+  "status": "AUTOMATED_AND_INDEPENDENT_REVIEW_PASS",
+  "scope": "Approved narrative/editor judgment and targeted feedback; no new runtime or handoff schema",
+  "test_runs": [
+    {
+      "suite": "tests/test_bgm_only_scope.py",
+      "count": 27,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests/test_unified_entry.py",
+      "count": 92,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests/test_scoped_regressions.py",
+      "count": 81,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests/test_bgm_flow_contract.py",
+      "count": 17,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests/test_picture_handoff.py",
+      "count": 44,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests/test_artlist_qualification.py",
+      "count": 6,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests/test_portability.py",
+      "count": 9,
+      "status": "PASS"
+    },
+    {
+      "suite": "02_自建执行技能/bgm-emotion-library/tests/test_library.py",
+      "count": 41,
+      "status": "PASS"
+    }
+  ],
+  "runtime_code_and_schema_unchanged": true,
+  "real_draft_access": false,
+  "real_sfx_library_read": false,
+  "sfx_library_included": false,
+  "media_quality_verified": false,
+  "forward_evidence_level": "Synthetic instruction decisions, not actual media viewing/listening or native saving.",
+  "limitations": [
+    "No real footage, audio or native save/reopen tested.",
+    "Underlying research source files were not read or reverified; guidance is an approved editing application."
+  ],
+  "test_execution_count": 317,
+  "package_unchanged_by_tests": true,
+  "test_temp_empty": true,
+  "independent_review": {
+    "status": "PASS",
+    "reviewer": "narrative_update_partner",
+    "method": "Independent realistic decisions from six fictional raw requests; parent compared each against criteria frozen before results.",
+    "cases": [
+      {
+        "id": "C1",
+        "status": "PASS",
+        "observed": "Uses actual R2 after information arrives while dialogue continues; rejects unrelated earlier R1 and retains completed key transfer.",
+        "decision_status": "PLAN_READY_FROM_SYNTHETIC_FACTS"
+      },
+      {
+        "id": "C2",
+        "status": "PASS",
+        "observed": "Does not force a separate safe shot when narration already communicates required information.",
+        "decision_status": "NO_REQUIRED_CORE_ASSET_GAP_IDENTIFIED"
+      },
+      {
+        "id": "C3",
+        "status": "PASS",
+        "observed": "BGM-only stays in scope and reports picture causality without modifying it or requesting SFX library.",
+        "decision_status": "BGM_ONLY_PLAN_AND_DIRECTED_PICTURE_FEEDBACK"
+      },
+      {
+        "id": "C4",
+        "status": "PASS",
+        "observed": "Reports local hook and unverified adjacent payoff; does not search outside allowed material.",
+        "decision_status": "LOCAL_HOOK_IDENTIFIED_CONTINUATION_UNVERIFIED"
+      },
+      {
+        "id": "C5",
+        "status": "PASS",
+        "observed": "Keeps audible BGM, avoids duplicate existing sounds and retains full_sound checks.",
+        "decision_status": "CONTINUOUS_AUDIBLE_BGM_DESIGN"
+      },
+      {
+        "id": "C6",
+        "status": "PASS",
+        "observed": "Distinguishes picture authorization from unverified effect capability and does not write unsupported effects.",
+        "decision_status": "VISUAL_EFFECT_IMPLEMENTATION_BLOCKED_ADVICE_AVAILABLE"
+      }
+    ],
+    "candidate_source_sha256": {
+      "SKILL.md": "914e771ec2658f3de839fa827806b6586f75ddc5d955545436233f27eb3d0fb6",
+      "01_运行技能/jy-reference-roughcut-subtitles/SKILL.md": "9c4cda7687ece465ed786cc7b37c42310f7e657677a50ec24ddd56c048bf699b",
+      "references/bgm-candidate-package.md": "1bd62cb4f5c42a2beadd43ba780d5acec31124b5227df2c73308d9b72d1b1115",
+      "references/picture-handoff.md": "c765711484f870dba2708ea7ecba1820660d2cf153f939f242bc411428dc6b70",
+      "references/unified-entry.md": "e37ccc2c9b129d64a73cbe0cb254248dcc6529badff1a7b14147907c6e7060f5"
+    },
+    "raw_decision_report_sha256": "9c0647c735e178a1a1e0c5431c08b5286b1de3ac3bdcf30edeea4633c5666aea",
+    "evidence_level": "Fictional text decision review; no actual media, runtime or native editor execution.",
+    "parent_and_partner_agree": true,
+    "remaining_instruction_blockers": [],
+    "proposal_review": {
+      "status": "PASS",
+      "sha256": "d314cb409eab9bc36d536c94a3dec642026a9d2a61fe6697c4a15c16282f5762",
+      "observed": "Parent and independent partner reopened approved revised document; no extra authorization, fixed pace, parallel table or rule conflict."
+    }
+  }
+}

@@ -1,0 +1,838 @@
+{
+  "size": {
+    "extreme_wide": {
+      "label": "大远景",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "景别与观察关系",
+      "condition": "项目允许并确需交代大尺度空间。"
+    },
+    "wide": {
+      "label": "远景",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "景别与观察关系",
+      "condition": "关键人物仍可辨，空间关系承担叙事。"
+    },
+    "full": {
+      "label": "全景",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "景别与观察关系",
+      "condition": "完整身体与必要环境均容纳在框内。"
+    },
+    "medium_full": {
+      "label": "中全景",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "景别与观察关系",
+      "condition": "重要身体行动及人物相对位置可读。"
+    },
+    "medium": {
+      "label": "中景",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "景别与观察关系",
+      "condition": "上半身、手物或人物关系符合可见需求。"
+    },
+    "medium_close": {
+      "label": "中近景",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "景别与观察关系",
+      "condition": "相应表情及必要手物均能拍到。"
+    },
+    "close_up": {
+      "label": "近景",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "景别与观察关系",
+      "condition": "脸部、手或具体对象的细节承担信息。"
+    },
+    "detail": {
+      "label": "特写",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "景别与观察关系",
+      "condition": "局部有实际信息作用，保留必要联系。"
+    },
+    "extreme_detail": {
+      "label": "大特写",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "景别与观察关系",
+      "condition": "关键细节可辨且不会误认主体。"
+    }
+  },
+  "composition": {
+    "centered": {
+      "label": "居中构图",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "构图",
+      "condition": "中心对象承担主信息，关键动作仍可见。"
+    },
+    "rule_of_thirds": {
+      "label": "三分构图",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "构图",
+      "condition": "说明主体与目标、视线留白或环境的真实位置。"
+    },
+    "symmetrical": {
+      "label": "对称构图",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "构图",
+      "condition": "实际环境或对象具备对称轴。"
+    },
+    "frame_within_frame": {
+      "label": "框中框",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "构图",
+      "condition": "利用已存在的门窗或框体，引导注意。"
+    },
+    "leading_lines": {
+      "label": "引导线构图",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "构图",
+      "condition": "使用本景真实线条，线的落点服务叙事。"
+    },
+    "foreground_occlusion": {
+      "label": "前景遮挡",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "构图",
+      "condition": "交代前景来自哪里、遮住什么和仍可看清的内容。"
+    },
+    "negative_space": {
+      "label": "负空间",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "构图",
+      "condition": "空白服务观看目的并保留必要信息。"
+    },
+    "diagonal": {
+      "label": "对角线构图",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "构图",
+      "condition": "主体或实际环境可以形成明确对角线。"
+    },
+    "lead_room": {
+      "label": "视线留白",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "构图",
+      "condition": "给实际目光或移动方向留空间。"
+    },
+    "headroom": {
+      "label": "头顶留白",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "构图",
+      "condition": "头顶位置与当前景别、构图目的相符。"
+    }
+  },
+  "view": {
+    "third_person": {
+      "label": "客观视角",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "机位高度、角度与视点",
+      "condition": "外部摄影位置与取景能交代需要看到的内容。"
+    },
+    "over_shoulder": {
+      "label": "过肩视角",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "机位高度、角度与视点",
+      "condition": "明确前景人物、哪侧肩部和越过肩部所看的目标。"
+    },
+    "over_waist": {
+      "label": "过腰视角",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "机位高度、角度与视点",
+      "condition": "明确前景人物及实际腰侧、越过后的目标。"
+    },
+    "over_hip": {
+      "label": "过胯视角",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "机位高度、角度与视点",
+      "condition": "明确前景人物及实际胯侧、越过后的目标。"
+    },
+    "pov": {
+      "label": "主观视角",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "主观视角的判断与写法",
+      "condition": "明确观察者及当时的眼位、可见目标与实际视线。"
+    }
+  },
+  "angle": {
+    "top_down": {
+      "label": "鸟瞰／顶视",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "机位高度、角度与视点",
+      "condition": "机位可达，近垂直向下，必要形体与动作仍可辨。"
+    },
+    "high_angle": {
+      "label": "高位俯拍",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "机位高度、角度与视点",
+      "condition": "根据本场实际人物状态与地形确定较高机位和向下拍向。"
+    },
+    "eye_level": {
+      "label": "平视",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "机位高度、角度与视点",
+      "condition": "机位接近所选主体此时实际眼位。"
+    },
+    "low_angle": {
+      "label": "低位仰拍",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "机位高度、角度与视点",
+      "condition": "真实机位较低且拍向向上，关键动作仍在框内。"
+    },
+    "ground_level": {
+      "label": "贴地",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "机位高度、角度与视点",
+      "condition": "机位实在近地处，优先保留观看所需的脚步、地面及物体关系。"
+    },
+    "worms_eye": {
+      "label": "虫视",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "机位高度、角度与视点",
+      "condition": "接近地面且明显向上，实际路径与遮挡成立。"
+    },
+    "dutch": {
+      "label": "荷兰角",
+      "column": "镜头",
+      "file": "references/camera-parameters.md",
+      "section": "构图",
+      "condition": "画幅在镜内保持倾斜，实际滚转进入运镜。"
+    }
+  },
+  "motion": {
+    "fixed": {
+      "label": "固定机位",
+      "column": "运镜",
+      "file": "references/camera-library.md",
+      "section": "C14",
+      "condition": "机身固定，真实光学变化单独写。"
+    },
+    "dolly_in": {
+      "label": "推轨前进",
+      "column": "运镜",
+      "file": "references/camera-library.md",
+      "section": "C04",
+      "condition": "机身沿真实方向推进并在目标处落幅。"
+    },
+    "dolly_out": {
+      "label": "拉远后退",
+      "column": "运镜",
+      "file": "references/camera-library.md",
+      "section": "C05",
+      "condition": "机身沿可达路径拉远，实际揭示范围清楚。"
+    },
+    "truck": {
+      "label": "横移",
+      "column": "运镜",
+      "file": "references/camera-library.md",
+      "section": "C06",
+      "condition": "机身真实侧向平移，前景与目标关系可执行。"
+    },
+    "pan": {
+      "label": "摇镜",
+      "column": "运镜",
+      "file": "references/camera-library.md",
+      "section": "C07",
+      "condition": "机身位置固定，拍向水平转动。"
+    },
+    "tilt": {
+      "label": "俯仰",
+      "column": "运镜",
+      "file": "references/camera-library.md",
+      "section": "C08",
+      "condition": "机身位置固定，拍向上下转动。"
+    },
+    "pedestal": {
+      "label": "升降",
+      "column": "运镜",
+      "file": "references/camera-library.md",
+      "section": "C02",
+      "condition": "机身高度真实改变并有可达空间。"
+    },
+    "track": {
+      "label": "跟拍",
+      "column": "运镜",
+      "file": "references/camera-library.md",
+      "section": "C01",
+      "condition": "明确被跟主体、相对位置和实际路径。"
+    },
+    "orbit": {
+      "label": "环绕",
+      "column": "运镜",
+      "file": "references/camera-library.md",
+      "section": "C10",
+      "condition": "沿人物或场景真实观察轴变化，路径可达。"
+    },
+    "handheld": {
+      "label": "手持晃动",
+      "column": "运镜",
+      "file": "references/camera-library.md",
+      "section": "C11",
+      "condition": "画面实际呈现手持动作，主体与画面信息仍清楚。"
+    },
+    "whip_pan": {
+      "label": "甩镜",
+      "column": "运镜",
+      "file": "references/camera-library.md",
+      "section": "C12",
+      "condition": "急转、短暂模糊与落点都须成立。"
+    },
+    "roll": {
+      "label": "滚转",
+      "column": "运镜",
+      "file": "references/camera-library.md",
+      "section": "C13",
+      "condition": "画幅在本镜绕视轴转动，有方向和落点。"
+    },
+    "continuous_path": {
+      "label": "连续路径跟拍",
+      "column": "运镜",
+      "file": "references/camera-library.md",
+      "section": "高位与连续路径",
+      "condition": "如实交代同一摄影单元的连续机身路径。"
+    },
+    "zoom": {
+      "label": "变焦",
+      "column": "运镜",
+      "file": "references/camera-library.md",
+      "section": "光学",
+      "condition": "核实际焦距变化方向，保留变焦推近或变焦拉远。"
+    },
+    "rack_focus": {
+      "label": "移焦",
+      "column": "运镜",
+      "file": "references/camera-library.md",
+      "section": "C36",
+      "condition": "明确两个不同焦点的先后。"
+    },
+    "dolly_zoom": {
+      "label": "滑动变焦",
+      "column": "运镜",
+      "file": "references/camera-library.md",
+      "section": "C34",
+      "condition": "机身推拉与反向焦距变化结合，合成一个实际效果。"
+    }
+  },
+  "time": {
+    "normal": {
+      "label": "原速",
+      "column": "运镜",
+      "file": "references/camera-parameters.md",
+      "section": "时间呈现与实现边界",
+      "condition": "以现有声画时间为准。"
+    },
+    "slow_motion": {
+      "label": "慢动作",
+      "column": "运镜",
+      "file": "references/camera-parameters.md",
+      "section": "时间呈现与实现边界",
+      "condition": "有明确变慢的动作阶段，原声沿实际声窗。"
+    },
+    "time_lapse": {
+      "label": "延时",
+      "column": "运镜",
+      "file": "references/camera-parameters.md",
+      "section": "时间呈现与实现边界",
+      "condition": "确认真实时间含义，表演与原声关系相容。"
+    },
+    "speed_ramp": {
+      "label": "慢变速",
+      "column": "运镜",
+      "file": "references/camera-parameters.md",
+      "section": "时间呈现与实现边界",
+      "condition": "明确切换速度的实际节点，原声沿原窗。"
+    },
+    "freeze": {
+      "label": "定格",
+      "column": "运镜",
+      "file": "references/camera-parameters.md",
+      "section": "时间呈现与实现边界",
+      "condition": "明确选帧和画面停留点。"
+    },
+    "step_printing": {
+      "label": "抽帧",
+      "column": "运镜",
+      "file": "references/camera-parameters.md",
+      "section": "时间呈现与实现边界",
+      "condition": "明确现有影像的抽帧呈现。"
+    },
+    "speed": {
+      "label": "精确倍速",
+      "column": "运镜",
+      "file": "references/camera-parameters.md",
+      "section": "时间呈现与实现边界",
+      "condition": "倍速属于画面，原声按真实时序。"
+    },
+    "bullet_time": {
+      "label": "子弹时间",
+      "column": "运镜",
+      "file": "references/camera-parameters.md",
+      "section": "时间呈现与实现边界",
+      "condition": "术语直接出现在成品。需要解释时在其后写实际视角与动作阶段，制作方式另核。"
+    }
+  },
+  "transition": {
+    "opening": {
+      "label": "开篇",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "先确定两镜实际关系",
+      "condition": "首镜的可见状态与观看任务已确定。"
+    },
+    "continue": {
+      "label": "连续摄影",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "先确定两镜实际关系",
+      "condition": "确为同一摄影单元，保留实际机身与取景关系。"
+    },
+    "foreground_wipe": {
+      "label": "遮挡转场",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "实际可见实体在切前覆盖所需画幅，切后从相容前景揭开。",
+      "basis": [
+        "visual"
+      ],
+      "priority": "常用"
+    },
+    "whip_pan": {
+      "label": "甩镜转场",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "两端实际急转，画面方向与模糊相容，能落在明确目标。",
+      "basis": [
+        "visual"
+      ]
+    },
+    "slide": {
+      "label": "横移遮挡转场",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "实际横移掠过已有前景，遮满和揭开根据两端审核。",
+      "basis": [
+        "visual"
+      ]
+    },
+    "spin": {
+      "label": "旋转转场",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "根据两端画幅、角度与转势实施，不改变已成立人物状态。",
+      "basis": [
+        "visual"
+      ]
+    },
+    "zoom": {
+      "label": "缩放转场",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "根据真实焦距变化、机身路径或确认的后期效果对齐两端目标。",
+      "basis": [
+        "visual"
+      ]
+    },
+    "handheld_rush": {
+      "label": "手持冲过",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "源动作支持，通路实际可达，主体仍可辨。",
+      "basis": [
+        "visual"
+      ]
+    },
+    "light_sweep": {
+      "label": "光影划过",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "源中实际光源或遮光变化连接两端；闪退后能认出新图像。",
+      "basis": [
+        "visual"
+      ],
+      "priority": "减少使用"
+    },
+    "graphic_match": {
+      "label": "相似物匹配",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "两种实际构图或已有物体形状、色彩或位置构成匹配。",
+      "basis": [
+        "visual"
+      ],
+      "priority": "常用"
+    },
+    "action_match": {
+      "label": "动作匹配",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "两端可见同一个实际动作或有源类比，核手位、阶段与方向。"
+    },
+    "gaze_match": {
+      "label": "视线匹配",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "前镜已有目光及知情，后镜真能看到对象。"
+    },
+    "j_cut": {
+      "label": "J-cut",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "后场真实声音先入，后镜接声音对应画面。"
+    },
+    "l_cut": {
+      "label": "L-cut",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "当前声音在切镜后续，而今镜主体不需要代说。"
+    },
+    "sound_bridge": {
+      "label": "声音桥",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "同一次已选声音确实连续，核声窗与前后两端。"
+    },
+    "cross_dissolve": {
+      "label": "叠化",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "源有时间变化、回忆或叠合用途，两端构图或明暗容许叠合。",
+      "basis": [
+        "visual"
+      ]
+    },
+    "fade": {
+      "label": "淡入淡出",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "实际亮度起收、方向和目标明确。",
+      "basis": [
+        "visual"
+      ]
+    },
+    "jump_cut": {
+      "label": "跳切",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "连续空间内省略已有过程，两端有视觉和因果锚点。"
+    },
+    "object_handoff": {
+      "label": "物体传递",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "同一件道具真实交接，接触、脱手与接稳按阶段连续。"
+    },
+    "frame_wipe": {
+      "label": "框式遮挡转场",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "实际门窗等框体掠过并揭开，遮挡机制来自两端。",
+      "basis": [
+        "visual"
+      ]
+    },
+    "freeze_cut": {
+      "label": "凝视定格",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "明确上一画面的选帧与停留，接当前实际剪接点。",
+      "basis": [
+        "visual"
+      ]
+    },
+    "hard_cut": {
+      "label": "硬切",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "二十一项选型",
+      "condition": "直接交接画面对象或信息，记实际切出、切入和承接依据。"
+    },
+    "contour_mask_wipe": {
+      "label": "轮廓遮罩转场",
+      "column": "转场",
+      "file": "references/transitions.md",
+      "section": "首稿选用顺序",
+      "condition": "用已有移动轮廓逐步揭出另一画面，写明轮廓、移动方向和揭开的目标。",
+      "basis": [
+        "visual"
+      ],
+      "priority": "常用"
+    }
+  },
+  "sfx": {
+    "scene": {
+      "label": "场内音效",
+      "column": "音效",
+      "file": "references/sound-effects.md",
+      "section": "直接写法与栏目",
+      "condition": "来自场景或道具的真实物理声，核触发和入退。"
+    },
+    "cut": {
+      "label": "切镜音效",
+      "column": "音效",
+      "file": "references/sound-effects.md",
+      "section": "直接写法与栏目",
+      "condition": "只为已确定的切点设计，记录实际开始和收声。"
+    },
+    "accent": {
+      "label": "剧情强调",
+      "column": "音效",
+      "file": "references/sound-effects.md",
+      "section": "直接写法与栏目",
+      "condition": "落在真实成立的剧作信息或情绪落点。"
+    },
+    "drum": {
+      "label": "鼓点",
+      "column": "音效",
+      "file": "references/sound-effects.md",
+      "section": "直接写法与栏目",
+      "condition": "实际入点、重拍所对齐的动作及入退皆可回查。"
+    },
+    "sound_bridge": {
+      "label": "声音桥",
+      "column": "音效",
+      "file": "references/sound-effects.md",
+      "section": "J/L-cut、声桥与声源归属",
+      "condition": "同一次现有声响跨镜，保留其原声来源和连续时间。"
+    },
+    "m01": {
+      "label": "突然想到办法、小聪明",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "M01｜突然想到办法、小聪明",
+      "condition": "表情本身已说明想到办法。"
+    },
+    "m02": {
+      "label": "计谋成功、小得意",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "M02｜计谋成功、小得意",
+      "condition": "有清楚的成功落点。"
+    },
+    "m03": {
+      "label": "一本正经逞强",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "M03｜一本正经逞强",
+      "condition": "认真与幼小形成反差。"
+    },
+    "m04": {
+      "label": "笨拙失误、没得逞",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "M04｜笨拙失误、没得逞",
+      "condition": "轻喜剧失误。"
+    },
+    "m05": {
+      "label": "惊喜发现、小礼物揭晓",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "M05｜惊喜发现、小礼物揭晓",
+      "condition": "轻而明亮的发现。"
+    },
+    "m06": {
+      "label": "撒娇、软软请求",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "M06｜撒娇、软软请求",
+      "condition": "原稿已有撒娇表演。"
+    },
+    "m07": {
+      "label": "吃到喜欢的东西、小满足",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "M07｜吃到喜欢的东西、小满足",
+      "condition": "已有进食情节与满足表情。"
+    },
+    "m08": {
+      "label": "被夸奖、被抱住后的温暖落点",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "M08｜被夸奖、被抱住后的温暖落点",
+      "condition": "偏轻喜剧的温暖瞬间。"
+    },
+    "x01": {
+      "label": "察觉一丝异常",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "X01｜察觉一丝异常",
+      "condition": "怀疑刚出现，信息还不明确。"
+    },
+    "x02": {
+      "label": "看清关键线索",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "X02｜看清关键线索",
+      "condition": "观众需要注意一个已存在细节。"
+    },
+    "x03": {
+      "label": "危险逐渐逼近",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "X03｜危险逐渐逼近",
+      "condition": "画面已有接近过程。"
+    },
+    "x04": {
+      "label": "真相冲击、身份揭露",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "X04｜真相冲击、身份揭露",
+      "condition": "明确的认知转折。"
+    },
+    "x05": {
+      "label": "震住、主观失神",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "X05｜震住、主观失神",
+      "condition": "已批准的主观声音表现。"
+    },
+    "x06": {
+      "label": "门外有人、看不见的威胁",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "X06｜门外有人、看不见的威胁",
+      "condition": "有真实画外声源。"
+    },
+    "x07": {
+      "label": "紧张骤停、等待回应",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "X07｜紧张骤停、等待回应",
+      "condition": "前面已存在紧张声层。"
+    },
+    "x08": {
+      "label": "集尾悬念、切黑",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "X08｜集尾悬念、切黑",
+      "condition": "有真实集尾或段尾切黑。"
+    },
+    "e01": {
+      "label": "甜宠心动",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "E01｜甜宠心动",
+      "condition": "轻甜瞬间；深情写实戏可省略。"
+    },
+    "e02": {
+      "label": "复仇、反击、爽点",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "E02｜复仇、反击、爽点",
+      "condition": "已发生的行动或话语结果。"
+    },
+    "e03": {
+      "label": "家庭安慰、真实情感",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "E03｜家庭安慰、真实情感",
+      "condition": "情感本身需要空间。"
+    },
+    "e04": {
+      "label": "尴尬、冷场喜剧",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "E04｜尴尬、冷场喜剧",
+      "condition": "原表演已有笑点。"
+    },
+    "e05": {
+      "label": "动作接触与受力",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "E05｜动作接触与受力",
+      "condition": "已有物体或人物接触。"
+    },
+    "e06": {
+      "label": "奇幻能量、魔法启动",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "E06｜奇幻能量、魔法启动",
+      "condition": "原世界观已有能量表现。"
+    },
+    "e07": {
+      "label": "科幻、系统故障",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "E07｜科幻、系统故障",
+      "condition": "已有设备事件。"
+    },
+    "e08": {
+      "label": "回忆或时空转换",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "E08｜回忆或时空转换",
+      "condition": "已经批准的转换。"
+    },
+    "e09": {
+      "label": "手机或设备通知",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "E09｜手机或设备通知",
+      "condition": "原稿确有通知。"
+    },
+    "e10": {
+      "label": "道具质感与信息强调",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "E10｜道具质感与信息强调",
+      "condition": "动作材料确实匹配时；其他材质必须改写。"
+    },
+    "e11": {
+      "label": "稳定环境底与空间",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "E11｜稳定环境底与空间",
+      "condition": "真实声景连贯；没有该环境声依据则删去选项。"
+    },
+    "e12": {
+      "label": "角色声音习惯的回扣",
+      "column": "音效",
+      "file": "references/sound-effects-options.md",
+      "section": "E12｜角色声音习惯的回扣",
+      "condition": "已经有真实采用记录后。"
+    }
+  }
+}

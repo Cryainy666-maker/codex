@@ -1,0 +1,4 @@
+interface:
+  display_name: "技能体检"
+  short_description: "检查技能缺项、流程衔接、重复与复杂度，给出有依据的最小调整方案"
+  default_prompt: "请用 $skill-reviewer 检查这个技能缺什么、流程是否顺畅、是否重复或过度复杂，并给出最小调整方案。"

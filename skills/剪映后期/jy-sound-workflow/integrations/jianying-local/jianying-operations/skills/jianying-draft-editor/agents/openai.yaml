@@ -1,0 +1,4 @@
+interface:
+  display_name: "剪映草稿操作"
+  short_description: "直接修改剪映草稿，完成视频剪辑、字幕写入与样式复用，并保留人工调整及备份"
+  default_prompt: "使用 $jianying-draft-editor 处理指定剪映草稿，保留人工修改并核对备份与写入结果。"

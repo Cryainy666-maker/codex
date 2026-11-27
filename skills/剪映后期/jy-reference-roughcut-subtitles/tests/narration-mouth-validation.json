@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-21",
+  "version": "1.0.1",
+  "status": "INSTRUCTION_UPDATE_WITH_SCOPED_CHECKS_NOT_MEDIA_REVIEW",
+  "fixed_producer_tests": {
+    "run": 12,
+    "failures": 0,
+    "errors": 0
+  },
+  "supplementary_memory_checks": {
+    "pending_decision_blocks_for_write": true,
+    "research_retains_unresolved_question": true,
+    "keep_decision_preserves_narration_duration": true,
+    "cutting_declared_narration_anchor_rejected": true
+  },
+  "sources_sha256": {
+    "SKILL.md": "3e5be36ee882046376ab40de67674dfb0897fb01eb0a7f9052b396fe6bc6c0dd",
+    "references/narration-mouth-review.md": "7187118fa10f379bcb84a50d5ecb86e3c897b5d6e7cff18a319b45dc9672e61d",
+    "scripts/edl.py": "696f4651daaa0ef267724e7896b671852fadf6e2631d7a83fbe531c33bf48771",
+    "scripts/sound_handoff.py": "2bdc8a43e175926678f2c2ab7cbf79963606d16ec22a797ce3995d31d62a2ac0",
+    "scripts/picture_contract.py": "590523b12b3044d37a1fe82c21bedca4e9c1aebcc70e51c23c6e0feb8ae0e8e7",
+    "tests/test_sound_handoff.py": "10074929d89c359443c3bdcebb4803dfe10bedaab1aacbe06e7b493d060c1708"
+  },
+  "execution_scripts_unchanged": true,
+  "no_real_lip_detection_or_media_repair_claimed": true,
+  "other_packages_or_external_dependencies_read": false,
+  "historical_backups_opened": false,
+  "draft_accessed": false
+}

@@ -1,0 +1,84 @@
+{
+  "kind": "Fixed upstream instruction references, not separately registered skills",
+  "sources": [
+    {
+      "name": "story-analysis",
+      "repo": "jwynia/agent-skills",
+      "commit": "e02ec7e226a6e4f8419fd3b88a1d8e472d421b32",
+      "source_path": "skills/creative/fiction/core/story-analysis",
+      "source_url": "https://github.com/jwynia/agent-skills/tree/e02ec7e226a6e4f8419fd3b88a1d8e472d421b32/skills/creative/fiction/core/story-analysis",
+      "tree_truncated": false,
+      "remote_files": 1,
+      "local_files": 1,
+      "files": [
+        {
+          "path": "D:\\ai\\chatgpt\\短剧\\03_项目与制作资料\\标签辅助技能研究_20261026_v01\\downloads\\story-analysis\\SKILL.md",
+          "relative": "SKILL.md",
+          "git_blob_sha": "be94ddafad83e3a5ddfa665068944ad4c0e772ec",
+          "expected_blob_sha": "be94ddafad83e3a5ddfa665068944ad4c0e772ec",
+          "match": true,
+          "sha256": "69ebf956df270e5094e3868572afd7a2e94a28b4b2f1622c740324ff268e1b8d",
+          "bytes": 11525
+        }
+      ],
+      "all_remote_blobs_match": true,
+      "root_or_skill_license_paths": []
+    },
+    {
+      "name": "story-outliner",
+      "repo": "VanGong1999/screen-creative-skills",
+      "commit": "c3bb57e30f24e1350ba810c62e9c47a3d8d03ac2",
+      "source_path": "category/story-analysis/story-outliner",
+      "source_url": "https://github.com/VanGong1999/screen-creative-skills/tree/c3bb57e30f24e1350ba810c62e9c47a3d8d03ac2/category/story-analysis/story-outliner",
+      "tree_truncated": false,
+      "remote_files": 2,
+      "local_files": 2,
+      "files": [
+        {
+          "path": "D:\\ai\\chatgpt\\短剧\\03_项目与制作资料\\标签辅助技能研究_20261026_v01\\downloads\\story-outliner\\SKILL.md",
+          "relative": "SKILL.md",
+          "git_blob_sha": "9c21c6f40cb5701eb841dae3d12a233f6966fe3a",
+          "expected_blob_sha": "9c21c6f40cb5701eb841dae3d12a233f6966fe3a",
+          "match": true,
+          "sha256": "eafa1b77c078a2dc72b46a492f4e5b18ddfbae5f402b9b8ac10a9193be307688",
+          "bytes": 1745
+        },
+        {
+          "path": "D:\\ai\\chatgpt\\短剧\\03_项目与制作资料\\标签辅助技能研究_20261026_v01\\downloads\\story-outliner\\references\\examples.md",
+          "relative": "references/examples.md",
+          "git_blob_sha": "a2da27b4d717349f5fe2c33c461de6eaecf3532b",
+          "expected_blob_sha": "a2da27b4d717349f5fe2c33c461de6eaecf3532b",
+          "match": true,
+          "sha256": "135594bf246b7051283a115cfde574df797204f14b4242bb84a0d2c381414c54",
+          "bytes": 7241
+        }
+      ],
+      "all_remote_blobs_match": true,
+      "root_or_skill_license_paths": [
+        {
+          "source": "LICENSE",
+          "path": "D:\\ai\\chatgpt\\短剧\\03_项目与制作资料\\标签辅助技能研究_20261026_v01\\downloads\\source-licenses\\story-outliner\\LICENSE"
+        }
+      ]
+    }
+  ],
+  "added_license_copy": {
+    "path": "vendor/story-outliner/LICENSE",
+    "source_repo_path": "LICENSE",
+    "sha256": "c6489d3f1227eb09e2ce6adaa22f6b236bad5bc1264ff2a7c9812a798801ddd9"
+  },
+  "scope": "Read-only optional narrative help; selected tags and code unchanged",
+  "embedded_path_map": [
+    {
+      "upstream": "story-analysis/SKILL.md",
+      "local": "vendor/story-analysis/UPSTREAM.md",
+      "sha256": "69ebf956df270e5094e3868572afd7a2e94a28b4b2f1622c740324ff268e1b8d"
+    },
+    {
+      "upstream": "story-outliner/SKILL.md",
+      "local": "vendor/story-outliner/UPSTREAM.md",
+      "sha256": "eafa1b77c078a2dc72b46a492f4e5b18ddfbae5f402b9b8ac10a9193be307688"
+    }
+  ],
+  "discovery_note": "Upstream instruction files are named UPSTREAM.md locally so they remain references rather than extra SKILL.md entries; original bytes unchanged, original complete download stays in D research directory."
+}

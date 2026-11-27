@@ -1,0 +1,19 @@
+{
+  "skill": "bgm-emotion-library",
+  "snapshot_sha256": "f6b1ebb3d7b92616a9b69eca41b716eb1243affb1fde3f8d3cba26ca5137030e",
+  "before_sha256": {
+    "manifest.json": "61ed51950be59f2af7528de717cc4aeabee967d5db74cf162c1dfac6b6325721",
+    "SKILL.md": "898c8588bc33964419374b638b7d0fef73571824c337f7228bfc1fdc78d26801",
+    "agents/openai.yaml": "c5e75ee8f7fb61372f5be6c717a352b529972ed84945ebe89af54c1c3f42b83a",
+    "catalog/candidates.csv": "9c180ab14b924fe4581421d2ae38363a960f49d28c52733a0ce9810774f146e4",
+    "catalog/index.html": "3c10d7450e67829f0901c0a80731dbd62155f095dff1b7c4e5413d86dbee4d4a",
+    "catalog/library.json": "1c446ee16e064b7bf42e5cc467742fdfec9c6e4651fd98bcb6a9d2af98312e91",
+    "references/creation-validation-20261021.md": "a03bb0a20c43b282a56427f3a5a538a78c905346dadfe98ca498e422487afaa3",
+    "references/import-provenance.json": "135442eb8d0be2c470a44dfac59d1dc771f7ffb354a7c4d5e840098eb9ef7907",
+    "references/maintenance.md": "48e4450f429acb33ed4be0483ff708de53f77262333f66c1972ace3c029742c7",
+    "references/selection-lessons.md": "4e3b51682292717932e1593db23eac3073ea0d613523caacffdc20b7b97276f7",
+    "scripts/library.py": "062211b8a8a7de1871ba35a12a4a1913919b946201976596c27e54ac7da910ad",
+    "tests/test_library.py": "8af8e98c6edbe3b9d7ffabd7a8180df856c4b4b2388f2bb48f5806e375d5ec77",
+    "tests/validation.json": "49de2f5891b63905234a42472975f9df838132f2f7c3cd5c32d068f5dca4450c"
+  }
+}

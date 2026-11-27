@@ -1,0 +1,16 @@
+{
+  "purpose": "Current authorized package before roughcut-sound handoff change",
+  "sha256": {
+    "SKILL.md": "533193e1d1cf6a85b6c96a59f4a4e925e2b180be139a8b5f830e8e524be7ba2f",
+    "agents/openai.yaml": "48d6961d68b36a1cf51f1456667cb4ebceec6ec8fc2db5c805c83a5d360fbb8b",
+    "references/native-write.md": "cda219db669719982ca8344e2c8943144f9468cf7a18c47f419a3b974f8dc803",
+    "references/two-line-profile.example.json": "c4dfdbf5971a16041aa3615772e7e3d1a88a8e1c2d1a7a556652e3434dbefad9",
+    "references/usage.md": "f87903d093c668a88e5f6378a5f370a0c7413df6298883062fd42cb7ea44f2b0",
+    "scripts/captions.py": "b200747425e38ee894647832d783fe92e39f627cf32057cc94d2f47ed059b8c4",
+    "scripts/edl.py": "696f4651daaa0ef267724e7896b671852fadf6e2631d7a83fbe531c33bf48771",
+    "scripts/native_captions.py": "5fa2a13794367d2cf64885aa94486a905ba552cd69400f984bc99aad60f39805",
+    "scripts/preflight.py": "b48e524823e10dcd77c6b2d355828c9da0a6cdd15a100ca22dd95799d6739649",
+    "scripts/transaction.py": "575d265b7a47c4749583aaac8bad11d54d6465a697e0375e23e72f4f23b6895f"
+  },
+  "new_snapshot_sha256": "c6b4c0056b62e6bb70b4c23b933b89243820dbffa61878be4dbc84fddb78e92e"
+}

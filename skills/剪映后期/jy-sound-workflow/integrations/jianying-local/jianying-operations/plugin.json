@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "jianying-operations",
+  "version": "0.3.1",
+  "description": "包含剪映草稿操作、Subtitle Studio 与剪映分集操作三个 Skill，支持文件剪辑和字幕处理，并记录用户先分候选区、一段封装一集的分集规则。",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "剪映操作",
+        "shortDescription": "文件剪辑、字幕校对与候选区分集",
+        "longDescription": "本地剪映操作插件。「剪映草稿操作」负责文件剪辑、字幕写入、样式应用与备份恢复；「Subtitle Studio」负责根据音频和当前剧本制作、校对与导出英文对白字幕；「剪映分集操作」记录用户先在工程中分好候选区，再按一候选区一复合片段一集封装与验收的工作流，不自行改变剧情切点或合并相邻区。分集模块包含规则与结构说明，自动复合封装写入需先在副本验证。保留人工调整，工程、素材、字幕和样式均可替换。",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write", "Interactive"],
+        "defaultPrompt": "使用剪映草稿操作 Skill，通过文件修改指定剪映工程，保留人工调整和可恢复备份。",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}

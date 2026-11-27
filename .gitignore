@@ -1,0 +1,9 @@
+﻿
+.env
+*.pem
+*.key
+credentials.json
+__pycache__/
+.venv/
+node_modules/
+runtime/

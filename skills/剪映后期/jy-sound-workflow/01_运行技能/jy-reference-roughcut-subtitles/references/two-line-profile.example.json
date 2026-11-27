@@ -1,0 +1,17 @@
+{
+  "max_lines": 2,
+  "font_family": "Noto Sans-Regular",
+  "font_size_ui": 14,
+  "bold": false,
+  "letter_spacing_ui": 0,
+  "line_spacing_ui": 0,
+  "fill": "#FFFFFF",
+  "outline_ui": {"color": "#000000", "opacity": 100, "thickness": 15},
+  "shadow_ui": {"color": "#000000", "opacity": 10, "blur": 10, "distance": 5, "angle": -45},
+  "position": "centered in the lower area; match the user's current reference/template",
+  "font_path": "REPLACE_WITH_CURRENT_FONT_FILE",
+  "measurement_size_px": 84,
+  "max_line_width_px": 760,
+  "fps": "24/1",
+  "scope": "Editable example. 84px and760px were a conservative model for one1080x1922 native template, not a universal UI mapping. Supply values verified for the actual canvas/font/template; current user rules override this example."
+}

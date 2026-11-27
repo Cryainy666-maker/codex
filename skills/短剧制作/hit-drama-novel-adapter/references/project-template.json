@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "workflow_scope": "script",
+  "project_id": "replace-with-unique-project-id",
+  "title": "填写实际剧名",
+  "created_with_skill_version": "1.1.39",
+  "opening_skit": {
+    "required": true,
+    "concept": ""
+  },
+  "scope": {
+    "mode": "planning",
+    "description": "Initial planning; material coverage is not yet established.",
+    "required_source_roles": {
+      "plan": [],
+      "analysis": [],
+      "design": [],
+      "draft": [],
+      "delivery": []
+    },
+    "event_ids": [],
+    "full_event_inventory": false,
+    "required_reviews": [],
+    "character_interview_required": true
+  },
+  "character_interview": {
+    "status": "open",
+    "scope_note": "",
+    "decisions": []
+  },
+  "delivery_contract": {
+    "format": "word_pair",
+    "word_pair": {},
+    "document_review": {}
+  },
+  "sources": [],
+  "evidence": [],
+  "original_events": [],
+  "mechanisms": [],
+  "novel_resources": [],
+  "adaptations": [],
+  "design": {},
+  "retention_assessment": {
+    "method": "human_semantic",
+    "target_percent": 80,
+    "estimated_percent": null,
+    "overall_judgment": "pending",
+    "comparison_fingerprint": null,
+    "rationale": "",
+    "departures": ""
+  },
+  "record_guidance": {
+    "adaptations": "decision=retain/adapt/replace/omit/add. add does not cover original events; empty novel_resource_ids requires a concrete novel_basis_note.",
+    "mechanisms": "Default basis=reference. Explicit creative_hypothesis needs creation_note, conditions and failure_modes; event_ids/evidence_ids may be empty.",
+    "character_interview": "Reuse sourced current-project decisions and explicit standing rules by kind: character, source_basis, brief, adaptation, paywall, sample, manuscript, skit_direction, skit_adoption. Historical preferences only inform recommendations, not project approval. Ask unresolved choices at their applicable stage; honor explicit scoped delegation without reasking settled choices.",
+    "delivery_contract": "Default word_pair requires current structure/cast, both DOCX, a current pair-check report and sourced reopen/render records. custom needs a real scoped user format decision.",
+    "substantive_points": "Freeze each function/plan acceptance point; default kind=critical requires both agree, optional kind=preference may retain a reasoned difference. Stage acceptance and zero blockers are required; no agreement percentage."
+  },
+  "substantive_points": [],
+  "outputs": [],
+  "reviews": []
+}

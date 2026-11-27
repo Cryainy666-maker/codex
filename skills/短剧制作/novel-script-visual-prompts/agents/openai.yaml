@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说世界观与剧本视觉设定"
+  short_description: "从零引导小说世界设定与剧本人物场景设计，按需输出中英绘画提示词"
+  default_prompt: "使用 $novel-script-visual-prompts，根据我已有的材料和目标开展；如果我没提供材料或不知道怎么开始，请先说明能帮我做什么并引导下一步；目标已明确就直接执行。"

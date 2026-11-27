@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧资产｜主要人物方案分支"
+  short_description: "先交人物HTML方案，提示词先学后用，资产生成后自行修改并按原范围复查"
+  default_prompt: "使用 $drama-asset-workflow-cast-plan，首次输出HTML人物定位与服装表，续批复用当前有效表，变化才升版并保留旧版；配合包内grilling问清关键未定内容，首次未指定时确认Codex内生成或剧梦CLI生成，同项目后续沿用；主角和主要配角暂不生图，其他资产按当前授权制作，提示词先学后用，场景必审穿帮与剧本要求，生成后必要修改自行完成并按原范围复查，不逐次确认，完成后停止。"

@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "preset_name": "英文字幕_Georgia白字黑阴影",
+  "agreement": {
+    "matching_samples": 34,
+    "total_samples": 34
+  },
+  "canvas": {
+    "background": null,
+    "height": 854,
+    "ratio": "original",
+    "width": 480
+  },
+  "summary": {
+    "font": "Georgia Bold Italic",
+    "font_size_native": 9.0,
+    "color": "#FFFFFF",
+    "alignment": "center",
+    "transform_x": 0,
+    "transform_y": -0.42857142857142855,
+    "scale_x": 1,
+    "scale_y": 1,
+    "rotation": 0,
+    "shadow_color": "#000000",
+    "shadow_alpha": 0.7300000190734863,
+    "shadow_angle": -45,
+    "shadow_distance": 5,
+    "shadow_smoothing": 0.45000001788139343,
+    "line_spacing": 0.02,
+    "letter_spacing": 0,
+    "line_max_width": 0.82,
+    "border_note": "No visible outline specified in rich-text styles; native border_width=0.08 alone does not establish an active outline."
+  },
+  "material_template": {
+    "type": "subtitle",
+    "content": "{\"text\":\"\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"path\":\"${font_path}\",\"id\":\"\"},\"size\":9,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.7300000190734863,\"distance\":4.999999523162842,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,0]}]}",
+    "words": {},
+    "current_words": {},
+    "combo_info": {},
+    "caption_template_info": {
+      "resource_id": "",
+      "path": ""
+    },
+    "layer_weight": 1,
+    "line_spacing": 0.02,
+    "has_shadow": true,
+    "shadow_color": "#000000",
+    "shadow_alpha": 0.7300000190734863,
+    "shadow_smoothing": 0.45000001788139343,
+    "shadow_distance": 5.0,
+    "shadow_point": {
+      "x": 0.6363961030678928,
+      "y": -0.6363961030678928
+    },
+    "shadow_angle": -45.0,
+    "border_width": 0.08,
+    "text_color": "#FFFFFF",
+    "font_size": 9.0,
+    "font_path": "${font_path}",
+    "initial_scale": 1.0,
+    "check_flag": 39,
+    "add_type": 2,
+    "group_id": "",
+    "lyrics_template": {
+      "resource_id": "",
+      "path": ""
+    }
+  },
+  "segment_template": {
+    "render_timerange": {},
+    "clip": {
+      "scale": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "transform": {
+        "x": 0.0,
+        "y": -0.42857142857142855
+      },
+      "flip": {}
+    },
+    "uniform_scale": {},
+    "enable_lut": false,
+    "enable_adjust": false,
+    "enable_hsl": false,
+    "responsive_layout": {},
+    "enable_adjust_mask": false,
+    "source": "segmentsourcenormal"
+  },
+  "reuse_note": "字体由 --font 或本机配置提供；保持原始画布比例，跨画幅需检查位置。",
+  "referenced_materials": {}
+}

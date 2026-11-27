@@ -1,0 +1,2138 @@
+{
+  "schema_version": 1,
+  "name": "bgm-emotion-library",
+  "version": "1.0.2",
+  "default_target_per_needed_pool": 10,
+  "status": "METADATA_CANDIDATES_NOT_LISTENED",
+  "provenance_ref": "../references/import-provenance.json",
+  "pools": [
+    {
+      "pool_id": "P01",
+      "name": "行动紧迫",
+      "sub_emotions": [
+        "战术推进",
+        "身体冲突",
+        "危险逼近"
+      ],
+      "usage": "行动、追逐、危险逼近与节奏推进；按画面和对白密度选择脉冲与强度。",
+      "caution": "行动音乐不等于持续英雄高潮，避免高能编制遮挡对白。",
+      "members": [
+        {
+          "track_id": "dreama:7977",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7997",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "官网有和声；仅少对白高能动作条件备选。"
+        },
+        {
+          "track_id": "dreama:7972",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "Rock混合电影配乐，优先动作/爆发，不铺满冷静问责。"
+        },
+        {
+          "track_id": "dreama:7934",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7914",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7894",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7893",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7879",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7891",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7900",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7945",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7939",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        }
+      ]
+    },
+    {
+      "pool_id": "P02",
+      "name": "冷峻悬疑",
+      "sub_emotions": [
+        "信息伏笔",
+        "克制观察",
+        "设局",
+        "调查"
+      ],
+      "usage": "调查、疑点、信息伏笔、克制观察；保留悬念与对白空间。",
+      "caution": "普通疑问不自动用恐怖/惊悚编制，声乐及采样需核。",
+      "members": [
+        {
+          "track_id": "dreama:7965",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7966",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "官网有和声；不可因氛围标签便认为不抢对白。"
+        },
+        {
+          "track_id": "dreama:7962",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7993",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "官网有和声及惊悚标签，普通电话/返乡慎选。"
+        },
+        {
+          "track_id": "dreama:7956",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:2073",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7971",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7969",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7922",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:3128",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "Stripped不等于无声乐；官网已核配器，仍需核实际采样和对白避让。"
+        },
+        {
+          "track_id": "dreama:7889",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7946",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "惊悚方向，仅真实危险的备选，不把普通疑问配成恐怖。"
+        }
+      ]
+    },
+    {
+      "pool_id": "P03",
+      "name": "对峙施压",
+      "sub_emotions": [
+        "傲慢羞辱",
+        "威胁",
+        "愤怒",
+        "公开问责"
+      ],
+      "usage": "对峙、羞辱、威胁、公开问责；服务当前视角与冲突层次。",
+      "caution": "对方发言不等于主角愤怒，避免全段满强度。",
+      "members": [
+        {
+          "track_id": "dreama:7948",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7959",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7966",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "官网有和声；不可因氛围标签便认为不抢对白。"
+        },
+        {
+          "track_id": "dreama:7965",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7962",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7956",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:2073",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7914",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7900",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7891",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7894",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7975",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "Retro/Rock，需排除体育场和广告感，不默认铺对白。"
+        }
+      ]
+    },
+    {
+      "pool_id": "P04",
+      "name": "权威反转",
+      "sub_emotions": [
+        "身份揭示",
+        "局势逆转",
+        "依法反击",
+        "冷静胜出"
+      ],
+      "usage": "身份揭示、局势逆转、权威建立和冷静胜出；按信息释放逐步增强。",
+      "caution": "身份未揭示前不提前奏胜利，振奋、史诗或广告感曲目条件使用。",
+      "members": [
+        {
+          "track_id": "dreama:7982",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7858",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "振奋/自在标签：只有实际试听找到低密度、非庆功的有效乐句才可承担克制权威；否则改本池备曲。"
+        },
+        {
+          "track_id": "dreama:7954",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "Corporate且有和声；只作向上收束备选，不默认权力压迫。"
+        },
+        {
+          "track_id": "dreama:7994",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "悲伤/希望并存，适合释然余韵，非强威慑默认曲。"
+        },
+        {
+          "track_id": "dreama:7997",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "官网有和声；仅少对白高能动作条件备选。"
+        },
+        {
+          "track_id": "dreama:7977",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7992",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "World/Fantasy/管弦，需核地域与史诗感是否过度。"
+        },
+        {
+          "track_id": "dreama:7990",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "Fantasy与爱意标签，需核身份揭示是否被配成奇幻抒情。"
+        },
+        {
+          "track_id": "dreama:7845",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "史诗强编制并有和声，只保留强反击条件备选。"
+        },
+        {
+          "track_id": "dreama:7891",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7972",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "Rock混合电影配乐，优先动作/爆发，不铺满冷静问责。"
+        },
+        {
+          "track_id": "dreama:7934",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        }
+      ]
+    },
+    {
+      "pool_id": "P05",
+      "name": "失落追忆",
+      "sub_emotions": [
+        "葬礼追忆",
+        "悔恨",
+        "受挫",
+        "代价"
+      ],
+      "usage": "失去、追忆、悔恨、受挫及代价；选择克制的情绪支撑。",
+      "caution": "悲伤、恐慌和悔恨不互换，不因反派失势自动煽情。",
+      "members": [
+        {
+          "track_id": "dreama:8007",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7996",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7986",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7985",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7976",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7958",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7953",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7952",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7949",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "振奋/爱意，追忆池只作带希望的回望，不默认葬礼。"
+        },
+        {
+          "track_id": "dreama:7947",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:8002",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "Lounge/Jazz，需要核爵士质感与当代冷峻叙事是否相符。"
+        },
+        {
+          "track_id": "dreama:7968",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "古典与平和/爱意，适合私密追忆备选，非默认葬礼。"
+        }
+      ]
+    },
+    {
+      "pool_id": "P06",
+      "name": "温暖希望",
+      "sub_emotions": [
+        "善意肯定",
+        "亲情",
+        "释然",
+        "轻松期待",
+        "重逢"
+      ],
+      "usage": "善意、亲情、释然、轻松期待、重逢与希望。",
+      "caution": "温暖不等于轻佻或庆功，核民谣/童话/广告质感与对白密度。",
+      "members": [
+        {
+          "track_id": "dreama:7995",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7981",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7980",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "官网列曼陀林/尤克里里及鼓，结尾需核轻巧程度。"
+        },
+        {
+          "track_id": "dreama:7978",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7979",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7967",
+          "tier": "METADATA_CANDIDATE",
+          "audition_focus": "在真实对白下核音色、密度、采样/语种、乐句与进退；未实听不判通过。"
+        },
+        {
+          "track_id": "dreama:7991",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "Retro/Fantasy，需核是否显得过分轻巧或童话。"
+        },
+        {
+          "track_id": "dreama:7998",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "Classical/Fantasy，需核华丽程度与短剧对白密度。"
+        },
+        {
+          "track_id": "dreama:7994",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "悲伤/希望并存，适合释然余韵，非强威慑默认曲。"
+        },
+        {
+          "track_id": "dreama:7984",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "Folk/Acoustic，乡村/民谣色彩与故事环境待听核。"
+        },
+        {
+          "track_id": "dreama:7954",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "Corporate且有和声；只作向上收束备选，不默认权力压迫。"
+        },
+        {
+          "track_id": "dreama:7949",
+          "tier": "CONDITIONAL_CANDIDATE",
+          "audition_focus": "振奋/爱意，追忆池只作带希望的回望，不默认葬礼。"
+        }
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "track_id": "dreama:2073",
+      "library_entry_id": "2073",
+      "source_library": "Dreama music-copyright/library",
+      "title": "The Fall - Instrumental version",
+      "artist": "Or Chausha",
+      "provider": "Artlist.io",
+      "duration": "3:02",
+      "duration_s": 182,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "严肃",
+        "戏剧性",
+        "紧张"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/the-fall-instrumental-version/80475",
+        "bpm": 77,
+        "instruments": "钢琴、电吉他、持续音色、打击乐、钟、电子鼓、弦乐、合成器",
+        "voice": "已核官网器乐版，不能用含唱词的原条目7951代替"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "fa542920f716e61a7d062ea0ae863499e0fc0f5aacdf58c5aaec0f1a80801f3d"
+    },
+    {
+      "track_id": "dreama:3128",
+      "library_entry_id": "3128",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Last Word - Stripped Version",
+      "artist": "Or Chausha",
+      "provider": "Artlist.io",
+      "duration": "3:05",
+      "duration_s": 185,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "严肃",
+        "戏剧性",
+        "紧张"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/last-word-stripped-version/80458",
+        "bpm": 96,
+        "instruments": "钢琴、电吉他、管弦、持续音色、木吉他、弦乐、合成器",
+        "voice": "Stripped Version；稀疏程度和对白遮挡仍需实听"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "aef8559dd73acab6c19f53ab9f8cd3497aa7abe6e06a743b823ea4b123183147"
+    },
+    {
+      "track_id": "dreama:7845",
+      "library_entry_id": "7845",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Impenetrable",
+      "artist": "Lux-Inspira",
+      "provider": "Artlist.io",
+      "duration": "1:11",
+      "duration_s": 71,
+      "styles": "Fantasy / Cinematic",
+      "visible_tags": [
+        "振奋",
+        "有力量",
+        "严肃"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/impenetrable/44350",
+        "bpm": 127,
+        "instruments": "钢琴、铜管、管弦、电子鼓、弦乐、合成器、原声鼓",
+        "voice": "官网含Backing Vocals标签；只列高能备选，不默认用于密集对白"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "e10e42cfa1adfe852c4ceda693b78c56200ce2b5c4c303cfdbeef3d7f88e6ef9"
+    },
+    {
+      "track_id": "dreama:7858",
+      "library_entry_id": "7858",
+      "source_library": "Dreama music-copyright/library",
+      "title": "The Future Is Beautiful",
+      "artist": "Garrett Bevins",
+      "provider": "Artlist.io",
+      "duration": "3:35",
+      "duration_s": 215,
+      "styles": "Cinematic / Electronic",
+      "visible_tags": [
+        "振奋",
+        "有力量",
+        "自在"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/the-future-is-beautiful/1010",
+        "bpm": 110,
+        "instruments": "键盘、电子鼓、合成器、原声鼓"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "ea3438967c3b726926e660abf09e7ec24f73800c4d86bb54704f45bf52b9aedb"
+    },
+    {
+      "track_id": "dreama:7879",
+      "library_entry_id": "7879",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Blaster",
+      "artist": "Rhythm Scott",
+      "provider": "Artlist.io",
+      "duration": "1:01",
+      "duration_s": 61,
+      "styles": "Cinematic / World",
+      "visible_tags": [
+        "有力量",
+        "严肃",
+        "戏剧性"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "b48aad02e92592e15bf4d0e9f67bf15c3c76b1e34ab6fc775b68977793ee8025"
+    },
+    {
+      "track_id": "dreama:7889",
+      "library_entry_id": "7889",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Into the Next Dimension",
+      "artist": "Shahead Mostafafar",
+      "provider": "Artlist.io",
+      "duration": "3:52",
+      "duration_s": 232,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "严肃",
+        "戏剧性",
+        "紧张"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "a92ed88f1264090ac0c06067cc6e08901e98807c2156db5ea1c81d1d49105c13"
+    },
+    {
+      "track_id": "dreama:7891",
+      "library_entry_id": "7891",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Dark Nemesis",
+      "artist": "Inon Zur",
+      "provider": "Artlist.io",
+      "duration": "2:11",
+      "duration_s": 131,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "有力量",
+        "严肃",
+        "戏剧性"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "1a312a7048e4277a64e720da94864e405be210a0fcab5779ff744274abfdff80"
+    },
+    {
+      "track_id": "dreama:7893",
+      "library_entry_id": "7893",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Rhinos",
+      "artist": "Rhythm Scott",
+      "provider": "Artlist.io",
+      "duration": "2:41",
+      "duration_s": 161,
+      "styles": "Cinematic / Acoustic",
+      "visible_tags": [
+        "有力量",
+        "严肃",
+        "戏剧性"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "7739247d3426dbb7e253e6dceb792208afb4e7d94df09788840ebf01fe0f7fcd"
+    },
+    {
+      "track_id": "dreama:7894",
+      "library_entry_id": "7894",
+      "source_library": "Dreama music-copyright/library",
+      "title": "This Means War",
+      "artist": "Rhythm Scott",
+      "provider": "Artlist.io",
+      "duration": "1:40",
+      "duration_s": 100,
+      "styles": "Cinematic / Acoustic / World",
+      "visible_tags": [
+        "有力量",
+        "严肃",
+        "戏剧性"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "0d32c3fdf31d4e53b586538ae80f4ab56dd0b4d629f2af2c61ff5153e98fd825"
+    },
+    {
+      "track_id": "dreama:7900",
+      "library_entry_id": "7900",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Blood on Ice",
+      "artist": "Eleven Kingdoms",
+      "provider": "Artlist.io",
+      "duration": "4:32",
+      "duration_s": 272,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "有力量",
+        "严肃",
+        "戏剧性"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "e44673cf7a281f5a19fa1d81c056c9c03eee6c46ffc9950df7f5dccaf8b7f3b6"
+    },
+    {
+      "track_id": "dreama:7914",
+      "library_entry_id": "7914",
+      "source_library": "Dreama music-copyright/library",
+      "title": "First Strike Came at Dawn - Drums Version",
+      "artist": "Tomáš Herudek",
+      "provider": "Artlist.io",
+      "duration": "2:14",
+      "duration_s": 134,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "有力量",
+        "严肃",
+        "戏剧性"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/first-strike-came-at-dawn-drums-version/70002",
+        "bpm": 113,
+        "instruments": "拍手、打击乐、原声鼓"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "b65001e915a92dce4d218354f8c50170a84e635e4ee218edee949e7239cfbe5f"
+    },
+    {
+      "track_id": "dreama:7922",
+      "library_entry_id": "7922",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Dark Dimensions - No Backing Vocals",
+      "artist": "Shadows & Echoes",
+      "provider": "Artlist.io",
+      "duration": "1:53",
+      "duration_s": 113,
+      "styles": "Cinematic / Ambient",
+      "visible_tags": [
+        "严肃",
+        "戏剧性",
+        "紧张"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/dark-dimensions---stripped-version/126015",
+        "bpm": 80,
+        "instruments": "钢琴、钟、弦乐",
+        "voice": "官网标题No Backing Vocals，URL保留官网实际旧slug，不据slug改版本"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "19c18a0ad75fa3119b66bb2b9da111ae584f4089c9bf5f427d75696165abfddd"
+    },
+    {
+      "track_id": "dreama:7934",
+      "library_entry_id": "7934",
+      "source_library": "Dreama music-copyright/library",
+      "title": "A Battle in the East",
+      "artist": "Rhythm Scott",
+      "provider": "Artlist.io",
+      "duration": "1:44",
+      "duration_s": 104,
+      "styles": "Cinematic / World",
+      "visible_tags": [
+        "有力量",
+        "严肃",
+        "戏剧性"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "3870134564738b732045fc06c9bc038d4b32b894f8f37e2eb284162c507424f6"
+    },
+    {
+      "track_id": "dreama:7939",
+      "library_entry_id": "7939",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Prowler",
+      "artist": "Alek Angelov",
+      "provider": "Artlist.io",
+      "duration": "3:13",
+      "duration_s": 193,
+      "styles": "Electronic",
+      "visible_tags": [
+        "振奋",
+        "有力量",
+        "严肃"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "088144a6425dd744a782fd1bedb3069a463e7a7357fa584b42dc6ae8b2f76931"
+    },
+    {
+      "track_id": "dreama:7945",
+      "library_entry_id": "7945",
+      "source_library": "Dreama music-copyright/library",
+      "title": "ENDER - No Backing Vocals",
+      "artist": "Lucas Pluim",
+      "provider": "Artlist.io",
+      "duration": "2:23",
+      "duration_s": 143,
+      "styles": "Electronic",
+      "visible_tags": [
+        "有力量",
+        "戏剧性",
+        "黑暗"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "4c05d766a45c000ea66130e338a16196617e440d8fa2925d928252ccd9e65287"
+    },
+    {
+      "track_id": "dreama:7946",
+      "library_entry_id": "7946",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Peek a Boo",
+      "artist": "Tom Meira Armony",
+      "provider": "Artlist.io",
+      "duration": "2:37",
+      "duration_s": 157,
+      "styles": "Electronic / Cinematic",
+      "visible_tags": [
+        "严肃",
+        "紧张",
+        "惊悚"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "b275405727b39560c9768ad5f536c7cda23ba35cf6b7889870f5b33f7172447f"
+    },
+    {
+      "track_id": "dreama:7947",
+      "library_entry_id": "7947",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Stillness",
+      "artist": "Marshall Usinger",
+      "provider": "Artlist.io",
+      "duration": "3:27",
+      "duration_s": 207,
+      "styles": "Cinematic / Ambient",
+      "visible_tags": [
+        "平和",
+        "严肃",
+        "戏剧性"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "c9625c6d13ba691b579f6808b6a8b685db83d036b97e148fccfb637ac6f5f402"
+    },
+    {
+      "track_id": "dreama:7948",
+      "library_entry_id": "7948",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Staring Down",
+      "artist": "Michael Vignola",
+      "provider": "Artlist.io",
+      "duration": "3:01",
+      "duration_s": 181,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "严肃",
+        "戏剧性",
+        "愤怒"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/staring-down/9726",
+        "bpm": 120,
+        "instruments": "钢琴、键盘、弦乐、合成器、鼓"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "1234150bbe846d195c6eb8e108ff191d6c7fe6b104a537f7e627699200628d56"
+    },
+    {
+      "track_id": "dreama:7949",
+      "library_entry_id": "7949",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Finding My Memories",
+      "artist": "Yehezkel Raz",
+      "provider": "Artlist.io",
+      "duration": "5:44",
+      "duration_s": 344,
+      "styles": "Ambient / Cinematic",
+      "visible_tags": [
+        "振奋",
+        "爱意",
+        "严肃"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "d44b252850e2f4cea9041e8f8466f983b4077c819d4c61989cdcb8920ae2f7b0"
+    },
+    {
+      "track_id": "dreama:7952",
+      "library_entry_id": "7952",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Passing Moments - Instrumental version",
+      "artist": "Ian Post",
+      "provider": "Artlist.io",
+      "duration": "4:23",
+      "duration_s": 263,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "严肃",
+        "戏剧性",
+        "悲伤"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "6cb90de5e43b5a240b033fc175696acf5ffbf6777e67e7bd7d62daef840ccadc"
+    },
+    {
+      "track_id": "dreama:7953",
+      "library_entry_id": "7953",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Cicada Killer - Instrumental version",
+      "artist": "idokay",
+      "provider": "Artlist.io",
+      "duration": "2:22",
+      "duration_s": 142,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "严肃",
+        "戏剧性",
+        "悲伤"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "1b9e42bf8f54f76bb1c02d09904f1772f79b57c057f04678f750806b3bf9da45"
+    },
+    {
+      "track_id": "dreama:7954",
+      "library_entry_id": "7954",
+      "source_library": "Dreama music-copyright/library",
+      "title": "A Place in the Universe",
+      "artist": "Zac Nelson",
+      "provider": "Artlist.io",
+      "duration": "2:54",
+      "duration_s": 174,
+      "styles": "Corporate / Cinematic",
+      "visible_tags": [
+        "振奋",
+        "有力量",
+        "爱意"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/a-place-in-the-universe/122366",
+        "bpm": 80,
+        "instruments": "钢琴、电吉他、持续音色、电子鼓、木吉他、弦乐",
+        "voice": "官网含Backing Vocals；库内本轮未检出无和声版，不冒充已有"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "4235cd3aa729233998bbd309c5365ee176db36add0ef5e34353758cfe18f00a6"
+    },
+    {
+      "track_id": "dreama:7956",
+      "library_entry_id": "7956",
+      "source_library": "Dreama music-copyright/library",
+      "title": "My Darkest Hour",
+      "artist": "Jimmy Svensson",
+      "provider": "Artlist.io",
+      "duration": "3:16",
+      "duration_s": 196,
+      "styles": "Electronic / Ambient / Cinematic",
+      "visible_tags": [
+        "严肃",
+        "戏剧性",
+        "紧张"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/my-darkest-hour/87598",
+        "bpm": 100,
+        "instruments": "持续音色、电子鼓、合成器",
+        "voice": "实际声乐/采样内容未实听"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "24a596b8976d637d7c98e9cabbda63c5c9c5fba5ef6fd8cae5014384bbb22baf"
+    },
+    {
+      "track_id": "dreama:7958",
+      "library_entry_id": "7958",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Solitude",
+      "artist": "Zac Nelson",
+      "provider": "Artlist.io",
+      "duration": "1:53",
+      "duration_s": 113,
+      "styles": "Cinematic / Classical",
+      "visible_tags": [
+        "爱意",
+        "平和",
+        "严肃"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "7054f7a5458f02b41eee7e152b5b48b71e456ae4eb21d311fb141ad0765834b6"
+    },
+    {
+      "track_id": "dreama:7959",
+      "library_entry_id": "7959",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Psycho Bill",
+      "artist": "Jordan Hatfield",
+      "provider": "Artlist.io",
+      "duration": "9:57",
+      "duration_s": 597,
+      "styles": "Electronic / Ambient / Cinematic",
+      "visible_tags": [
+        "有力量",
+        "严肃",
+        "戏剧性"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/psycho-bill/16698",
+        "bpm": 120,
+        "instruments": "持续音色、打击乐、弦乐、合成器"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "91f408dc4b466175a0ae55c703ffff74b9f09854b4fe58289e80eb2ae06334e7"
+    },
+    {
+      "track_id": "dreama:7962",
+      "library_entry_id": "7962",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Conspiracy Theories",
+      "artist": "Jean Pol Cornelis",
+      "provider": "Artlist.io",
+      "duration": "8:13",
+      "duration_s": 493,
+      "styles": "Cinematic / Ambient / Electronic",
+      "visible_tags": [
+        "严肃",
+        "戏剧性",
+        "紧张"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/conspiracy-theories/1456",
+        "bpm": 72,
+        "instruments": "键盘、电吉他、持续音色、电子鼓、合成器"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "86301dbaaa6051cd697fb74afc0eb4e0ec0dfa6d3c6896586daa8d3af7f31ddc"
+    },
+    {
+      "track_id": "dreama:7965",
+      "library_entry_id": "7965",
+      "source_library": "Dreama music-copyright/library",
+      "title": "A Room Full of Secrets",
+      "artist": "Sebastian Borromeo",
+      "provider": "Artlist.io",
+      "duration": "1:31",
+      "duration_s": 91,
+      "styles": "Electronic / Ambient / Cinematic",
+      "visible_tags": [
+        "严肃",
+        "戏剧性",
+        "紧张"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/a-room-full-of-secrets/46954",
+        "bpm": 80,
+        "instruments": "合成器"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "d6217267365664110061d1be2ab633d3aefdc62bb54c072a8e4b556c53ae9de7"
+    },
+    {
+      "track_id": "dreama:7966",
+      "library_entry_id": "7966",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Paranoia",
+      "artist": "Sid Acharya",
+      "provider": "Artlist.io",
+      "duration": "1:53",
+      "duration_s": 113,
+      "styles": "Cinematic / Ambient",
+      "visible_tags": [
+        "严肃",
+        "戏剧性",
+        "紧张"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/paranoia/12018",
+        "bpm": 90,
+        "instruments": "键盘、铜管、持续音色、钟、电子鼓、弦乐、合成器",
+        "voice": "官网含Backing Vocals标签；实际存在感待听核"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "b81ec2fd40525dc19aef344709eb48e3324ff8de02a3d9102036ba5e8d9d01c2"
+    },
+    {
+      "track_id": "dreama:7967",
+      "library_entry_id": "7967",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Under One",
+      "artist": "Oakfield",
+      "provider": "Artlist.io",
+      "duration": "3:52",
+      "duration_s": 232,
+      "styles": "Cinematic / Ambient",
+      "visible_tags": [
+        "振奋",
+        "爱意",
+        "平和"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "86d4c148c13889083654b7f3a7eb1092402b81c60a9e28fb953c78eed3e73d45"
+    },
+    {
+      "track_id": "dreama:7968",
+      "library_entry_id": "7968",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Barcarolle",
+      "artist": "Claudio Laucci",
+      "provider": "Artlist.io",
+      "duration": "4:02",
+      "duration_s": 242,
+      "styles": "Classical / Cinematic",
+      "visible_tags": [
+        "爱意",
+        "平和",
+        "严肃"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "dce37aeca349151966080ae11752c06a6749e5287c7040bf86b0bd9ccef2a633"
+    },
+    {
+      "track_id": "dreama:7969",
+      "library_entry_id": "7969",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Crystal Clear - Instrumental version",
+      "artist": "Tiko Tiko",
+      "provider": "Artlist.io",
+      "duration": "3:19",
+      "duration_s": 199,
+      "styles": "Electronic / Cinematic",
+      "visible_tags": [
+        "严肃",
+        "戏剧性",
+        "黑暗"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "49ed3f6f95b212bd635218673f8e4180c7c0860b7286b7fd6a7e15955daa73d4"
+    },
+    {
+      "track_id": "dreama:7971",
+      "library_entry_id": "7971",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Soft Memory - Instrumental version",
+      "artist": "Okaya",
+      "provider": "Artlist.io",
+      "duration": "2:16",
+      "duration_s": 136,
+      "styles": "Ambient",
+      "visible_tags": [
+        "严肃",
+        "戏剧性",
+        "黑暗"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/soft-memory-instrumental-version/116816",
+        "bpm": 60,
+        "instruments": "持续音色、电子鼓、合成器",
+        "voice": "Instrumental version"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "cffdb009abead4122b1d40222de91ff6cc91ab3aee94bdf80aa24887e1479483"
+    },
+    {
+      "track_id": "dreama:7972",
+      "library_entry_id": "7972",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Smash Your Enemies",
+      "artist": "Tomáš Herudek",
+      "provider": "Artlist.io",
+      "duration": "3:17",
+      "duration_s": 197,
+      "styles": "Rock / Cinematic / Electronic",
+      "visible_tags": [
+        "有力量",
+        "严肃",
+        "戏剧性"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "4e65d5a750c27725f145c81757f8532d66bb4b87659a6524931d391ebc557208"
+    },
+    {
+      "track_id": "dreama:7975",
+      "library_entry_id": "7975",
+      "source_library": "Dreama music-copyright/library",
+      "title": "King's Stadium",
+      "artist": "PlayerZero",
+      "provider": "Artlist.io",
+      "duration": "2:34",
+      "duration_s": 154,
+      "styles": "Retro / Rock",
+      "visible_tags": [
+        "有力量",
+        "严肃",
+        "戏剧性"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "dd5b98140651bf56560612c18ebf4862ce621f7994f3a732954a5d4fd035c648"
+    },
+    {
+      "track_id": "dreama:7976",
+      "library_entry_id": "7976",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Horizon - Creative Cut - Dreamy",
+      "artist": "Guy Manor",
+      "provider": "Artlist.io",
+      "duration": "2:02",
+      "duration_s": 122,
+      "styles": "Ambient / Cinematic",
+      "visible_tags": [
+        "平和",
+        "严肃",
+        "悲伤"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/horizon-creative-cut-dreamy/138197",
+        "bpm": 130,
+        "instruments": "钢琴、持续音色、合成器",
+        "voice": "Dreamy剪辑版本，不与其它Horizon版本混同"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "3a335dd05b0e4a3232fc4461315502f5013b57e0429bc0f2894f5f2037a6c7ac"
+    },
+    {
+      "track_id": "dreama:7977",
+      "library_entry_id": "7977",
+      "source_library": "Dreama music-copyright/library",
+      "title": "In Motion - No Backing Vocals",
+      "artist": "Jamie Wright",
+      "provider": "Artlist.io",
+      "duration": "2:16",
+      "duration_s": 136,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "有力量",
+        "戏剧性",
+        "紧张"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/in-motion-no-backing-vocals/136809",
+        "bpm": 124,
+        "instruments": "钢琴、铜管、管弦、弦乐、合成器、鼓",
+        "voice": "No Backing Vocals版；实际采样内容待听核"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "464c9caedd8bbd3743fe18d8a660c1a6c5cf3f97ad42390174b39a47f7e358e8"
+    },
+    {
+      "track_id": "dreama:7978",
+      "library_entry_id": "7978",
+      "source_library": "Dreama music-copyright/library",
+      "title": "To the Moon and Back - No Backing Vocals",
+      "artist": "Tristan Barton",
+      "provider": "Artlist.io",
+      "duration": "3:10",
+      "duration_s": 190,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "振奋",
+        "爱意",
+        "充满希望"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/to-the-moon-and-back-no-backing-vocals/137529",
+        "bpm": 80,
+        "instruments": "钢琴、拍手、打击乐、钟、木吉他、弦乐",
+        "voice": "No Backing Vocals版"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "47086a4bfe816093ea6b4dfb3c8e5597404ffd3e4f2174943343a04b514120e9"
+    },
+    {
+      "track_id": "dreama:7979",
+      "library_entry_id": "7979",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Horology",
+      "artist": "REW<<",
+      "provider": "Artlist.io",
+      "duration": "1:46",
+      "duration_s": 106,
+      "styles": "Cinematic / Ambient / Classical",
+      "visible_tags": [
+        "振奋",
+        "爱意",
+        "平和"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "7bb505ad6cc6808efba2a081c2ba270bb5bc1ae3d6c17725a0ccf882fd716793"
+    },
+    {
+      "track_id": "dreama:7980",
+      "library_entry_id": "7980",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Last Universe",
+      "artist": "Daniel Brown keys",
+      "provider": "Artlist.io",
+      "duration": "2:39",
+      "duration_s": 159,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "振奋",
+        "爱意",
+        "严肃"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/last-universe/120254",
+        "bpm": 107,
+        "instruments": "钢琴、曼陀林/尤克里里、原声鼓"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "2e642ee32ad48e0157a1e128ac17870f92c4e523361d0e5b24db1fbf6fef7225"
+    },
+    {
+      "track_id": "dreama:7981",
+      "library_entry_id": "7981",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Water and Stone - No Drums",
+      "artist": "Will Van De Crommert",
+      "provider": "Artlist.io",
+      "duration": "2:08",
+      "duration_s": 128,
+      "styles": "Cinematic / World",
+      "visible_tags": [
+        "振奋",
+        "爱意",
+        "严肃"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/water-and-stone-no-drums/125247",
+        "bpm": 60,
+        "instruments": "钢琴、管弦、木管、弦乐",
+        "voice": "No Drums版本；不是其它同名版本"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "c5a2dc4b299124c2ec21ec478b9291a7b0dada312b4a82bb43501f75c0281caa"
+    },
+    {
+      "track_id": "dreama:7982",
+      "library_entry_id": "7982",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Shadows Rise",
+      "artist": "Doug Kaufman",
+      "provider": "Artlist.io",
+      "duration": "3:47",
+      "duration_s": 227,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "振奋",
+        "有力量",
+        "严肃"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/shadows-rise/50904",
+        "bpm": 86,
+        "instruments": "钢琴、键盘、管弦、打击乐、弦乐、鼓"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "c1e76085e4b306921430a1b5026409353a0224d6fb95602934756eda576a74e8"
+    },
+    {
+      "track_id": "dreama:7984",
+      "library_entry_id": "7984",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Long Road Home - Instrumental version",
+      "artist": "Elijah Aaron",
+      "provider": "Artlist.io",
+      "duration": "3:27",
+      "duration_s": 207,
+      "styles": "Folk / Acoustic",
+      "visible_tags": [
+        "爱意",
+        "平和",
+        "严肃"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "2c15481dce822ce0ca0b15648de4fcdba075b39df9a3b8bb6f40f5b3ed05a6a2"
+    },
+    {
+      "track_id": "dreama:7985",
+      "library_entry_id": "7985",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Staring",
+      "artist": "Muted",
+      "provider": "Artlist.io",
+      "duration": "2:36",
+      "duration_s": 156,
+      "styles": "Ambient / Cinematic",
+      "visible_tags": [
+        "爱意",
+        "严肃",
+        "戏剧性"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/staring/2810",
+        "bpm": 70,
+        "instruments": "钢琴、电吉他、原声鼓",
+        "voice": "实际歌词/采样未实听"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "a337ebfa2009918bac1c21584247866b66e9eb29d6e3022ea29aebd15dcec405"
+    },
+    {
+      "track_id": "dreama:7986",
+      "library_entry_id": "7986",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Wanting, Waiting",
+      "artist": "Stephen Keech",
+      "provider": "Artlist.io",
+      "duration": "3:18",
+      "duration_s": 198,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "严肃",
+        "戏剧性",
+        "悲伤"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/wanting-waiting/122295",
+        "bpm": 112,
+        "instruments": "钢琴、管弦、木管、弦乐、鼓"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "9accfb9fb53b36296452886d41802b69b921cc9a31fe6117c14e317c1106e734"
+    },
+    {
+      "track_id": "dreama:7990",
+      "library_entry_id": "7990",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Luminance",
+      "artist": "Kyle J Hartman",
+      "provider": "Artlist.io",
+      "duration": "3:26",
+      "duration_s": 206,
+      "styles": "Fantasy / Cinematic",
+      "visible_tags": [
+        "爱意",
+        "严肃",
+        "戏剧性"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "a50f1feecdd107ceb9a17f5c9f4843c48276e7cf926f069440f090a1724dfbee"
+    },
+    {
+      "track_id": "dreama:7991",
+      "library_entry_id": "7991",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Marbles",
+      "artist": "Roie Shpigler",
+      "provider": "Artlist.io",
+      "duration": "2:26",
+      "duration_s": 146,
+      "styles": "Cinematic / Retro / Fantasy",
+      "visible_tags": [
+        "自在",
+        "爱意",
+        "平和"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "f07a96b25805b106fe1ab9a14e9cd7f68706658f697ceb448bfd7d3f2255db02"
+    },
+    {
+      "track_id": "dreama:7992",
+      "library_entry_id": "7992",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Crossing Tide and Sea",
+      "artist": "C.K. Martin",
+      "provider": "Artlist.io",
+      "duration": "4:34",
+      "duration_s": 274,
+      "styles": "Cinematic / Fantasy / Classical",
+      "visible_tags": [
+        "振奋",
+        "有力量",
+        "自在"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "56a4cdf8925d518e0b2e8a5545a8e9ad0972314a4688bb89a12d5a0946b4117e"
+    },
+    {
+      "track_id": "dreama:7993",
+      "library_entry_id": "7993",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Deserted",
+      "artist": "Emmanuel Jacob",
+      "provider": "Artlist.io",
+      "duration": "2:01",
+      "duration_s": 121,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "严肃",
+        "戏剧性",
+        "紧张"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/deserted/92443",
+        "bpm": 120,
+        "instruments": "持续音色、木管、原声鼓",
+        "voice": "官网含Backing Vocals标签；不默认无声乐"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "c3fd1c55dd7073accc7e2221923e3a85fb48c2a588c5768ffb4c9272dea5264e"
+    },
+    {
+      "track_id": "dreama:7994",
+      "library_entry_id": "7994",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Somnium",
+      "artist": "Solis",
+      "provider": "Artlist.io",
+      "duration": "3:24",
+      "duration_s": 204,
+      "styles": "Cinematic / Ambient",
+      "visible_tags": [
+        "振奋",
+        "爱意",
+        "严肃"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/somnium/3654",
+        "bpm": 120,
+        "instruments": "钢琴、管弦、持续音色、弦乐、合成器",
+        "voice": "悲伤与希望并存；只作后果释然/柔和余韵，不默认威慑强段"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "8890c050d8c404ad896e7dc92878659e13c654eaa3900836153702583706b116"
+    },
+    {
+      "track_id": "dreama:7995",
+      "library_entry_id": "7995",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Take My Hand",
+      "artist": "Sid Acharya",
+      "provider": "Artlist.io",
+      "duration": "1:54",
+      "duration_s": 114,
+      "styles": "Acoustic / Cinematic",
+      "visible_tags": [
+        "振奋",
+        "爱意",
+        "平和"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/take-my-hand/51695",
+        "bpm": 116,
+        "instruments": "钢琴"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "a6593ec459008662a1e870a7172fd61e9e7d52471f4fab2998f66d4f453587d6"
+    },
+    {
+      "track_id": "dreama:7996",
+      "library_entry_id": "7996",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Echoes",
+      "artist": "Sid Acharya",
+      "provider": "Artlist.io",
+      "duration": "4:07",
+      "duration_s": 247,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "严肃",
+        "戏剧性",
+        "悲伤"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/echoes/103567",
+        "bpm": 60,
+        "instruments": "铜管、弦乐、合成器"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "de420d98c04736cb449a79cae9e7a1ae7c54551af6ead7a63d19f0365c058ae3"
+    },
+    {
+      "track_id": "dreama:7997",
+      "library_entry_id": "7997",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Fast Shot",
+      "artist": "Roman P",
+      "provider": "Artlist.io",
+      "duration": "3:46",
+      "duration_s": 226,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "有力量",
+        "严肃",
+        "戏剧性"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/fast-shot/61214",
+        "bpm": 89,
+        "instruments": "铜管、管弦、电子鼓、弦乐、合成器、原声鼓",
+        "voice": "官网含Backing Vocals标签；密集旁白慎选，须听审"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "5b920e538aa005d7377111bbe4bbbd71a35d71bf734ef691d67b04cb6cbd796b"
+    },
+    {
+      "track_id": "dreama:7998",
+      "library_entry_id": "7998",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Panta Rhei",
+      "artist": "Marco Martini",
+      "provider": "Artlist.io",
+      "duration": "4:37",
+      "duration_s": 277,
+      "styles": "Classical / Fantasy / Cinematic",
+      "visible_tags": [
+        "振奋",
+        "自在",
+        "爱意"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "657c9f777b06361e06753fb781107f32b11514b4905c434a852f703b53a46a3b"
+    },
+    {
+      "track_id": "dreama:8002",
+      "library_entry_id": "8002",
+      "source_library": "Dreama music-copyright/library",
+      "title": "When I'm Gone - Instrumental version",
+      "artist": "Gal Lev",
+      "provider": "Artlist.io",
+      "duration": "2:20",
+      "duration_s": 140,
+      "styles": "Lounge / Jazz / Cinematic",
+      "visible_tags": [
+        "严肃",
+        "戏剧性",
+        "悲伤"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": null,
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "8c36624b8d3d592b20e5f418456f959d668d37d5ebb368888b5e6e58e001f118"
+    },
+    {
+      "track_id": "dreama:8007",
+      "library_entry_id": "8007",
+      "source_library": "Dreama music-copyright/library",
+      "title": "Echoes of Remembrance",
+      "artist": "DaniHaDani",
+      "provider": "Artlist.io",
+      "duration": "2:27",
+      "duration_s": 147,
+      "styles": "Cinematic",
+      "visible_tags": [
+        "爱意",
+        "悲伤",
+        "电影感"
+      ],
+      "library_url": "https://jzzm.duanju.com/music-copyright/library",
+      "observed_date": "2026-10-21",
+      "official_metadata": {
+        "url": "https://artlist.io/royalty-free-music/song/echoes-of-remembrance/122207",
+        "bpm": 109,
+        "instruments": "钢琴"
+      },
+      "metadata_status": "IMPORTED_SNAPSHOT_NOT_LIVE_RECHECKED",
+      "actual_listening_status": "NOT_LISTENED",
+      "recording_file_sha256": null,
+      "download_status": "NOT_DOWNLOADED",
+      "license_status": "CHECK_PER_PROJECT",
+      "source_application_observation": "NOT_APPLIED_FOR_THIS_TASK",
+      "music_source_in_s": null,
+      "music_source_out_s": null,
+      "source_record_sha256": "c9d1a4d8cd3c502edc8f910272209c666400cdc77fc5801fba86b30bf92ad035"
+    }
+  ],
+  "summary": {
+    "pool_count": 6,
+    "candidate_slots": 72,
+    "unique_library_records": 55,
+    "actual_music_audition_pass_count": 0,
+    "recording_identity_verified": false
+  },
+  "limitations": [
+    "Six pools are a starting vocabulary, not a fixed taxonomy for all projects.",
+    "Cross-pool entries share track IDs; 72 slots are 55 distinct library records, not 72 recordings.",
+    "Metadata imported from the dated source snapshot; not live rechecked or audio auditioned in this task.",
+    "Rights and application status must be checked per project; recommendations do not grant a license.",
+    "No project episodes, shot mappings, timeline cues or source music excerpt seconds are stored in this catalog."
+  ]
+}

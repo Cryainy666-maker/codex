@@ -1,0 +1,21 @@
+{
+  "protocol": "prompt-preset/1",
+  "name": "seedance-9x16-zh",
+  "production_language": "zh",
+  "description": "Seedance/剧梦 9:16 普通话短剧。两条旁白路线的普通真实镜头均≤2秒，纯反应镜≤1秒，每段30秒内。",
+  "config": {
+    "language": "普通话",
+    "frame": "9:16",
+    "shot_min": 0.5,
+    "shot_max": 2.0,
+    "segment_max": 30.0,
+    "target_readers": [
+      "cn"
+    ],
+    "video_model": "Seedance 2.5",
+    "platform": "剧梦",
+    "spanish_project": false,
+    "timing_profile": "fast-narration/2",
+    "visual_rhythm_profile": "tension/1"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "固定样式两行字幕"
+  short_description: "从MP3制作两行SRT与固定样式ASS，或从提示词整理待对齐字幕稿"
+  default_prompt: "使用 $fixed-two-line-subtitles，按我的固定样式制作最多两行字幕；有音频按声音对齐，只有提示词时先交付待对齐稿。"

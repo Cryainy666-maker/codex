@@ -1,0 +1,20 @@
+{
+  "name": "jianying-local",
+  "interface": {
+    "displayName": "剪映本地工具"
+  },
+  "plugins": [
+    {
+      "name": "jianying-operations",
+      "source": {
+        "source": "local",
+        "path": "./jianying-operations"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

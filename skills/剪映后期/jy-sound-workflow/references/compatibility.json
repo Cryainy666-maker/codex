@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "catalog": {
+    "path": "rules/catalog.json",
+    "sha256": "72f308a5f1ba909ec543840266ae66bb7036e02fd53e7f3fe52bf7f4057a4d0e"
+  },
+  "compiler_manifest": {
+    "path": "runtime/jy-batch-sound/v1/manifest.json",
+    "sha256": "2f940f1b1190ea3613bd5fca5837b69dbf7419391f8c3cd0e2ea22525addb44e"
+  },
+  "compatible_rules": {
+    "R09": {
+      "path": "01_记忆与规则/Obsidian/codex/01-通用要求/视频剪辑与配乐通用规则.md",
+      "sha256": "855c0e27e3af8c50d0a9b413e846e68e9db0d7fe5d4010bed0bb3d07fe13f850"
+    },
+    "R05": {
+      "path": "01_记忆与规则/Obsidian/codex/01-通用要求/声音选材与六候选比较流程.md",
+      "sha256": "1dc3c0e8b7ec7d10b533c4e62b520aa59d67ec88864553e5d7c56cbb6ec4213b"
+    },
+    "R21": {
+      "path": "rules/R21_双遍自检.md",
+      "sha256": "d11495df17239ee4ba46f807cbb4c90cff2008ada34b0b31d296fcaf6b3bc6b2"
+    },
+    "R44": {
+      "path": "rules/R44_声音流程遗漏检查.md",
+      "sha256": "9844fa69f041db00e049706c3b055cde5956cd6fcb52f1265e522223e623b2db"
+    }
+  },
+  "release_basis": "Source-bound roughcut and sound background updates are limited to native registered copies; each recipient must verify native save/reopen on the local version.",
+  "runtime_example": "runtime/jy-batch-sound/v1/runtime.example.json"
+}

@@ -1,0 +1,151 @@
+# 固定执行接口
+
+## 适用阶段与候选含义
+
+本接口仅用于声音编译、草稿写入、保存回读及事务恢复，不是BGM候选研究的前置条件。新任务先按[统一入口](unified-entry.md)询问客户做粗剪、候选还是声音精剪，已明确选择不重复问。选择候选或精剪后，收到剧本/提示词时先按[候选包规范](bgm-candidate-package.md)交付研究包，无需时间线GUID、context.json或运行doctor/prepare。研究阶段不为满足本接口自动读取目录外规则、编译器或其他技能；后续实际制作的依赖核验仍须完整且处于授权范围内。
+
+本页“候选”均指prepare生成的编译候选；曲库研究形成的BGM候选包不是编译候选、prepared或candidate_review.json，不能直接作为提交依据。以下草稿身份、规则读取、选择方式与依赖要求均属于本接口的实际制作阶段。
+
+本机技能实体：`D:/ai/chatgpt/短剧/02_技能/02_自建执行技能/jy-sound-workflow`。
+Python：`C:/Users/JT/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe`。
+唯一执行脚本：技能目录中的 `scripts/sound_workflow.py`。下文用 `python` 和 `sound_workflow.py` 简写，实际使用已核绝对路径；相对测试入口以本技能目录为工作目录。`<任务目录>`等均是调用者须替换的占位，不是已存在的文件。
+
+本地编译器及其真实SHA、已兼容规则集合登记在 `compatibility.json`。不要在每个任务里重新拼装编译器。换电脑时应重新核依赖与规则位置、在隔离环境复验并发布兼容版本，不能直接复制旧runtime中的本机路径假称可用。当前编译器的完整字段示例和runtime示例在兼容配置所指的程序目录 `examples/`、`runtime.example.json`；属于必要且已安装的依赖。
+
+## 输入由执行者整理
+
+本轮“精剪”仅BGM、音效和声音衔接，不改画面。context新增bgm_handoff必填引用；实际研究包、选曲依据、项目/集数映射及完整plan内容哈希按[统一入口协议](unified-entry.md)整理。缺候选先完成候选，不能拿裸库、研究主备建议或旧context绕过。候选前置不替代下面的已保存画面与秒点校验；旧事务recover仍沿用原归属/备份保护。固定入口prepare前还会按统一入口协议核候选包结构完整性（逐段分析/来源/时间轴/主备曲池归属/已知与未知时长分别检查），该机器检查不替代项目数值审计、听感或授权。
+
+用户提供任务与素材，执行者负责查文件、情绪分析和填记录，不把以下JSON交给用户手填。`path/sha256`是实际文件全部字节SHA，不用文件名代替身份。
+
+`context.json` 示例结构（示例值必须替换为当前任务事实）：
+
+```json
+{
+  "kind": "sound_workflow_context",
+  "project_id": "实际draft_id",
+  "scope_episodes": [10],
+  "authorized_actions": ["prepare", "commit", "recover"],
+  "user_request": {"path": "D:/当前任务/work/用户直接要求.txt", "sha256": "实际SHA256"},
+  "bgm_handoff": {"path": "D:/当前任务/work/bgm-handoff.json", "sha256": "实际SHA256"},
+  "scene_review": {"path": "D:/当前任务/work/声画分析.json", "sha256": "实际SHA256"}
+}
+```
+
+`scene_review`本体：
+
+```json
+{
+  "kind": "scene_sound_review",
+  "project_id": "实际draft_id",
+  "episodes": [{
+    "episode": 10,
+    "timeline_id": "实际GUID",
+    "method": "实际采用的画面/对白/原片审查方法、时段和未验范围",
+    "picture_handoff": {"path": "D:/本集任务/work/picture-handoff.json", "sha256": "实际SHA256"},
+    "picture_version": "实际已保存画面版本",
+    "timebase": "locked_edit",
+    "sound_plan_object_sha256": "picture_contract.object_sha(实际完整plan对象)",
+    "plan_timing_paths": [["episodes", 0, "实际声音列表字段", 0, "实际起点秒字段"]],
+    "sound_points": [{"id": "实际事件ID", "basis": "source", "source_id": "实际源ID", "segment_id": "实际保留段ID", "edge": "start", "source_us": 5000000, "target_us": 3000000, "plan_path": ["episodes", 0, "实际声音列表字段", 0, "实际起点秒字段"]}],
+    "sources": [{"path": "D:/本集实际视频或审查资料", "sha256": "实际SHA256"}]
+  }]
+}
+```
+
+`sources`可以是原视频、真实抽帧记录、对白、当前时间线冻结或具体分析资料；记录清楚用途。程序验证这些文件及绑定是否存在和未变，不认证它们足够理解剧情。`authorized_actions`照用户实际授权填写，不能为了命令能运行就添加。当前没有写入授权只填prepare；提交时继续沿用或补充真实授权，变更context则用新run重新准备，不篡改旧冻结。
+
+以上新增字段仅属工作流scene_review，不改变外部编译器plan schema；示例列表/秒字段名只是占位，必须按本批真实plan明确列出全部目标起点、终点、时长及事件秒字段。源音乐截取秒点不属于画面目标时码。交接schema、独立生产入口和校验边界见[画面交接](picture-handoff.md)。没有交接记录的旧context不能直接用于新版prepare，需补证并新建run；恢复旧事务仍走原recover身份与备份路线。
+
+编译器的 `plan.json` 沿用已有schema：项目身份、实际GUID与全部镜像、完整源录音SHA、当前requirements、逐处声音决定、真实picture_cuts、emotion_segments、sound_tasks及交接。requirements.rule_sources必须包含配置中的全部兼容规则，额外项目规则仍按其真实身份和SHA添加。BGM选择分支与资格采用原编译器examples，禁止用例子伪造用户选定/申请。
+
+## 命令顺序
+
+正式prepare前可先做只读候选预检（不运行doctor、不加载编译器/环境、不读草稿）：
+
+```text
+python sound_workflow.py preflight --handoff <任务目录>/work/bgm-handoff.json --plan <任务目录>/work/plan.json
+```
+
+输出`CANDIDATE_PREFLIGHT_PASS/BLOCKED`、按阶段收集的错误、已知/未知时长计数、池缺口、来源数；有错退出码1，便于先修候选包。它只证明候选结构与关系，不替代doctor、已保存画面、授权或听审。候选包`schema_version`必须为当前支持的1，其它版本显式拒绝。
+
+```text
+python sound_workflow.py doctor --runtime <本机已核目录>/runtime.json
+python sound_workflow.py prepare --plan <任务目录>/work/plan.json --runtime <本机已核目录>/runtime.json --context <任务目录>/work/context.json --run <任务目录>/work/batch01
+```
+
+prepare在原草稿外生成候选和 `workflow_state.json`。第一遍检查核当前规则、真实方案与候选，重开实际结果；按R21完成本轮其他检查记录。`TRIAL_MEDIA_PENDING`可能退出码0，表示可交授权试剪的技术候选，不能说正式听审完成。
+
+提交前执行者生成 `candidate_review.json`：
+
+```json
+{
+  "kind": "sound_candidate_review",
+  "binding": "prepared.json中的实际binding",
+  "project_id": "实际draft_id",
+  "structural_result": "accepted",
+  "editor_state": "saved_home",
+  "editor_state_reference": {"path": "<任务目录>/work/用户已保存回首页的直接回复.txt", "sha256": "实际SHA256"},
+  "candidate_review_reference": {"path": "<任务目录>/work/本次实际候选复核.json", "sha256": "实际SHA256"}
+}
+```
+
+editor_state也可为`closed`（真实关闭依据）或`isolated_test`（仅实际隔离试验）。程序不替用户确认状态，不依据进程仍在就断定编辑页未退出，也不自行写“用户已确认”。复核资料中照实写已核及未核项，单独标听感；结构accepted不等于媒体accepted。
+
+```text
+python sound_workflow.py commit --run <任务目录>/work/batch01 --review <任务目录>/work/candidate_review.json
+python sound_workflow.py verify --run <任务目录>/work/batch01
+python sound_workflow.py status --run <任务目录>/work/batch01
+```
+
+commit自动做真实回读，第二条可用于中断后单独补核。只有`SAVED_NATIVE_PASS_MEDIA_REVIEW_PENDING`支持“已保存并原生回读一致”；它仍不证明听审或GUI调音。`COMMITTED_VERIFICATION_BLOCKED`表示写入可能已经完成、回读受阻，应查真实事务，不能声称“没有写”或盲目再叠一批。
+
+STAGED提交前，固定入口将本次review、原始状态/复核引用、context与技能身份一并冻结到事务inputs，提交期间变更会触发条件回退；提交完成后再查原引用，不重新取新hash冒充原依据。已COMMITTED重试不回填新review。报告的`write_attempted`与`self_writes_rolled_back`分别说明曾尝试写入及自身内容是否已撤回，不把历史written列表当作当前仍有自写结果。
+
+review先一次读取原始字节，以同一份字节解析结论并计算SHA；提交guard沿用此SHA，不能重新计算后替换。建立guard和保存guard后、调用编译器前均核原SHA。更晚的变化仍交给事务的输入检查及条件回退；提交返回后的检查继续保留。
+
+无外部变动时相同run重试是noop；任意计划/素材/依赖/规则/技能变化需要新准备。外部保存冲突先保留当前版本，不能自动把旧候选盖回去。不要直接调用旧CLI绕过固定入口。
+
+## 失败与恢复
+
+```text
+python sound_workflow.py recover --run <任务目录>/work/batch01
+```
+
+仅用于已获授权恢复的本工具事务。它检查冻结身份与原备份，不重新跑今天的创作政策；只撤回仍等于本批写入内容的路径。`ROLLBACK_CONFLICT`退出码2，保留外部修改；`ROLLED_BACK`仍要看`full_baseline_restored`，不把保留外部新文件当清理失败。
+
+正式任务的读取计划、独立讨论与每流程两遍/通用终查仍接当前R21。此脚本不是通用工作流门禁的替代品，更不证明真实用户授权；执行者须能回查来源。
+
+## 仅本技能目录的回归测试
+
+在用户限定只能检查本技能目录、不能读外部编译器或接触草稿时，使用以下入口（PowerShell）：
+
+```powershell
+python -X utf8 -B tests/test_scoped_regressions.py
+```
+
+此入口仅加载本目录当前执行脚本；编译器、文件、事务、原生解码和登记均使用内存替身，未知文件读取直接失败，不调用`environment()`真实实现，不导入`jybatch`，不创建临时项目或草稿。`-B`禁写Python字节码缓存。它验证本入口的分支与绑定要求，不替代真实编译器/剪映集成验证，也不认证听感、原生保存或实际回退能力。
+
+提交时机测试分为两类：`during_write_hook`在已发生模拟写入、尚未COMMITTED时触发，随后模拟事务输入检查及回退；`after_commit_hook`在COMMITTED已保存、写入期间检查结束后、编译器返回前触发。用例显式断言触发时的状态和是否已有写入，并经实际入口`main()`核错误报告中的写入/回退标记。这些断言验证入口报告与内存事务模型的一致性，不证明外部编译器真的完成了回退。
+
+同一入口固定包含SHA边界和三种内存故障注入。边界检查包括正确混合大小写、全角十六进制相似字符、前导空白、嵌入空格及末尾换行，同时覆盖JSON快照和采用流程的只读/登记分支。`ShaFaultInjectionTests`仅临时替换测试夹具读取的内存源码字符串，分别模拟null跳过绑定、缺字段当作省略及取消哈希比较；不写执行脚本。每次先要求原实现通过，再要求被注入实现触发每个目标用例的预期拒绝断言失败且无夹具错误，恢复后要求原实现再次通过。SOURCE和Path替身必须复原。故障锚点必须唯一，重构时需相应维护注入构造，不能把未注入成功或其他异常当作已捕获故障。
+
+`tests/test_workflow.py`仍是依赖目录外编译器的集成测试；仅在允许读取外部编译器时运行。本轮已在真实编译器与合成草稿上恢复为26项全通过（见[候选预检与集成恢复](candidate-preflight-update-20261022.md)），目录限定下仍不得运行。此次修复的范围和结果见[修复验证](repair-validation-20261020.md)。
+
+统一入口/候选前置另运行`python -X utf8 -I -B tests/test_unified_entry.py`，63项均为本包代码和内存替身，不接触项目/草稿/外部依赖。全三包本轮复验记录见[统一入口更新与验证](unified-entry-update-20261022.md)；候选完整性修复记录见[候选完整性更新](candidate-completeness-update-20261022.md)；候选预检与集成恢复见[候选预检更新](candidate-preflight-update-20261022.md)。
+
+新增BGM候选包与制作阶段的指令约束检查使用：
+
+```powershell
+python -I -B tests/test_bgm_flow_contract.py
+```
+
+该入口只读本包当前SKILL.md、execution.md及bgm-candidate-package.md；12项检查验证阶段限定、两类候选、未知时长适用性、非法时码、当前双官网扩选及通用库辅助与项目结果分离，含4项仅在内存恢复错误表述的拒绝检查。它是文档约束回归，不执行自然语言流程，也不是实际BGM时间轴数值校验器。与前述81项执行保护测试分别报告，不能合并计数声称已经实测候选生成或音乐质量。先前范围与结果见[流程衔接修复验证](bgm-handoff-repair-20261021.md)，历史库优先接入的当时验证见[通用库接入记录](library-first-update-20261021.md)，不作为当前官网扩选顺序的依据。
+
+画面交接的实际入口/数学映射测试另运行：
+
+```powershell
+python -X utf8 -I -B tests/test_picture_handoff.py
+```
+
+该入口含41项消费方测试及1项交接校验调用被绕过的内存故障注入（共42项），使用包内MemoryFiles替身；外部编译器、草稿和native回读均不访问。新context协议明确阻断缺交接记录的旧制作输入；研究候选包不走context，不受此制作前置条件影响。其中新增“COMMITTED重试prepare只跳过写前原生基线”用例，锁定不重算自身已提交镜像、STAGED仍拒绝的行为。

@@ -1,0 +1,26 @@
+{
+  "kind": "metadata_seed_import",
+  "created_date": "2026-10-21",
+  "source_project": "上校／他们嘲讽错了上校",
+  "source_path": "D:\\ai\\chatgpt\\短剧\\上校_BGM情绪池与时间轴_20261021_v01\\outputs\\上校_BGM情绪池与时间轴.json",
+  "source_sha256": "293a1aa7ce5abc9ffb5cf2c3ab758df1bf1ada278951d64122777a8f023514d0",
+  "source_observed_date": "2026-10-21",
+  "imported_fields": "Library track metadata and pool membership/conditions only; no timeline copied",
+  "project_outputs_before_sha256": {
+    "outputs/上校_BGM候选与时间轴.html": "d9feb0b660e0dea1ddf730a2dbb785ec65a2dc09616779fcb7589fcfbb600310",
+    "outputs/上校_BGM情绪池与时间轴.json": "293a1aa7ce5abc9ffb5cf2c3ab758df1bf1ada278951d64122777a8f023514d0",
+    "outputs/交付说明与验证.md": "1ae1f0c95f62286929b7db11005aa952ca4d94d5b9c807bbb536546a5dab456f",
+    "outputs/全26集_BGM连续区间时间轴.csv": "06439c3d6ab1aa7f0a54e0d325456a02fb8bd58f8c67ad18df4ccb874e374d27",
+    "outputs/全92段_161个情绪区间分析.csv": "5459ad1dad37049ad2d9e3a5ed2e5bf6c95fe3288170c71a78d1eff8c077cbfb",
+    "outputs/六类情绪_各12首候选.csv": "2d4167caf8df8931a2786ae69507f6357e104f465643e5751272392ded6d944b"
+  },
+  "workflow_protected_before_sha256": {
+    "scripts/sound_workflow.py": "612259a21f226507962157de79aff1e05fbf4df8441313eaedd1dc60b81affdb",
+    "references/compatibility.json": "dd87c4550aeca1d1d207d4db4a73f659a043faca1be8122cf948376fb65f2bb7",
+    "tests/test_scoped_regressions.py": "4d2b510c27d725a4a9020e88ddcc75d11d2531140c798b8b84c21398e105b981"
+  },
+  "new_current_snapshot_sha256": "b40e93dfe3f31a235e6891a4e8237ca8389da421790f9136cc23b5efc75a602b",
+  "library_usage_requires_source_project_files": false,
+  "actual_audio_audition_pass_count": 0,
+  "source_record_hash_encoding": "sha256(json.dumps(original_track, ensure_ascii=False, sort_keys=True).encode(utf-8))"
+}

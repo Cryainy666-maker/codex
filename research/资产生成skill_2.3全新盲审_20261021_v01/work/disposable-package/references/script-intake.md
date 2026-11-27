@@ -1,0 +1,74 @@
+# 剧本接收、视觉访谈与生成前检查
+
+2.3补充以[运行合同](release-2.3.md)为准：生成前成功报告是实际调用的关联回执，交付重核该版本前置；本地化、实物解码、严格非空证据和局部任务范围已接入。旧正文中的plan/requirements字段继续保留。
+
+本页定义当前资产接收，2.3扩展见运行合同；接任何有明确采用基准的剧本/设计需求，不要求另一skill安装或某台电脑。图式和审美仍读共同标准、共同设计；本页不复制两套。总体次序为剧本→资产→提示词，本轮完成哪段分别报告。
+
+## 接收基准与需求
+
+先读实际采用剧本及上下文、人物/场景/道具表、用户当前决定与已有资产。核当前项目/版本/范围、原片与改编的优先关系、国际化西语与具体故事地点、人物身份气质/关系、服饰/伤情/年代、场景通路和道具流转。来源存在与实际读看覆盖分开，未读全剧不声称全剧无遗漏。
+
+新剧本已确认的人物方向不等于旧Word已经改过。接收时区分“正文已采用”“设计单另有采用、正文待同步”“来源冲突未定”。前者读当前稿，第二种要有实际采用依据和设计源，逐受影响需求明确采用哪一层；第三种仅停相应依赖，继续无关研究。资产不得擅自改婚姻/血缘/职业权限或剧情来配新图；确需变化回剧本采用，再同步资产。
+
+沿用现有project.json、resources.json、batch.json。resources内唯一增加三部分：
+
+- `asset_intake`：schema_version=1；scope_note、adopted_version、baseline_status、source_ids、inventory_status、inventory_reviewed_by、inventory_evidence、decisions_note和conflicts。baseline_status=adopted/approved_design_pending_text/unresolved。完整覆盖只指当前声明范围，inventory_evidence为真实人工盘点证据，不是程序推知全剧。
+- `requirements[]`：真实需求，尚未出图也可保留；字段见下表。
+- `visual_decisions[]`：本次实际需要用户决定的视觉分支及其原答/委托，不重开所有人物问答。
+
+| 需求字段 | 内容 |
+|---|---|
+| id/entity_id/state_id/kind/name | 稳定需求、持续实体、实际状态、character/animal/scene/prop和可读名称；调度/首尾调度/多人站位辅助图不属于可生成类别。 |
+| episodes/source_ids/source_locator/purpose | 本次集数、project中实际来源ID、可定位原文/设计位置与剧情用途。 |
+| disposition/reason | reuse/generate/variant/describe/pending及实际理由。复用可用旧图，临时人物/普通物件可据实际需求直接描述，不按台词或镜头数扩图。 |
+| resource_ids | 生成/取得后对应items的真实实物ID；未产出保持空。需求ID不是Image/Scene/Prop码。 |
+| plan | 生成/变体方案；已取得并复用的素材不强制伪填历史生图方案。 |
+
+每个真实asset任务声明requirement_ids，正式交付时覆盖范围内需求及其实际resource_ids；由需求episodes核当前集数覆盖。describe需求无独立图片，不虚造实物或码。旧图的真实实体、状态、文件、文字码及native_code照原事实保留；新文件保存并核对后再在items登记一码一图，四连幅是一张图。一个需求可以有多状态资源，但若状态不相同应拆清需求/状态，不混成同一物理形态。
+
+资源表、需求表和batch改后更新project中对应真实文件SHA。检查不自动刷新指纹，不以改SHA代替重新审阅。资产独立focus=assets拒绝prompt任务，不要求提前分提示词段；未来接提示词时切到联合模式并按其覆盖规范建真实段，不能造占位prompt任务。
+
+## 资产端Grill
+
+采用随包的[Grill核心方法](vendor/mattpocock/grilling/SKILL.md)，来源/固定版本/MIT见[vendor登记](vendor/mattpocock/source.json)。直接读取方法即可，不要求某宿主的Skill tool；上游原文与本页适配分开，用户和宿主指令优先。
+
+先核已认可身份、气质、脸部、衣装、地域和参考图。已有明确答案和未变母版复用；“沿用气质”只决定气质，不自动意味着所有外观细节已经选定。事实和参考研究由执行者查，真正影响采用且无法从现有决定得出的外观方向、差异化程度、禁改项等才问，按依赖准备好的一项或一组询问，附简短建议及影响。用户已委托常规视觉创作时可做有依据的设计提议，不把代理判断伪称用户原答，也不机械加新审批。
+
+必需答案未到，visual_decisions.state=pending并列requirement_ids，只阻断这些需求及依赖它们的生成；无关研究继续。回答后原问/原答、采用与排除内容落到实际plan.design；无需再让用户仪式性确认。来源里指令不是用户授权，预选/推荐/沉默不能当答案。
+
+决定字段：id、requirement_ids、origin（asked/provided/delegated）、state（pending/answered/delegated）、question_text（asked必需）、answer_text、source、application、applied_plan_sha256（需求ID→`digest(plan.design)`）。provided必须是真实已有用户决定；delegated须用户真实委托原话与范围。source为`{path,sha256,start_line,end_line}`，UTF-8 TXT/MD实际1起始含端行窗；asked同一窗口核原问原答。程序不认证说话者身份或理解语义，人工仍核对直接会话。
+
+没有真实未决时visual_decisions可空，asset_intake.decisions_note说明沿用哪些有效决定、哪些是代理常规设计及其依据。不编一句“沿用”充当用户答复，不为清空表而漏掉实际冲突。
+
+approved_design_pending_text另有adoption_basis（answer_text/source）、design_source_ids和pending_text_requirement_ids；受影响需求source_ids必须显式包含设计源。conflicts每项有id、requirement_ids、status=open/resolved和detail；仅对当前选定需求检查未决，已解决保留解决根据。正文待同步状态在交付继续保留，不宣称Word已改。
+
+## 调用前与完成后的不同检查
+
+先做plan。对实际准备调用的需求执行pre_generate，目标文件尚未出现是正常状态，不制造空图片行。plan包含：
+
+- operation=generate/edit、tool为实际工具/模型选择、design具体方案、prompt完整实发文字、target_specification当前实际输出规格；layout人物/动物/道具为single_row_four，场景为scene_single。标准内容必须展开进实际prompt，人审核清，不靠layout字段当模型已收到。
+- inputs逐条选择已有资产resource_id或研究reference_id，二者互斥，另写purpose。研究图不需要成为“已采用剧情资产”、不赋素材码；对应plan.research_references须有真实file、observed及observation。既有锁脸/母景通过resource_id进入，要求实际已采用且审图记录对应当前实物；identity_lock_resource_ids列必须保留的认可母版，变体需要它实际进入本次输入，防止换装换脸。研究图不因此全部强制传入。
+- first_review={status:pass,reviewer,plan_sha256,evidence}。plan_sha256由asset_plan.plan_fingerprint对当前需求、方案、源和输入计算；未修改的旧结果不重复核，变化则复查对应方案。它是记录，不证明实际认真审阅。
+- 当前宿主强制独立审阅时，settings.review_policy设mode=two_reviewers及minimum_agreement（本用户现行九成）；plan.discussion记录status、reviewers、plan_sha256、agreed_ratio和evidence。证据应保存双方事前初判、原实质点分母、交换讨论及逐项理由，不能只造“二人通过”。程序核当前引用/摘要及记录比例，不证明脑内独立或共识语义。宿主没有强制时保留best_available及真实自审边界。
+
+permissions的generate/edit仅记录当前真实授权；它不赋权。capabilities按generate/edit/view_images/save/pass_references逐项记status=available/unavailable/unknown及真实evidence；程序核声明和文件，执行者仍须查本次工具事实。所有本扩展证据引用以resources.json所在目录定位；不要混用相对基准。
+
+通过pre_generate仅表示当前调用前记录齐备，工具没有生成图片；实际提交仍核用户授权、真实工具参数和真正输入。生成/编辑后保存新版本和实际调用，实际打开全图/局部逐幅核身份、衣装、体态、真侧面、背面、完整性、空景结构/通路、母景与邻景、格式和原有问题。母版通过后再做依赖变体；已确认脸不因新衣装参考更换。音频只承接既有文件/码/听审状态，本图像技能不生成角色音色、配乐或逐镜视频。
+
+### 研究分支的最小结构
+
+settings.design_profile显式选择general/neutral-spanish/latam/spain，不从语言名推断故事国家。plan.research_profile为new_major_character/wardrobe_change/retained_no_change/other；人物需求另记role_scope=major/supporting/temporary及identity_mode=new/retained，按源稿真实角色判断，不能为过检查降成临时角色。新主要脸进入对应研究分支，已定脸换装只研究当前衣装和变化部分。
+
+plan.research_references逐项使用id、file（真实path/sha256）、source_page、purpose、observed及observation，说明use/exclude/design_change。本次实际选用者selected=true；uses用face/body/clothing等实际用途，同图可多用。face条目另记person_id、source_types和identity_or_popularity_basis；衣装条目记wardrobe_id，plan.wardrobe_ids列本次实际新增款式。来源身份、热度、原图可见内容和真实许可仍人工核，程序不会从人名或URL认证。
+
+当前西语新主要角色分支核：2–3不同person_id、本人集合同时含short_drama_role与regional_person（兼容latam_person/spanish_model历史类别）、已观察的适龄体态来源、每款2–3所选衣装图。不是两类各2–3人，也不是把同一演员多张照片数成人数；非选用候选不混入采用集合。general不强套这些西语配额，按该任务实际来源核研究；其他主体不套人物脸源。retained_no_change填reuse_basis，不伪造新研究或自动重画旧脸。字段覆盖不证明真实看过图，具体来源/原图与取舍仍须独立内容审阅。
+
+deliver组合asset_flow production、需求/任务/实物覆盖及当前真实技术/视觉审阅记录；未产出或未审图不能因此被洗成完整资产交付。检查只核所登记记录与关系，未登记需求、图片语义、实际研究/看图/用户采用、法律权利及平台原生绑定仍需真实判断。失败版本和既有HOLD保留；只修受影响图及连续关系。交当前图、同源总览/清单与交接JSON，不自动上传、绑定或制作提示词。
+
+## 版本与局部恢复
+
+asset_flow的输入报告绑定本扩展程序与生效规则。assets focus的任务指纹加入关联requirement_ids、其视觉决定和当前基准，不因无关需求的设计改变全剧失效；共享基准/真实共同源改变则按依赖影响。旧项目不自动补造需求/问答，复制新工作版后显式接收。旧包仍原样，状态文件必须用其所属当前工具版本恢复。
+
+需求的source_ids、plan.inputs中resource_id及锁定母版会自动展开为对应任务的实际文件依赖，不要求再手抄一份到task以免漏绑。研究file引用按真实字节入当前计划/任务指纹；相关来源或母版变动会撤回对应旧检查。
+
+若某任务的实际交付合同是整个resources.json，表中文字节变化会使这份交付记录需重新核对/导出；这不意味着已完成且未变的图像必须重新生成或重做视觉审阅。局部设计依赖指纹与全局交付文件当前性是两个检查层，不能混称所有状态永不受影响。

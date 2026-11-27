@@ -1,0 +1,6 @@
+interface:
+  display_name: "通用BGM情绪候选库"
+  short_description: "先查通用情绪库选曲，不足再补充；保留版本、来源和待试听状态"
+  default_prompt: "作为统一入口的曲库模块：客户任务未明确时先询问粗剪、BGM候选还是声音精剪；明确选择不重复问。声音精剪仅BGM、音效和声音衔接，必须先完成项目候选包及选曲依据。使用 $bgm-emotion-library，先分析当前段落所需音乐功能，再从通用库筛选候选并报告缺口，不足时按授权补充；项目时间轴留在项目目录，不把未试听记录标为适配通过。"
+policy:
+  allow_implicit_invocation: false

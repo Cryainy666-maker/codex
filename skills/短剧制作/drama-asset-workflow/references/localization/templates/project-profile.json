@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "project": null,
+  "language": {
+    "profile": "neutral-spanish",
+    "display_name": "国际化西班牙语",
+    "pronouns": "按人物关系选择tú/usted；复数推荐ustedes",
+    "pronunciation": "具体发音目标按项目声音设计；seseo可作相容建议",
+    "generation_locale": null
+  },
+  "research_scope": "spain-and-latin-america",
+  "setting": {
+    "country": null,
+    "city_or_fictional_prototype": null,
+    "period": null,
+    "climate_and_social_context": null,
+    "language_context": null
+  },
+  "setting_choice": {
+    "basis": null,
+    "reason": null,
+    "market_evidence_ids": []
+  },
+  "market_evidence": [],
+  "research": [],
+  "uses": [],
+  "audio_references": [],
+  "semantic_review": {
+    "status": "pending",
+    "evidence": []
+  },
+  "target_readers": [
+    "spain",
+    "latin-america"
+  ],
+  "concept_adaptations": []
+}

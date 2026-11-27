@@ -1,0 +1,3 @@
+interface:
+  display_name: "短剧十栏分镜提示词"
+  short_description: "按采用台本写十栏正片，支持旁白后配或随视频生成，旧九栏项目可续做"

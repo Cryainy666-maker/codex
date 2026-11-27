@@ -1,0 +1,1047 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-10-20",
+  "market_evidence": {
+    "research_date": "2026-10-20",
+    "scope": "拉美短剧市场：支持故事背景优先候选；不是发行收入预测或完整国家排名",
+    "status": "PUBLIC_SOURCE_EVIDENCE_WITH_LIMITS",
+    "primary_sources": [
+      {
+        "id": "ST_2026_BLOG",
+        "publisher": "Sensor Tower",
+        "title": "State of Short Drama Apps 2026",
+        "url": "https://sensortower.com/blog/state-of-short-drama-apps-2026-report",
+        "publication_date": "2026-06 (source month only)",
+        "measurement_period": "Q1 2026",
+        "geography": "Latin America; regional aggregate, including Brazil",
+        "metric": "estimated app downloads share",
+        "finding": "Latin America accounted for 23% of worldwide short drama app downloads.",
+        "method": "App Store and Google Play estimates; excludes pre-installs, re-downloads and third-party Android stores.",
+        "verified_location": "Official blog paragraphs Emerging Mobile-First Markets; download methodology note",
+        "supports": "拉美是值得纳入的主要下载区域",
+        "does_not_support": "23%西语用户、国家排名、独立观众数、付费人数或收入份额",
+        "access": "Official complete public blog read"
+      },
+      {
+        "id": "APPSFLYER_2026",
+        "publisher": "AppsFlyer",
+        "title": "AppsFlyer new state of subscriptions for marketers report reveals shifting consumer behaviour reshaping where and how people pay for apps",
+        "url": "https://www.appsflyer.com/company/newsroom/pr/subscription-trends-report/",
+        "publication_date": "2026-03-31",
+        "measurement_period": "Report sample October 2024-February 2026; precise country YoY comparison month window not specified in public release",
+        "geography": [
+          "Mexico",
+          "Brazil",
+          "global"
+        ],
+        "metrics": [
+          {
+            "metric": "country short drama app downloads YoY growth, release wording",
+            "Mexico": "170%",
+            "Brazil": "33%"
+          },
+          {
+            "metric": "global short drama paid installs YoY growth",
+            "global": "155%"
+          },
+          {
+            "metric": "global short drama installs from paid acquisition channels",
+            "global": "over 60%"
+          }
+        ],
+        "method": "Anonymous aggregated 2,900 subscription apps in 13 categories; 1.7 billion paid installs, USD2.1 billion user acquisition ad spend. Not a census of all short drama apps.",
+        "verified_location": "Official release Additional findings country paragraph and Methodology; country sentence explicitly says number of app downloads",
+        "supports": "墨西哥有明确的国别短剧获客增长信号",
+        "does_not_support": "国别绝对规模、付费观众或付费转化；paid installs是付费渠道获客归因安装，不是用户付费。增长率不能比较巴西和墨西哥受众总量。",
+        "access": "Official complete public release read twice"
+      },
+      {
+        "id": "ST_SOM_2026",
+        "publisher": "Sensor Tower",
+        "title": "State of Mobile 2026",
+        "official_url": "https://sensortower.com/report/state-of-mobile-2026",
+        "official_announcement_url": "https://sensortower.com/blog/state-of-mobile-2026?pubDate=20260122",
+        "original_report_mirror_url": "https://investgame.net/wp-content/uploads/2026/02/2026-02-26-sensor_tower__state_of_mobile_2026__en_wp.pdf",
+        "publication_date": "2026-01 (official announcement month)",
+        "measurement_period": "2025 full year; taxonomy January 2026",
+        "geography": [
+          "Mexico",
+          "Brazil",
+          "Argentina"
+        ],
+        "metric": "within-country video streaming app downloads ranking, NOT country market ranking",
+        "finding": "Page 58: Mexico DramaBox #1, ReelShort #2; Brazil ReelShort #1, DramaBox #2; Argentina ReelShort #1, DramaBox #2.",
+        "method": "iOS App Store + Google Play downloads; methodology page 6 excludes third-party Android stores; download count per Apple/Google account is not person-level audience deduplication.",
+        "supports": "墨西哥和阿根廷均已有短剧app领先本国视频下载榜的证据",
+        "does_not_support": "墨西哥大于阿根廷等国家总量排序、全国短剧MAU、收入或某故事背景被偏好",
+        "access": "Sensor Tower-authored original report obtained from public mirror; full page 58 visually inspected and page 6 methodology read. Mirror is not official host.",
+        "research_artifact_note_local_file": "SensorTower_state_mobile_2026_original_report_mirror.pdf (研究记录标识，不是本技能依赖文件；可用官方/原报告URL追溯)",
+        "research_artifact_note_local_visual_check": "SOM2026_p58.png (研究记录标识，不是本技能依赖文件；可用官方/原报告URL追溯)"
+      },
+      {
+        "id": "ST_SHORT_2025",
+        "publisher": "Sensor Tower",
+        "title": "State of Short Drama Apps Overseas 2025 Report",
+        "official_url": "https://sensortower.com/state-of-short-drama-apps-2025-report",
+        "original_report_mirror_url": "https://investgame.net/wp-content/uploads/2025/11/State-of-Short-Drama-Apps-Overseas-2025-Report.pdf",
+        "publication_date": "2025 report; exact release date not established from official landing page",
+        "measurement_period": "Q1 2025",
+        "geography": "Latin America aggregate",
+        "metrics": {
+          "global_download_share": "27%",
+          "global_IAP_gross_revenue_share": "5%",
+          "downloads": "nearly 100 million"
+        },
+        "method": "IAP estimates App Store+Google Play gross before platform fees; excludes ads, third-party Android stores and website/direct payments. Downloads exclude pre-installs and re-downloads.",
+        "source_conflict": "Page10 chart states LATAM downloads QoQ69%; English body states60%. Exact QoQ growth deliberately not adopted.",
+        "supports": "下载规模与商店IAP收入份额应分列，不可把下载热度直接当变现",
+        "does_not_support": "分国收入或西语市场份额；5%也不是包括IAA的完整拉美短剧营收",
+        "access": "Sensor Tower-authored original report public mirror; page10 visually inspected and page6 methodology read",
+        "research_artifact_note_local_file": "SensorTower_short_drama_2025_original_report_mirror.pdf (研究记录标识，不是本技能依赖文件；可用官方/原报告URL追溯)",
+        "research_artifact_note_local_visual_check": "ShortDrama2025_p10.png (研究记录标识，不是本技能依赖文件；可用官方/原报告URL追溯)"
+      },
+      {
+        "id": "OMDIA_ANALYST_2026",
+        "publisher": "Maria Rua Aguete, Omdia research lead, own public post",
+        "title": "Brazil and Mexico Lead Latin America in Microdrama Market",
+        "url": "https://www.linkedin.com/posts/maria-rua-aguete_conecta10-brazil-mexico-activity-7466497732040531968-dUpN",
+        "related_report_url": "https://omdia.tech.informa.com/om143700/the-rise-of-microdramas-market-insights-opportunities-and-trends",
+        "publication_date": "Page displays relative age 4mo as of research; exact date not verified",
+        "measurement_period": "Not stated in accessible original post",
+        "geography": [
+          "Brazil",
+          "Mexico"
+        ],
+        "metric": "qualitative leading markets/adoption statement; full numerical metric not public",
+        "finding": "Author confirms Brazil and Mexico as leading LATAM markets and among global top five outside China.",
+        "supports": "墨西哥优先候选得到分析师本人公开表述交叉支持",
+        "does_not_support": "24M/20M MAU：这些数字本轮仅见媒体转述，不采为已核一手数字。也不能把两国地位换成西语份额。",
+        "access": "Original analyst post read; Omdia full report paywalled, abstract only"
+      },
+      {
+        "id": "INSIGHTRACKR_2025_02",
+        "publisher": "Insightrackr, own mobile monitoring research",
+        "title": "February 2025 Top Short Drama Apps by Downloads & Revenue",
+        "url": "https://blog.insightrackr.com/en/docs/Feb25TopShortDrama",
+        "publication_date": "Last modified 2025-03-31; original publication date not displayed",
+        "measurement_period": "February 2025",
+        "geography": [
+          "Mexico",
+          "Colombia",
+          "Brazil",
+          "Peru"
+        ],
+        "metric": "app-specific estimated downloads country share/rank",
+        "finding": "DramaWave: Mexico12.28%, second download source; Colombia/Brazil/Peru also in that app top10. MeloShort: Mexico16.74%, Colombia11.94%; app global monthly downloads >1.7M.",
+        "method": "Vendor monitoring; public article does not fully specify all store coverage, deduplication or error intervals. Single app/month scope.",
+        "supports": "哥伦比亚与秘鲁存在特定app下载需求信号，可进入备选研究池",
+        "does_not_support": "全国短剧受众排行、国别收入排行，不能跨app合并独立观众；不采其未充分定义的revenue口径做总市场比较",
+        "access": "Original vendor article read"
+      },
+      {
+        "id": "VIX_ANNIVERSARY_2026",
+        "publisher": "TelevisaUnivision",
+        "title": "ViX MicrO Celebrates Its First Anniversary Solidifying a New Way of Telling Stories for Digital Audiences",
+        "url": "https://corporate.televisaunivision.com/articles/2026/07/21/vix-micro-celebrates-its-first-anniversary-solidifying-a-new-way-of-telling-stories-for-digital-audiences/amp/",
+        "publication_date": "2026-07-21",
+        "measurement_period": "First year from July 2025 launch",
+        "geography": "Platform audience; no country breakout in release",
+        "metric": "platform reported views and distribution model",
+        "finding": "326M+ views; separately 1.3B+ social media views. Full stories available free in ViX app under AVOD.",
+        "supports": "西语本土微短剧与免费广告模式存在真实平台案例",
+        "does_not_support": "墨西哥326M观众、独立人数、付费需求；两套播放口径不能相加",
+        "access": "Official AMP release fully read; non-AMP endpoint region-restricted"
+      },
+      {
+        "id": "CARACOL_CATALOG",
+        "publisher": "Caracol Internacional",
+        "title": "Sí, a Primera Vista",
+        "url": "https://caracolinternacional.com/produccion/2654/",
+        "publication_date": "Not displayed; accessed2026-10-20",
+        "measurement_period": "Current catalogue, not an audience reporting period",
+        "geography": "Colombian supplier; global distribution project",
+        "metric": "production/catalogue existence",
+        "finding": "Official catalogue describes a vertical series produced for ReelShorts.",
+        "supports": "哥伦比亚是可查本土竖屏制作案例的参考地",
+        "does_not_support": "哥伦比亚全国观众或收入规模；本轮未用媒体500M播放作该国观众证据",
+        "access": "Official catalogue page fully read; synopsis verified at lines152-154 by public web extraction"
+      }
+    ],
+    "recommendations": [
+      {
+        "country": "Mexico",
+        "priority": "PREFERRED_CANDIDATE",
+        "basis": [
+          "APPSFLYER_2026",
+          "ST_SOM_2026",
+          "OMDIA_ANALYST_2026"
+        ],
+        "decision": "对未锁地区的新西语项目，优先评估墨西哥具体城市/阶层/时代的故事与视觉方案；这是制作建议而非收入最大国的测量结论。"
+      },
+      {
+        "country": "Argentina",
+        "priority": "UNRANKED_ALTERNATIVE",
+        "basis": [
+          "ST_SOM_2026"
+        ],
+        "decision": "有本国下载榜证据，不能据此定拉美第二；按单项目剧情和本地审阅再选。"
+      },
+      {
+        "country": "Colombia",
+        "priority": "UNRANKED_ALTERNATIVE",
+        "basis": [
+          "INSIGHTRACKR_2025_02",
+          "CARACOL_CATALOG"
+        ],
+        "decision": "有应用需求信号与制作案例；没有可比全市场MAU/营收，不能硬排先后。"
+      },
+      {
+        "country": "Peru",
+        "priority": "UNRANKED_RESEARCH_POOL",
+        "basis": [
+          "INSIGHTRACKR_2025_02"
+        ],
+        "decision": "仅有特定app历史下载信号，不足支持高于其他西语国家。"
+      },
+      {
+        "country": "Chile",
+        "priority": "UNRANKED_RESEARCH_POOL",
+        "basis": [],
+        "decision": "查到Mega原发单剧社交播放案例，但日期/观众国家分布未核，未采精确量和国家排名。"
+      },
+      {
+        "country": "Brazil",
+        "priority": "SEPARATE_PORTUGUESE_TRACK",
+        "basis": [
+          "APPSFLYER_2026",
+          "ST_SOM_2026",
+          "OMDIA_ANALYST_2026"
+        ],
+        "decision": "拉美重要短剧市场，但不能计入中性西语市场规模；如选巴西故事背景需独立说明语言发行与巴西视觉文化依据。"
+      }
+    ],
+    "unresolved": [
+      "六国同口径、同时间窗、跨app去重的全国短剧MAU/观众与付费人数未获得。",
+      "未获得足以比较六国总收入的原始公开数据，尤其IAA/网页直付不应被IAP代替。",
+      "市场所在地与观众偏好某个故事所在地不是同一命题；没有实验或平台分剧留存/付费证据证明墨西哥背景提高完播。",
+      "无证据给墨西哥国内城市排短剧观众名次。",
+      "存量剧本地区已锁时，市场建议不自动授权改名、换场或推翻既有项目设定。"
+    ]
+  },
+  "regional_evidence": {
+    "schema_version": "1.0",
+    "research_date": "2026-10-20",
+    "scope": "地域设计研究；未修改正式规则/skill/既有项目，未生图、下载大图或操作浏览器桌面平台",
+    "source_count": 33,
+    "reading_note": "page_text_read=已打开并读到相关文字；search_excerpt_read=本轮只核到官方检索摘要或页面抓取摘要，正式制作前按需全文/逐图复核。设计转译是建议，不是来源声称的市场规律或全国特征。",
+    "records": [
+      {
+        "id": "MX-A01",
+        "category": "建筑/富裕家族住宅",
+        "region": "墨西哥·墨西哥城",
+        "title": "Casa SM — Sordo Madaleno",
+        "url": "https://sordomadaleno.com/es/project/casa-sm-mexican-modernist-residential-architecture/",
+        "source_type": "建筑师官网",
+        "text_verification": "page_text_read",
+        "actual_finding": "家族住宅以树和图书室为中心，公共房间围绕中心，私室在外围；官网列混凝土、木、大理石、玄武岩和火山石。",
+        "design_translation": "转译为有代际记忆的家族豪宅：书房兼权力中心，餐厅到庭院有明确过渡；材料形成克制的财富感。",
+        "applicability": "现代富裕家族、继承/婚恋/商战；也可借光影与内外过渡用于原创幻想住宅。",
+        "limits": "单一家族建筑案例，不代表墨西哥全部富人；不照搬其整套平面与标志细节。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "MX-A02",
+        "category": "建筑/都市办公",
+        "region": "墨西哥·墨西哥城",
+        "title": "Torre Reforma — LBR&A",
+        "url": "https://www.lbrarquitectos.com/?proyectos=torre-reforma",
+        "source_type": "建筑师官网",
+        "text_verification": "page_text_read",
+        "actual_finding": "实建塔楼以混凝土墙和玻璃立面形成结构；保留的历史住宅进入底层商业及门厅关系，办公交通采用分区电梯。",
+        "design_translation": "公司总部可设计为玻璃/混凝土的现代办公层、受控门厅、分区电梯；城景与地面入口应来自同一城市逻辑。",
+        "applicability": "都市商战、婚恋、职场。",
+        "limits": "不能把所有办公室画成豪华高层；历史元素与现代建筑并存有当地真实依据，不能见旧宅就判西班牙。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "MX-A03",
+        "category": "建筑/普通住宅与气候",
+        "region": "墨西哥·具体项目另定城市",
+        "title": "Infonavit — Manual Casa 4",
+        "url": "https://portalmx.infonavit.org.mx/wps/wcm/connect/c11c637a-b04d-4da4-bdef-fcadade5373b/Manual%2BCasa%2B4-LR.pdf?MOD=AJPERES&attachment=true&id=1616775376875",
+        "source_type": "住房机构原始手册",
+        "text_verification": "search_excerpt_read",
+        "actual_finding": "住宅原型把日常公共区、卧室与厨房/浴室/洗衣服务区分开，以两个院落采光通风，并考虑后续扩建和遮阳。",
+        "design_translation": "普通家庭空间先安排洗衣、厨房与卧室的可达关系；院落与遮阳有生活功能，可安排晾衣、出入与亲子互动。",
+        "applicability": "普通生活、家庭婚恋、阶层对照。",
+        "limits": "这是设计原型，不是居民现状统计，也不能证明全国普通住宅都有两院；本轮未逐页查看PDF。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "MX-A04",
+        "category": "建筑/热带海岸候选",
+        "region": "墨西哥·瓦哈卡Puerto Escondido",
+        "title": "Casa Naya — Taller Héctor Barroso",
+        "url": "https://tallerhectorbarroso.com/proyectos/casa-naya/",
+        "source_type": "建筑师官网",
+        "text_verification": "page_text_read",
+        "actual_finding": "官网确认此住宅位于Puerto Escondido，项目期2022–2024，并列摄影César Béjar、照片和模型/草图入口。",
+        "design_translation": "海岸题材可从此进入具体图研究，之后核屋顶、遮阳、通风及材料；当前只登记为已定位的候选。",
+        "applicability": "海岸富宅、度假婚恋。",
+        "limits": "正文没有足够材料描述；不能根据地名自动填出草顶、白墙、泳池等视觉结论。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "CO-A01",
+        "category": "建筑/当代富裕住宅",
+        "region": "哥伦比亚·安蒂奥基亚Llanogrande/Rionegro",
+        "title": "Casa Tres Puertas — Ossa & Restrepo",
+        "url": "https://ossarestrepo.com/proyectos/casa-tres-puertas",
+        "source_type": "建筑师官网",
+        "text_verification": "page_text_read",
+        "actual_finding": "住宅用三个体量分公共与私密区，以伴随内园的走廊相连，木与黑色面构成当代组合。",
+        "design_translation": "郊外家族住宅以花园廊道组织进出、偷听与相遇；卧室与会客区分开，避免门一开就进入所有房间。",
+        "applicability": "富裕家庭婚恋、家族商战、山地郊居。",
+        "limits": "个案属于Llanogrande，不代表波哥大或加勒比沿岸；本站图像尚未目视，材料来自文字。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "CO-A02",
+        "category": "建筑/集合住宅与城市地形",
+        "region": "哥伦比亚·波哥大",
+        "title": "Residencias El Parque — Fundación Rogelio Salmona",
+        "url": "https://www.fundacionrogeliosalmona.org/proyectos/residencias-el-parque",
+        "source_type": "建筑师基金会项目档案",
+        "text_verification": "page_text_read",
+        "actual_finding": "项目档案确认集合住宅身份；说明住宅对山麓地形、公园和既有城市建筑作回应，并用步行阶梯/坡道建立连接。",
+        "design_translation": "普通/中产城市生活可用集合住宅、公园、坡道和山城视线；上下班与家庭出入具有真实城市层次。",
+        "applicability": "家庭、都市职场、追查/会面。",
+        "limits": "是20世纪特定项目且具有遗产身份，不是全国住宅模板；本条不推断现时住户阶层、租金与日常生活方式。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "CO-A03",
+        "category": "建筑/办公候选",
+        "region": "哥伦比亚·Rivana项目，具体地点待项目级再核",
+        "title": "Oficinas Tigo · Rivana — Ossa & Restrepo",
+        "url": "https://ossarestrepo.com/proyectos/oficinas-tigo-rivana",
+        "source_type": "建筑师官网",
+        "text_verification": "page_text_read",
+        "actual_finding": "官网确有企业办公项目入口和图片，文字称功能、品牌身份与极简审美相平衡。",
+        "design_translation": "可作为哥伦比亚现代办公室的下一步具体图片入口；正式设计保留原创无品牌，不照用Tigo标识。",
+        "applicability": "现代商战/职场。",
+        "limits": "本页详细空间说明少；尚不能据此写接待台形状、会议室结构与材料，更不代表当地全部企业。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "CO-A04",
+        "category": "气候/材料选择依据",
+        "region": "哥伦比亚·按市镇和海拔细分",
+        "title": "Minvivienda — Guía de construcción sostenible",
+        "url": "https://www.minvivienda.gov.co/sites/default/files/normativa/anexo-1-guia-de-construccion-sostenible.pdf",
+        "source_type": "住房部原始指南",
+        "text_verification": "search_excerpt_read",
+        "actual_finding": "指南说明气候分区涉及海拔形成的热力层次，且按温湿度和市镇分类。",
+        "design_translation": "先锁城市/海拔/温湿度再选衣装厚度、门窗与室外活动；波哥大、山谷城市、热带沿海不共用一套气候假设。",
+        "applicability": "所有现实题材的场景与换装。",
+        "limits": "不把国家整体等同热带；本轮未逐页核地图与数值，具体市镇正式制作时查对应分类。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "PE-A01",
+        "category": "建筑/当代城市住宅",
+        "region": "秘鲁·利马San Isidro",
+        "title": "Casa El Olivar — ARAM Arquitectos",
+        "url": "https://www.aram.pe/proyectos/casa-en-san-isidro-calle-juan-cavero",
+        "source_type": "建筑师官网",
+        "text_verification": "page_text_read",
+        "actual_finding": "建成住宅在紧凑城市地块用三层组织生活；无内院，通过teatina式上部采光双层空间引光，主与服务动线分开。",
+        "design_translation": "城市富裕住宅可不靠大庄园：楼上楼下视线、厨房服务通路、后露台形成家庭冲突与私密层次。",
+        "applicability": "都市婚恋、家族、紧凑富宅。",
+        "limits": "这是业主条件下的个案；不能写成利马住宅都无内院或都有服务人员。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "PE-A02",
+        "category": "气候/地域差异",
+        "region": "秘鲁·海岸/高地/亚马孙分支",
+        "title": "SENAMHI — Regionalización y caracterización de sequías",
+        "url": "https://www.senamhi.gob.pe/load/file/01401SENA-69.pdf",
+        "source_type": "国家气象机构报告",
+        "text_verification": "search_excerpt_read",
+        "actual_finding": "报告区分海岸干旱且部分冬季雾湿、高地受海拔地形影响、雨林炎热湿润。",
+        "design_translation": "利马/海岸、高地与雨林应分别选光线湿度、外套、地表与植被；不要把秘鲁等同高山遗址。",
+        "applicability": "都市、旅行、家庭、幻想原型。",
+        "limits": "旧气候研究可作地理背景；不能当本日天气或证明某城某月必有雾；本轮未逐页看图。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "AR-A01",
+        "category": "建筑/海岸森林与休居候选",
+        "region": "阿根廷·布宜诺斯艾利斯省海岸/近郊",
+        "title": "Luciano Kruk Arquitectos — Projects",
+        "url": "https://lucianokruk.com/",
+        "source_type": "建筑师官网",
+        "text_verification": "page_text_read",
+        "actual_finding": "官网列Costa Esmeralda、Cariló与General Rodríguez住宅；Casa L4用于短期休居并考虑来客，Cariló住宅主要生活层随地形抬高。",
+        "design_translation": "从都市常住公寓与林海休居的用途差异设计；富家度假屋可通过高差、访客区与原生环境组织剧情。",
+        "applicability": "度假婚恋、家庭、悬疑。",
+        "limits": "这里只支持案例用途/地形，尚未逐图核材料；不能泛称阿根廷住宅都混凝土或海岸化。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "CH-A01",
+        "category": "建筑/普通生活与渐进住宅",
+        "region": "智利·Iquique及类型目录所列具体项目",
+        "title": "ELEMENTAL — Quinta Monroy / Casa + Duplex",
+        "url": "https://catalogo.elementalchile.cl/tipologia/QM1",
+        "source_type": "建筑师类型目录",
+        "text_verification": "search_excerpt_read",
+        "actual_finding": "目录描述有私院的地面住宅与上叠复式组合，并预留扩建；列Iquique—Violeta Parra Ex Quinta Monroy等实建案例。",
+        "design_translation": "普通家庭不是统一破旧背景：可研究扩建留下的生活阶段、楼梯与相邻住户关系；具体项目图从作者档案进入。",
+        "applicability": "家庭、成长、阶层变化。",
+        "limits": "住宅类型与特定项目不能代表智利全国或圣地亚哥；不把扩建一概等同贫困/危险。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "CH-A02",
+        "category": "建筑/原图入口",
+        "region": "智利·Iquique",
+        "title": "ELEMENTAL — Quinta Monroy Housing Project",
+        "url": "https://www.elementalchile.cl/works/iquique-violeta-parra-ex-quinta-monroy",
+        "source_type": "建筑师项目档案",
+        "text_verification": "page_text_read",
+        "actual_finding": "项目页面提供十张图片入口并注明摄影Tadeuz Jalocha。",
+        "design_translation": "给CH-A01补后续图片核查入口，制作时选择能说明楼梯/邻接/扩建阶段的具体图。",
+        "applicability": "普通居住空间研究。",
+        "limits": "本轮未打开图片像素，不能声称已看过完成状态与居民实际改造。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "CR-A01",
+        "category": "建筑/中美洲雨林与气候",
+        "region": "哥斯达黎加·Osa半岛Carate",
+        "title": "Sinfonía Verde — Studio Saxe",
+        "url": "https://studiosaxe.com/projects/sinfonia-verde-carate-costa-rica/",
+        "source_type": "建筑师官网",
+        "text_verification": "page_text_read",
+        "actual_finding": "为研究者设计的雨林住宅含实验室/图书室；大屋顶应对强雨日晒，架空与百叶开口帮助被动通风，中心院提供庇护。",
+        "design_translation": "原创幻想/隐居或研究基地可学遮蔽、架空、环廊和自然声环境；保留雨、排水与交通困难的逻辑。",
+        "applicability": "研究者、雨林家宅、冒险、幻想空间。",
+        "limits": "偏远研究者个案不是中美洲城市或全部家庭日常，不自动变成旅游度假酒店。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "BR-A01",
+        "category": "建筑/现代豪宅与滤光",
+        "region": "巴西·São Paulo",
+        "title": "Casa Cobogó — Studio MK27",
+        "url": "https://mk27.com/pb/cobogo/",
+        "source_type": "建筑师官网",
+        "text_verification": "page_text_read",
+        "actual_finding": "建筑师说明叠置体量和内外连续；本宅预制混凝土镂空构件为上层玻璃体量过滤光，注明Erwin Hauer构件设计与Nelson Kon摄影。",
+        "design_translation": "豪宅/幻想原型可学习筛光、隐私和体量关系，重新设计原创镂空单元；不用把艺术构件完整照搬。",
+        "applicability": "豪宅、都市婚恋、原创幻想。",
+        "limits": "只支持São Paulo单宅；巴西可供视觉研究，故事语言/制度须另定，不能默认当地人日常说西语。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "F-MX01",
+        "category": "服装/面料与结构",
+        "region": "墨西哥·设计师及其合作社区",
+        "title": "Carla Fernández — About Us",
+        "url": "https://en.carlafernandez.com/pages/about-us",
+        "source_type": "设计品牌原始说明",
+        "text_verification": "search_excerpt_read",
+        "actual_finding": "设计师把手工织绣与当代服装结合，并解释方形/矩形布片通过折叠、褶和缝合形成结构。",
+        "design_translation": "可学轮廓生成、布片逻辑和面料质感；若角色与具体社区无联系，不机械套用其身份服饰。",
+        "applicability": "设计行业人物、文化场合、原创幻想造型；日常职场另找对应服装证据。",
+        "limits": "品牌审美与具体社区不是全国穿衣习惯；不能把拉美人物全部民族服化，不照抄整套服装或图案。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "F-CO01",
+        "category": "服装/当代奢侈品工艺",
+        "region": "哥伦比亚·Cali及明确合作社区",
+        "title": "Johanna Ortiz — JO Heritage",
+        "url": "https://www.johannaortiz.com/pages/jo-heritage",
+        "source_type": "设计品牌原始说明",
+        "text_verification": "search_excerpt_read",
+        "actual_finding": "品牌介绍Cali制作与手工艺合作，明确举出Eperara Siapidara编织、Orinoquia藤材与玻璃珠编织等不同来源。",
+        "design_translation": "富家礼服/度假服可以研究布料与局部工艺质感；正式角色服按职业、温度和场合重新组合。",
+        "applicability": "富裕人物社交、度假、时装业。",
+        "limits": "这是品牌与各社区的特定合作，不代表哥伦比亚人人花裙/夸张饰物，更不代表所有拉美；本轮未看商品实图。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "H-LA01",
+        "category": "称谓/家庭与亲疏",
+        "region": "ASALE条目列示的多个地区，含墨西哥/哥伦比亚",
+        "title": "ASALE — mijo, mija",
+        "url": "https://www.asale.org/damer/mijo",
+        "source_type": "语言学院原始词典",
+        "text_verification": "page_text_read",
+        "actual_finding": "条目分孩子、朋友/同伴、伴侣等不同呼语用法，并标亲昵/口语及不同地区分布。",
+        "design_translation": "关系表先标说话人与被称呼者；mijo未必证明生物亲子关系。采用与否服从中性表达及剧情亲疏。",
+        "applicability": "家庭、恋爱、长辈场景。",
+        "limits": "词典分布不表示所有人都用、所有句子都适合；不能机械把hijo全部换mijo。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "H-LA02",
+        "category": "称谓/年龄与尊重",
+        "region": "ASALE列示地区，哥伦比亚等",
+        "title": "ASALE — don, doña",
+        "url": "https://www.asale.org/damer/don",
+        "source_type": "语言学院原始词典",
+        "text_verification": "page_text_read",
+        "actual_finding": "条目记录对年长者的尊敬称呼，并区分部分地区的其他词义。",
+        "design_translation": "don/doña按年龄、关系、场合处理；家族长者、雇主或邻居的称呼需要逐对固定。",
+        "applicability": "家庭、职场、社区。",
+        "limits": "不能自动译为贵族爵位或把所有富人冠don/doña；本条不声称词典所列地区穷尽全部西语用法。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "H-MX01",
+        "category": "人文/婚姻与机构",
+        "region": "墨西哥·Ciudad de México",
+        "title": "Registro de matrimonio — CDMX Registro Civil",
+        "url": "https://registromatrimonio.rcivil.cdmx.gob.mx/",
+        "source_type": "地方登记机构官方入口",
+        "text_verification": "search_excerpt_read",
+        "actual_finding": "官网提供婚姻登记办理要求，涉及Registro Civil及非西文文书翻译等条件。",
+        "design_translation": "登记办公室、民事婚姻与庆祝/宗教婚礼应区分；逼婚、闪婚情节先查故事地区和人物身份。",
+        "applicability": "婚恋、家族、身份文件。",
+        "limits": "不以此套全墨西哥各州、不写死费用时限，不把庆祝宴自动等同完成法定程序；具体制度情节仍须专项核实。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "H-CO01",
+        "category": "人文/婚姻与机构",
+        "region": "哥伦比亚",
+        "title": "Registraduría — Registro Civil de Matrimonio",
+        "url": "https://www.registraduria.gov.co/-Registro-Civil-de-Matrimonio-1344-.html",
+        "source_type": "国家登记机构官方入口",
+        "text_verification": "search_excerpt_read",
+        "actual_finding": "官方页面说明哪些民事、天主教及具相应资格宗教婚姻需要登记。",
+        "design_translation": "区分婚礼仪式、登记记录和证明文件；故事需要时核当事身份、记录及程序，避免生搬中国婚姻窗口。",
+        "applicability": "婚恋、继承、家庭秘密。",
+        "limits": "不是全部宗教仪式自动有效，也不提供本剧个案法律结论；现实程序只适用于对应时点与国家。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "H-MX02",
+        "category": "军人/制服与制度",
+        "region": "墨西哥·现实军队，2026版本",
+        "title": "SEGOB/DOF — Manual Gráfico Edición 2026",
+        "url": "https://sidof.segob.gob.mx/notas/docFuente/5791982",
+        "source_type": "官方公报原始手册",
+        "text_verification": "page_text_read",
+        "actual_finding": "2026手册区分陆军、空军与国民警卫队，且分作战、行政、礼仪、军校及专门岗位制服。",
+        "design_translation": "现实军人先锁国家/年代/军种/职务/场合，再核具体制服及标识；幻想军人另做原创机构与徽记，不混充真实制度。",
+        "applicability": "军人、军事婚恋、幻想。",
+        "limits": "不能把军警混成一套制服；本轮没逐幅查看图示，不以此声明生成制服正确。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "L-MX01",
+        "category": "普通生活/城市通勤",
+        "region": "墨西哥·Ciudad de México",
+        "title": "Metro CDMX — Mapa de la red con calles",
+        "url": "https://www.metro.cdmx.gob.mx/la-red/mapa-de-la-red-con-calles",
+        "source_type": "运营机构官方地图入口",
+        "text_verification": "search_excerpt_read",
+        "actual_finding": "运营方提供线路与街道关联地图及整合交通地图入口。",
+        "design_translation": "上班/探亲场景可具体安排真实城市交通关系；住所、公司与医院位置应能相互解释。",
+        "applicability": "都市家庭、职场、普通生活。",
+        "limits": "未看地图像素，不虚构路线站点与车程；不以历史价格消息当现行票价。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "L-CO01",
+        "category": "普通生活/城市通勤",
+        "region": "哥伦比亚·Bogotá",
+        "title": "TransMilenio — tullave",
+        "url": "https://www.transmilenio.gov.co/index.php/viaje-en-transmi/tullave",
+        "source_type": "运营机构官方入口",
+        "text_verification": "search_excerpt_read",
+        "actual_finding": "运营机构有tullave个人化/充值等信息入口，说明城市通勤支付有具体工具与流程。",
+        "design_translation": "普通人物可用充值、刷卡、站口等通勤动作；与富人司机/车库形成生活差异时仍依据角色。",
+        "applicability": "职场、家庭、寻人。",
+        "limits": "本轮未看卡面/站点实图，不能画已核准卡面；不称它是唯一现行支付方式，不写死费用。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "L-MX02",
+        "category": "机构生活/医疗场所",
+        "region": "墨西哥·IMSS体系",
+        "title": "IMSS — Servicio de urgencias",
+        "url": "https://www.imss.gob.mx/node/20488",
+        "source_type": "医疗机构官方说明",
+        "text_verification": "search_excerpt_read",
+        "actual_finding": "机构说明医院急诊与Unidad de Medicina Familiar的服务分工有区别。",
+        "design_translation": "病床、候诊、登记、家属等剧情先确定医院/基层医疗单位与实际诊疗环节；标牌与人物制服随后找具体实图。",
+        "applicability": "家庭、婚恋、病情转折。",
+        "limits": "本条用于叙事场所区分，不提供医疗建议；私立医院不能自动套用IMSS流程，不编住院收费和抢救规则。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "P-CO01",
+        "category": "人物/真人原图入口",
+        "region": "哥伦比亚·人物身份由机构档案确认",
+        "title": "Juan Pablo Raba — Proimágenes Colombia",
+        "url": "https://www.proimagenescolombia.com/secciones/cine_colombiano/perfiles/perfil_persona.php?id_perfil=3970",
+        "source_type": "电影机构人物档案",
+        "text_verification": "page_text_read",
+        "actual_finding": "机构明确标其为演员/执行制作人，记波哥大出生及哥伦比亚身份；页面提供同名人物照片入口。",
+        "design_translation": "可供成熟男性、父亲或行动人物的脸型/体态/发型候选研究；具体特征必须看选定图片后才写。",
+        "applicability": "真人来源类别B；角色类别A可另查Netflix《Distrito Salvaje》的Jhon Jeiver。",
+        "limits": "出生/身份来自文字，不以脸猜国籍；真人与角色不是同一证据栏，未完成对应短剧角色证据。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "P-CO02",
+        "category": "人物/真人原图入口",
+        "region": "哥伦比亚·Cali出生信息来自机构档案",
+        "title": "Carolina Gómez — Proimágenes Colombia",
+        "url": "https://www.proimagenescolombia.com/secciones/cine_colombiano/perfiles/perfil_persona.php?id_perfil=3887",
+        "source_type": "电影机构人物档案",
+        "text_verification": "page_text_read",
+        "actual_finding": "机构列演员、主持人、模特经历及Cali出生信息，页面有同名人物照片入口。",
+        "design_translation": "成熟女性、职业人物或家族长辈候选，按角色年龄状态挑图；不能从本次文字研究宣布具体脸部观察。",
+        "applicability": "真人来源类别B；戏剧角色可另核Caracol《La Venganza de Analía》。",
+        "limits": "不采用存在来源差异的出生年份/精确年龄作制作断言；不能把个人长相当哥伦比亚女性模板。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "P-MX01",
+        "category": "人物/戏剧形象入口",
+        "region": "墨西哥·故事地与演员身份分别记",
+        "title": "Triptych / Tríada — Netflix Tudum",
+        "url": "https://www.netflix.com/tudum/articles/triptych-release-date-cast-news",
+        "source_type": "出品/发行方原始介绍与剧照",
+        "text_verification": "search_excerpt_read",
+        "actual_finding": "官方列Maite Perroni分饰Rebecca、Aleida、Tamara，并列David Chocarro、Flavio Medina、Nuria Bages、Ofelia Medina等角色；剧照署Mayra Ortiz/Netflix。",
+        "design_translation": "不同身份、家庭/职场与发型衣装变化可作为下一步分角色对照；不能把同演员三角色当三个独立真人来源。",
+        "applicability": "戏剧功能补充入口；适用身份悬疑、家族/婚恋。",
+        "limits": "长剧资料不代替对应短剧角色要求；本页能证实出演和图像出处，不能自动证明演员国籍或特征适配。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "P-MX02",
+        "category": "人物/角色与真人确认入口",
+        "region": "墨西哥制作项目·演员国籍本条不推断",
+        "title": "Antes muerta que Lichita — Televisa",
+        "url": "https://www.televisa.com/telenovelas/antes-muerta-que-lichita-nueva-produccion-de-rosy-ocampo",
+        "source_type": "制作方原始公报与宣传图",
+        "text_verification": "search_excerpt_read",
+        "actual_finding": "Televisa公报明确Maite Perroni饰Alicia/Lichita、Arath de la Torre饰Roberto，并有署名Imagen Televisa的两位主演图。",
+        "design_translation": "能为都市职场/婚恋的戏剧角色与演员身份建立可追溯入口；挑定具体图后再分析人物阶段。",
+        "applicability": "补充长剧角色/演员来源；不是已验证短剧模板。",
+        "limits": "同演员多剧仍是同一真人来源；宣传图不等于角色日常服装，未看实图不先写轮廓肤色等。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "P-LA01",
+        "category": "人物/跨地区演员与婚恋角色",
+        "region": "古巴演员身份＋哥伦比亚故事角色，分别登记",
+        "title": "William Levy — Telemundo / Café con aroma de mujer",
+        "url": "https://www.telemundo.com/shows/cafe-con-aroma-de-mujer/television/william-levy-regresa-telemundo-con-cafe-con-aroma-de-mujer-tmna3879941",
+        "source_type": "发行/播出方原始角色资料",
+        "text_verification": "search_excerpt_read",
+        "actual_finding": "官方明确William Levy饰Sebastián Vallejo、家族庄园继承人，并列Laura Londoño、Carmen Villalobos等出演及剧中关系。",
+        "design_translation": "可研究继承人、职场与婚恋的衣装/气质功能；另以个人活动影像核真人，不把故事国别当演员国籍。",
+        "applicability": "婚恋/家族角色补充入口。",
+        "limits": "长剧不顶替对应短剧证据；庄园生活不代表哥伦比亚全部富人；本条角色页未单独核国籍，国籍证据见P-LA02。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "P-LA02",
+        "category": "人物/真人活动图像入口",
+        "region": "古巴·身份来自播出方原文",
+        "title": "William Levy — Telemundo Vuelve a mí premiere",
+        "url": "https://www.telemundo.com/shows/hoy-dia/famosos/william-levy-se-sonroja-con-la-pregunta-de-reportera-rcna118074",
+        "source_type": "播出方原始现场报道",
+        "text_verification": "search_excerpt_read",
+        "actual_finding": "Telemundo报道本人参加《Vuelve a mí》首映活动，明确称其古巴演员，并提供现场影像入口。",
+        "design_translation": "可与P-LA01的剧中造型区分，作为本人发型/礼服/姿态候选；仅在看过选图后记录观察。",
+        "applicability": "真人来源类别B候选；跨地区演员不限制只能扮演同籍角色。",
+        "limits": "首映服装不是日常或军人制服；未看图片/视频，不能宣布其脸型或服装剪裁已验。",
+        "image_review_status": "NOT_VIEWED: 仅阅读网页文本/图注或检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "P-CO03",
+        "category": "人物/行动角色与家庭关系",
+        "region": "哥伦比亚·Bogotá故事与哥伦比亚实拍",
+        "title": "Distrito Salvaje — About Netflix",
+        "url": "https://about.netflix.com/es/news/wild-district-the-anticipated-series-starring-juan-pablo-raba-premieres-october-19th-on-netflix",
+        "source_type": "出品/发行方原始公告",
+        "text_verification": "search_excerpt_read",
+        "actual_finding": "Netflix明确Juan Pablo Raba饰Jhon Jeiver，人物是脱离丛林后到波哥大寻找家庭联系的游击队员；剧集在哥伦比亚拍摄。",
+        "design_translation": "可补成熟行动人物、父亲与都市适应的角色研究；把战斗身份和家庭状态分开分析。",
+        "applicability": "P-CO01的戏剧形象补充；动作、家庭、都市。",
+        "limits": "不是正规军军服或制度证据，也不是已核对应短剧角色；角色背景不可直接套到所有哥伦比亚男性。",
+        "image_review_status": "NOT_VIEWED: 仅阅读检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      },
+      {
+        "id": "P-CO04",
+        "category": "人物/职业女性角色",
+        "region": "哥伦比亚制作项目·具体人物以作品为准",
+        "title": "Carolina Gómez — La Venganza de Analía / Caracol",
+        "url": "https://www.caracoltv.com/la-red/carolina-gomez-no-queria-ser-actriz-a-esto-se-queria-dedicar-profesionalmente-pr30",
+        "source_type": "播出方原始采访报道",
+        "text_verification": "search_excerpt_read",
+        "actual_finding": "Caracol报道确认Carolina Gómez为《La Venganza de Analía》主演，并描述作品中政治策略人物及其演艺经历。",
+        "design_translation": "可补职业/权力女性的戏剧形象入口，选定具体服装阶段与剧照后再分析；与本人档案图片分栏。",
+        "applicability": "P-CO02角色补充入口；职场、权力关系、复仇。",
+        "limits": "长剧不自动代替对应短剧；本轮没看采访视频或角色图，不能宣称表演、服装/妆发已经目视核验。",
+        "image_review_status": "NOT_VIEWED: 仅阅读检索摘要；未逐图查看像素，未下载原图",
+        "retrieved_on": "2026-10-20",
+        "evidence_is_primary": true
+      }
+    ]
+  },
+  "learning_to_rules": [
+    {
+      "topic": "市场与故事地域",
+      "source_ids": [
+        "ST_2026_BLOG",
+        "APPSFLYER_2026",
+        "ST_SOM_2026"
+      ],
+      "learned": "拉美区域下载、国别增长和本国app榜说明不同需求信号；没有可比全市场人数排名。",
+      "application": "未锁地域的新西语项目优先评估墨西哥，阿根廷/哥伦比亚等按题材平台证据保留备选；记录选择理由，不把背景地点偏好当实测。",
+      "targets": [
+        "共享本地化markets/项目配置",
+        "剧本进场规格",
+        "资产地域选型"
+      ],
+      "limits": "巴西另列葡语方向；市场数值非永久硬规则"
+    },
+    {
+      "topic": "现代富裕家族住宅",
+      "source_ids": [
+        "MX-A01",
+        "CO-A01",
+        "PE-A01"
+      ],
+      "learned": "作者资料分别给出以图书室/树组织家族住宅、内园廊道连接体量、紧凑三层和上部采光等不同机制。",
+      "application": "先定城市阶层和活动，再写公共/私密/服务动线及材料；书房/廊道/楼上视线要服务原剧情。",
+      "targets": [
+        "资产设计卡",
+        "场景提示词",
+        "连续性自检"
+      ],
+      "limits": "单个实建案例不能代表全国家；图像仍须正式设计时查看"
+    },
+    {
+      "topic": "现代办公与普通生活",
+      "source_ids": [
+        "MX-A02",
+        "MX-A03",
+        "CO-A02",
+        "CO-A03",
+        "L-MX01",
+        "L-CO01",
+        "L-MX02"
+      ],
+      "learned": "现代办公、集合住宅、洗衣厨房服务、通勤和医疗入口能补齐古迹以外的日常环境。",
+      "application": "按使用者和预算区分门厅/电梯/工作区、家务和交通；富裕场景华丽精致，普通场景保留完整生活功能。",
+      "targets": [
+        "资产需求清单",
+        "场景用途",
+        "剧本生活背景"
+      ],
+      "limits": "摘要线索与原图未核处不能直接定为已研究细节"
+    },
+    {
+      "topic": "气候与场景机制",
+      "source_ids": [
+        "CO-A04",
+        "PE-A02",
+        "CR-A01",
+        "BR-A01"
+      ],
+      "learned": "具体城市海拔/温湿度与地形重要；雨林住宅有架空、大屋顶、百叶通风实例，巴西单宅有滤光构件实例。",
+      "application": "项目明确气候原型后再选衣装厚薄、门窗、排水、植被和物理环境声；幻想可原创转译功能，保留来源语境。",
+      "targets": [
+        "地域配置",
+        "人物衣装",
+        "建筑摄影"
+      ],
+      "limits": "部分只核摘要；不复制艺术构件，不泛成拉美统一热带风"
+    },
+    {
+      "topic": "人物衣装",
+      "source_ids": [
+        "P-CO01",
+        "P-CO02",
+        "P-MX01",
+        "P-MX02",
+        "P-LA01",
+        "P-LA02",
+        "F-MX01",
+        "F-CO01"
+      ],
+      "learned": "真人身份、作品角色、拍摄地和品牌/合作社区是不同事实；衣装可以研究布片结构、面料和工艺。",
+      "application": "按角色职责逐人查短剧对应角色与拉美真人原图，记录脸/体态/衣装用途、采用排除和原创规格；时尚资料不自动成为民族日常服。",
+      "targets": [
+        "人物双来源规则",
+        "衣装原创与换装连续性",
+        "设计记录模板"
+      ],
+      "limits": "本轮人物/衣装图片未逐图查看，长剧不能顶替对应短剧类别或热度证据"
+    },
+    {
+      "topic": "人文和制度",
+      "source_ids": [
+        "H-LA01",
+        "H-LA02",
+        "H-MX01",
+        "H-CO01",
+        "H-MX02"
+      ],
+      "learned": "mijo未必指生物亲子、don不是自动贵族爵位；仪式/民事登记需分清，制服按军种场合区分。",
+      "application": "关系称谓表、当前城市机构依据和现实/幻想制度分别配置；改当地表达不转移原发声者/执行者或改证据链。",
+      "targets": [
+        "中性西语语言卡",
+        "源句语义与人名检查",
+        "军人和文件道具设计"
+      ],
+      "limits": "制度线索进入具体剧情前须核对应时期/辖区全文；不作法律/医疗建议"
+    }
+  ],
+  "limits": {
+    "market_chart_SOM2026_p58": "根和搭档实际看图，确认国内app榜；不提供国别总量比较",
+    "regional_images": "NOT_VIEWED；记录未升级为图像观察或新项目设计完成",
+    "source_levels": "page_text_read / search_excerpt_read /原始报告镜像/平台自报分别保留",
+    "media_platform": "本轮不生成/不试听/不写平台"
+  },
+  "international_spanish_supplement": {
+    "research_date": "2026-10-20",
+    "status": "SUPPLEMENT_ONLY_PUBLIC_ORIGINAL_SOURCES",
+    "scope": "补充西班牙本土竖屏短剧证据与面向西班牙+拉美的Español internacional/Español neutro术语概念转译；不覆写原拉美8来源文件",
+    "market_sources": [
+      {
+        "id": "GECA_SPAIN_27",
+        "publisher": "GECA",
+        "title": "Barómetro OTT de GECA 27º oleada",
+        "url": "https://webgeca.geca.es/barometro-ott-de-geca-27o-oleada/",
+        "publication_date": "2026-02-03",
+        "geography": "Spain",
+        "measurement_period": "Public page says latest quarter; exact fieldwork dates not stated",
+        "metric": "survey consumption/platform and genre preference; not downloads or paying users",
+        "finding": "Official public summary explicitly identifies vertical fiction (microdramas), mainly mobile consumption, and lists DramaBox34.3%, drama47.7%, romance47.5%.",
+        "adopted_claim": "存在针对西班牙市场的竖屏短剧消费调查与平台使用信号，不能将西班牙排除在目标市场之外。",
+        "reading_level": "Official complete HTML summary read; full report/form not submitted; raw survey tables not read",
+        "limits": "Public page does not establish exact denominators, sample, weighting or field dates. Do not describe34.3% as Spanish national penetration or total app market share. Do not infer paid conversion or audience count. General Netflix/OTT statistics on the same page were not substituted for microdrama metrics."
+      },
+      {
+        "id": "OMDIA_SPAIN_PROFILE_2026",
+        "publisher": "Omdia",
+        "title": "Men account for 54% of UK microdrama users, challenging industry assumptions",
+        "url": "https://omdia.tech.informa.com/pr/2026/oct/men-account-for-54percent-of-uk-microdrama-users-challenging-industry-assumptions",
+        "publication_date": "2026-10-13",
+        "measurement_period": "April2026 Consumer Research",
+        "geography": "Spain in four-market public comparison",
+        "metric": "gender composition among microdrama users",
+        "finding": "Spain male47%, female53% in Table1.",
+        "adopted_claim": "西班牙已有可观察的microdrama用户样本；受众并非只能按单一性别假定。",
+        "reading_level": "Official complete release and Table1 read",
+        "limits": "Not total Spain audience size, MAU, penetration, downloads, paying users or revenue. Public release omits sample size and detailed recruitment/microdrama screening definition; cannot infer specific genre demand from gender composition."
+      },
+      {
+        "id": "APPSFLYER_SPAIN_2026",
+        "publisher": "AppsFlyer",
+        "title": "State of Subscriptions for Marketers2026 official release",
+        "url": "https://www.appsflyer.com/company/newsroom/pr/subscription-trends-report/",
+        "publication_date": "2026-03-31",
+        "measurement_period": "Whole report sample October2024-February2026; exact country YoY comparison window not specified",
+        "geography": "Spain",
+        "metric": "short drama app downloads YoY growth, release wording",
+        "finding": "Spain up23%; separate global short drama paid installs metric is+155%.",
+        "reading_level": "Official complete release read in initial research and source retained; no underlying country table",
+        "limits": "Sample of subscription apps, not all short drama services. Growth is not absolute size or national rank. Paid installs means paid-acquisition-attributed installs, not subscribers or paying viewers. No comparable Spain vs LATAM total audience or revenue established."
+      }
+    ],
+    "language_sources": [
+      {
+        "id": "ASALE_DPD_2025",
+        "publisher": "RAE and ASALE",
+        "title": "Diccionario panhispánico de dudas,2nd edition2025",
+        "url": "https://www.asale.org/obras-academicas/diccionarios/diccionario-panhispanico-de-dudas-0",
+        "publication_date": "Edition2025; page publication day not displayed",
+        "reading_level": "Official edition description fully read; not the entire DPD",
+        "finding": "Panhispanic normative reference preserves shared language while respecting usage variants; covers grammar, orthography, lexical semantics, calques and foreign terms. All academies contributed.",
+        "application": "用泛西语共同可懂度与词义正确性校验，不能将西班牙单一地方表达或拉美单一方言当唯一正确标准。查单词时须查实际词条与地域标记，不能仅凭本概述声称某词已核。",
+        "limits": "Not an audiovisual dubbing standard or a preapproved project terminology list. Corpus regional sampling percentages are not target-market allocation requirements."
+      },
+      {
+        "id": "FUNDEU_NEUTRAL",
+        "publisher": "FundéuRAE",
+        "title": "español neutro",
+        "url": "https://www.fundeu.es/consulta/espanol-neutro-2307/",
+        "publication_date": "2010-08-16; accessed2026-10-20",
+        "reading_level": "Full original consultation answer read",
+        "finding": "Neutral Spanish uses words and constructions understandable in the intended area, avoiding localisms.",
+        "application": "本项目的意向区域应明确同时包含西班牙与拉美，再筛选词汇、句式和含义，而不是把中性自动缩为墨西哥或拉美配音惯例。",
+        "limits": "Definition does not guarantee universal comprehension and does not prescribe one national accent or one fixed substitute for each concept."
+      },
+      {
+        "id": "MICROSOFT_NEUTRAL_GUIDE",
+        "publisher": "Microsoft",
+        "title": "Spanish(Neutral) Style Guide",
+        "official_index": "https://learn.microsoft.com/en-us/globalization/reference/microsoft-style-guides",
+        "official_current_alias": "https://aka.ms/spanish-neutral-styleguide",
+        "official_pdf": "https://download.microsoft.com/download/4/3/1/431d9836-40dc-4f2b-aafc-def5c7b5d0f3/spa-neu-StyleGuide.pdf",
+        "publication_date": "PDF metadata created/modified2021-04-29; current official index updated2025-04-25, still links the same PDF as verified2026-10-20",
+        "reading_level": "Official56-page PDF downloaded; targeted sections pp3-5,27,30,38 read. Pages5 and27 rendered and visually inspected. Current official alias and direct PDF SHA256 identical.",
+        "sha256": "720A7B9C4D907FBC4FA90CFC39F36E388C9819A199AD964ABE13334D7CEBFE46",
+        "finding": "International/neutral Spanish is a process of selecting phrases suited to multinational readers, not a specific dialect or invented language. Idioms should convey intended meaning with natural contextual equivalence; terminology should be consistent.",
+        "application": "可借用意图转译、跨区歧义检查、术语一致的方法。项目仍应逐场保留信息、人物关系与情绪功能。",
+        "limits": "Microsoft software/service house style, NOT a binding screenplay or universal Spanish standard. Do not import its UI tú/usted, tone, trademark, omission or non-profanity rules wholesale into dramatic dialogue. Do not erase culturally significant plot information by appealing to its omission option.",
+        "research_artifact_note": "Microsoft_Spanish_Neutral_StyleGuide_original.pdf (研究文件标识；运行本技能不依赖该本机文件，原始URL可追溯)"
+      }
+    ],
+    "recommended_rule_effects": [
+      "目标读者统一写为兼顾西班牙本土与拉美市场的西语读者；用Español internacional/Español neutro作项目语言目标。",
+      "故事所在地与文本可懂范围分别决策：某国作为背景，不意味只对该国读者写作；国际西语也不意味视觉、法律、货币、学校、称谓可混国。",
+      "对对白、旁白、标题、宣传、提示词中承载剧情的信息、资产可见文字建立同一概念表：原义/戏剧功能/国家时代语境/候选西语表达/跨区歧义/最终用法/例句/依据。",
+      "转译对象不止单词：身份阶层、亲属关系、教育医疗行政制度、节庆饮食、财富数量、网络梗与羞辱复仇概念都需保留因果并用读者能理解的自然表达。",
+      "有自然共享词就用共享词；无真正等值词时用自然短释义或有依据的语境等值表达，不能凭字面机械映射。",
+      "语气与称呼按人物关系、阶层、时代固定；不得用软件UI规范把全体角色统一成同一种礼貌层级。",
+      "避免强地区俚语作为默认；必要的文化身份词保留并在首次出现时由上下文解释。不得为了所谓中性删减已授权剧情。",
+      "规则校验至少分别问：西班牙读者可否理解、拉美目标读者可否理解、是否维持原剧情功能和资产地域一致；没有实际读者审阅时只标文本检查而不宣称市场验收。",
+      "平台地域字幕/配音指南只约束对应平台与发行版本，不能把单一Netflix地域指南升级成全项目国际中性标准。"
+    ],
+    "unknowns": [
+      "未获得西班牙2025/2026全市场短剧去重观众/MAU/付费人数与完整收入，不能量化其与墨西哥的大小差异。",
+      "GECA公开百分比分母未核，不使用为全国渗透率。",
+      "上述语言资料没有验证本项目具体对白、术语表或成片，样稿仍须按项目做语义与双区域可懂度审阅。",
+      "没有依据要求所有作品都发生在西班牙或都发生在墨西哥。"
+    ],
+    "preservation": "仅新增本补充JSON/TXT及新语言来源文件；既有拉美8来源JSON/TXT保持原样；未改正式规则技能剧本或平台。"
+  },
+  "all_element_adaptation": [
+    {
+      "id": "names_relations",
+      "category": "姓名、亲属、称谓与关系",
+      "application": "按稳定实体核西语名、谁称呼谁及呼语功能，不由mijo推定亲子",
+      "check": "分别核西班牙理解、拉美目标读者理解、源义/剧情功能保持、跨稿与资产同源",
+      "status": "执行方法，不是本项目术语或目标读者已验"
+    },
+    {
+      "id": "identity_power",
+      "category": "身份、职业、阶层与权力",
+      "application": "按实际职位/军衔及权限翻译，不把企业领导变国家总统或上校变将军",
+      "check": "分别核西班牙理解、拉美目标读者理解、源义/剧情功能保持、跨稿与资产同源",
+      "status": "执行方法，不是本项目术语或目标读者已验"
+    },
+    {
+      "id": "institutions_evidence",
+      "category": "制度、机构与证据",
+      "application": "先核原概念证明什么和谁有权行动，再按选定国家/年代查现实名称；无真等值可自然短释义，不造通用证件",
+      "check": "分别核西班牙理解、拉美目标读者理解、源义/剧情功能保持、跨稿与资产同源",
+      "status": "执行方法，不是本项目术语或目标读者已验"
+    },
+    {
+      "id": "objects_visible_text",
+      "category": "道具、场景和可见文字",
+      "application": "对物件用途、标牌/信件/界面/服装场合/空间活动建立同源采用值，图上文字和剧情一致",
+      "check": "分别核西班牙理解、拉美目标读者理解、源义/剧情功能保持、跨稿与资产同源",
+      "status": "执行方法，不是本项目术语或目标读者已验"
+    },
+    {
+      "id": "money_quantities",
+      "category": "金钱、数量、单位与财富",
+      "application": "保持原比例/期限/比较/叙事量级和后果，币种按背景核，不默认欧元或机械汇率改变穷富关系",
+      "check": "分别核西班牙理解、拉美目标读者理解、源义/剧情功能保持、跨稿与资产同源",
+      "status": "执行方法，不是本项目术语或目标读者已验"
+    },
+    {
+      "id": "daily_culture",
+      "category": "日常生活、仪式与文化物件",
+      "application": "研究实际剧情作用，具体背景真实且两地读者有自然上下文，不把所有文化元素混成一国",
+      "check": "分别核西班牙理解、拉美目标读者理解、源义/剧情功能保持、跨稿与资产同源",
+      "status": "执行方法，不是本项目术语或目标读者已验"
+    },
+    {
+      "id": "idioms_reactions",
+      "category": "习语、网络梗、羞辱与反击",
+      "application": "打脸按揭穿/羞辱/反击的具体句意处理，保强度与否定条件，不逐字硬译或用省略删掉关键意义",
+      "check": "分别核西班牙理解、拉美目标读者理解、源义/剧情功能保持、跨稿与资产同源",
+      "status": "执行方法，不是本项目术语或目标读者已验"
+    },
+    {
+      "id": "fantasy_world",
+      "category": "幻想、能力与世界观",
+      "application": "原创清楚的西语命名说明组织/等级/契约/能力限制，不把非狼人种族改狼人或把虚构制度称当地事实",
+      "check": "分别核西班牙理解、拉美目标读者理解、源义/剧情功能保持、跨稿与资产同源",
+      "status": "执行方法，不是本项目术语或目标读者已验"
+    }
+  ]
+}

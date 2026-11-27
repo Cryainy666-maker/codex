@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧精准标签选择"
+  short_description: "依据完整剧本和平台字典选择标签，核对剧情证据、单选联动及多选冲突，支持批量分析"
+  default_prompt: "使用 $drama-tag-selector 分析这些短剧，逐项列出有剧情依据且不冲突的平台标签。"

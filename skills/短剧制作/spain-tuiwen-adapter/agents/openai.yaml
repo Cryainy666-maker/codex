@@ -1,0 +1,4 @@
+interface:
+  display_name: "国际西语推文改编与地域本地化"
+  short_description: "按原作和复刻范围，兼顾西班牙与拉美读者的剧本、概念及地域改编"
+  default_prompt: "使用 $spain-tuiwen-adapter，按原作及当前授权研究背景，以Español internacional / Español neutro为西班牙和拉美读者完成本次剧本。"

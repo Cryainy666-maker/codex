@@ -1,0 +1,52 @@
+{
+  "date": "2026-10-21",
+  "version": "1.0.2",
+  "status": "INSTRUCTION_REVIEW_AND_SCOPED_TESTS_PASS_NOT_MEDIA_REVIEW",
+  "change": "Generated-video narrator-to-visible-mouth mismatch: story/prompt understanding, temporal trim impacts and conditional partner review",
+  "sources_sha256": {
+    "SKILL.md": "5ae8e2e0f38eaa19814ab7b38de3f209d1d8e142d8f86714e9712b21f1ff7764",
+    "references/narration-mouth-review.md": "f38f6ccf78b9d4fd856efdfcd415f9825d71265657795ace06ba65606fc4f3b2",
+    "tests/test_sound_handoff.py": "10074929d89c359443c3bdcebb4803dfe10bedaab1aacbe06e7b493d060c1708"
+  },
+  "fixed_test_run": 12,
+  "failures": 0,
+  "errors": 0,
+  "instruction_clause_presence_checks": {
+    "generation_error_requires_story_and_prompt_context": true,
+    "temporal_trim_not_spatial_crop_or_whole_scene_deletion": true,
+    "seven_impact_dimensions_present": true,
+    "no_single_frame_sync_claim": true,
+    "concrete_user_choices_and_costs": true,
+    "partner_independence_and_no_automatic_approval": true,
+    "pending_and_prior_authorization_preserved": true,
+    "independent_audio_mapping_and_real_coverage_required": true,
+    "loss_tradeoff_not_absolute_action_preservation": true,
+    "no_actual_media_fix_claim": true,
+    "entry_links_to_current_rule": true
+  },
+  "instruction_clause_checks_are_not_lip_detection_or_editorial_quality_tests": true,
+  "partner_review": {
+    "agent": "narration_lipsync_review",
+    "read_scope": [
+      "SKILL.md",
+      "references/narration-mouth-review.md",
+      "references/sound-handoff.md"
+    ],
+    "independent_recommendations_received": true,
+    "revised_document_review_received": true,
+    "remaining_review_suggestion": "Avoid requiring every action and reaction to be retained without user tradeoff",
+    "suggestion_implemented_and_checked_by_primary": true,
+    "partner_last_review_preceded_final_one_sentence_adjustment": true,
+    "actual_media_review": false,
+    "files_written_by_partner": false
+  },
+  "execution_scripts_unchanged": true,
+  "project_or_draft_accessed": false,
+  "other_old_skills_or_external_dependencies_read": false,
+  "historical_backups_opened": false,
+  "limitations": [
+    "No project script, prompt or actual video was provided in this turn",
+    "No automatic narration-mouth detection or separate audio/video editing algorithm added",
+    "Clause checks only guard wording presence; real editorial judgment remains required"
+  ]
+}

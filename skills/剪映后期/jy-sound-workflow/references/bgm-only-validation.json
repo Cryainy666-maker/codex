@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "version": "1.8.5-bgm-scope",
+  "baseline_version": "1.8.4-artlist-sfx",
+  "status": "AUTOMATED_AND_INDEPENDENT_REVIEW_PASS",
+  "scope": "Explicit BGM-only execution and saved readback; default full sound checks; fixed Artlist10 candidate protocol",
+  "test_runs": [
+    {
+      "suite": "tests/test_bgm_only_scope.py",
+      "count": 27,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests/test_unified_entry.py",
+      "count": 92,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests/test_scoped_regressions.py",
+      "count": 81,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests/test_bgm_flow_contract.py",
+      "count": 17,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests/test_picture_handoff.py",
+      "count": 44,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests/test_artlist_qualification.py",
+      "count": 6,
+      "status": "PASS"
+    },
+    {
+      "suite": "tests/test_portability.py",
+      "count": 9,
+      "status": "PASS"
+    },
+    {
+      "suite": "02_自建执行技能/bgm-emotion-library/tests/test_library.py",
+      "count": 41,
+      "status": "PASS"
+    }
+  ],
+  "real_draft_access": false,
+  "real_sfx_library_read": false,
+  "sfx_library_included": false,
+  "new_scope_tests": "Actual validators and in-memory prepare/readback; native codecs, probing and unrelated render evidence replaced by test doubles.",
+  "existing_audio_protection": "Certified role records retain non-BGM objects across replacements. Legacy receipts with unknown roles are blocked, not guessed from track names.",
+  "limitations": [
+    "No native Jianying save/reopen or real audio listening in this release.",
+    "Protocol/in-memory tests do not establish music emotion quality, legal eligibility or user acceptance."
+  ],
+  "test_execution_count": 317,
+  "test_count_note": "Suite execution count, not independent semantic coverage.",
+  "package_unchanged_by_tests": true,
+  "test_temp_empty": true,
+  "independent_review": {
+    "status": "PASS",
+    "source_fingerprints_current": true,
+    "independent": {
+      "status": "PASS_NO_BLOCKING_FINDINGS",
+      "version": "1.8.5-bgm-scope",
+      "reviewer": "bgm_scope_fix_partner",
+      "fixed_tests_executed": 27,
+      "fixed_tests_status": "PASS",
+      "fault_injections": [
+        {
+          "case": "prepare_scope_lost",
+          "fault_caught": true,
+          "restoration_pass": true
+        },
+        {
+          "case": "verify_scope_lost",
+          "fault_caught": true,
+          "restoration_pass": true
+        },
+        {
+          "case": "vendor_scope_lost",
+          "fault_caught": true,
+          "restoration_pass": true
+        },
+        {
+          "case": "non_bgm_preservation_lost",
+          "fault_caught": true,
+          "restoration_pass": true
+        }
+      ],
+      "confirmed": [
+        "explicit scope default remains full_sound",
+        "context scope and current user request identity bound",
+        "direct source exact bytes frozen in transaction inputs",
+        "scope forwarded during prepare and saved readback",
+        "BGM-only exempts new effect requirements, preserves identity/gain/handoff checks",
+        "full sound cut/short/switch-SFX controls still exercised",
+        "packed role derives from actual group and is trusted only after successful receipt certificate",
+        "non-BGM native objects preserved exactly and retained in new receipt across two actual synthetic prepare rounds",
+        "unknown receipt role rejected before transaction staging",
+        "candidate protocol explicitly fixes Artlist and integer10 with real shortages"
+      ],
+      "source_sha256": {
+        "scripts/sound_workflow.py": "54194f2b498371fe26ad513ebb8ca38d5539d7bd0eb9bc40523e0fd38adb3025",
+        "runtime/jy-batch-sound/v1/jybatch/engine.py": "96136fcee3f19748c1f965c1dd68b14f4e686edf351e07562f6102f50d1736d5",
+        "runtime/jy-batch-sound/v1/jybatch/rhythm.py": "7d9bc9755ed286047e4bef522c4e2e9835b6bd0bb33c9d4ce94420ada7c18320",
+        "runtime/jy-batch-sound/v1/jybatch/native.py": "77baa1d0528b4848226e54b227e580139e8b5dae7de072a18845ff99fac025bb",
+        "runtime/jy-batch-sound/v1/jybatch/vendor/check_sound_workflow.py": "ea0de1101c3a72a46ed35092916eafb6d38b730dc2ff29bb69167d8365d00408",
+        "references/unified-entry.md": "500f3944c961623c392ab8059cc57a1b83fbea31ad1cdab425e4f07e7dbf4b7d",
+        "references/execution.md": "b2e7041db962337d0cead5a519750f574204259fbc6acee05c0e02aaae36d1a6",
+        "tests/test_bgm_only_scope.py": "0c9aac07185627807d2cfdc579ed8da1a8384b575eae4cf60d560fab675950a8"
+      },
+      "package_modified": false,
+      "real_drafts_or_media_accessed": false,
+      "old_skill_packages_read": false,
+      "not_verified": [
+        "Jianying native save/reopen",
+        "real listening",
+        "share archive or installation switch not yet finalized by parent",
+        "semantic truth of user instruction evidence is not certified by code"
+      ]
+    },
+    "final_agreement": "Both concrete fixes, all current-stage conditions and no blocking findings confirmed by parent and partner; packaging/install checked by parent separately."
+  }
+}

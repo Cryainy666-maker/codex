@@ -1,0 +1,120 @@
+{
+  "protocol": "drama-flow/1",
+  "implementation_version": "1.5.0",
+  "scope": "独立两技能的任务输入、资源交接及按任务依赖派生的批量状态；不另设镜长、声音或图片审美规范。",
+  "objects": {
+    "project.json": {
+      "required": [
+        "protocol",
+        "project_id",
+        "task_kind",
+        "decision",
+        "sources",
+        "source_priority",
+        "target_episodes",
+        "language",
+        "setting",
+        "settings",
+        "permissions",
+        "resources",
+        "batch"
+      ]
+    },
+    "resources.json": {
+      "required": [
+        "protocol",
+        "project_id",
+        "revision",
+        "items"
+      ],
+      "item_required": [
+        "id",
+        "entity_id",
+        "state_id",
+        "kind",
+        "code",
+        "version",
+        "file",
+        "selection",
+        "usage",
+        "reviews"
+      ]
+    },
+    "batch.json": {
+      "required": [
+        "protocol",
+        "project_id",
+        "revision",
+        "target_episodes",
+        "segments_frozen",
+        "segments",
+        "tasks"
+      ],
+      "task_required": [
+        "id",
+        "kind",
+        "source_ids",
+        "resource_ids",
+        "depends_on",
+        "stage",
+        "outputs"
+      ]
+    }
+  },
+  "reference": {
+    "local": "path相对包含引用的JSON定位；sha256为实际文件64位摘要",
+    "remote": "remote分支须至少真实uri/native_id之一及真实证据，不强求不可得原生ID；未取回媒体可plan留待验，但trial/production不能当真实可用资源。pass审阅须绑定真实64位实物摘要，不允许null==null通过。"
+  },
+  "mode": {
+    "plan": "允许明确未齐资源；不等于可以正式生成",
+    "trial": "候选须trial_allowed且本项目当前decision允许trial_use；不回写adopted",
+    "production": "只对本任务实需资源核当前采用及技术/实图或声音审阅；不证明原生绑定或媒体效果"
+  },
+  "identity": "id标识具体状态，entity_id标识实体，code是无空白文字码，native_code独立可null；活动一实物一码。同字节复制不新增实物。换图登记新资源新code，旧项retained历史不活动；不能旧码换新字节。状态保存已见code到实物摘要，已知旧码换图阻断；合法新码版本使对应旧报告stale。无旧记录时不能声称程序追溯了未提供的历史。",
+  "provenance": "既有素材operation=import并指当前source_index即可，不追造历史调用；新生成/edit按现行研究、required_bindings、planned_inputs、edit_sources、calls.actual_inputs核真实引用；原生调用ID可null并说明原因。",
+  "functions": [
+    "check_flow(project_path, mode='plan', task_kind=None)",
+    "load_project(project_path)",
+    "resolved_file(ref, base_json_path)",
+    "sha256_file(path)",
+    "task_fingerprint(project_path, task_id)",
+    "export_handoff(project_path, out_path, mode='trial')",
+    "status(project_path, state_path)",
+    "record_result(project_path, state_path, task_id, report_ref)"
+  ],
+  "report": {
+    "status": [
+      "STRUCTURE_PASS",
+      "BLOCKED"
+    ],
+    "errors": "[{code,message,task_ids?}]",
+    "warnings": "同errors结构",
+    "checked_inputs": "[{path:绝对路径,sha256}]",
+    "tasks": "当前任务列表",
+    "task_fingerprints": "task_id到局部依赖指纹",
+    "quality_verified_by_tool": false
+  },
+  "state": "只引用实际运行报告；缺少专业适配结果不能把共用结构检查标为专业任务完成。专业报告独列tool_inputs并纳checked_inputs，记录与恢复均核其真实当前字节，不能把新工具继续套旧通过。tool_inputs只放生效工具/规则，项目容器与无关素材不混入；它们按局部指纹判。指纹不含整个batch/resources外壳摘要；配置、源、实需素材及真正依赖变化影响相应任务。",
+  "handoff": "导出新文件，重定位所有相对引用；保留候选、HOLD、pending与原生绑定状态；不覆写原件。完整资产包从真实清单填写producer.skill和producer.version，producer.interface为当前drama-flow/1；仅小说直出profile另填producer.profile=novel-direct/1。无清单的通用结构交接沿原行为，不作为总控生产交接；身份不代替采用及专业检查。",
+  "limits": [
+    "程序不能替代语义、实图、试听及用户采用",
+    "未授权不生成图音视频、不付费、不操作平台或安装",
+    "全部调度图和多人站位图停用",
+    "时码由现行制作数据或正式段文本单一来源维护"
+  ],
+  "asset_extension": {
+    "focus": "settings.workflow_focus=assets rejects prompt tasks, does not require prompt segment freeze; asset_plan validates requirements",
+    "resource_extra": [
+      "asset_intake",
+      "requirements",
+      "visual_decisions"
+    ],
+    "stages": [
+      "plan",
+      "pre_generate",
+      "deliver"
+    ],
+    "no_future_files": "requirements contain plans; items contain actual media only",
+    "status_limits": "asset_inputs is evidence/structure only, not generation, visual review or adoption"
+  }
+}

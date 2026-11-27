@@ -1,0 +1,1443 @@
+{
+  "schema_version": 1,
+  "methods": [
+    {
+      "id": "CAST_PLAN",
+      "path": "drama-asset-workflow-cast-plan/SKILL.md",
+      "sha256": "9a052fe837423e6d0329b50f6c6e52b5b0ff317d20315d6fdee73d24af10b169",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "METHOD_4D708CB7DBC1DF04",
+      "path": "drama-asset-workflow-cast-plan/references/acceptance-scope.md",
+      "sha256": "9515d4228264526c3552ddf1e0b5ae90a0ac48f3bda4eb27e98a7ce3c08edb83"
+    },
+    {
+      "id": "METHOD_F9ADDE938C9F19CE",
+      "path": "drama-asset-workflow-cast-plan/references/asset-provenance.md",
+      "sha256": "d19cffe67e121346cfccbeeedd30f5530b5652c11bbcba441084f97af7433f03"
+    },
+    {
+      "id": "METHOD_507CE9A70FF11010",
+      "path": "drama-asset-workflow-cast-plan/references/asset-standard.md",
+      "sha256": "567d12e796c2cdd9c5e884f43ba60bd7968a2fdf34f8ed2e1fd56b62873ad03a"
+    },
+    {
+      "id": "METHOD_E21380514B16E9D8",
+      "path": "drama-asset-workflow-cast-plan/references/character-scene-design.md",
+      "sha256": "f1827fd6879a7b435045c95da26e69ebdb4ff14677f6f973707c3fde10c2bcff"
+    },
+    {
+      "id": "METHOD_C2823D4091C881D4",
+      "path": "drama-asset-workflow-cast-plan/references/cli-batch-reference.md",
+      "sha256": "622bf27b36290d92dbedd767262713553e506865fdece7b817c623c3674745c2"
+    },
+    {
+      "id": "METHOD_C22D26FC5C80809F",
+      "path": "drama-asset-workflow-cast-plan/references/design-learning.md",
+      "sha256": "ec26e42501b5617b30584ebc10febf47b55b78d3acb5c4dd292f5158bafd6a8a"
+    },
+    {
+      "id": "METHOD_EBAAEB212C3DBAFD",
+      "path": "drama-asset-workflow-cast-plan/references/flow-protocol.md",
+      "sha256": "0059722fbccfaa5f0540c6b4ff1e8c767b3c4f203435cc0b3459444dcf3236f2"
+    },
+    {
+      "id": "METHOD_EB0452F8C2AFFA02",
+      "path": "drama-asset-workflow-cast-plan/references/image-naming.md",
+      "sha256": "f56b416165aef6f3792e4cca0434d935ba2bd3cad52d7ccaf7a6bc1ba387c3fd"
+    },
+    {
+      "id": "METHOD_C0B85EE9FB0054FD",
+      "path": "drama-asset-workflow-cast-plan/references/latam-design.md",
+      "sha256": "3d3ff5b1ed3586f58d95fba4da39d4b8204b7d6455d351ee619bef4224f4c15d"
+    },
+    {
+      "id": "METHOD_0BB810F8D5FE5FFD",
+      "path": "drama-asset-workflow-cast-plan/references/local-reference-libraries.md",
+      "sha256": "b1ac3da250dd07bd1543541c7007de8d57e204281dbaa26b6048022dc8f1b778"
+    },
+    {
+      "id": "METHOD_35FA9975EF801904",
+      "path": "drama-asset-workflow-cast-plan/references/localization/SKILL.md",
+      "sha256": "e00dafa4e2293682ba0435352c526562b9f067a8e64387d2e030b41691f48afa",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow-cast-plan",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口及适用范围使用"
+    },
+    {
+      "id": "METHOD_B067C995615DDB1F",
+      "path": "drama-asset-workflow-cast-plan/references/localization/references/concepts.md",
+      "sha256": "3bd2110a234895b8f9a5da0704d4dab963d51ac5dccc1ca939ad78176414b16c",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow-cast-plan",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口及适用范围使用"
+    },
+    {
+      "id": "METHOD_62C11361F0AB1B7E",
+      "path": "drama-asset-workflow-cast-plan/references/localization/references/language.md",
+      "sha256": "0853b8aebdc6d225c69425712197e673456a255499e525296f4b57d3db917c1c",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow-cast-plan",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口及适用范围使用"
+    },
+    {
+      "id": "METHOD_A5C6FA81208CD0A0",
+      "path": "drama-asset-workflow-cast-plan/references/localization/references/workflow.md",
+      "sha256": "3b938f52179f38715dadfabe31096ae61e74a1abceaee9c5721881aaa12bb034",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow-cast-plan",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口及适用范围使用"
+    },
+    {
+      "id": "METHOD_F25CB8D32C72AE67",
+      "path": "drama-asset-workflow-cast-plan/references/novel-direct-assets.md",
+      "sha256": "21a20e7921434a9de9d0f781e22cced363c63c955538037b3de04930a1f63246",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "METHOD_8958FEC0FE6BBA4B",
+      "path": "drama-asset-workflow-cast-plan/references/project-records.md",
+      "sha256": "07b158b34cf0a5473474c4189a5ba44783fc6a98b54fef19f7fd81a9490c6600"
+    },
+    {
+      "id": "METHOD_4BB854D1897F3691",
+      "path": "drama-asset-workflow-cast-plan/references/prompt-patterns.md",
+      "sha256": "c83a4fcca72857e997b260ed1b4f201832171ccf765bc908d9bded7343af871e"
+    },
+    {
+      "id": "METHOD_EF3295F24CFB9C2D",
+      "path": "drama-asset-workflow-cast-plan/references/release-2.5.md",
+      "sha256": "bc433a4925d15432abebb0bf5c58420cfc4d155eb965bf5188fa019bb0e8822c"
+    },
+    {
+      "id": "METHOD_C039730D01C728DD",
+      "path": "drama-asset-workflow-cast-plan/references/script-intake.md",
+      "sha256": "e99230453687e5086e1cd4f5088e6d25091f97733ea63f13482fb880ea0c5f14"
+    },
+    {
+      "id": "CAST_PLAN_SINGLE_DESIGN",
+      "path": "drama-asset-workflow-cast-plan/references/single-design-intake.md",
+      "sha256": "5e66cf4e2c205848673d9a35c6397c93bd5dcd11127e1f2cb87d4b3f53480473"
+    },
+    {
+      "id": "METHOD_B82E8D2F5931B077",
+      "path": "drama-asset-workflow-cast-plan/references/spanish-design.md",
+      "sha256": "3154447f59ad01db4d46d43c99400edee2f4db165d3c81d4a3640f6045458cc3"
+    },
+    {
+      "id": "METHOD_E65D10499651CBA2",
+      "path": "drama-asset-workflow-cast-plan/references/vendor/mattpocock/grilling/SKILL.md",
+      "sha256": "befdff1e27a1dfe2a294d5871169ac1afe16d983911daa4f32627514a48c1e15"
+    },
+    {
+      "id": "METHOD_337E19F2E580DCB5",
+      "path": "drama-asset-workflow-cast-plan/开始使用.md",
+      "sha256": "2b98251ad07aa84fbdb616acb19b1b1749e2f7dd3864166b2b6b9739c1d91763"
+    },
+    {
+      "id": "ASSET",
+      "path": "drama-asset-workflow/SKILL.md",
+      "sha256": "ddac8110372cc6afcc9e700c11719a8abacab369ab5e166f90eb177c0ff4f1e1",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "METHOD_09EB68B0E739FD71",
+      "path": "drama-asset-workflow/references/acceptance-scope.md",
+      "sha256": "9515d4228264526c3552ddf1e0b5ae90a0ac48f3bda4eb27e98a7ce3c08edb83"
+    },
+    {
+      "id": "METHOD_3886EDFB4687EF04",
+      "path": "drama-asset-workflow/references/asset-provenance.md",
+      "sha256": "d19cffe67e121346cfccbeeedd30f5530b5652c11bbcba441084f97af7433f03"
+    },
+    {
+      "id": "METHOD_727C641E9D6EEC2F",
+      "path": "drama-asset-workflow/references/asset-standard.md",
+      "sha256": "567d12e796c2cdd9c5e884f43ba60bd7968a2fdf34f8ed2e1fd56b62873ad03a"
+    },
+    {
+      "id": "METHOD_EB7B1B5920954649",
+      "path": "drama-asset-workflow/references/character-scene-design.md",
+      "sha256": "90cf52ecf3112236e3e862f3d784e64040c2d68939cf6821cf89f1186a947e61"
+    },
+    {
+      "id": "METHOD_0DB4DFC936CB3006",
+      "path": "drama-asset-workflow/references/cli-batch-reference.md",
+      "sha256": "57cdd74c1cb23daaaf1393fc4f117b02d0ff5778757d49d9c2f2caa3b8fbfd9c"
+    },
+    {
+      "id": "METHOD_55BC2CC7E7A9F8D8",
+      "path": "drama-asset-workflow/references/design-learning.md",
+      "sha256": "23e29b28abe1113ad46fb7a82e504fc40be93e8a54425fe7249575d1a91486c8"
+    },
+    {
+      "id": "METHOD_431D2B2A2B853A1D",
+      "path": "drama-asset-workflow/references/flow-protocol.md",
+      "sha256": "a717146db2e6a4c6ad61d31ae2d654fa2357c1a60c54920f36727befb27bf09b"
+    },
+    {
+      "id": "METHOD_DE1271385BDC7552",
+      "path": "drama-asset-workflow/references/image-naming.md",
+      "sha256": "f56b416165aef6f3792e4cca0434d935ba2bd3cad52d7ccaf7a6bc1ba387c3fd"
+    },
+    {
+      "id": "METHOD_BF9DA731438AB178",
+      "path": "drama-asset-workflow/references/latam-design.md",
+      "sha256": "217c924cb45efc05c5a27d75f95067d8e956c1e28ca6a6664e4678035b87fea1"
+    },
+    {
+      "id": "METHOD_45AE30B1AB477561",
+      "path": "drama-asset-workflow/references/localization/SKILL.md",
+      "sha256": "e00dafa4e2293682ba0435352c526562b9f067a8e64387d2e030b41691f48afa",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口及适用范围使用"
+    },
+    {
+      "id": "METHOD_67AFC0D294D142A5",
+      "path": "drama-asset-workflow/references/localization/references/concepts.md",
+      "sha256": "3bd2110a234895b8f9a5da0704d4dab963d51ac5dccc1ca939ad78176414b16c",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口及适用范围使用"
+    },
+    {
+      "id": "METHOD_5E37DBDC0426E26A",
+      "path": "drama-asset-workflow/references/localization/references/language.md",
+      "sha256": "0853b8aebdc6d225c69425712197e673456a255499e525296f4b57d3db917c1c",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口及适用范围使用"
+    },
+    {
+      "id": "METHOD_45F512B20B38829A",
+      "path": "drama-asset-workflow/references/localization/references/workflow.md",
+      "sha256": "3b938f52179f38715dadfabe31096ae61e74a1abceaee9c5721881aaa12bb034",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口及适用范围使用"
+    },
+    {
+      "id": "METHOD_1B31C0515AAAE023",
+      "path": "drama-asset-workflow/references/novel-direct-assets.md",
+      "sha256": "21a20e7921434a9de9d0f781e22cced363c63c955538037b3de04930a1f63246",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "METHOD_3812988788E8B99B",
+      "path": "drama-asset-workflow/references/project-records.md",
+      "sha256": "a920d0d506e90c23e7b60c1ed93082a029de7c95262d39d21552293ac5ef1575"
+    },
+    {
+      "id": "METHOD_1C171435F9AC3B49",
+      "path": "drama-asset-workflow/references/prompt-patterns.md",
+      "sha256": "138f55029b943c1932f3f303f77e4482c50571b11c64ad7ddbc0a9dda26c0341"
+    },
+    {
+      "id": "METHOD_11BC3F3ADCF6EC22",
+      "path": "drama-asset-workflow/references/release-2.5.md",
+      "sha256": "1336225abb76484b079ae3937d66938d9c265d1e1366a149e61b19fb599ec37d"
+    },
+    {
+      "id": "METHOD_4AF1F02FFFA1B88F",
+      "path": "drama-asset-workflow/references/script-intake.md",
+      "sha256": "a557dfe45fbee5998bacee2164a1f945763694d4d6ecc529520905d0d1572466"
+    },
+    {
+      "id": "ASSET_SINGLE_DESIGN",
+      "path": "drama-asset-workflow/references/single-design-intake.md",
+      "sha256": "5e66cf4e2c205848673d9a35c6397c93bd5dcd11127e1f2cb87d4b3f53480473"
+    },
+    {
+      "id": "METHOD_F608DE9DDCAC695B",
+      "path": "drama-asset-workflow/references/spanish-design.md",
+      "sha256": "2b4479a77c8ab676ac180ae54398974a3ddc640e3dad3ed40815be4dcd355431"
+    },
+    {
+      "id": "METHOD_40E24003858CB28E",
+      "path": "drama-asset-workflow/references/vendor/mattpocock/grilling/SKILL.md",
+      "sha256": "befdff1e27a1dfe2a294d5871169ac1afe16d983911daa4f32627514a48c1e15"
+    },
+    {
+      "id": "METHOD_CBF86034BFA480B5",
+      "path": "drama-asset-workflow/开始使用.md",
+      "sha256": "161c9330b5df4e98dd19b99e85d07643abe8894c372e7df6286391d32b56e0e5"
+    },
+    {
+      "id": "CONTROLLER",
+      "path": "drama-novel-video-controller/SKILL.md",
+      "sha256": "4badc46730ca60924abb0dd4453ebb55d2aca49b61e05d506609ccf337f49fad",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_44A976937BA5F4EE",
+      "path": "drama-novel-video-controller/references/controller.md",
+      "sha256": "422346ba32e6c81bd77f1660f82e0faef76702c36f61e7652a466deb364e4fb9",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "PROMPT",
+      "path": "drama-prompt-generator/SKILL.md",
+      "sha256": "b0f41d21aeab9f98440d9d9e7439f916e24cbe8ae1a563d8da28cb4a9578607a",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_2EB039ADA5246EB4",
+      "path": "drama-prompt-generator/assets/write-plan.md",
+      "sha256": "daa85479f8abf39cf266e42ec7f8537daf7b9db68d5fcfc9870776cbab592384",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_797CB27113E0C2E7",
+      "path": "drama-prompt-generator/references/action-sentence-warnings.md",
+      "sha256": "429e48db8de622e9bf13c655d95cf4fc7e915c445a8fa712073d877067286ab0"
+    },
+    {
+      "id": "METHOD_E7267282C67BD362",
+      "path": "drama-prompt-generator/references/batch-delivery.md",
+      "sha256": "396fdb8ef34759492a5958ef4f5125416da3aa1388ad09cb4b649e2734dab450",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "METHOD_E8DF9D54A71E289B",
+      "path": "drama-prompt-generator/references/camera-library.md",
+      "sha256": "57d761e2ef2b39145165afedeb37c28b20465c45ea0642709d27e4380fcc5dbf",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_F1F9CCD12106BFBC",
+      "path": "drama-prompt-generator/references/camera-parameters.md",
+      "sha256": "3c1269f331fc18d36188edd4a55133a9f947badc592803858a37220740a63544",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "METHOD_AB1485944B2D92C4",
+      "path": "drama-prompt-generator/references/checks.md",
+      "sha256": "1eb18ecd771fd130800a9a14a37936158ce354b0386633b452c66f3b94184f88",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_17342D0CC3C63604",
+      "path": "drama-prompt-generator/references/codes-and-voices.md",
+      "sha256": "b9a104075e43bc191c7d2d50fcd7474d631e70739a7d441cd0fa2c33525cf0c6",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "METHOD_DDD7643E302F468C",
+      "path": "drama-prompt-generator/references/continuity.md",
+      "sha256": "3903d4ccda82438f10153fc28310a2f9d1b927d6fefb54210cf0b1fe54284404",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "METHOD_24B5F6F854EC8BBC",
+      "path": "drama-prompt-generator/references/delivery.md",
+      "sha256": "7f3b25c3f13cf801d3f26be5c03c936bee6c89c6b030b89558ea555df67f6b5d",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "METHOD_A680BBFF37CF19AE",
+      "path": "drama-prompt-generator/references/emotion-expression.md",
+      "sha256": "6a0d984ea9d07df3474d5e8723cea107969a521da8e3dad8da1f825cd2db4572",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "METHOD_A49F8D991E27C7CE",
+      "path": "drama-prompt-generator/references/fast-narration.md",
+      "sha256": "b34ea2f984baac370aec79aea039cb6b043e84689374ff29df8ec2ff4d9ff212",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_C7D143E230B453CA",
+      "path": "drama-prompt-generator/references/first-draft.md",
+      "sha256": "43f71d7a5e88b8d00e8461c04a6c4285c1244425537a7cfacd6e5f1065ee68df",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_CB4152C6177C7ABA",
+      "path": "drama-prompt-generator/references/format.md",
+      "sha256": "4742fd9710742ab1003bea09d6d88d9ec25876267eac85a2076f050d79fd9462",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_0249CAB506850E3E",
+      "path": "drama-prompt-generator/references/generation.md",
+      "sha256": "1b15b730aa569b6583128f2baa5e288d150f7214903b93e7da408b2608167eb0",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_CE15BAA83F0D8E74",
+      "path": "drama-prompt-generator/references/intake.md",
+      "sha256": "dbef7137330787e15661c788a570c4f4395f44bdd0f27894f65e2b84af34c85a",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_B74BF5A0843CE848",
+      "path": "drama-prompt-generator/references/issue-regressions.md",
+      "sha256": "e0e6486491e641bc1d29683060b35fcf8178dc895dcd2ecc1739b6c45e9870fb",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "METHOD_9B1AF127E431E7BC",
+      "path": "drama-prompt-generator/references/novel-to-prompt.md",
+      "sha256": "0c8bc171e4d3526c27321250a710d188b604154958bb26c9a6fdfad53cae004e",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "METHOD_F68C252036CE7034",
+      "path": "drama-prompt-generator/references/prompt-repairs.md",
+      "sha256": "40d360bee220ecd2e18d3c11871d22e9d8a64a11458a518e5b3955849970129a",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "METHOD_F92BA0EC122277FE",
+      "path": "drama-prompt-generator/references/quality-consistency.md",
+      "sha256": "d2eeaece985eb683de36f69102601c422068b72bd738ca7e78c4d7bf3b45ad11",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_93337F10393AD8A6",
+      "path": "drama-prompt-generator/references/remake-routing.md",
+      "sha256": "7fc616fdba5a0d7e773c4f3dd47c6c8bd71686fa574c4c743f1a9dd66dd7a28e",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "METHOD_FFBF8518E4564FF3",
+      "path": "drama-prompt-generator/references/sound-decisions.md",
+      "sha256": "30e572ad09a17adb47861e7508b0d68564da619e5333f2da0cf98fc3bebcc653",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_EFDA1FAAC3C8DCE9",
+      "path": "drama-prompt-generator/references/sound-effects.md",
+      "sha256": "f21e3b6368d4662d6fd3decb6a7ffa3bd601444e992ab2d2494df3f62f23b6bc",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_A024A6E0DDF3AD53",
+      "path": "drama-prompt-generator/references/source-boundaries-camera.md",
+      "sha256": "2842dadb81ba6ad042e01c6f14a9e07adb3c8cbacf6f02eedfc5a3631b454cbe",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_E00F6207904BFB53",
+      "path": "drama-prompt-generator/references/spanish.md",
+      "sha256": "d9559648542082feb1341335cd5b3d32babb96ae1bc84330b86e672403398a82"
+    },
+    {
+      "id": "METHOD_0A91190F4BB67D58",
+      "path": "drama-prompt-generator/references/transitions.md",
+      "sha256": "50b679dccb700896526e815f1a998f16f4b47fb32f64595ed6e05200dc4a0036",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_07F8C2279BDE8355",
+      "path": "drama-remake-adaptation-pipeline/SKILL.md",
+      "sha256": "a5f8a85e0ca7fa52cf48c57d507fed86fd3e3e59cbaf2e0634dbfe80a98ad3b9",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "METHOD_235CFBD83A54A579",
+      "path": "drama-remake-adaptation-pipeline/references/adaptation-policy.md",
+      "sha256": "9a31b99691386bdd7b5105037bb4aac49f7c3bf2faf27a1dc0d524ac3a082556"
+    },
+    {
+      "id": "METHOD_CDC1DC2E419D3B21",
+      "path": "drama-remake-adaptation-pipeline/references/coordination.md",
+      "sha256": "64818320581b4c0ce5e3ebe8a961e80c567e530a7ed50913bbaaefc431bacf98"
+    },
+    {
+      "id": "METHOD_B083725EEAAB4749",
+      "path": "drama-remake-adaptation-pipeline/references/execution.md",
+      "sha256": "80fd925c560a454e016bc110d96d8171da155d20eaeda465f669450d9c257ce5",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "METHOD_4C6F637A6D3FDCB2",
+      "path": "drama-remake-adaptation-pipeline/references/stages.md",
+      "sha256": "202e06ce4a1b433f79c2c95e6448858c5e420c639b48a619d4686ebe64ff3213",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_CE5CB95BB2B74843",
+      "path": "drama-remake-adaptation-pipeline/references/unified-handoff.md",
+      "sha256": "d03f3f2ae770b7b7ee16d134ab5eba352caec756e641c57da2b4f6d3cc09c79d"
+    },
+    {
+      "id": "DREAMA",
+      "path": "dreama/SKILL.md",
+      "sha256": "05211c7d0f9147fd7b7f0c4822b0c09c4de217ffb51b49c8debcd487981d7792"
+    },
+    {
+      "id": "EGO",
+      "path": "ego-browser/SKILL.md",
+      "sha256": "589717e56074b50440d6c6f4da4d81a7c807f3b81ae22431df9d2c1940eb76b1"
+    },
+    {
+      "id": "METHOD_095F537647712740",
+      "path": "ego-browser/references/clearing-state.md",
+      "sha256": "c9a022df55f396607ec8b7dc486ab452f1a133fd04fd954a2ff3f86c4df9458c"
+    },
+    {
+      "id": "METHOD_AA8EA318DB3146CB",
+      "path": "ego-browser/references/install-macos.md",
+      "sha256": "59e7103d5a9f4e243f2562a21adb75ba6d1d6109d7b4d7fa3c137258c18a7316"
+    },
+    {
+      "id": "METHOD_454F71A05E42A2E7",
+      "path": "ego-browser/references/install-windows.md",
+      "sha256": "cc7efc842b39a280ce8a6173ad6942a39c5c855b52d3dbd60b2b235ef604e74d"
+    },
+    {
+      "id": "METHOD_688086361E28BBBD",
+      "path": "ego-browser/references/install.md",
+      "sha256": "c58027080a75aded7e637353ee19496a7d3ffbe0a0297e75fdec615cbde33c64"
+    },
+    {
+      "id": "FFMPEG",
+      "path": "ffmpeg-skill/SKILL.md",
+      "sha256": "2944c2bdd7b1571f71865011aeae72d91eba6fafb510b7581ba455cea74fc2f6"
+    },
+    {
+      "id": "METHOD_B76CDA22BC31B021",
+      "path": "ffmpeg-skill/references/gotchas.md",
+      "sha256": "2aa14c7c16a4bde55462e89fb67accd4628da75c31147b5ee26937287f5080f5"
+    },
+    {
+      "id": "METHOD_A98DD6655013B92C",
+      "path": "fixed-two-line-subtitles/INSTALL.md",
+      "sha256": "99804aca301f03b825d13d7781342d9a9cf7e4364531fe2418f19999d06edeec"
+    },
+    {
+      "id": "SUBTITLE",
+      "path": "fixed-two-line-subtitles/SKILL.md",
+      "sha256": "b5a6c9b60c83570991adc715af46310316f894b02281d716cb4cdf491da39af0"
+    },
+    {
+      "id": "METHOD_127DF4AFFFF21E12",
+      "path": "fixed-two-line-subtitles/references/anchors.md",
+      "sha256": "3df570e6771cbc2bb98ee7d6953c27bd77a061c740d18f19b0a12945465ad8ef"
+    },
+    {
+      "id": "METHOD_5119D97309E7A422",
+      "path": "hit-drama-novel-adapter/SKILL.md",
+      "sha256": "d4d207fa19b76ba7b262f554b12adf376ebf698246886cb12c45c52f9a2cb972"
+    },
+    {
+      "id": "METHOD_D01B88B631B65B17",
+      "path": "hit-drama-novel-adapter/references/analysis-and-adaptation.md",
+      "sha256": "6bbeb5aec890178a31fb3dbc935dfe3d10f84d62531e0dcfa59f53700f45b187"
+    },
+    {
+      "id": "METHOD_63B50C1C070E319D",
+      "path": "hit-drama-novel-adapter/references/character-interview.md",
+      "sha256": "e11067b1cdab6a5dc831afa12369fd2e4affb68f51fbe2d8db791d6d2c61e76e"
+    },
+    {
+      "id": "METHOD_D84715EF4A023AEF",
+      "path": "hit-drama-novel-adapter/references/independent-opening-skit.md",
+      "sha256": "62f677c0029a66e9a7797148a25cea3d14df94d001a4cd2a428dd876cbb1a335"
+    },
+    {
+      "id": "METHOD_EFEF8FF3D44D8DEA",
+      "path": "hit-drama-novel-adapter/references/localization-and-language.md",
+      "sha256": "94dd5300ad4d5d63b351b2a8f7f8aa04284aee74da48cdcfe17295bab36385a3"
+    },
+    {
+      "id": "METHOD_5919ED0C281EEADB",
+      "path": "hit-drama-novel-adapter/references/main-story-promo.md",
+      "sha256": "ef57183af009fe876c673f9eaae4693f5b8897e340f236751b5b14149ed169a4"
+    },
+    {
+      "id": "METHOD_6578CFFD24FF3CDF",
+      "path": "hit-drama-novel-adapter/references/narration-led-tuiwen.md",
+      "sha256": "8f00be854debbf5e162736f699ca160e7a22fd98d3a21c2313e948c89c3a5615"
+    },
+    {
+      "id": "METHOD_9DC039BB23D7BF0B",
+      "path": "hit-drama-novel-adapter/references/novel-to-prompt.md",
+      "sha256": "9891e1fcce4bd6db20be36d9227d2c59b0c72bd23d0abccb1dcf59687c43419c",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_4DD074C1BC94EC44",
+      "path": "hit-drama-novel-adapter/references/paywall-and-payoff.md",
+      "sha256": "5ec670a86d82e923e73896ba27b2e05cbb54896f25e09f2f5569a9a27d964e7d"
+    },
+    {
+      "id": "METHOD_5FFBFDEA6D1A4E1D",
+      "path": "hit-drama-novel-adapter/references/program-contract.md",
+      "sha256": "83e877181702849562340d9551a3c4d741b92ce288695f5067c05b29b8edcd1a"
+    },
+    {
+      "id": "METHOD_374621BCFE6EF751",
+      "path": "hit-drama-novel-adapter/references/review-and-release.md",
+      "sha256": "7e42cb083437dd26874ed8e7cba87da25abd9000ac54792907e6aca70785b349"
+    },
+    {
+      "id": "METHOD_DD4C43AA77A809C5",
+      "path": "hit-drama-novel-adapter/references/source-evaluation.md",
+      "sha256": "dae088468911a737f44ac460e5b2fd2971f07aaa566c248cd9b1586c7eb34849"
+    },
+    {
+      "id": "METHOD_07EF439914BF4358",
+      "path": "hit-drama-novel-adapter/references/three-stage-handoff.md",
+      "sha256": "438e5f501e580202550e574cb81047d70bc7a83517fc23b1de2adda2cad8ce86"
+    },
+    {
+      "id": "METHOD_F5A2FA38FAB679A8",
+      "path": "hit-drama-novel-adapter/references/unified-extraction-handoff.md",
+      "sha256": "072a594e44024649d76de44e049fde93b8f56a773b61e80f6d4886e6c8fc4fae"
+    },
+    {
+      "id": "METHOD_0FFF79C4AD3E5C27",
+      "path": "hit-drama-novel-adapter/references/unified-text-handoff.md",
+      "sha256": "ca0877855107df9980e0bc125e3ade2d09fa44a82063dc049543053945baa8ba"
+    },
+    {
+      "id": "METHOD_4FE9B4EAE4DCAD0D",
+      "path": "hit-drama-novel-adapter/references/user-production-constraints.md",
+      "sha256": "b4ae62e09eef83e04605fed8c98506a9c363604b731107223990a78a5f282ddd"
+    },
+    {
+      "id": "METHOD_8144A3A7870E51B6",
+      "path": "hit-drama-novel-adapter/references/vendor/mattpocock/grill-me/SKILL.md",
+      "sha256": "caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637"
+    },
+    {
+      "id": "METHOD_4427A29A7AF7039A",
+      "path": "hit-drama-novel-adapter/references/vendor/mattpocock/grilling/SKILL.md",
+      "sha256": "befdff1e27a1dfe2a294d5871169ac1afe16d983911daa4f32627514a48c1e15"
+    },
+    {
+      "id": "JUMENG",
+      "path": "jumeng-storyboard-operator/SKILL.md",
+      "sha256": "b87124ce9e8d942d5c99e6303e3904dd15996bc995f9f4ee0860e6649bdd573f",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_5C65525F8F1D2087",
+      "path": "jumeng-storyboard-operator/references/audio-preparation.md",
+      "sha256": "7368e15441d7541cc1b8202b965956d62f3e5d8ca14da28c559923a3ae6487b6"
+    },
+    {
+      "id": "METHOD_CE6B9CD06C5A6755",
+      "path": "jumeng-storyboard-operator/references/enhance-download.md",
+      "sha256": "7f73f5088da570f249f81c68da725b58d8698339ac527749861888d036b3096c"
+    },
+    {
+      "id": "METHOD_B45E18A4817AE9D3",
+      "path": "jumeng-storyboard-operator/references/prompt-extraction.md",
+      "sha256": "c64a23bdd1f5f7a62204197aecae0d80e393c0598c51b3d0d42dbc8bbce7aa13"
+    },
+    {
+      "id": "METHOD_8740FAF36D48F177",
+      "path": "jumeng-storyboard-operator/references/ui-workflow.md",
+      "sha256": "d6c2177ff3676430314629f9faba44cdb898b0e50d4249bdd90d03359b5a4261"
+    },
+    {
+      "id": "METHOD_962AB7481089D955",
+      "path": "jumeng-storyboard-operator/references/uploads.md",
+      "sha256": "395bcff60d17fe13d37b5e49fd1770985298969ebdd5a9da1d44251af86051d9"
+    },
+    {
+      "id": "SETUP",
+      "path": "novel-video-workflow-setup/SKILL.md",
+      "sha256": "842961ba54457bb6f3992acb36651ad6cbc934e70b1bcfec86096ffc46b9bc6a"
+    },
+    {
+      "id": "SETUP_CHECKS",
+      "path": "novel-video-workflow-setup/references/checks.md",
+      "sha256": "c195f59f879da709dbeff337df698c97f3871f19bd2105018ea6bfeeb1516527",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "SETUP_CORE",
+      "path": "novel-video-workflow-setup/references/core.md",
+      "sha256": "07e63ac513ffe68039553fae4b7c51b5ce14fab929ae00890a60991649d45bc2",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "METHOD_BEE2651E1264E5FF",
+      "path": "novel-video-workflow-setup/references/governance.md",
+      "sha256": "ac9c392bc2ef6d74942b9b329974d53627344c368c314326bd594a58df5bbbce"
+    },
+    {
+      "id": "METHOD_B5F334BC275415EA",
+      "path": "novel-video-workflow-setup/references/intake.md",
+      "sha256": "882073f87bbf4dbc183e343b910762ab039853e84df2ed7e6978c3a461fd663e",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "SETUP_UPDATE",
+      "path": "novel-video-workflow-setup/references/update.md",
+      "sha256": "9705e32f8be08003b91dd64a26429706fdc035a00be08fd2cad2b1290853dbf1"
+    },
+    {
+      "id": "METHOD_E99AA8A8C8FBA9A5",
+      "path": "spain-tuiwen-adapter/SKILL.md",
+      "sha256": "6b6ec11234e6fc8f5a7c581a2594f58a301a161acca27ca11311709ce558bb0d"
+    },
+    {
+      "id": "METHOD_F99ABC0411B45611",
+      "path": "spain-tuiwen-adapter/references/localization/SKILL.md",
+      "sha256": "618a1efd890777decab1f3c1415b6423ef3fc05219a12c140901d3377524c9da",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "spain-tuiwen-adapter",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口及适用范围使用",
+      "canonical_route": true
+    },
+    {
+      "id": "METHOD_74E2137327B0AE96",
+      "path": "spain-tuiwen-adapter/references/localization/references/concepts.md",
+      "sha256": "3bd2110a234895b8f9a5da0704d4dab963d51ac5dccc1ca939ad78176414b16c",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "spain-tuiwen-adapter",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口及适用范围使用"
+    },
+    {
+      "id": "METHOD_F595637A82EF6CC6",
+      "path": "spain-tuiwen-adapter/references/localization/references/language.md",
+      "sha256": "0853b8aebdc6d225c69425712197e673456a255499e525296f4b57d3db917c1c",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "spain-tuiwen-adapter",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口及适用范围使用"
+    },
+    {
+      "id": "METHOD_3741CEC0DD2D4588",
+      "path": "spain-tuiwen-adapter/references/localization/references/workflow.md",
+      "sha256": "cd9d624897deb0c129130ffc6b27936f910870923fc0858a8e53b7cbaab4ea27",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "spain-tuiwen-adapter",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口及适用范围使用"
+    },
+    {
+      "id": "METHOD_426547349AE4D0C3",
+      "path": "spain-tuiwen-adapter/references/planning-and-localization.md",
+      "sha256": "c8ab6a8b8d7bea780009c6df8f0cacc4ffd59b9fef4721c30396b823987fa4f2"
+    },
+    {
+      "id": "METHOD_11AE8682F46E44BB",
+      "path": "spain-tuiwen-adapter/references/review-and-delivery.md",
+      "sha256": "f9a2ed88ed033b693251a743d184e5a17e12b84e2fa6fb770c8000a947570798"
+    },
+    {
+      "id": "METHOD_D9E6569DFF90F202",
+      "path": "drama-remake-adaptation-pipeline/references/source-evidence.md",
+      "sha256": "c7eaca9fafcc0c38e5347bebe5ed6b88677247e6fdac8b2f25d506681eedbdd4"
+    },
+    {
+      "id": "METHOD_5ED66B33CC755BEC",
+      "path": "drama-remake-adaptation-pipeline/references/generated-comparison.md",
+      "sha256": "a905fde1a626d13a4abf6a0b2b065c12e442a82a466ba2cde579fc9fb93de524"
+    },
+    {
+      "id": "SETUP_PROJECT_STATE",
+      "path": "novel-video-workflow-setup/references/project-state.md",
+      "sha256": "a96da4a14d8b9279ba4c3527803325ff67304e1ea7a2026d8032f12478e2f2b5"
+    },
+    {
+      "id": "FIGHT_SCENES",
+      "path": "higgsfield-fight-scenes/SKILL.md",
+      "sha256": "2a347d3be759e3ab80c30f0a6ec65d7c89087c496293355c84af0c946217ac75",
+      "purpose": "采用源有实际交战时使用的本地动作设计；回交原提示词，不执行平台生成",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "FIGHT_PROMPT_HANDOFF",
+      "path": "drama-prompt-generator/references/fight-scenes.md",
+      "sha256": "1c41410999001f43b64b35a915b342d366dfb27316b61d6e0c306f09c7883c5d",
+      "purpose": "提示词细镜头前按实际打戏条件消费动作设计，复用当前原生字段",
+      "prompt_contract_version": "1.6.7-a"
+    },
+    {
+      "id": "METHOD_31FD700F7D14FAD3",
+      "path": "jumeng-storyboard-operator/references/batch-fill.md",
+      "sha256": "c7a031bb965071a639337fadaedf142c702cc8eeb83a8be1399a2a92f4e45f63"
+    },
+    {
+      "id": "NARRATION_VOICEOVER",
+      "path": "drama-narration-voiceover/SKILL.md",
+      "sha256": "b0dce88f0c4869ead6a59ea729616145d7f586b53bc7c10df4261f21b44e6109",
+      "purpose": "根据已拆台本生成独立后配旁白并按原发声位置交回剪辑。",
+      "prompt_contract_version": "ten-column/1"
+    }
+  ],
+  "objects": [
+    {
+      "id": "OBJECT_4D3335186FB6CA98",
+      "path": "drama-asset-workflow/references/localization/references/regions.md",
+      "sha256": "7193ddff8fddf025e9bde0c64b703d991febcc3b7efdbfb9c55cff42e843c6c8",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口适用；资料不提升为规则"
+    },
+    {
+      "id": "OBJECT_430367823409B592",
+      "path": "drama-asset-workflow/references/localization/references/markets.md",
+      "sha256": "ff562d4724c8389bf20bb620afdf9f9bac171f8d8f62a8386391913889dcbf76",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口适用；资料不提升为规则"
+    },
+    {
+      "id": "OBJECT_B7B2B82A9F0AC7B2",
+      "path": "drama-asset-workflow/references/localization/references/sources.json",
+      "sha256": "66a1d03fb5c7e6c8c88f25c584518c19b45f75a50225801e8ed1ed9af4b7ae05",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口适用；资料不提升为规则"
+    },
+    {
+      "id": "OBJECT_E2EBEEA6EB2B2B05",
+      "path": "drama-asset-workflow/references/localization/templates/project-profile.json",
+      "sha256": "0d448787d5a84a068594b91e96fe284058474c4879594733f993292d16697b23",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口适用；资料不提升为规则"
+    },
+    {
+      "id": "OBJECT_38A709955C6A9447",
+      "path": "drama-asset-workflow/references/localization/templates/plan-example.json",
+      "sha256": "0c39f3a53168cdd78734515fc99ba1bc1aafaa4474eaa61bfd15d663ffa82264",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口适用；资料不提升为规则"
+    },
+    {
+      "id": "OBJECT_00E3B7638CEE97E2",
+      "path": "drama-asset-workflow/templates/project-record.json",
+      "sha256": "df7c0337a0dba14250f003dfbf8df1ce010d6f297b100f109332a9ee96c3618b"
+    },
+    {
+      "id": "OBJECT_42A50DE26BCA8A3A",
+      "path": "drama-asset-workflow/references/vendor/mattpocock/source.json",
+      "sha256": "aa051d55994b6997332a38e52e622a8419163799af96875b8baf64a313b68fb3"
+    },
+    {
+      "id": "OBJECT_841BA3E68725D12C",
+      "path": "drama-asset-workflow-cast-plan/references/localization/references/regions.md",
+      "sha256": "7193ddff8fddf025e9bde0c64b703d991febcc3b7efdbfb9c55cff42e843c6c8",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow-cast-plan",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口适用；资料不提升为规则"
+    },
+    {
+      "id": "OBJECT_9D853D5004A7ADED",
+      "path": "drama-asset-workflow-cast-plan/references/localization/references/markets.md",
+      "sha256": "ff562d4724c8389bf20bb620afdf9f9bac171f8d8f62a8386391913889dcbf76",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow-cast-plan",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口适用；资料不提升为规则"
+    },
+    {
+      "id": "OBJECT_E7DCAA04024EE502",
+      "path": "drama-asset-workflow-cast-plan/references/localization/references/sources.json",
+      "sha256": "66a1d03fb5c7e6c8c88f25c584518c19b45f75a50225801e8ed1ed9af4b7ae05",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow-cast-plan",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口适用；资料不提升为规则"
+    },
+    {
+      "id": "OBJECT_92169AAD1F73B0F9",
+      "path": "drama-asset-workflow-cast-plan/references/localization/templates/project-profile.json",
+      "sha256": "0d448787d5a84a068594b91e96fe284058474c4879594733f993292d16697b23",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow-cast-plan",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口适用；资料不提升为规则"
+    },
+    {
+      "id": "OBJECT_BB92D7C1EF9A6C32",
+      "path": "drama-asset-workflow-cast-plan/references/localization/templates/plan-example.json",
+      "sha256": "0c39f3a53168cdd78734515fc99ba1bc1aafaa4474eaa61bfd15d663ffa82264",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "drama-asset-workflow-cast-plan",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口适用；资料不提升为规则"
+    },
+    {
+      "id": "OBJECT_3B1E7EA4FADB2B58",
+      "path": "drama-asset-workflow-cast-plan/templates/project-record.json",
+      "sha256": "df7c0337a0dba14250f003dfbf8df1ce010d6f297b100f109332a9ee96c3618b"
+    },
+    {
+      "id": "OBJECT_CB682D71D5FA8045",
+      "path": "drama-asset-workflow-cast-plan/references/vendor/mattpocock/source.json",
+      "sha256": "aa051d55994b6997332a38e52e622a8419163799af96875b8baf64a313b68fb3"
+    },
+    {
+      "id": "OBJECT_BD44DE4FBA01846E",
+      "path": "drama-asset-workflow-cast-plan/templates/cast-positioning.html",
+      "sha256": "2ffb15f76b8b058f1498a59a2da24d2b8514b6beeebf44b82b55ecb1cbb5303d"
+    },
+    {
+      "id": "OBJECT_88C50A2E54D1D7D3",
+      "path": "drama-prompt-generator/references/sound-effects-options.md",
+      "sha256": "5add5dcaa9a82ce9bdd69a4723a4c5e6ef8c658795783b01d1c3a9e97d5b71e2"
+    },
+    {
+      "id": "OBJECT_838F960A17FFE43F",
+      "path": "novel-video-workflow-setup/templates/intake.example.json",
+      "sha256": "0b36d95e5d3b4d1c0824ca8cf8ad9086f91c9cc58404af760204e80f64281164"
+    },
+    {
+      "id": "OBJECT_783A78A694059921",
+      "path": "novel-video-workflow-setup/scripts/workflow_intake.py",
+      "sha256": "d41fd8a0399980ec95f0847df37214960f676dd2f028d11dab8f84f6ccbd40eb",
+      "artifact_kind": "runtime_path",
+      "purpose": "当前工作流实际引用的执行工具或检查器，仅作运行对象"
+    },
+    {
+      "id": "OBJECT_6AE5AE7D9573C977",
+      "path": "novel-video-workflow-setup/scripts/workflow.py",
+      "sha256": "ce9d0dd53b0acbdd6f3e9b3af61646393585d23693def3a1006caa427997e119",
+      "artifact_kind": "runtime_path",
+      "purpose": "当前工作流实际引用的执行工具或检查器，仅作运行对象"
+    },
+    {
+      "id": "OBJECT_DB20DA703239FA9B",
+      "path": "drama-remake-adaptation-pipeline/scripts/unified_remake.py",
+      "sha256": "74ed6b7019a722497d7e8ba65764521102114e600cb416ffeeb5d3ca023f51ca",
+      "artifact_kind": "runtime_path",
+      "purpose": "当前工作流实际引用的执行工具或检查器，仅作运行对象"
+    },
+    {
+      "id": "OBJECT_6707FE676F670D2C",
+      "path": "hit-drama-novel-adapter/scripts/unified_text.py",
+      "sha256": "5ec4b1cff086927bb74680ea5f9b1d7c5678243177a76bce19f0649f5d3e2f05",
+      "artifact_kind": "runtime_path",
+      "purpose": "当前工作流实际引用的执行工具或检查器，仅作运行对象"
+    },
+    {
+      "id": "OBJECT_7429DD35FF8D581E",
+      "path": "spain-tuiwen-adapter/references/localization/references/markets.md",
+      "sha256": "d9bcc48819986a4a439b1a3cf5a7da91118e6d7919936dbfc9b7f7a56fdce1fd",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "spain-tuiwen-adapter",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口适用；资料不提升为规则"
+    },
+    {
+      "id": "OBJECT_7DA447D9CB5F81B5",
+      "path": "spain-tuiwen-adapter/references/localization/references/regions.md",
+      "sha256": "f7c374d32ea8bfc7030522a13e779487bba67e46170e2a5db4e95a1956f0058f",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "spain-tuiwen-adapter",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口适用；资料不提升为规则"
+    },
+    {
+      "id": "OBJECT_501D8BE803643BBB",
+      "path": "spain-tuiwen-adapter/references/localization/templates/project-profile.json",
+      "sha256": "0d448787d5a84a068594b91e96fe284058474c4879594733f993292d16697b23",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "spain-tuiwen-adapter",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口适用；资料不提升为规则"
+    },
+    {
+      "id": "OBJECT_C8790AB04FDB9051",
+      "path": "spain-tuiwen-adapter/references/localization/templates/plan-example.json",
+      "sha256": "0c39f3a53168cdd78734515fc99ba1bc1aafaa4474eaa61bfd15d663ffa82264",
+      "logical_origin": "neutral-spanish-localization@1.4.0",
+      "mirror_entry": "spain-tuiwen-adapter",
+      "purpose": "本地化共同模块的自包含镜像，依本技能入口适用；资料不提升为规则"
+    },
+    {
+      "id": "OBJECT_82A1E8C776C79739",
+      "path": "hit-drama-novel-adapter/references/project-template.json",
+      "sha256": "3dc9ec4a922417b0d33a4383ec8e42da65ce59e7db7210e0a965949d14556137"
+    },
+    {
+      "id": "OBJECT_56DB4100A2387403",
+      "path": "hit-drama-novel-adapter/references/vendor/mattpocock/source.json",
+      "sha256": "aa051d55994b6997332a38e52e622a8419163799af96875b8baf64a313b68fb3"
+    },
+    {
+      "id": "OBJECT_BCAF1C00E042482B",
+      "path": "novel-video-workflow-setup/scripts/skills_root.py",
+      "sha256": "af081ff45918acd8b7ea926b7ff42b3a8469601634ca676529f50005a3955c77",
+      "artifact_kind": "runtime_path",
+      "purpose": "当前工作流实际引用的执行工具或检查器，仅作运行对象"
+    },
+    {
+      "id": "FIGHT_UPSTREAM_CHOREOGRAPHY",
+      "path": "higgsfield-fight-scenes/references/upstream/choreography.md",
+      "sha256": "04514502ca8d14b7bc1713c26142acc480a220ffbbf94467250b3475b9398851",
+      "purpose": "固定提交的上游来源资料或许可，仅按适配入口语境使用，不提升为执行规则；模型快照不用于调用参数"
+    },
+    {
+      "id": "FIGHT_UPSTREAM_HOOKS",
+      "path": "higgsfield-fight-scenes/references/upstream/hooks.md",
+      "sha256": "4c1ed90baefe0cb21f9c8ff3ff3dbbd85f304578d95b795cc9ccc98a6310d5f6",
+      "purpose": "固定提交的上游来源资料或许可，仅按适配入口语境使用，不提升为执行规则；模型快照不用于调用参数"
+    },
+    {
+      "id": "FIGHT_UPSTREAM_EXAMPLES",
+      "path": "higgsfield-fight-scenes/references/upstream/examples.md",
+      "sha256": "3b75cc1cc9ef848f4bd5fbd66175447eb074d9b0c2d710a839d8a2a05193a2a5",
+      "purpose": "固定提交的上游来源资料或许可，仅按适配入口语境使用，不提升为执行规则；模型快照不用于调用参数"
+    },
+    {
+      "id": "FIGHT_UPSTREAM_MODEL_SPECS",
+      "path": "higgsfield-fight-scenes/references/upstream/model-specs.md",
+      "sha256": "0f574c894cb22cb7d056e1bf9151cee9f1b166236ef544dccd9b22cc52ae0014",
+      "purpose": "固定提交的上游来源资料或许可，仅按适配入口语境使用，不提升为执行规则；模型快照不用于调用参数"
+    },
+    {
+      "id": "FIGHT_UPSTREAM_ORIGIN",
+      "path": "higgsfield-fight-scenes/upstream.json",
+      "sha256": "9c86d4325506e8821043d06b8a3152dcd1556a8a3ff02d92af7ad15f50e13d14",
+      "purpose": "固定提交的上游来源资料或许可，仅按适配入口语境使用，不提升为执行规则；模型快照不用于调用参数"
+    },
+    {
+      "id": "FIGHT_UPSTREAM_LICENSE",
+      "path": "higgsfield-fight-scenes/LICENSE",
+      "sha256": "bfa573b00663a523626f67d8d1ffd7ab6b9a0971cb8a62d5bd100f655709349c",
+      "purpose": "固定提交的上游来源资料或许可，仅按适配入口语境使用，不提升为执行规则；模型快照不用于调用参数"
+    },
+    {
+      "id": "OBJECT_0B5EAD56C73DD554",
+      "path": "drama-prompt-generator/references/shot-options.json",
+      "sha256": "bc20f47458b2ef2312a4f8dfd0000011aeb8a0b4e2a5985ba2760e41412bb981",
+      "purpose": "十栏提示词使用的镜头选项数据，包括景别及镜头方向等可选值。",
+      "prompt_contract_version": "ten-column/1"
+    },
+    {
+      "id": "VOICEOVER_NARRATION",
+      "path": "drama-narration-voiceover/scripts/narration.py",
+      "sha256": "4e106ec3b8687d17b06b708cb647947be73e6bf6693759ffcf4b768bcdb4942a",
+      "artifact_kind": "runtime_path",
+      "purpose": "独立旁白配音流程实际调用的narration.py运行文件。"
+    },
+    {
+      "id": "VOICEOVER_READBACK",
+      "path": "drama-narration-voiceover/scripts/readback.py",
+      "sha256": "cfe3d29298fd3168ba1ec8acf68be55f5258158cba7daa6db5d9ec1329ebf55a",
+      "artifact_kind": "runtime_path",
+      "purpose": "独立旁白配音流程实际调用的readback.py运行文件。"
+    },
+    {
+      "id": "VOICEOVER_PAUSES",
+      "path": "drama-narration-voiceover/scripts/pauses.py",
+      "sha256": "2393ca80f3fd8d3fe13daab076cbb817b9f5a13585aa8476ed271d711f6c1f57",
+      "artifact_kind": "runtime_path",
+      "purpose": "独立旁白配音流程实际调用的pauses.py运行文件。"
+    },
+    {
+      "id": "SETUP_ROUTE_GATE_TOOL",
+      "path": "novel-video-workflow-setup/scripts/route_gate.py",
+      "sha256": "6040a282c7dd724180aa6b02c81e2095f3616e925919661b063308db17230091",
+      "artifact_kind": "runtime_path",
+      "purpose": "运行制作路线确认与回执检查。"
+    }
+  ],
+  "bindings": [
+    {
+      "source_id": "METHOD_55BC2CC7E7A9F8D8",
+      "object_id": "OBJECT_4D3335186FB6CA98",
+      "syntax": "markdown",
+      "token": "localization/references/regions.md",
+      "source_sha256": "23e29b28abe1113ad46fb7a82e504fc40be93e8a54425fe7249575d1a91486c8",
+      "source_quote": "[地区特点与来源](localization/references/regions.md)",
+      "usage_quote": "西语复刻先按[本地化模块](localization/SKILL.md)选择市场/语言/地域，再用[地区特点与来源](localization/references/regions.md)定位当前题材。墨西哥城现代家宅/办公、哥伦比亚山谷与波哥大、利马紧凑住宅、雨林架空与巴西滤光等分别记录事实/原图观察/设计转译，不能把资料库条目当作本项目已看图。摄影参考只迁移适用的叙事构图和光影方法，不照搬参考中的人物或建筑身份。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_45AE30B1AB477561",
+      "object_id": "OBJECT_430367823409B592",
+      "syntax": "markdown",
+      "token": "references/markets.md",
+      "source_sha256": "e00dafa4e2293682ba0435352c526562b9f067a8e64387d2e030b41691f48afa",
+      "source_quote": "[市场依据](references/markets.md)",
+      "usage_quote": "- 选择新背景或研究受众：读[市场依据](references/markets.md)，核目标平台原始资料与指标；用户已锁背景不自动迁国。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_45AE30B1AB477561",
+      "object_id": "OBJECT_4D3335186FB6CA98",
+      "syntax": "markdown",
+      "token": "references/regions.md",
+      "source_sha256": "e00dafa4e2293682ba0435352c526562b9f067a8e64387d2e030b41691f48afa",
+      "source_quote": "[具体地域研究](references/regions.md)",
+      "usage_quote": "- 人物/衣装/建筑/人文：读[具体地域研究](references/regions.md)和[来源库](references/sources.json)，再按项目逐图核实际采用；不能把文字摘要当看图。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_45AE30B1AB477561",
+      "object_id": "OBJECT_B7B2B82A9F0AC7B2",
+      "syntax": "markdown",
+      "token": "references/sources.json",
+      "source_sha256": "e00dafa4e2293682ba0435352c526562b9f067a8e64387d2e030b41691f48afa",
+      "source_quote": "[来源库](references/sources.json)",
+      "usage_quote": "- 人物/衣装/建筑/人文：读[具体地域研究](references/regions.md)和[来源库](references/sources.json)，再按项目逐图核实际采用；不能把文字摘要当看图。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_45AE30B1AB477561",
+      "object_id": "OBJECT_E2EBEEA6EB2B2B05",
+      "syntax": "markdown",
+      "token": "templates/project-profile.json",
+      "source_sha256": "e00dafa4e2293682ba0435352c526562b9f067a8e64387d2e030b41691f48afa",
+      "source_quote": "[空模板](templates/project-profile.json)",
+      "usage_quote": "- 执行与交接：读[阶段衔接](references/workflow.md)。配置放任务目录，[空模板](templates/project-profile.json)与[计划示例](templates/plan-example.json)不构成生产通过。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_45AE30B1AB477561",
+      "object_id": "OBJECT_38A709955C6A9447",
+      "syntax": "markdown",
+      "token": "templates/plan-example.json",
+      "source_sha256": "e00dafa4e2293682ba0435352c526562b9f067a8e64387d2e030b41691f48afa",
+      "source_quote": "[计划示例](templates/plan-example.json)",
+      "usage_quote": "- 执行与交接：读[阶段衔接](references/workflow.md)。配置放任务目录，[空模板](templates/project-profile.json)与[计划示例](templates/plan-example.json)不构成生产通过。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_3812988788E8B99B",
+      "object_id": "OBJECT_00E3B7638CEE97E2",
+      "syntax": "markdown",
+      "token": "../templates/project-record.json",
+      "source_sha256": "a920d0d506e90c23e7b60c1ed93082a029de7c95262d39d21552293ac5ef1575",
+      "source_quote": "[空模板](../templates/project-record.json)",
+      "usage_quote": "单项规划或提示词可以在回复中记决定，不强迫用户填表。多资产、生成、编辑、审图和交接用[空模板](../templates/project-record.json)在任务目录创建 work/任务记录.json；本包自身只读。一份记录可同时承接设计、调用、三阶段检查与当前清单，避免每步另建报告。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_C22D26FC5C80809F",
+      "object_id": "OBJECT_841BA3E68725D12C",
+      "syntax": "markdown",
+      "token": "localization/references/regions.md",
+      "source_sha256": "ec26e42501b5617b30584ebc10febf47b55b78d3acb5c4dd292f5158bafd6a8a",
+      "source_quote": "[地区特点与来源](localization/references/regions.md)",
+      "usage_quote": "视觉学习先沿用本剧已确认的具体地域、年代和用途，需要时查[地区特点与来源](localization/references/regions.md)中的适用资料；只有用户另行请求文本本地化时才使用[本地化模块](localization/SKILL.md)，不作为资产学习或生成的前置。墨西哥城现代家宅/办公、哥伦比亚山谷与波哥大、利马紧凑住宅、雨林架空与巴西滤光等分别记录事实/原图观察/设计转译，不能把资料库条目当作本项目已看图。摄影参考只迁移适用的叙事构图和光影方法，不照搬参考中的人物或建筑身份。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_35FA9975EF801904",
+      "object_id": "OBJECT_9D853D5004A7ADED",
+      "syntax": "markdown",
+      "token": "references/markets.md",
+      "source_sha256": "e00dafa4e2293682ba0435352c526562b9f067a8e64387d2e030b41691f48afa",
+      "source_quote": "[市场依据](references/markets.md)",
+      "usage_quote": "- 选择新背景或研究受众：读[市场依据](references/markets.md)，核目标平台原始资料与指标；用户已锁背景不自动迁国。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_35FA9975EF801904",
+      "object_id": "OBJECT_841BA3E68725D12C",
+      "syntax": "markdown",
+      "token": "references/regions.md",
+      "source_sha256": "e00dafa4e2293682ba0435352c526562b9f067a8e64387d2e030b41691f48afa",
+      "source_quote": "[具体地域研究](references/regions.md)",
+      "usage_quote": "- 人物/衣装/建筑/人文：读[具体地域研究](references/regions.md)和[来源库](references/sources.json)，再按项目逐图核实际采用；不能把文字摘要当看图。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_35FA9975EF801904",
+      "object_id": "OBJECT_E7DCAA04024EE502",
+      "syntax": "markdown",
+      "token": "references/sources.json",
+      "source_sha256": "e00dafa4e2293682ba0435352c526562b9f067a8e64387d2e030b41691f48afa",
+      "source_quote": "[来源库](references/sources.json)",
+      "usage_quote": "- 人物/衣装/建筑/人文：读[具体地域研究](references/regions.md)和[来源库](references/sources.json)，再按项目逐图核实际采用；不能把文字摘要当看图。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_35FA9975EF801904",
+      "object_id": "OBJECT_92169AAD1F73B0F9",
+      "syntax": "markdown",
+      "token": "templates/project-profile.json",
+      "source_sha256": "e00dafa4e2293682ba0435352c526562b9f067a8e64387d2e030b41691f48afa",
+      "source_quote": "[空模板](templates/project-profile.json)",
+      "usage_quote": "- 执行与交接：读[阶段衔接](references/workflow.md)。配置放任务目录，[空模板](templates/project-profile.json)与[计划示例](templates/plan-example.json)不构成生产通过。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_35FA9975EF801904",
+      "object_id": "OBJECT_BB92D7C1EF9A6C32",
+      "syntax": "markdown",
+      "token": "templates/plan-example.json",
+      "source_sha256": "e00dafa4e2293682ba0435352c526562b9f067a8e64387d2e030b41691f48afa",
+      "source_quote": "[计划示例](templates/plan-example.json)",
+      "usage_quote": "- 执行与交接：读[阶段衔接](references/workflow.md)。配置放任务目录，[空模板](templates/project-profile.json)与[计划示例](templates/plan-example.json)不构成生产通过。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_8958FEC0FE6BBA4B",
+      "object_id": "OBJECT_3B1E7EA4FADB2B58",
+      "syntax": "markdown",
+      "token": "../templates/project-record.json",
+      "source_sha256": "07b158b34cf0a5473474c4189a5ba44783fc6a98b54fef19f7fd81a9490c6600",
+      "source_quote": "[空模板](../templates/project-record.json)",
+      "usage_quote": "单项规划或提示词可以在回复中记决定，不强迫用户填表。多资产、生成、编辑、审图和交接用[空模板](../templates/project-record.json)在任务目录创建 work/任务记录.json；本包自身只读。一份记录可同时承接设计、调用、三阶段检查与当前清单，避免每步另建报告。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_EFDA1FAAC3C8DCE9",
+      "object_id": "OBJECT_88C50A2E54D1D7D3",
+      "syntax": "markdown",
+      "token": "sound-effects-options.md",
+      "source_sha256": "f21e3b6368d4662d6fd3decb6a7ffa3bd601444e992ab2d2494df3f62f23b6bc",
+      "source_quote": "[28条研究候选](sound-effects-options.md)",
+      "usage_quote": "写细镜时按本项主动设计并落实剧情音效；[28条研究候选](sound-effects-options.md)仅作选型参考，不能代替本镜设计。不要求每次通读或每镜选一条；候选未在剧梦验证，不是控制参数或效果保证。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_4AF1F02FFFA1B88F",
+      "object_id": "OBJECT_42A50DE26BCA8A3A",
+      "syntax": "markdown",
+      "token": "vendor/mattpocock/source.json",
+      "source_sha256": "a557dfe45fbee5998bacee2164a1f945763694d4d6ecc529520905d0d1572466",
+      "source_quote": "[vendor登记](vendor/mattpocock/source.json)",
+      "usage_quote": "采用随包的[Grill核心方法](vendor/mattpocock/grilling/SKILL.md)，来源/固定版本/MIT见[vendor登记](vendor/mattpocock/source.json)。直接读取方法即可，不要求某宿主的Skill tool；上游原文与本页适配分开，用户和宿主指令优先。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_C039730D01C728DD",
+      "object_id": "OBJECT_CB682D71D5FA8045",
+      "syntax": "markdown",
+      "token": "vendor/mattpocock/source.json",
+      "source_sha256": "e99230453687e5086e1cd4f5088e6d25091f97733ea63f13482fb880ea0c5f14",
+      "source_quote": "[vendor登记](vendor/mattpocock/source.json)",
+      "usage_quote": "采用随包的[Grill核心方法](vendor/mattpocock/grilling/SKILL.md)，来源/固定版本/MIT见[vendor登记](vendor/mattpocock/source.json)。直接读取方法即可，不要求某宿主的Skill tool；上游原文与本页适配分开，用户和宿主指令优先。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "CAST_PLAN",
+      "object_id": "OBJECT_BD44DE4FBA01846E",
+      "syntax": "markdown",
+      "token": "templates/cast-positioning.html",
+      "source_sha256": "9a052fe837423e6d0329b50f6c6e52b5b0ff317d20315d6fdee73d24af10b169",
+      "source_quote": "[HTML版式模板](templates/cast-positioning.html)",
+      "usage_quote": "1. 项目首次制作时，从当前剧本和用户已有决定整理全部主角、主要配角，在首批新资产生成前输出简单易懂的HTML人物定位与服装表，首版保存到本项目`outputs/人物定位与服装方案_v01.html`并提供链接。续批（含仅补场景/道具）已有适用于本轮的有效表时直接引用，不重复建表；人物方案、授权显示或生成方式确有变化才沿同一表升版并保留旧版，不覆盖已有v01。使用[HTML版式模板](templates/cast-positioning.html)，按实际人物替换示例；单文件、中文、离线可读，宽屏表格，窄屏可横滑，不需要网站部署、账号、外部字体或前端框架。不要只在聊天贴表或说稍后再做。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_F99ABC0411B45611",
+      "object_id": "OBJECT_7429DD35FF8D581E",
+      "syntax": "markdown",
+      "token": "references/markets.md",
+      "source_sha256": "618a1efd890777decab1f3c1415b6423ef3fc05219a12c140901d3377524c9da",
+      "source_quote": "[市场依据](references/markets.md)",
+      "usage_quote": "- 选择新背景或研究受众：读[市场依据](references/markets.md)，核目标平台原始资料与指标；用户已锁背景不自动迁国。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_F99ABC0411B45611",
+      "object_id": "OBJECT_7DA447D9CB5F81B5",
+      "syntax": "markdown",
+      "token": "references/regions.md",
+      "source_sha256": "618a1efd890777decab1f3c1415b6423ef3fc05219a12c140901d3377524c9da",
+      "source_quote": "[具体地域研究](references/regions.md)",
+      "usage_quote": "- 人物/衣装/建筑/人文：读[具体地域研究](references/regions.md)并按需重新核可靠公开来源，再按项目逐图核实际采用；不能把文字摘要当看图。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_F99ABC0411B45611",
+      "object_id": "OBJECT_501D8BE803643BBB",
+      "syntax": "markdown",
+      "token": "templates/project-profile.json",
+      "source_sha256": "618a1efd890777decab1f3c1415b6423ef3fc05219a12c140901d3377524c9da",
+      "source_quote": "[空模板](templates/project-profile.json)",
+      "usage_quote": "- 执行与交接：读[阶段衔接](references/workflow.md)。配置放任务目录，[空模板](templates/project-profile.json)与[计划示例](templates/plan-example.json)不构成生产通过。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_F99ABC0411B45611",
+      "object_id": "OBJECT_C8790AB04FDB9051",
+      "syntax": "markdown",
+      "token": "templates/plan-example.json",
+      "source_sha256": "618a1efd890777decab1f3c1415b6423ef3fc05219a12c140901d3377524c9da",
+      "source_quote": "[计划示例](templates/plan-example.json)",
+      "usage_quote": "- 执行与交接：读[阶段衔接](references/workflow.md)。配置放任务目录，[空模板](templates/project-profile.json)与[计划示例](templates/plan-example.json)不构成生产通过。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_5FFBFDEA6D1A4E1D",
+      "object_id": "OBJECT_82A1E8C776C79739",
+      "syntax": "markdown",
+      "token": "project-template.json",
+      "source_sha256": "83e877181702849562340d9551a3c4d741b92ce288695f5067c05b29b8edcd1a",
+      "source_quote": "[project-template.json](project-template.json)",
+      "usage_quote": "空白起点见 [project-template.json](project-template.json)。`init` 产生同类 planning 起点，后续字段由真实分析和创作填写；程序不自动理解或生成这些内容。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_63B50C1C070E319D",
+      "object_id": "OBJECT_56DB4100A2387403",
+      "syntax": "markdown",
+      "token": "vendor/mattpocock/source.json",
+      "source_sha256": "e11067b1cdab6a5dc831afa12369fd2e4affb68f51fbe2d8db791d6d2c61e76e",
+      "source_quote": "[source.json](vendor/mattpocock/source.json)",
+      "usage_quote": "本页把开源Grill的决策树/分轮方法用于剧本人物方案；[上游正文](vendor/mattpocock/grilling/SKILL.md)、[薄入口](vendor/mattpocock/grill-me/SKILL.md)及MIT许可随包保存，版本见[source.json](vendor/mattpocock/source.json)。在本包直接读取方法即可，不依赖某宿主的“Skill tool”或本机目录。上游保持原文，本页为有界适配，当前用户与宿主规则优先。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_B5F334BC275415EA",
+      "object_id": "OBJECT_838F960A17FFE43F",
+      "syntax": "markdown",
+      "token": "../templates/intake.example.json",
+      "source_sha256": "882073f87bbf4dbc183e343b910762ab039853e84df2ed7e6978c3a461fd663e",
+      "source_quote": "[空模板](../templates/intake.example.json)",
+      "usage_quote": "统一记录协议为 `workflow-intake/1`，保存在项目工作区；初始化前放 `.novel-video/preflight/`。参考 [空模板](../templates/intake.example.json)，其中空项表示待答，不是采用或通过。每次实质更新另存新版本，由专业项目及总控的 `workflow_intake={path,sha256}` 绑定；源／分集／目标变更先重核影响，再绑定新记录，不能只刷新 SHA。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_B5F334BC275415EA",
+      "object_id": "SETUP_ROUTE_GATE_TOOL",
+      "syntax": "markdown",
+      "token": "../scripts/route_gate.py",
+      "usage_kind": "runtime_path",
+      "source_sha256": "882073f87bbf4dbc183e343b910762ab039853e84df2ed7e6978c3a461fd663e",
+      "source_quote": "[制作路线检查器](../scripts/route_gate.py)",
+      "usage_quote": "运行上面的 `workflow.py intake` 时，入口会调用[制作路线检查器](../scripts/route_gate.py)核选择和证据。后续执行检查工具为[共享接收检查器](../scripts/workflow_intake.py)、[工作流运行入口](../scripts/workflow.py)、[原片预检与血缘检查器](../../../06_技能研发记录/总控阶段技能同步_20261028_v01/outputs/复刻总控_v1.3.1/drama-remake-adaptation-pipeline/scripts/unified_remake.py)和[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)。调用前按当前合同选择只读核验或真实创作动作；只读检查不取得创作权限。"
+    },
+    {
+      "source_id": "METHOD_B5F334BC275415EA",
+      "object_id": "OBJECT_783A78A694059921",
+      "syntax": "markdown",
+      "token": "../scripts/workflow_intake.py",
+      "source_sha256": "882073f87bbf4dbc183e343b910762ab039853e84df2ed7e6978c3a461fd663e",
+      "source_quote": "[共享接收检查器](../scripts/workflow_intake.py)",
+      "usage_quote": "运行上面的 `workflow.py intake` 时，入口会调用[制作路线检查器](../scripts/route_gate.py)核选择和证据。后续执行检查工具为[共享接收检查器](../scripts/workflow_intake.py)、[工作流运行入口](../scripts/workflow.py)、[原片预检与血缘检查器](../../../06_技能研发记录/总控阶段技能同步_20261028_v01/outputs/复刻总控_v1.3.1/drama-remake-adaptation-pipeline/scripts/unified_remake.py)和[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)。调用前按当前合同选择只读核验或真实创作动作；只读检查不取得创作权限。",
+      "usage_kind": "runtime_path"
+    },
+    {
+      "source_id": "METHOD_B5F334BC275415EA",
+      "object_id": "OBJECT_6AE5AE7D9573C977",
+      "syntax": "markdown",
+      "token": "../scripts/workflow.py",
+      "source_sha256": "882073f87bbf4dbc183e343b910762ab039853e84df2ed7e6978c3a461fd663e",
+      "source_quote": "[工作流运行入口](../scripts/workflow.py)",
+      "usage_quote": "运行上面的 `workflow.py intake` 时，入口会调用[制作路线检查器](../scripts/route_gate.py)核选择和证据。后续执行检查工具为[共享接收检查器](../scripts/workflow_intake.py)、[工作流运行入口](../scripts/workflow.py)、[原片预检与血缘检查器](../../../06_技能研发记录/总控阶段技能同步_20261028_v01/outputs/复刻总控_v1.3.1/drama-remake-adaptation-pipeline/scripts/unified_remake.py)和[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)。调用前按当前合同选择只读核验或真实创作动作；只读检查不取得创作权限。",
+      "usage_kind": "runtime_path"
+    },
+    {
+      "source_id": "METHOD_B5F334BC275415EA",
+      "object_id": "OBJECT_DB20DA703239FA9B",
+      "syntax": "markdown",
+      "token": "../../../06_技能研发记录/总控阶段技能同步_20261028_v01/outputs/复刻总控_v1.3.1/drama-remake-adaptation-pipeline/scripts/unified_remake.py",
+      "source_sha256": "882073f87bbf4dbc183e343b910762ab039853e84df2ed7e6978c3a461fd663e",
+      "source_quote": "[原片预检与血缘检查器](../../../06_技能研发记录/总控阶段技能同步_20261028_v01/outputs/复刻总控_v1.3.1/drama-remake-adaptation-pipeline/scripts/unified_remake.py)",
+      "usage_quote": "运行上面的 `workflow.py intake` 时，入口会调用[制作路线检查器](../scripts/route_gate.py)核选择和证据。后续执行检查工具为[共享接收检查器](../scripts/workflow_intake.py)、[工作流运行入口](../scripts/workflow.py)、[原片预检与血缘检查器](../../../06_技能研发记录/总控阶段技能同步_20261028_v01/outputs/复刻总控_v1.3.1/drama-remake-adaptation-pipeline/scripts/unified_remake.py)和[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)。调用前按当前合同选择只读核验或真实创作动作；只读检查不取得创作权限。",
+      "usage_kind": "runtime_path"
+    },
+    {
+      "source_id": "METHOD_B5F334BC275415EA",
+      "object_id": "OBJECT_6707FE676F670D2C",
+      "syntax": "markdown",
+      "token": "../../hit-drama-novel-adapter/scripts/unified_text.py",
+      "source_sha256": "882073f87bbf4dbc183e343b910762ab039853e84df2ed7e6978c3a461fd663e",
+      "source_quote": "[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)",
+      "usage_quote": "运行上面的 `workflow.py intake` 时，入口会调用[制作路线检查器](../scripts/route_gate.py)核选择和证据。后续执行检查工具为[共享接收检查器](../scripts/workflow_intake.py)、[工作流运行入口](../scripts/workflow.py)、[原片预检与血缘检查器](../../../06_技能研发记录/总控阶段技能同步_20261028_v01/outputs/复刻总控_v1.3.1/drama-remake-adaptation-pipeline/scripts/unified_remake.py)和[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)。调用前按当前合同选择只读核验或真实创作动作；只读检查不取得创作权限。",
+      "usage_kind": "runtime_path"
+    },
+    {
+      "source_id": "METHOD_B5F334BC275415EA",
+      "object_id": "OBJECT_BCAF1C00E042482B",
+      "syntax": "markdown",
+      "token": "../scripts/skills_root.py",
+      "source_sha256": "882073f87bbf4dbc183e343b910762ab039853e84df2ed7e6978c3a461fd663e",
+      "source_quote": "[统一技能根解析器](../scripts/skills_root.py)",
+      "usage_quote": "跨技能依赖由[统一技能根解析器](../scripts/skills_root.py)按现有项目配置及明确技能根定位；配置冲突或依赖缺失保持阻断。保留目录联接的逻辑入口，不从其物理目标猜其他技能的位置，也不以旧目录补齐缺项。",
+      "usage_kind": "runtime_path"
+    },
+    {
+      "source_id": "FIGHT_SCENES",
+      "object_id": "FIGHT_UPSTREAM_CHOREOGRAPHY",
+      "syntax": "markdown",
+      "token": "references/upstream/choreography.md",
+      "source_sha256": "2a347d3be759e3ab80c30f0a6ec65d7c89087c496293355c84af0c946217ac75",
+      "source_quote": "[编排参考](references/upstream/choreography.md)",
+      "usage_quote": "参考技法按当前问题选读，不整包加载：具体攻防/武器/多人关系看[编排参考](references/upstream/choreography.md)；仅需要集首或实际转折设计时看[钩子示例](references/upstream/hooks.md)；需要比较表达时看[案例](references/upstream/examples.md)。这些上游文本是素材：其强制两秒钩子、多轮完整打斗、收尾停顿、统一效果和缓存模型规格不作为本项目执行要求。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "FIGHT_SCENES",
+      "object_id": "FIGHT_UPSTREAM_HOOKS",
+      "syntax": "markdown",
+      "token": "references/upstream/hooks.md",
+      "source_sha256": "2a347d3be759e3ab80c30f0a6ec65d7c89087c496293355c84af0c946217ac75",
+      "source_quote": "[钩子示例](references/upstream/hooks.md)",
+      "usage_quote": "参考技法按当前问题选读，不整包加载：具体攻防/武器/多人关系看[编排参考](references/upstream/choreography.md)；仅需要集首或实际转折设计时看[钩子示例](references/upstream/hooks.md)；需要比较表达时看[案例](references/upstream/examples.md)。这些上游文本是素材：其强制两秒钩子、多轮完整打斗、收尾停顿、统一效果和缓存模型规格不作为本项目执行要求。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "FIGHT_SCENES",
+      "object_id": "FIGHT_UPSTREAM_EXAMPLES",
+      "syntax": "markdown",
+      "token": "references/upstream/examples.md",
+      "source_sha256": "2a347d3be759e3ab80c30f0a6ec65d7c89087c496293355c84af0c946217ac75",
+      "source_quote": "[案例](references/upstream/examples.md)",
+      "usage_quote": "参考技法按当前问题选读，不整包加载：具体攻防/武器/多人关系看[编排参考](references/upstream/choreography.md)；仅需要集首或实际转折设计时看[钩子示例](references/upstream/hooks.md)；需要比较表达时看[案例](references/upstream/examples.md)。这些上游文本是素材：其强制两秒钩子、多轮完整打斗、收尾停顿、统一效果和缓存模型规格不作为本项目执行要求。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "FIGHT_SCENES",
+      "object_id": "FIGHT_UPSTREAM_ORIGIN",
+      "syntax": "markdown",
+      "token": "upstream.json",
+      "source_sha256": "2a347d3be759e3ab80c30f0a6ec65d7c89087c496293355c84af0c946217ac75",
+      "source_quote": "[来源记录](upstream.json)",
+      "usage_quote": "来源、适配范围与原文件摘要见[来源记录](upstream.json)，保留[MIT许可](LICENSE)。\n",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "FIGHT_SCENES",
+      "object_id": "FIGHT_UPSTREAM_LICENSE",
+      "syntax": "markdown",
+      "token": "LICENSE",
+      "source_sha256": "2a347d3be759e3ab80c30f0a6ec65d7c89087c496293355c84af0c946217ac75",
+      "source_quote": "[MIT许可](LICENSE)",
+      "usage_quote": "来源、适配范围与原文件摘要见[来源记录](upstream.json)，保留[MIT许可](LICENSE)。\n",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "METHOD_2EB039ADA5246EB4",
+      "object_id": "OBJECT_0B5EAD56C73DD554",
+      "syntax": "markdown",
+      "token": "../references/shot-options.json",
+      "source_sha256": "daa85479f8abf39cf266e42ec7f8537daf7b9db68d5fcfc9870776cbab592384",
+      "source_quote": "[当前八类共111项](../references/shot-options.json)",
+      "usage_quote": "**选型。** 用 `scripts/run.cmd prompt_workflow.py shot-options --domain view`（按需替换类别，POSIX 用 `scripts/run.sh`）读取当前索引返回的选项和适用条件。景别查 `size`，构图查 `composition`，观察关系查 `view`，机位高度与拍向查 `angle`，机身/光学查 `motion`，时间效果查 `time`，两镜接法查 `transition`，现场与强调音效查 `sfx`。源片、形态与实际路径必须成立。[当前八类共111项](../references/shot-options.json)。转场先按[正式转场库的分级](../references/transitions.md#首稿选用顺序)选择。按选项指向的对应库读取必要章节。",
+      "usage_kind": "research_input"
+    },
+    {
+      "source_id": "NARRATION_VOICEOVER",
+      "object_id": "VOICEOVER_NARRATION",
+      "syntax": "markdown",
+      "token": "scripts/narration.py",
+      "source_sha256": "b0dce88f0c4869ead6a59ea729616145d7f586b53bc7c10df4261f21b44e6109",
+      "source_quote": "[旁白清单与剪辑表工具](scripts/narration.py)",
+      "usage_quote": "使用[旁白清单与剪辑表工具](scripts/narration.py)。工作目录放在本剧工作文件夹，音色映射使用实际声主 ID，例如 `{\"project_id\":\"本剧ID\",\"voices\":{\"elias\":\"本剧已确认的voice_id\"}}`。普通旁白直接自然地读，指令可以留空。整条确实有一种语气时就写一句，例如 “Speak like someone who’s tired of being brushed off.”。不同句的语气用来理解上下文，合成时先选整条基调。默认自然语速 1，用户指定调整时才配置 `speed`。台本秒数用于剪辑定位，成音秒数实际测量。",
+      "usage_kind": "runtime_path"
+    },
+    {
+      "source_id": "NARRATION_VOICEOVER",
+      "object_id": "VOICEOVER_READBACK",
+      "syntax": "markdown",
+      "token": "scripts/readback.py",
+      "source_sha256": "b0dce88f0c4869ead6a59ea729616145d7f586b53bc7c10df4261f21b44e6109",
+      "source_quote": "[回读工具](scripts/readback.py)",
+      "usage_quote": "交剪前先按集导出当前表，在 [回读工具](scripts/readback.py) 运行 `--table 本集剪辑表.json --model 本地模型 --output 本次回读.json`。实际听审人逐条在 `narration-listening/1` 的 `rows` 中附本条 `id`、报告里的 `review_key`、`reviewer`、原词回读 `verdict`（match/mismatch）及 `note`，另记音质 `quality_verdict`（pass/fail）和听感说明 `quality_note`。复核音色、语种、节奏、断尾和可听清程度。回读工具再接 `--human 复听记录.json --output 本次复听.json`，同集 `export` 再加 `--readback 本次复听.json`。重配或采用紧凑版后，按新音频重新核对。",
+      "usage_kind": "runtime_path"
+    },
+    {
+      "source_id": "NARRATION_VOICEOVER",
+      "object_id": "VOICEOVER_READBACK",
+      "syntax": "markdown",
+      "token": "scripts/readback.py",
+      "source_sha256": "b0dce88f0c4869ead6a59ea729616145d7f586b53bc7c10df4261f21b44e6109",
+      "source_quote": "[逐句回读工具](scripts/readback.py)",
+      "usage_quote": "在技能目录运行[逐句回读工具](scripts/readback.py)检查当前采用的整条录音，结合原句回指报告漏字、漏尾、读错或重复的词。重点复听人名、否定词、数字和重音。转写只能核已识别的词句；有疑点或没有转写条件时保留待复听。可以用 `--human` 附实际复听结论，再用 `export --readback` 回填剪辑表。人名写法、数字转写及西语重音差异留原文和实际转写给复听。",
+      "usage_kind": "runtime_path"
+    },
+    {
+      "source_id": "NARRATION_VOICEOVER",
+      "object_id": "VOICEOVER_PAUSES",
+      "syntax": "markdown",
+      "token": "scripts/pauses.py",
+      "source_sha256": "b0dce88f0c4869ead6a59ea729616145d7f586b53bc7c10df4261f21b44e6109",
+      "source_quote": "[停顿分析与裁剪工具](scripts/pauses.py)",
+      "usage_quote": "默认交自然原声。需要收停顿时，在技能目录运行[停顿分析与裁剪工具](scripts/pauses.py)，从原始 WAV 实际复听后选择区间，再另存紧凑版。明确窗口的条目使用 `--target-seconds`，可以扫描更短的数字静音。原默认分析继续按保守范围。稳定底噪仍须复听后显式加 `--reviewed-room-tone`。保护实际气口、情绪停顿、弱音和尾字。紧凑版仍超出目标时命令会退回，需重新选择有依据的空白，定向重配或回分镜。",
+      "usage_kind": "runtime_path"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+SYNTHETIC independent wedding excerpt: she refuses the sister and presents the ring.

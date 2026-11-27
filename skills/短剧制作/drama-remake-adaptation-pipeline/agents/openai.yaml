@@ -1,0 +1,4 @@
+interface:
+  display_name: "原片复刻与改编"
+  short_description: "按已选的原片复刻路线衔接改编、制作和局部返修"
+  default_prompt: "使用 $drama-remake-adaptation-pipeline，先核本次请求或当前项目是否已选原片复刻。用途不清先询问；选定后，在独立项目按采用的改编边界推进制作，保留五阶段整批验收，按已授权范围接续平台、生成、剪辑与声音；技能更新先判断实际影响，只修受影响内容。"

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "batch_id": "episode10-adopted-v1",
+  "project_id": 1,
+  "project_name": "替换为实际项目名称",
+  "prompt_mode": "drama",
+  "mapping_confirmed": false,
+  "assets": {
+    "Image1001": {
+      "kind": "image",
+      "asset_type": 1,
+      "asset_id": 1,
+      "image_id": 1,
+      "asset_name": "替换为实际人物素材名称",
+      "image_name": "替换为已采用形象名称"
+    },
+    "Audio1001": {
+      "kind": "audio",
+      "file": "audio/Audio1001.mp3"
+    }
+  },
+  "cards": [
+    {
+      "series_id": 1,
+      "series_name": "替换为实际剧集名称",
+      "storyboard_id": 1,
+      "name": "替换为实际卡片名称",
+      "source_file": "prompts/采用提示词.html",
+      "segment_id": "EP10_A",
+      "requires_history_reference": false
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+faster-whisper==1.2.1
+av==15.1.0
+Pillow>=11,<14
+fonttools>=4.50,<5

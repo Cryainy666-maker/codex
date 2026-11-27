@@ -1,0 +1,3408 @@
+{
+  "schema_version": 1,
+  "title": "九州星图完整标签字典",
+  "verified_date": "2026-10-26",
+  "source_url": "https://prod-cc.shorttv.live/content/selfProduce",
+  "scope": "本次当前账号页面可见完整业务/算法标签与类目，不推断其他账号或永久配置",
+  "business": [
+    {
+      "name": "题材类型",
+      "multiple": true,
+      "options": [
+        {
+          "name": "医术",
+          "id": "200107",
+          "control": "checkbox"
+        },
+        {
+          "name": "重逢",
+          "id": "200105",
+          "control": "checkbox"
+        },
+        {
+          "name": "闪婚",
+          "id": "200103",
+          "control": "checkbox"
+        },
+        {
+          "name": "穿越",
+          "id": "200088",
+          "control": "checkbox"
+        },
+        {
+          "name": "动作",
+          "id": "200087",
+          "control": "checkbox"
+        },
+        {
+          "name": "受气包",
+          "id": "200086",
+          "control": "checkbox"
+        },
+        {
+          "name": "大女主",
+          "id": "200085",
+          "control": "checkbox"
+        },
+        {
+          "name": "悬疑",
+          "id": "200084",
+          "control": "checkbox"
+        },
+        {
+          "name": "惊悚",
+          "id": "200083",
+          "control": "checkbox"
+        },
+        {
+          "name": "豪门",
+          "id": "200082",
+          "control": "checkbox"
+        },
+        {
+          "name": "职场",
+          "id": "200081",
+          "control": "checkbox"
+        },
+        {
+          "name": "黑帮",
+          "id": "200080",
+          "control": "checkbox"
+        },
+        {
+          "name": "马甲",
+          "id": "200079",
+          "control": "checkbox"
+        },
+        {
+          "name": "色情",
+          "id": "200078",
+          "control": "checkbox"
+        },
+        {
+          "name": "家庭",
+          "id": "200077",
+          "control": "checkbox"
+        },
+        {
+          "name": "逆袭",
+          "id": "200076",
+          "control": "checkbox"
+        },
+        {
+          "name": "玄幻",
+          "id": "200075",
+          "control": "checkbox"
+        },
+        {
+          "name": "神秘",
+          "id": "200074",
+          "control": "checkbox"
+        },
+        {
+          "name": "超自然",
+          "id": "200073",
+          "control": "checkbox"
+        },
+        {
+          "name": "吸血鬼",
+          "id": "200072",
+          "control": "checkbox"
+        },
+        {
+          "name": "狼人",
+          "id": "200071",
+          "control": "checkbox"
+        },
+        {
+          "name": "幻想",
+          "id": "200070",
+          "control": "checkbox"
+        },
+        {
+          "name": "代孕",
+          "id": "200069",
+          "control": "checkbox"
+        },
+        {
+          "name": "青春",
+          "id": "200068",
+          "control": "checkbox"
+        },
+        {
+          "name": "多角关系",
+          "id": "200067",
+          "control": "checkbox"
+        },
+        {
+          "name": "敌人到恋人",
+          "id": "200066",
+          "control": "checkbox"
+        },
+        {
+          "name": "契约婚姻",
+          "id": "200065",
+          "control": "checkbox"
+        },
+        {
+          "name": "总裁",
+          "id": "200064",
+          "control": "checkbox"
+        },
+        {
+          "name": "重生",
+          "id": "200063",
+          "control": "checkbox"
+        },
+        {
+          "name": "复仇",
+          "id": "200062",
+          "control": "checkbox"
+        },
+        {
+          "name": "校园",
+          "id": "200061",
+          "control": "checkbox"
+        },
+        {
+          "name": "替身",
+          "id": "200060",
+          "control": "checkbox"
+        },
+        {
+          "name": "替嫁",
+          "id": "200059",
+          "control": "checkbox"
+        },
+        {
+          "name": "一夜情",
+          "id": "200058",
+          "control": "checkbox"
+        },
+        {
+          "name": "先婚后爱",
+          "id": "200057",
+          "control": "checkbox"
+        },
+        {
+          "name": "萌宝",
+          "id": "200055",
+          "control": "checkbox"
+        }
+      ]
+    },
+    {
+      "name": "内容风格",
+      "multiple": true,
+      "options": [
+        {
+          "name": "苦情",
+          "id": "200091",
+          "control": "checkbox"
+        },
+        {
+          "name": "打脸",
+          "id": "200090",
+          "control": "checkbox"
+        },
+        {
+          "name": "甜宠",
+          "id": "200089",
+          "control": "checkbox"
+        },
+        {
+          "name": "虐恋",
+          "id": "200056",
+          "control": "checkbox"
+        }
+      ]
+    },
+    {
+      "name": "人物设定",
+      "multiple": true,
+      "options": [
+        {
+          "name": "女继承人",
+          "id": "200106",
+          "control": "checkbox"
+        },
+        {
+          "name": "真假千金",
+          "id": "200102",
+          "control": "checkbox"
+        },
+        {
+          "name": "少爷",
+          "id": "200101",
+          "control": "checkbox"
+        },
+        {
+          "name": "保镖",
+          "id": "200100",
+          "control": "checkbox"
+        },
+        {
+          "name": "黑客",
+          "id": "200099",
+          "control": "checkbox"
+        },
+        {
+          "name": "医生",
+          "id": "200098",
+          "control": "checkbox"
+        },
+        {
+          "name": "公爵",
+          "id": "200097",
+          "control": "checkbox"
+        },
+        {
+          "name": "公主",
+          "id": "200096",
+          "control": "checkbox"
+        },
+        {
+          "name": "王子",
+          "id": "200095",
+          "control": "checkbox"
+        },
+        {
+          "name": "赘婿",
+          "id": "200094",
+          "control": "checkbox"
+        },
+        {
+          "name": "家庭主妇",
+          "id": "200093",
+          "control": "checkbox"
+        },
+        {
+          "name": "底层人物",
+          "id": "200092",
+          "control": "checkbox"
+        }
+      ]
+    },
+    {
+      "name": "时代标签",
+      "multiple": true,
+      "options": [
+        {
+          "name": "架空",
+          "id": "200104",
+          "control": "checkbox"
+        },
+        {
+          "name": "未来",
+          "id": "200054",
+          "control": "checkbox"
+        },
+        {
+          "name": "古代",
+          "id": "200053",
+          "control": "checkbox"
+        },
+        {
+          "name": "现代",
+          "id": "200052",
+          "control": "checkbox"
+        }
+      ]
+    }
+  ],
+  "category": [
+    {
+      "parent": "现代",
+      "children": [
+        {
+          "name": "现代爱情"
+        },
+        {
+          "name": "黑帮爱情"
+        },
+        {
+          "name": "游戏竞技"
+        },
+        {
+          "name": "青春校园"
+        },
+        {
+          "name": "职场争峰"
+        },
+        {
+          "name": "娱乐明星"
+        },
+        {
+          "name": "家庭生活"
+        },
+        {
+          "name": "都市异能"
+        },
+        {
+          "name": "豪门世家"
+        }
+      ]
+    },
+    {
+      "parent": "古代",
+      "children": [
+        {
+          "name": "中世纪"
+        },
+        {
+          "name": "古代情缘"
+        },
+        {
+          "name": "宫斗宅斗"
+        },
+        {
+          "name": "种田经商"
+        }
+      ]
+    },
+    {
+      "parent": "幻想",
+      "children": [
+        {
+          "name": "中古奇幻"
+        },
+        {
+          "name": "魔法世界"
+        },
+        {
+          "name": "科幻"
+        },
+        {
+          "name": "兽人"
+        },
+        {
+          "name": "龙族"
+        },
+        {
+          "name": "希腊神话"
+        },
+        {
+          "name": "现代奇幻"
+        },
+        {
+          "name": "吸血鬼"
+        },
+        {
+          "name": "狼人"
+        },
+        {
+          "name": "仙侠幻想"
+        }
+      ]
+    },
+    {
+      "parent": "现实",
+      "children": [
+        {
+          "name": "时代变迁"
+        },
+        {
+          "name": "现实生活"
+        }
+      ]
+    },
+    {
+      "parent": "悬疑",
+      "children": [
+        {
+          "name": "惊悚恐怖"
+        },
+        {
+          "name": "诡秘悬疑"
+        },
+        {
+          "name": "侦探推理"
+        }
+      ]
+    },
+    {
+      "parent": "都市",
+      "children": [
+        {
+          "name": "爱情"
+        },
+        {
+          "name": "职场"
+        },
+        {
+          "name": "保镖/保安"
+        },
+        {
+          "name": "神医"
+        },
+        {
+          "name": "赘婿"
+        },
+        {
+          "name": "神豪"
+        }
+      ]
+    },
+    {
+      "parent": "历史",
+      "children": [
+        {
+          "name": "家庭生活"
+        },
+        {
+          "name": "历史争霸"
+        },
+        {
+          "name": "穿越古代"
+        }
+      ]
+    },
+    {
+      "parent": "悬疑推理",
+      "children": [
+        {
+          "name": "惊悚恐怖"
+        },
+        {
+          "name": "诡秘悬疑"
+        },
+        {
+          "name": "侦探推理"
+        }
+      ]
+    },
+    {
+      "parent": "科幻",
+      "children": [
+        {
+          "name": "末世危机"
+        },
+        {
+          "name": "进化变异"
+        },
+        {
+          "name": "未来科技"
+        }
+      ]
+    },
+    {
+      "parent": "现实生活",
+      "children": [
+        {
+          "name": "时代变迁"
+        },
+        {
+          "name": "家庭生活"
+        }
+      ]
+    },
+    {
+      "parent": "游戏",
+      "children": [
+        {
+          "name": "电子竞技"
+        },
+        {
+          "name": "游戏异界"
+        }
+      ]
+    },
+    {
+      "parent": "玄幻",
+      "children": [
+        {
+          "name": "异能/超自然"
+        },
+        {
+          "name": "战神"
+        }
+      ]
+    },
+    {
+      "parent": "奇幻",
+      "children": [
+        {
+          "name": "无限流"
+        },
+        {
+          "name": "历史奇幻"
+        },
+        {
+          "name": "现代奇幻"
+        }
+      ]
+    },
+    {
+      "parent": "仙侠",
+      "children": [
+        {
+          "name": "幻想修真"
+        },
+        {
+          "name": "古典仙侠"
+        }
+      ]
+    },
+    {
+      "parent": "LGBT",
+      "children": [
+        {
+          "name": "GL"
+        },
+        {
+          "name": "BL"
+        }
+      ]
+    }
+  ],
+  "algorithm": {
+    "level1": [
+      {
+        "name": "女生短剧",
+        "id": "2",
+        "control": "radio"
+      },
+      {
+        "name": "男生短剧",
+        "id": "1",
+        "control": "radio"
+      }
+    ],
+    "level2": [
+      {
+        "name": "幻想言情",
+        "id": "527",
+        "control": "radio"
+      },
+      {
+        "name": "虐恋",
+        "id": "471",
+        "control": "radio"
+      },
+      {
+        "name": "狼人言情",
+        "id": "434",
+        "control": "radio"
+      },
+      {
+        "name": "逆袭",
+        "id": "395",
+        "control": "radio"
+      },
+      {
+        "name": "现代",
+        "id": "364",
+        "control": "radio"
+      },
+      {
+        "name": "宫斗宅斗",
+        "id": "338",
+        "control": "radio"
+      },
+      {
+        "name": "BL",
+        "id": "11",
+        "control": "radio"
+      },
+      {
+        "name": "影视节目",
+        "id": "10",
+        "control": "radio"
+      },
+      {
+        "name": "奇幻",
+        "id": "9",
+        "control": "radio"
+      },
+      {
+        "name": "悬疑",
+        "id": "8",
+        "control": "radio"
+      },
+      {
+        "name": "古代言情",
+        "id": "7",
+        "control": "radio"
+      },
+      {
+        "name": "现代言情",
+        "id": "6",
+        "control": "radio"
+      },
+      {
+        "name": "玄幻",
+        "id": "5",
+        "control": "radio"
+      },
+      {
+        "name": "历史",
+        "id": "4",
+        "control": "radio"
+      },
+      {
+        "name": "都市",
+        "id": "3",
+        "control": "radio"
+      }
+    ],
+    "gender_level3_identical_this_check": true,
+    "level2_to_level3": [
+      {
+        "level2": {
+          "name": "幻想言情",
+          "id": "527"
+        },
+        "options": [
+          {
+            "id": "537",
+            "name": "追妻火葬场",
+            "type": "radio"
+          },
+          {
+            "id": "528",
+            "name": "虐恋",
+            "type": "radio"
+          }
+        ]
+      },
+      {
+        "level2": {
+          "name": "虐恋",
+          "id": "471"
+        },
+        "options": [
+          {
+            "id": "545",
+            "name": "离婚后",
+            "type": "radio"
+          },
+          {
+            "id": "540",
+            "name": "亲情",
+            "type": "radio"
+          },
+          {
+            "id": "509",
+            "name": "追妻火葬场",
+            "type": "radio"
+          },
+          {
+            "id": "507",
+            "name": "都市生活",
+            "type": "radio"
+          },
+          {
+            "id": "473",
+            "name": "狼人",
+            "type": "radio"
+          }
+        ]
+      },
+      {
+        "level2": {
+          "name": "狼人言情",
+          "id": "434"
+        },
+        "options": [
+          {
+            "id": "541",
+            "name": "离婚后",
+            "type": "radio"
+          },
+          {
+            "id": "534",
+            "name": "重生",
+            "type": "radio"
+          },
+          {
+            "id": "523",
+            "name": "后悔",
+            "type": "radio"
+          },
+          {
+            "id": "515",
+            "name": "女强",
+            "type": "radio"
+          },
+          {
+            "id": "510",
+            "name": "异术超能",
+            "type": "radio"
+          },
+          {
+            "id": "508",
+            "name": "现代言情",
+            "type": "radio"
+          },
+          {
+            "id": "498",
+            "name": "神医",
+            "type": "radio"
+          },
+          {
+            "id": "488",
+            "name": "先婚后爱",
+            "type": "radio"
+          },
+          {
+            "id": "487",
+            "name": "虐恋",
+            "type": "radio"
+          },
+          {
+            "id": "466",
+            "name": "玄幻奇幻",
+            "type": "radio"
+          },
+          {
+            "id": "456",
+            "name": "甜宠",
+            "type": "radio"
+          },
+          {
+            "id": "455",
+            "name": "幻想言情",
+            "type": "radio"
+          },
+          {
+            "id": "451",
+            "name": "狼人",
+            "type": "radio"
+          },
+          {
+            "id": "450",
+            "name": "追妻火葬场",
+            "type": "radio"
+          },
+          {
+            "id": "435",
+            "name": "亲情",
+            "type": "radio"
+          }
+        ]
+      },
+      {
+        "level2": {
+          "name": "逆袭",
+          "id": "395"
+        },
+        "options": [
+          {
+            "id": "396",
+            "name": "豪门霸总",
+            "type": "radio"
+          }
+        ]
+      },
+      {
+        "level2": {
+          "name": "现代",
+          "id": "364"
+        },
+        "options": [
+          {
+            "id": "436",
+            "name": "都市生活",
+            "type": "radio"
+          },
+          {
+            "id": "365",
+            "name": "现代爱情",
+            "type": "radio"
+          }
+        ]
+      },
+      {
+        "level2": {
+          "name": "宫斗宅斗",
+          "id": "338"
+        },
+        "options": [
+          {
+            "id": "339",
+            "name": "亲情",
+            "type": "radio"
+          }
+        ]
+      },
+      {
+        "level2": {
+          "name": "BL",
+          "id": "11"
+        },
+        "options": [
+          {
+            "id": "413",
+            "name": "幻想言情",
+            "type": "radio"
+          },
+          {
+            "id": "363",
+            "name": "青春",
+            "type": "radio"
+          },
+          {
+            "id": "302",
+            "name": "甜宠",
+            "type": "radio"
+          },
+          {
+            "id": "265",
+            "name": "都市生活",
+            "type": "radio"
+          },
+          {
+            "id": "243",
+            "name": "豪门总裁",
+            "type": "radio"
+          }
+        ]
+      },
+      {
+        "level2": {
+          "name": "影视节目",
+          "id": "10"
+        },
+        "options": [
+          {
+            "id": "56",
+            "name": "电视节目",
+            "type": "radio"
+          },
+          {
+            "id": "55",
+            "name": "电影",
+            "type": "radio"
+          },
+          {
+            "id": "54",
+            "name": "电视剧",
+            "type": "radio"
+          },
+          {
+            "id": "53",
+            "name": "网剧",
+            "type": "radio"
+          }
+        ]
+      },
+      {
+        "level2": {
+          "name": "奇幻",
+          "id": "9"
+        },
+        "options": [
+          {
+            "id": "544",
+            "name": "爽文",
+            "type": "radio"
+          },
+          {
+            "id": "520",
+            "name": "家庭伦理",
+            "type": "radio"
+          },
+          {
+            "id": "518",
+            "name": "复仇",
+            "type": "radio"
+          },
+          {
+            "id": "514",
+            "name": "异术超能",
+            "type": "radio"
+          },
+          {
+            "id": "504",
+            "name": "反转",
+            "type": "radio"
+          },
+          {
+            "id": "484",
+            "name": "市井生活",
+            "type": "radio"
+          },
+          {
+            "id": "463",
+            "name": "虐恋",
+            "type": "radio"
+          },
+          {
+            "id": "462",
+            "name": "都市生活",
+            "type": "radio"
+          },
+          {
+            "id": "460",
+            "name": "乡村",
+            "type": "radio"
+          },
+          {
+            "id": "445",
+            "name": "科幻",
+            "type": "radio"
+          },
+          {
+            "id": "439",
+            "name": "追妻火葬场",
+            "type": "radio"
+          },
+          {
+            "id": "438",
+            "name": "先婚后爱",
+            "type": "radio"
+          },
+          {
+            "id": "429",
+            "name": "离婚后",
+            "type": "radio"
+          },
+          {
+            "id": "411",
+            "name": "亲情",
+            "type": "radio"
+          },
+          {
+            "id": "402",
+            "name": "甜宠",
+            "type": "radio"
+          },
+          {
+            "id": "353",
+            "name": "武侠仙侠",
+            "type": "radio"
+          },
+          {
+            "id": "347",
+            "name": "都市脑洞",
+            "type": "radio"
+          },
+          {
+            "id": "346",
+            "name": "悬疑惊悚",
+            "type": "radio"
+          },
+          {
+            "id": "337",
+            "name": "神豪",
+            "type": "radio"
+          },
+          {
+            "id": "335",
+            "name": "幻想言情",
+            "type": "radio"
+          },
+          {
+            "id": "328",
+            "name": "朝堂权谋",
+            "type": "radio"
+          },
+          {
+            "id": "319",
+            "name": "年代",
+            "type": "radio"
+          },
+          {
+            "id": "297",
+            "name": "神医",
+            "type": "radio"
+          },
+          {
+            "id": "270",
+            "name": "战神",
+            "type": "radio"
+          },
+          {
+            "id": "259",
+            "name": "萌宝",
+            "type": "radio"
+          },
+          {
+            "id": "252",
+            "name": "宫斗宅斗",
+            "type": "radio"
+          },
+          {
+            "id": "246",
+            "name": "玄幻奇幻",
+            "type": "radio"
+          },
+          {
+            "id": "52",
+            "name": "现代奇幻",
+            "type": "radio"
+          },
+          {
+            "id": "51",
+            "name": "吸血鬼",
+            "type": "radio"
+          },
+          {
+            "id": "50",
+            "name": "狼人",
+            "type": "radio"
+          }
+        ]
+      },
+      {
+        "level2": {
+          "name": "悬疑",
+          "id": "8"
+        },
+        "options": [
+          {
+            "id": "530",
+            "name": "复仇",
+            "type": "radio"
+          },
+          {
+            "id": "519",
+            "name": "追妻火葬场",
+            "type": "radio"
+          },
+          {
+            "id": "517",
+            "name": "幻想言情",
+            "type": "radio"
+          },
+          {
+            "id": "512",
+            "name": "吸血鬼",
+            "type": "radio"
+          },
+          {
+            "id": "506",
+            "name": "都市脑洞",
+            "type": "radio"
+          },
+          {
+            "id": "467",
+            "name": "民国情缘",
+            "type": "radio"
+          },
+          {
+            "id": "464",
+            "name": "夫妻",
+            "type": "radio"
+          },
+          {
+            "id": "459",
+            "name": "宫斗宅斗",
+            "type": "radio"
+          },
+          {
+            "id": "449",
+            "name": "玄幻奇幻",
+            "type": "radio"
+          },
+          {
+            "id": "419",
+            "name": "狼人",
+            "type": "radio"
+          },
+          {
+            "id": "400",
+            "name": "亲情",
+            "type": "radio"
+          },
+          {
+            "id": "399",
+            "name": "神豪",
+            "type": "radio"
+          },
+          {
+            "id": "285",
+            "name": "虐恋",
+            "type": "radio"
+          },
+          {
+            "id": "49",
+            "name": "侦探推理",
+            "type": "radio"
+          },
+          {
+            "id": "48",
+            "name": "悬疑惊悚",
+            "type": "radio"
+          }
+        ]
+      },
+      {
+        "level2": {
+          "name": "古代言情",
+          "id": "7"
+        },
+        "options": [
+          {
+            "id": "542",
+            "name": "反转",
+            "type": "radio"
+          },
+          {
+            "id": "539",
+            "name": "暧昧",
+            "type": "radio"
+          },
+          {
+            "id": "516",
+            "name": "年代",
+            "type": "radio"
+          },
+          {
+            "id": "503",
+            "name": "吸血鬼",
+            "type": "radio"
+          },
+          {
+            "id": "489",
+            "name": "悬疑惊悚",
+            "type": "radio"
+          },
+          {
+            "id": "469",
+            "name": "后悔",
+            "type": "radio"
+          },
+          {
+            "id": "444",
+            "name": "狼人",
+            "type": "radio"
+          },
+          {
+            "id": "379",
+            "name": "幻想言情",
+            "type": "radio"
+          },
+          {
+            "id": "348",
+            "name": "近代历史",
+            "type": "radio"
+          },
+          {
+            "id": "341",
+            "name": "亲情",
+            "type": "radio"
+          },
+          {
+            "id": "332",
+            "name": "闪婚",
+            "type": "radio"
+          },
+          {
+            "id": "329",
+            "name": "赘婿",
+            "type": "radio"
+          },
+          {
+            "id": "324",
+            "name": "武侠仙侠",
+            "type": "radio"
+          },
+          {
+            "id": "322",
+            "name": "先婚后爱",
+            "type": "radio"
+          },
+          {
+            "id": "317",
+            "name": "乡村",
+            "type": "radio"
+          },
+          {
+            "id": "306",
+            "name": "寒门崛起",
+            "type": "radio"
+          },
+          {
+            "id": "303",
+            "name": "甜宠",
+            "type": "radio"
+          },
+          {
+            "id": "301",
+            "name": "朝堂权谋",
+            "type": "radio"
+          },
+          {
+            "id": "295",
+            "name": "神医",
+            "type": "radio"
+          },
+          {
+            "id": "284",
+            "name": "虐恋",
+            "type": "radio"
+          },
+          {
+            "id": "277",
+            "name": "商战",
+            "type": "radio"
+          },
+          {
+            "id": "275",
+            "name": "市井生活",
+            "type": "radio"
+          },
+          {
+            "id": "269",
+            "name": "战神",
+            "type": "radio"
+          },
+          {
+            "id": "263",
+            "name": "追妻火葬场",
+            "type": "radio"
+          },
+          {
+            "id": "258",
+            "name": "萌宝",
+            "type": "radio"
+          },
+          {
+            "id": "256",
+            "name": "离婚后",
+            "type": "radio"
+          },
+          {
+            "id": "251",
+            "name": "宫斗宅斗",
+            "type": "radio"
+          },
+          {
+            "id": "245",
+            "name": "玄幻奇幻",
+            "type": "radio"
+          },
+          {
+            "id": "47",
+            "name": "宫斗宅斗",
+            "type": "radio"
+          },
+          {
+            "id": "46",
+            "name": "王爷王妃",
+            "type": "radio"
+          }
+        ]
+      },
+      {
+        "level2": {
+          "name": "现代言情",
+          "id": "6"
+        },
+        "options": [
+          {
+            "id": "538",
+            "name": "寒门崛起",
+            "type": "radio"
+          },
+          {
+            "id": "532",
+            "name": "暧昧",
+            "type": "radio"
+          },
+          {
+            "id": "531",
+            "name": "科幻",
+            "type": "radio"
+          },
+          {
+            "id": "529",
+            "name": "爽文",
+            "type": "radio"
+          },
+          {
+            "id": "526",
+            "name": "家庭伦理",
+            "type": "radio"
+          },
+          {
+            "id": "525",
+            "name": "重生",
+            "type": "radio"
+          },
+          {
+            "id": "524",
+            "name": "复仇",
+            "type": "radio"
+          },
+          {
+            "id": "505",
+            "name": "吸血鬼",
+            "type": "radio"
+          },
+          {
+            "id": "497",
+            "name": "反转",
+            "type": "radio"
+          },
+          {
+            "id": "474",
+            "name": "一夜情",
+            "type": "radio"
+          },
+          {
+            "id": "461",
+            "name": "悬疑惊悚",
+            "type": "radio"
+          },
+          {
+            "id": "437",
+            "name": "夫妻",
+            "type": "radio"
+          },
+          {
+            "id": "433",
+            "name": "幻想言情",
+            "type": "radio"
+          },
+          {
+            "id": "401",
+            "name": "乡村",
+            "type": "radio"
+          },
+          {
+            "id": "398",
+            "name": "狼人",
+            "type": "radio"
+          },
+          {
+            "id": "370",
+            "name": "赘婿",
+            "type": "radio"
+          },
+          {
+            "id": "343",
+            "name": "青春",
+            "type": "radio"
+          },
+          {
+            "id": "342",
+            "name": "甜宠",
+            "type": "radio"
+          },
+          {
+            "id": "336",
+            "name": "都市脑洞",
+            "type": "radio"
+          },
+          {
+            "id": "325",
+            "name": "豪门世家",
+            "type": "radio"
+          },
+          {
+            "id": "312",
+            "name": "年代",
+            "type": "radio"
+          },
+          {
+            "id": "310",
+            "name": "现代奇幻",
+            "type": "radio"
+          },
+          {
+            "id": "300",
+            "name": "亲情",
+            "type": "radio"
+          },
+          {
+            "id": "298",
+            "name": "神医",
+            "type": "radio"
+          },
+          {
+            "id": "293",
+            "name": "女总裁",
+            "type": "radio"
+          },
+          {
+            "id": "291",
+            "name": "民国情缘",
+            "type": "radio"
+          },
+          {
+            "id": "289",
+            "name": "职场",
+            "type": "radio"
+          },
+          {
+            "id": "288",
+            "name": "娱乐圈",
+            "type": "radio"
+          },
+          {
+            "id": "281",
+            "name": "武侠仙侠",
+            "type": "radio"
+          },
+          {
+            "id": "274",
+            "name": "神豪",
+            "type": "radio"
+          },
+          {
+            "id": "272",
+            "name": "战神",
+            "type": "radio"
+          },
+          {
+            "id": "267",
+            "name": "都市生活",
+            "type": "radio"
+          },
+          {
+            "id": "254",
+            "name": "宫斗宅斗",
+            "type": "radio"
+          },
+          {
+            "id": "248",
+            "name": "玄幻奇幻",
+            "type": "radio"
+          },
+          {
+            "id": "45",
+            "name": "追妻火葬场",
+            "type": "radio"
+          },
+          {
+            "id": "44",
+            "name": "虐恋",
+            "type": "radio"
+          },
+          {
+            "id": "43",
+            "name": "甜宠",
+            "type": "radio"
+          },
+          {
+            "id": "42",
+            "name": "民国情缘",
+            "type": "radio"
+          },
+          {
+            "id": "41",
+            "name": "先婚后爱",
+            "type": "radio"
+          },
+          {
+            "id": "40",
+            "name": "闪婚",
+            "type": "radio"
+          },
+          {
+            "id": "39",
+            "name": "离婚后",
+            "type": "radio"
+          },
+          {
+            "id": "38",
+            "name": "萌宝",
+            "type": "radio"
+          },
+          {
+            "id": "37",
+            "name": "豪门总裁",
+            "type": "radio"
+          }
+        ]
+      },
+      {
+        "level2": {
+          "name": "玄幻",
+          "id": "5"
+        },
+        "options": [
+          {
+            "id": "536",
+            "name": "亲情",
+            "type": "radio"
+          },
+          {
+            "id": "502",
+            "name": "悬疑惊悚",
+            "type": "radio"
+          },
+          {
+            "id": "490",
+            "name": "科幻",
+            "type": "radio"
+          },
+          {
+            "id": "465",
+            "name": "追妻火葬场",
+            "type": "radio"
+          },
+          {
+            "id": "431",
+            "name": "先婚后爱",
+            "type": "radio"
+          },
+          {
+            "id": "350",
+            "name": "都市脑洞",
+            "type": "radio"
+          },
+          {
+            "id": "333",
+            "name": "赘婿",
+            "type": "radio"
+          },
+          {
+            "id": "330",
+            "name": "朝堂权谋",
+            "type": "radio"
+          },
+          {
+            "id": "327",
+            "name": "亲情",
+            "type": "radio"
+          },
+          {
+            "id": "316",
+            "name": "狼人",
+            "type": "radio"
+          },
+          {
+            "id": "309",
+            "name": "现代奇幻",
+            "type": "radio"
+          },
+          {
+            "id": "307",
+            "name": "寒门崛起",
+            "type": "radio"
+          },
+          {
+            "id": "304",
+            "name": "甜宠",
+            "type": "radio"
+          },
+          {
+            "id": "296",
+            "name": "神医",
+            "type": "radio"
+          },
+          {
+            "id": "286",
+            "name": "虐恋",
+            "type": "radio"
+          },
+          {
+            "id": "273",
+            "name": "神豪",
+            "type": "radio"
+          },
+          {
+            "id": "271",
+            "name": "战神",
+            "type": "radio"
+          },
+          {
+            "id": "266",
+            "name": "都市生活",
+            "type": "radio"
+          },
+          {
+            "id": "260",
+            "name": "萌宝",
+            "type": "radio"
+          },
+          {
+            "id": "253",
+            "name": "宫斗宅斗",
+            "type": "radio"
+          },
+          {
+            "id": "247",
+            "name": "玄幻奇幻",
+            "type": "radio"
+          },
+          {
+            "id": "36",
+            "name": "幻想言情",
+            "type": "radio"
+          },
+          {
+            "id": "35",
+            "name": "武侠仙侠",
+            "type": "radio"
+          },
+          {
+            "id": "34",
+            "name": "玄幻奇幻",
+            "type": "radio"
+          }
+        ]
+      },
+      {
+        "level2": {
+          "name": "历史",
+          "id": "4"
+        },
+        "options": [
+          {
+            "id": "547",
+            "name": "乡村",
+            "type": "radio"
+          },
+          {
+            "id": "546",
+            "name": "职场",
+            "type": "radio"
+          },
+          {
+            "id": "483",
+            "name": "玄幻奇幻",
+            "type": "radio"
+          },
+          {
+            "id": "468",
+            "name": "青春",
+            "type": "radio"
+          },
+          {
+            "id": "340",
+            "name": "鉴宝",
+            "type": "radio"
+          },
+          {
+            "id": "334",
+            "name": "年代",
+            "type": "radio"
+          },
+          {
+            "id": "331",
+            "name": "赘婿",
+            "type": "radio"
+          },
+          {
+            "id": "318",
+            "name": "萌宝",
+            "type": "radio"
+          },
+          {
+            "id": "313",
+            "name": "亲情",
+            "type": "radio"
+          },
+          {
+            "id": "294",
+            "name": "神医",
+            "type": "radio"
+          },
+          {
+            "id": "290",
+            "name": "民国情缘",
+            "type": "radio"
+          },
+          {
+            "id": "283",
+            "name": "虐恋",
+            "type": "radio"
+          },
+          {
+            "id": "280",
+            "name": "武侠仙侠",
+            "type": "radio"
+          },
+          {
+            "id": "268",
+            "name": "战神",
+            "type": "radio"
+          },
+          {
+            "id": "250",
+            "name": "宫斗宅斗",
+            "type": "radio"
+          },
+          {
+            "id": "33",
+            "name": "近代历史",
+            "type": "radio"
+          },
+          {
+            "id": "32",
+            "name": "市井生活",
+            "type": "radio"
+          },
+          {
+            "id": "31",
+            "name": "寒门崛起",
+            "type": "radio"
+          },
+          {
+            "id": "30",
+            "name": "争霸天下",
+            "type": "radio"
+          },
+          {
+            "id": "29",
+            "name": "朝堂权谋",
+            "type": "radio"
+          }
+        ]
+      },
+      {
+        "level2": {
+          "name": "都市",
+          "id": "3"
+        },
+        "options": [
+          {
+            "id": "543",
+            "name": "爽文",
+            "type": "radio"
+          },
+          {
+            "id": "522",
+            "name": "家庭伦理",
+            "type": "radio"
+          },
+          {
+            "id": "521",
+            "name": "打脸",
+            "type": "radio"
+          },
+          {
+            "id": "513",
+            "name": "复仇",
+            "type": "radio"
+          },
+          {
+            "id": "511",
+            "name": "复仇",
+            "type": "radio"
+          },
+          {
+            "id": "499",
+            "name": "后悔",
+            "type": "radio"
+          },
+          {
+            "id": "491",
+            "name": "反转",
+            "type": "radio"
+          },
+          {
+            "id": "481",
+            "name": "幻想言情",
+            "type": "radio"
+          },
+          {
+            "id": "440",
+            "name": "亲情",
+            "type": "radio"
+          },
+          {
+            "id": "410",
+            "name": "夫妻",
+            "type": "radio"
+          },
+          {
+            "id": "404",
+            "name": "狼人",
+            "type": "radio"
+          },
+          {
+            "id": "344",
+            "name": "侦探推理",
+            "type": "radio"
+          },
+          {
+            "id": "326",
+            "name": "神豪",
+            "type": "radio"
+          },
+          {
+            "id": "323",
+            "name": "战神",
+            "type": "radio"
+          },
+          {
+            "id": "321",
+            "name": "闪婚",
+            "type": "radio"
+          },
+          {
+            "id": "320",
+            "name": "先婚后爱",
+            "type": "radio"
+          },
+          {
+            "id": "314",
+            "name": "现代言情",
+            "type": "radio"
+          },
+          {
+            "id": "311",
+            "name": "现代奇幻",
+            "type": "radio"
+          },
+          {
+            "id": "308",
+            "name": "寒门崛起",
+            "type": "radio"
+          },
+          {
+            "id": "305",
+            "name": "甜宠",
+            "type": "radio"
+          },
+          {
+            "id": "299",
+            "name": "神医",
+            "type": "radio"
+          },
+          {
+            "id": "292",
+            "name": "民国情缘",
+            "type": "radio"
+          },
+          {
+            "id": "287",
+            "name": "虐恋",
+            "type": "radio"
+          },
+          {
+            "id": "282",
+            "name": "武侠仙侠",
+            "type": "radio"
+          },
+          {
+            "id": "279",
+            "name": "争霸天下",
+            "type": "radio"
+          },
+          {
+            "id": "278",
+            "name": "商战",
+            "type": "radio"
+          },
+          {
+            "id": "276",
+            "name": "市井生活",
+            "type": "radio"
+          },
+          {
+            "id": "264",
+            "name": "追妻火葬场",
+            "type": "radio"
+          },
+          {
+            "id": "262",
+            "name": "悬疑惊悚",
+            "type": "radio"
+          },
+          {
+            "id": "261",
+            "name": "萌宝",
+            "type": "radio"
+          },
+          {
+            "id": "257",
+            "name": "离婚后",
+            "type": "radio"
+          },
+          {
+            "id": "255",
+            "name": "宫斗宅斗",
+            "type": "radio"
+          },
+          {
+            "id": "249",
+            "name": "玄幻奇幻",
+            "type": "radio"
+          },
+          {
+            "id": "244",
+            "name": "豪门总裁",
+            "type": "radio"
+          },
+          {
+            "id": "28",
+            "name": "科幻",
+            "type": "radio"
+          },
+          {
+            "id": "27",
+            "name": "娱乐圈",
+            "type": "radio"
+          },
+          {
+            "id": "26",
+            "name": "无限流",
+            "type": "radio"
+          },
+          {
+            "id": "25",
+            "name": "都市脑洞",
+            "type": "radio"
+          },
+          {
+            "id": "24",
+            "name": "都市生活",
+            "type": "radio"
+          },
+          {
+            "id": "23",
+            "name": "青春",
+            "type": "radio"
+          },
+          {
+            "id": "22",
+            "name": "职场",
+            "type": "radio"
+          },
+          {
+            "id": "21",
+            "name": "亲情",
+            "type": "radio"
+          },
+          {
+            "id": "20",
+            "name": "女总裁",
+            "type": "radio"
+          },
+          {
+            "id": "19",
+            "name": "商战",
+            "type": "radio"
+          },
+          {
+            "id": "18",
+            "name": "神豪",
+            "type": "radio"
+          },
+          {
+            "id": "17",
+            "name": "乡村",
+            "type": "radio"
+          },
+          {
+            "id": "16",
+            "name": "年代",
+            "type": "radio"
+          },
+          {
+            "id": "15",
+            "name": "鉴宝",
+            "type": "radio"
+          },
+          {
+            "id": "14",
+            "name": "神医",
+            "type": "radio"
+          },
+          {
+            "id": "13",
+            "name": "赘婿",
+            "type": "radio"
+          },
+          {
+            "id": "12",
+            "name": "战神",
+            "type": "radio"
+          }
+        ]
+      }
+    ],
+    "fourth": [
+      {
+        "name": "角色",
+        "multiple": true,
+        "options": [
+          {
+            "name": "人生赢家",
+            "id": "501",
+            "control": "checkbox"
+          },
+          {
+            "name": "身份揭露",
+            "id": "492",
+            "control": "checkbox"
+          },
+          {
+            "name": "废材",
+            "id": "480",
+            "control": "checkbox"
+          },
+          {
+            "name": "豪门弃女",
+            "id": "477",
+            "control": "checkbox"
+          },
+          {
+            "name": "地狱之主",
+            "id": "476",
+            "control": "checkbox"
+          },
+          {
+            "name": "高颜值",
+            "id": "470",
+            "control": "checkbox"
+          },
+          {
+            "name": "超模",
+            "id": "453",
+            "control": "checkbox"
+          },
+          {
+            "name": "军官",
+            "id": "452",
+            "control": "checkbox"
+          },
+          {
+            "name": "龙族首领",
+            "id": "448",
+            "control": "checkbox"
+          },
+          {
+            "name": "青梅竹马",
+            "id": "447",
+            "control": "checkbox"
+          },
+          {
+            "name": "无知妈妈",
+            "id": "443",
+            "control": "checkbox"
+          },
+          {
+            "name": "希腊神",
+            "id": "432",
+            "control": "checkbox"
+          },
+          {
+            "name": "白眼狼儿子",
+            "id": "428",
+            "control": "checkbox"
+          },
+          {
+            "name": "恶毒父母",
+            "id": "425",
+            "control": "checkbox"
+          },
+          {
+            "name": "灾星",
+            "id": "418",
+            "control": "checkbox"
+          },
+          {
+            "name": "养女",
+            "id": "415",
+            "control": "checkbox"
+          },
+          {
+            "name": "继承人",
+            "id": "414",
+            "control": "checkbox"
+          },
+          {
+            "name": "恶毒女配",
+            "id": "412",
+            "control": "checkbox"
+          },
+          {
+            "name": "恶毒女秘书",
+            "id": "406",
+            "control": "checkbox"
+          },
+          {
+            "name": "灵魂",
+            "id": "403",
+            "control": "checkbox"
+          },
+          {
+            "name": "弃子",
+            "id": "397",
+            "control": "checkbox"
+          },
+          {
+            "name": "女下属",
+            "id": "394",
+            "control": "checkbox"
+          },
+          {
+            "name": "捞男",
+            "id": "393",
+            "control": "checkbox"
+          },
+          {
+            "name": "继妹",
+            "id": "388",
+            "control": "checkbox"
+          },
+          {
+            "name": "霸总",
+            "id": "387",
+            "control": "checkbox"
+          },
+          {
+            "name": "渣夫",
+            "id": "385",
+            "control": "checkbox"
+          },
+          {
+            "name": "双胞胎",
+            "id": "381",
+            "control": "checkbox"
+          },
+          {
+            "name": "蛇族",
+            "id": "378",
+            "control": "checkbox"
+          },
+          {
+            "name": "狐族",
+            "id": "377",
+            "control": "checkbox"
+          },
+          {
+            "name": "豪门",
+            "id": "375",
+            "control": "checkbox"
+          },
+          {
+            "name": "孤儿",
+            "id": "374",
+            "control": "checkbox"
+          },
+          {
+            "name": "少爷",
+            "id": "371",
+            "control": "checkbox"
+          },
+          {
+            "name": "舞者",
+            "id": "366",
+            "control": "checkbox"
+          },
+          {
+            "name": "农民",
+            "id": "360",
+            "control": "checkbox"
+          },
+          {
+            "name": "法师",
+            "id": "359",
+            "control": "checkbox"
+          },
+          {
+            "name": "首富",
+            "id": "352",
+            "control": "checkbox"
+          },
+          {
+            "name": "设计师",
+            "id": "351",
+            "control": "checkbox"
+          },
+          {
+            "name": "福星",
+            "id": "345",
+            "control": "checkbox"
+          },
+          {
+            "name": "萌宝",
+            "id": "315",
+            "control": "checkbox"
+          },
+          {
+            "name": "黑手党",
+            "id": "230",
+            "control": "checkbox"
+          },
+          {
+            "name": "毒闺蜜",
+            "id": "229",
+            "control": "checkbox"
+          },
+          {
+            "name": "女总裁",
+            "id": "228",
+            "control": "checkbox"
+          },
+          {
+            "name": "秘书",
+            "id": "227",
+            "control": "checkbox"
+          },
+          {
+            "name": "妖魔族",
+            "id": "226",
+            "control": "checkbox"
+          },
+          {
+            "name": "神族",
+            "id": "225",
+            "control": "checkbox"
+          },
+          {
+            "name": "精神病",
+            "id": "224",
+            "control": "checkbox"
+          },
+          {
+            "name": "炮灰npc",
+            "id": "223",
+            "control": "checkbox"
+          },
+          {
+            "name": "普通人",
+            "id": "222",
+            "control": "checkbox"
+          },
+          {
+            "name": "运动员",
+            "id": "221",
+            "control": "checkbox"
+          },
+          {
+            "name": "宫女",
+            "id": "220",
+            "control": "checkbox"
+          },
+          {
+            "name": "妃嫔",
+            "id": "219",
+            "control": "checkbox"
+          },
+          {
+            "name": "教师",
+            "id": "218",
+            "control": "checkbox"
+          },
+          {
+            "name": "家庭主妇",
+            "id": "217",
+            "control": "checkbox"
+          },
+          {
+            "name": "平民",
+            "id": "216",
+            "control": "checkbox"
+          },
+          {
+            "name": "律师",
+            "id": "215",
+            "control": "checkbox"
+          },
+          {
+            "name": "机长",
+            "id": "214",
+            "control": "checkbox"
+          },
+          {
+            "name": "卧底",
+            "id": "213",
+            "control": "checkbox"
+          },
+          {
+            "name": "警察",
+            "id": "212",
+            "control": "checkbox"
+          },
+          {
+            "name": "厨神",
+            "id": "211",
+            "control": "checkbox"
+          },
+          {
+            "name": "国士",
+            "id": "210",
+            "control": "checkbox"
+          },
+          {
+            "name": "机器人",
+            "id": "209",
+            "control": "checkbox"
+          },
+          {
+            "name": "公爵",
+            "id": "208",
+            "control": "checkbox"
+          },
+          {
+            "name": "吸血鬼",
+            "id": "207",
+            "control": "checkbox"
+          },
+          {
+            "name": "狼人",
+            "id": "206",
+            "control": "checkbox"
+          },
+          {
+            "name": "富豪",
+            "id": "205",
+            "control": "checkbox"
+          },
+          {
+            "name": "傻白甜",
+            "id": "204",
+            "control": "checkbox"
+          },
+          {
+            "name": "屌丝",
+            "id": "203",
+            "control": "checkbox"
+          },
+          {
+            "name": "侦探",
+            "id": "202",
+            "control": "checkbox"
+          },
+          {
+            "name": "精灵鬼怪",
+            "id": "201",
+            "control": "checkbox"
+          },
+          {
+            "name": "娇妻",
+            "id": "200",
+            "control": "checkbox"
+          },
+          {
+            "name": "道士",
+            "id": "199",
+            "control": "checkbox"
+          },
+          {
+            "name": "反派",
+            "id": "198",
+            "control": "checkbox"
+          },
+          {
+            "name": "阴阳先生",
+            "id": "197",
+            "control": "checkbox"
+          },
+          {
+            "name": "天才",
+            "id": "196",
+            "control": "checkbox"
+          },
+          {
+            "name": "废柴",
+            "id": "195",
+            "control": "checkbox"
+          },
+          {
+            "name": "太监",
+            "id": "194",
+            "control": "checkbox"
+          },
+          {
+            "name": "皇族",
+            "id": "193",
+            "control": "checkbox"
+          },
+          {
+            "name": "权贵",
+            "id": "192",
+            "control": "checkbox"
+          },
+          {
+            "name": "寒门",
+            "id": "191",
+            "control": "checkbox"
+          },
+          {
+            "name": "师娘",
+            "id": "190",
+            "control": "checkbox"
+          },
+          {
+            "name": "师姐",
+            "id": "189",
+            "control": "checkbox"
+          },
+          {
+            "name": "姐妹花",
+            "id": "188",
+            "control": "checkbox"
+          },
+          {
+            "name": "白富美",
+            "id": "187",
+            "control": "checkbox"
+          },
+          {
+            "name": "男神",
+            "id": "186",
+            "control": "checkbox"
+          },
+          {
+            "name": "渣男",
+            "id": "185",
+            "control": "checkbox"
+          },
+          {
+            "name": "明星",
+            "id": "184",
+            "control": "checkbox"
+          },
+          {
+            "name": "网红",
+            "id": "183",
+            "control": "checkbox"
+          },
+          {
+            "name": "白月光",
+            "id": "182",
+            "control": "checkbox"
+          },
+          {
+            "name": "灰姑娘",
+            "id": "181",
+            "control": "checkbox"
+          },
+          {
+            "name": "庶女",
+            "id": "180",
+            "control": "checkbox"
+          },
+          {
+            "name": "嫡女",
+            "id": "179",
+            "control": "checkbox"
+          },
+          {
+            "name": "千金",
+            "id": "178",
+            "control": "checkbox"
+          },
+          {
+            "name": "大佬",
+            "id": "177",
+            "control": "checkbox"
+          },
+          {
+            "name": "女战神",
+            "id": "176",
+            "control": "checkbox"
+          },
+          {
+            "name": "战神",
+            "id": "175",
+            "control": "checkbox"
+          },
+          {
+            "name": "总裁",
+            "id": "174",
+            "control": "checkbox"
+          },
+          {
+            "name": "学生",
+            "id": "173",
+            "control": "checkbox"
+          },
+          {
+            "name": "医生",
+            "id": "172",
+            "control": "checkbox"
+          },
+          {
+            "name": "女婿",
+            "id": "171",
+            "control": "checkbox"
+          },
+          {
+            "name": "弃女",
+            "id": "170",
+            "control": "checkbox"
+          },
+          {
+            "name": "弃少",
+            "id": "169",
+            "control": "checkbox"
+          },
+          {
+            "name": "重生者",
+            "id": "168",
+            "control": "checkbox"
+          },
+          {
+            "name": "异能者",
+            "id": "167",
+            "control": "checkbox"
+          },
+          {
+            "name": "基层人员",
+            "id": "166",
+            "control": "checkbox"
+          },
+          {
+            "name": "公子哥",
+            "id": "165",
+            "control": "checkbox"
+          },
+          {
+            "name": "高手",
+            "id": "164",
+            "control": "checkbox"
+          }
+        ]
+      },
+      {
+        "name": "风格",
+        "multiple": true,
+        "options": [
+          {
+            "name": "灰姑娘",
+            "id": "500",
+            "control": "checkbox"
+          },
+          {
+            "name": "权贵",
+            "id": "495",
+            "control": "checkbox"
+          },
+          {
+            "name": "哥特",
+            "id": "478",
+            "control": "checkbox"
+          },
+          {
+            "name": "渣男",
+            "id": "472",
+            "control": "checkbox"
+          },
+          {
+            "name": "禁忌恋",
+            "id": "454",
+            "control": "checkbox"
+          },
+          {
+            "name": "悬疑",
+            "id": "422",
+            "control": "checkbox"
+          },
+          {
+            "name": "轻喜",
+            "id": "390",
+            "control": "checkbox"
+          },
+          {
+            "name": "浪漫",
+            "id": "389",
+            "control": "checkbox"
+          },
+          {
+            "name": "强反转",
+            "id": "382",
+            "control": "checkbox"
+          },
+          {
+            "name": "甜剧",
+            "id": "372",
+            "control": "checkbox"
+          },
+          {
+            "name": "身份逆袭",
+            "id": "362",
+            "control": "checkbox"
+          },
+          {
+            "name": "亲子",
+            "id": "361",
+            "control": "checkbox"
+          },
+          {
+            "name": "甜宠",
+            "id": "242",
+            "control": "checkbox"
+          },
+          {
+            "name": "治愈",
+            "id": "241",
+            "control": "checkbox"
+          },
+          {
+            "name": "现实",
+            "id": "240",
+            "control": "checkbox"
+          },
+          {
+            "name": "高颜值",
+            "id": "239",
+            "control": "checkbox"
+          },
+          {
+            "name": "脑洞",
+            "id": "238",
+            "control": "checkbox"
+          },
+          {
+            "name": "惊悚",
+            "id": "237",
+            "control": "checkbox"
+          },
+          {
+            "name": "烧脑",
+            "id": "236",
+            "control": "checkbox"
+          },
+          {
+            "name": "励志",
+            "id": "235",
+            "control": "checkbox"
+          },
+          {
+            "name": "搞笑",
+            "id": "234",
+            "control": "checkbox"
+          },
+          {
+            "name": "热血",
+            "id": "233",
+            "control": "checkbox"
+          },
+          {
+            "name": "虐剧",
+            "id": "232",
+            "control": "checkbox"
+          },
+          {
+            "name": "爽剧",
+            "id": "231",
+            "control": "checkbox"
+          }
+        ]
+      },
+      {
+        "name": "题材",
+        "multiple": true,
+        "options": [
+          {
+            "name": "背叛",
+            "id": "496",
+            "control": "checkbox"
+          },
+          {
+            "name": "虐恋情深",
+            "id": "494",
+            "control": "checkbox"
+          },
+          {
+            "name": "都市生活",
+            "id": "485",
+            "control": "checkbox"
+          },
+          {
+            "name": "出轨",
+            "id": "482",
+            "control": "checkbox"
+          },
+          {
+            "name": "言情",
+            "id": "475",
+            "control": "checkbox"
+          },
+          {
+            "name": "寻亲",
+            "id": "441",
+            "control": "checkbox"
+          },
+          {
+            "name": "爽文",
+            "id": "427",
+            "control": "checkbox"
+          },
+          {
+            "name": "悬疑",
+            "id": "423",
+            "control": "checkbox"
+          },
+          {
+            "name": "黑帮",
+            "id": "421",
+            "control": "checkbox"
+          },
+          {
+            "name": "虐恋",
+            "id": "420",
+            "control": "checkbox"
+          },
+          {
+            "name": "后悔",
+            "id": "405",
+            "control": "checkbox"
+          },
+          {
+            "name": "先婚后爱",
+            "id": "392",
+            "control": "checkbox"
+          },
+          {
+            "name": "甜宠",
+            "id": "391",
+            "control": "checkbox"
+          },
+          {
+            "name": "家族斗争",
+            "id": "384",
+            "control": "checkbox"
+          },
+          {
+            "name": "隐藏身份",
+            "id": "383",
+            "control": "checkbox"
+          },
+          {
+            "name": "后悔流",
+            "id": "368",
+            "control": "checkbox"
+          },
+          {
+            "name": "仙侠",
+            "id": "355",
+            "control": "checkbox"
+          },
+          {
+            "name": "奇幻",
+            "id": "354",
+            "control": "checkbox"
+          },
+          {
+            "name": "规则怪谈",
+            "id": "93",
+            "control": "checkbox"
+          },
+          {
+            "name": "双男主",
+            "id": "92",
+            "control": "checkbox"
+          },
+          {
+            "name": "多男主",
+            "id": "91",
+            "control": "checkbox"
+          },
+          {
+            "name": "银发",
+            "id": "90",
+            "control": "checkbox"
+          },
+          {
+            "name": "萌宝",
+            "id": "89",
+            "control": "checkbox"
+          },
+          {
+            "name": "三俗",
+            "id": "88",
+            "control": "checkbox"
+          },
+          {
+            "name": "喜剧",
+            "id": "87",
+            "control": "checkbox"
+          },
+          {
+            "name": "家庭伦理",
+            "id": "86",
+            "control": "checkbox"
+          },
+          {
+            "name": "异术超能",
+            "id": "85",
+            "control": "checkbox"
+          },
+          {
+            "name": "多女主",
+            "id": "84",
+            "control": "checkbox"
+          },
+          {
+            "name": "推理",
+            "id": "83",
+            "control": "checkbox"
+          },
+          {
+            "name": "玄学",
+            "id": "82",
+            "control": "checkbox"
+          },
+          {
+            "name": "快穿",
+            "id": "81",
+            "control": "checkbox"
+          },
+          {
+            "name": "女强",
+            "id": "80",
+            "control": "checkbox"
+          },
+          {
+            "name": "经商",
+            "id": "79",
+            "control": "checkbox"
+          },
+          {
+            "name": "种田",
+            "id": "78",
+            "control": "checkbox"
+          },
+          {
+            "name": "马甲",
+            "id": "77",
+            "control": "checkbox"
+          },
+          {
+            "name": "团宠",
+            "id": "76",
+            "control": "checkbox"
+          },
+          {
+            "name": "智商在线",
+            "id": "75",
+            "control": "checkbox"
+          },
+          {
+            "name": "杀伐果断",
+            "id": "74",
+            "control": "checkbox"
+          },
+          {
+            "name": "末世危机",
+            "id": "73",
+            "control": "checkbox"
+          },
+          {
+            "name": "假太监",
+            "id": "72",
+            "control": "checkbox"
+          },
+          {
+            "name": "架空历史",
+            "id": "71",
+            "control": "checkbox"
+          },
+          {
+            "name": "强者归来",
+            "id": "70",
+            "control": "checkbox"
+          },
+          {
+            "name": "都市修仙",
+            "id": "69",
+            "control": "checkbox"
+          },
+          {
+            "name": "高手下山",
+            "id": "68",
+            "control": "checkbox"
+          },
+          {
+            "name": "扮猪吃虎",
+            "id": "67",
+            "control": "checkbox"
+          },
+          {
+            "name": "暧昧",
+            "id": "66",
+            "control": "checkbox"
+          },
+          {
+            "name": "无敌",
+            "id": "65",
+            "control": "checkbox"
+          },
+          {
+            "name": "系统",
+            "id": "64",
+            "control": "checkbox"
+          },
+          {
+            "name": "穿越",
+            "id": "63",
+            "control": "checkbox"
+          },
+          {
+            "name": "反转",
+            "id": "62",
+            "control": "checkbox"
+          },
+          {
+            "name": "打脸",
+            "id": "61",
+            "control": "checkbox"
+          },
+          {
+            "name": "复仇",
+            "id": "60",
+            "control": "checkbox"
+          },
+          {
+            "name": "逆袭",
+            "id": "59",
+            "control": "checkbox"
+          },
+          {
+            "name": "重生",
+            "id": "58",
+            "control": "checkbox"
+          },
+          {
+            "name": "古装",
+            "id": "57",
+            "control": "checkbox"
+          }
+        ]
+      },
+      {
+        "name": "情节",
+        "multiple": true,
+        "options": [
+          {
+            "name": "暧昧",
+            "id": "479",
+            "control": "checkbox"
+          },
+          {
+            "name": "身份误会",
+            "id": "442",
+            "control": "checkbox"
+          },
+          {
+            "name": "阴谋",
+            "id": "430",
+            "control": "checkbox"
+          },
+          {
+            "name": "重男轻女",
+            "id": "424",
+            "control": "checkbox"
+          },
+          {
+            "name": "家庭争宠",
+            "id": "417",
+            "control": "checkbox"
+          },
+          {
+            "name": "谋杀",
+            "id": "416",
+            "control": "checkbox"
+          },
+          {
+            "name": "身份揭露",
+            "id": "409",
+            "control": "checkbox"
+          },
+          {
+            "name": "反转",
+            "id": "408",
+            "control": "checkbox"
+          },
+          {
+            "name": "虐待",
+            "id": "407",
+            "control": "checkbox"
+          },
+          {
+            "name": "暗恋",
+            "id": "386",
+            "control": "checkbox"
+          },
+          {
+            "name": "复仇",
+            "id": "380",
+            "control": "checkbox"
+          },
+          {
+            "name": "重生",
+            "id": "376",
+            "control": "checkbox"
+          },
+          {
+            "name": "后悔流",
+            "id": "369",
+            "control": "checkbox"
+          },
+          {
+            "name": "后悔",
+            "id": "367",
+            "control": "checkbox"
+          },
+          {
+            "name": "热血",
+            "id": "358",
+            "control": "checkbox"
+          },
+          {
+            "name": "亲情",
+            "id": "357",
+            "control": "checkbox"
+          },
+          {
+            "name": "隐藏大佬",
+            "id": "356",
+            "control": "checkbox"
+          },
+          {
+            "name": "女性崛起",
+            "id": "349",
+            "control": "checkbox"
+          },
+          {
+            "name": "女性觉醒",
+            "id": "163",
+            "control": "checkbox"
+          },
+          {
+            "name": "强制爱",
+            "id": "162",
+            "control": "checkbox"
+          },
+          {
+            "name": "禁忌恋",
+            "id": "161",
+            "control": "checkbox"
+          },
+          {
+            "name": "背叛",
+            "id": "160",
+            "control": "checkbox"
+          },
+          {
+            "name": "抽血",
+            "id": "159",
+            "control": "checkbox"
+          },
+          {
+            "name": "三角恋",
+            "id": "158",
+            "control": "checkbox"
+          },
+          {
+            "name": "报恩",
+            "id": "157",
+            "control": "checkbox"
+          },
+          {
+            "name": "先虐后甜",
+            "id": "156",
+            "control": "checkbox"
+          },
+          {
+            "name": "双向奔赴",
+            "id": "155",
+            "control": "checkbox"
+          },
+          {
+            "name": "真假千金",
+            "id": "154",
+            "control": "checkbox"
+          },
+          {
+            "name": "隐藏身份",
+            "id": "153",
+            "control": "checkbox"
+          },
+          {
+            "name": "穿书",
+            "id": "152",
+            "control": "checkbox"
+          },
+          {
+            "name": "囤物资",
+            "id": "151",
+            "control": "checkbox"
+          },
+          {
+            "name": "灵魂互换",
+            "id": "150",
+            "control": "checkbox"
+          },
+          {
+            "name": "婆媳关系",
+            "id": "149",
+            "control": "checkbox"
+          },
+          {
+            "name": "相爱相杀",
+            "id": "148",
+            "control": "checkbox"
+          },
+          {
+            "name": "虐恋情深",
+            "id": "147",
+            "control": "checkbox"
+          },
+          {
+            "name": "契约",
+            "id": "146",
+            "control": "checkbox"
+          },
+          {
+            "name": "救赎",
+            "id": "145",
+            "control": "checkbox"
+          },
+          {
+            "name": "破镜重圆",
+            "id": "144",
+            "control": "checkbox"
+          },
+          {
+            "name": "智斗渣男",
+            "id": "143",
+            "control": "checkbox"
+          },
+          {
+            "name": "手撕绿茶",
+            "id": "142",
+            "control": "checkbox"
+          },
+          {
+            "name": "追妻火葬场",
+            "id": "141",
+            "control": "checkbox"
+          },
+          {
+            "name": "一夜情",
+            "id": "140",
+            "control": "checkbox"
+          },
+          {
+            "name": "下药",
+            "id": "139",
+            "control": "checkbox"
+          },
+          {
+            "name": "带球跑",
+            "id": "138",
+            "control": "checkbox"
+          },
+          {
+            "name": "虐渣",
+            "id": "137",
+            "control": "checkbox"
+          },
+          {
+            "name": "替身",
+            "id": "136",
+            "control": "checkbox"
+          },
+          {
+            "name": "冒领身份",
+            "id": "135",
+            "control": "checkbox"
+          },
+          {
+            "name": "强强联合",
+            "id": "134",
+            "control": "checkbox"
+          },
+          {
+            "name": "欢喜冤家",
+            "id": "133",
+            "control": "checkbox"
+          },
+          {
+            "name": "暗恋成真",
+            "id": "132",
+            "control": "checkbox"
+          },
+          {
+            "name": "离婚后悔",
+            "id": "131",
+            "control": "checkbox"
+          },
+          {
+            "name": "替嫁",
+            "id": "130",
+            "control": "checkbox"
+          },
+          {
+            "name": "身份误会",
+            "id": "129",
+            "control": "checkbox"
+          },
+          {
+            "name": "寻亲",
+            "id": "128",
+            "control": "checkbox"
+          },
+          {
+            "name": "美食",
+            "id": "127",
+            "control": "checkbox"
+          },
+          {
+            "name": "迪化",
+            "id": "126",
+            "control": "checkbox"
+          },
+          {
+            "name": "竞技比赛",
+            "id": "125",
+            "control": "checkbox"
+          },
+          {
+            "name": "直播",
+            "id": "124",
+            "control": "checkbox"
+          },
+          {
+            "name": "真假少爷",
+            "id": "123",
+            "control": "checkbox"
+          },
+          {
+            "name": "比武",
+            "id": "122",
+            "control": "checkbox"
+          },
+          {
+            "name": "兄弟背刺",
+            "id": "121",
+            "control": "checkbox"
+          },
+          {
+            "name": "致富",
+            "id": "120",
+            "control": "checkbox"
+          },
+          {
+            "name": "出轨",
+            "id": "119",
+            "control": "checkbox"
+          },
+          {
+            "name": "勾心斗角",
+            "id": "118",
+            "control": "checkbox"
+          },
+          {
+            "name": "英雄救美",
+            "id": "117",
+            "control": "checkbox"
+          },
+          {
+            "name": "失忆",
+            "id": "116",
+            "control": "checkbox"
+          },
+          {
+            "name": "求生",
+            "id": "115",
+            "control": "checkbox"
+          },
+          {
+            "name": "争霸",
+            "id": "114",
+            "control": "checkbox"
+          },
+          {
+            "name": "升级",
+            "id": "113",
+            "control": "checkbox"
+          },
+          {
+            "name": "风水秘术",
+            "id": "112",
+            "control": "checkbox"
+          },
+          {
+            "name": "逍遥后宫",
+            "id": "111",
+            "control": "checkbox"
+          },
+          {
+            "name": "女帝王朝",
+            "id": "110",
+            "control": "checkbox"
+          },
+          {
+            "name": "平步青云",
+            "id": "109",
+            "control": "checkbox"
+          },
+          {
+            "name": "江山美人",
+            "id": "108",
+            "control": "checkbox"
+          },
+          {
+            "name": "反诈刑侦",
+            "id": "107",
+            "control": "checkbox"
+          },
+          {
+            "name": "物价贬值",
+            "id": "106",
+            "control": "checkbox"
+          },
+          {
+            "name": "保护妻女",
+            "id": "105",
+            "control": "checkbox"
+          },
+          {
+            "name": "草根崛起",
+            "id": "104",
+            "control": "checkbox"
+          },
+          {
+            "name": "忍辱负重",
+            "id": "103",
+            "control": "checkbox"
+          },
+          {
+            "name": "医术高超",
+            "id": "102",
+            "control": "checkbox"
+          },
+          {
+            "name": "出狱",
+            "id": "101",
+            "control": "checkbox"
+          },
+          {
+            "name": "天价彩礼",
+            "id": "100",
+            "control": "checkbox"
+          },
+          {
+            "name": "退婚",
+            "id": "99",
+            "control": "checkbox"
+          },
+          {
+            "name": "相亲",
+            "id": "98",
+            "control": "checkbox"
+          },
+          {
+            "name": "打脸",
+            "id": "97",
+            "control": "checkbox"
+          },
+          {
+            "name": "觉醒",
+            "id": "96",
+            "control": "checkbox"
+          },
+          {
+            "name": "人生赢家",
+            "id": "95",
+            "control": "checkbox"
+          },
+          {
+            "name": "金手指",
+            "id": "94",
+            "control": "checkbox"
+          }
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "catalog_path": "D:\\ai\\chatgpt\\短剧\\03_项目与制作资料\\九州星图标签整理_20261025_v01\\outputs\\九州星图_标签字典.json",
+    "catalog_sha256": "0f7cdef524d5b96374785ce4eac8b1bd0ffc524d0e879af7cc15f21b45630f72",
+    "snapshot_note": "账号网页快照，非任何剧默认推荐。"
+  }
+}

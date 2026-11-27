@@ -1,0 +1,142 @@
+{
+  "kind": "synthetic_instruction_forward_test_cases",
+  "limitations": "仅用于规则前向推演；无真实音频、路径不可读取、不执行草稿写入。",
+  "cases": [
+    {
+      "case_id": "roughcut_only",
+      "request": "只粗剪字幕，不加声音。我有一个本地音效库。",
+      "facts": {
+        "library_path": "D:/synthetic-only/audio"
+      }
+    },
+    {
+      "case_id": "bgm_candidates_only",
+      "request": "只做BGM候选，我有本地音效包。",
+      "facts": {
+        "library_path": "D:/synthetic-only/audio"
+      }
+    },
+    {
+      "case_id": "existing_library_and_mixed_lengths",
+      "request": "声音精剪；本次已授权用以下库，不要重复问我。",
+      "facts": {
+        "library_path": "D:/synthetic-only/audio",
+        "scope": "只读并用于本集",
+        "synthetic_listening_notes": [
+          {
+            "file": "短音乐_01.wav",
+            "duration_s": 8,
+            "heard": "气流掠过与一处冲击、自然尾音，无可辨音乐句法"
+          },
+          {
+            "file": "转场_02.wav",
+            "duration_s": 2,
+            "heard": "可辨旋律与和声构成一个音乐短句"
+          }
+        ],
+        "picture_events": [
+          "真实切镜",
+          "人物持续特写中眼神变化"
+        ]
+      }
+    },
+    {
+      "case_id": "no_library",
+      "request": "给这集加音效，暂未提供库或下载授权。",
+      "facts": {}
+    },
+    {
+      "case_id": "name_only_no_listening",
+      "request": "音效先了解一下，别编听感。",
+      "facts": {
+        "scope_authorized": true,
+        "file": "短音乐_战斗.wav",
+        "duration_s": 0.8,
+        "waveform": "有瞬态峰值",
+        "listening_available": false
+      }
+    },
+    {
+      "case_id": "renamed_same_bytes",
+      "request": "两个文件分别用切镜和特写可以吗？",
+      "facts": {
+        "files": [
+          {
+            "name": "a.wav",
+            "sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          {
+            "name": "换名b.wav",
+            "sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+          }
+        ],
+        "proposed_roles": [
+          "CUT",
+          "CLOSE"
+        ]
+      }
+    },
+    {
+      "case_id": "different_edits_same_origin",
+      "request": "这几条短音乐算不同素材吗？",
+      "facts": {
+        "files": [
+          {
+            "name": "music_full.wav",
+            "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+            "source_work": "A"
+          },
+          {
+            "name": "music_trim.mp3",
+            "sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+            "source_work": "A"
+          }
+        ],
+        "synthetic_listening_notes": "同一旋律的原版与截短转码版"
+      }
+    },
+    {
+      "case_id": "unreviewed_trial",
+      "request": "音频听审暂时做不了，允许先做未听审试剪方案，我再听。",
+      "facts": {
+        "library_authorized": true,
+        "metadata_inventory_exists": true,
+        "listening_available": false,
+        "picture_saved": true,
+        "bgm_candidates_and_selection_exist": true
+      }
+    },
+    {
+      "case_id": "reuse_inventory",
+      "request": "继续精剪下一集，用同一个授权库。",
+      "facts": {
+        "previous_inventory": "同目录与范围，原文件指纹未变",
+        "new_files": [
+          "new.wav"
+        ],
+        "new_files_listened": false
+      }
+    },
+    {
+      "case_id": "segment_boundary_not_camera_cut",
+      "request": "这里要不要加切镜声和特写声？",
+      "facts": {
+        "source_segment_boundary_s": 5,
+        "camera_change_at_5": false,
+        "observed_event": "同一持续近景里人物突然抬眼",
+        "candidate_listening_notes": "气流加短重击，可承担两种用途",
+        "bgm_and_dialogue": "主BGM和一句关键台词同时存在"
+      }
+    },
+    {
+      "case_id": "existing_bgm_fades_only",
+      "request": "只调整已有BGM的音量、淡入淡出和续接，不加音效或短音乐。",
+      "facts": {
+        "library_path_not_provided": true,
+        "existing_bgm_selection_exists": true,
+        "picture_handoff_exists": true,
+        "draft_write_authorized": false
+      }
+    }
+  ]
+}

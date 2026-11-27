@@ -1,0 +1,1 @@
+首次故障注入真实恢复了旧目录、暂存副本完整；但测试外层PowerShell未传播LASTEXITCODE，调试动作的Write-Output也未出现在控制台，导致测试断言失败。保留原报告和日志，不将其记为通过。修正仅作用于测试包装器：用Console.WriteLine标注注入点并显式exit $LASTEXITCODE；全新临时目录重跑，正式安装脚本及ZIP未改。

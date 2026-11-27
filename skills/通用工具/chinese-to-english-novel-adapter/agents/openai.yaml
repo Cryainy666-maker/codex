@@ -1,0 +1,4 @@
+interface:
+  display_name: "英文短篇小说改编"
+  short_description: "将中文短篇小说完整改编为自然英文，保留情节对白与节奏，支持前后半篇准确续接"
+  default_prompt: "使用 $chinese-to-english-novel-adapter 将我提供的中文小说完整改编为英文，先输出前半篇，等我说继续后输出后半篇。"

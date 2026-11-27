@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧资产工作流"
+  short_description: "从实际需求设计并复核资产，保留版本、真实引用和候选采用，导出确定素材交接"
+  default_prompt: "使用 $drama-asset-workflow，按当前剧本、已有资产及授权完成本次任务；需要连用或批量时使用同一份项目、资源和任务事实。"

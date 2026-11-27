@@ -1,0 +1,6 @@
+interface:
+  display_name: "短剧交付分类"
+  short_description: "按固定目录直接移动短剧交付文件，查找采用海报与资产，遇不明项先询问"
+  default_prompt: "用 $drama-delivery-organizer 把指定短剧项目或收到的分集包分类到工作文件夹和交付文件夹，先询问所有影响结果的不明项。"
+policy:
+  allow_implicit_invocation: true

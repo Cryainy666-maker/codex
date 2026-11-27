@@ -1,0 +1,10 @@
+{
+  "project_id": 0,
+  "series_id": 0,
+  "asset_type": "character",
+  "source_dir": "../../outputs/人物",
+  "model_eid": "填写已确认的模型EID",
+  "proportion": "16:9",
+  "use_system_proxy": false,
+  "state_dir": "state"
+}

@@ -1,0 +1,3138 @@
+{
+  "kind": "read_only_native_numeric_projection_fixture",
+  "source_decoded_sha256": "72361e164720cfc1edfe840f5c1e5bc2b7e7aa7dba048320843bb6453b789d95",
+  "limits": "Numeric projection and speed records copied from the explicit read-only EP2 baseline. Native file identities use synthetic fixtures; this is not production codec or media evidence.",
+  "contract_inputs": [
+    {
+      "project_id": "read_only_fixture",
+      "episode": 2,
+      "timeline_id": "2BF19922-AC1B-4EF5-8D82-5E333F8935AD",
+      "timeline_name": "2",
+      "picture_version": "frozen-fixture",
+      "duration_us": 131366666,
+      "fps": "60/1",
+      "draft_root": "/synthetic",
+      "schema_version": 2,
+      "kind": "roughcut_sound_handoff",
+      "timebase": "locked_edit",
+      "mapping_mode": "native_us_rounding_v1",
+      "native_readback": {
+        "path": "/synthetic/readback.json",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      }
+    },
+    {
+      "mapping_mode": "native_us_rounding_v1",
+      "status": "STRUCTURE_PASS",
+      "for_write": true,
+      "target_timeline_name": "2",
+      "duration_us": 131366666,
+      "segments": [
+        {
+          "id": "2e03d957dd7c43e38e3acbdfa3a86ace",
+          "native_segment_id": "2e03d957dd7c43e38e3acbdfa3a86ace",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 0,
+          "source_out_us": 4000000,
+          "target_start_us": 0,
+          "target_end_us": 4000000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "6fa62d9c0466476089209002e40c9782",
+          "native_segment_id": "6fa62d9c0466476089209002e40c9782",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 4000000,
+          "source_out_us": 7700000,
+          "target_start_us": 4000000,
+          "target_end_us": 7700000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "a088c19201dc4c3a8c6ec4134f782caa",
+          "native_segment_id": "a088c19201dc4c3a8c6ec4134f782caa",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 7700000,
+          "source_out_us": 10550000,
+          "target_start_us": 7700000,
+          "target_end_us": 10550000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "a81c5223825a4acc8b8a4c153281869e",
+          "native_segment_id": "a81c5223825a4acc8b8a4c153281869e",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 10550000,
+          "source_out_us": 12666666,
+          "target_start_us": 10550000,
+          "target_end_us": 12666666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "a1915a68becf4cd1a5f9b6ba45ef6984",
+          "native_segment_id": "a1915a68becf4cd1a5f9b6ba45ef6984",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 12666666,
+          "source_out_us": 14083333,
+          "target_start_us": 12666666,
+          "target_end_us": 14083333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "1deeefb15fab4682bcab7ca8be474535",
+          "native_segment_id": "1deeefb15fab4682bcab7ca8be474535",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 14083333,
+          "source_out_us": 16083333,
+          "target_start_us": 14083333,
+          "target_end_us": 16083333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "5a90c8cbc5a7486082db3a9cb8444385",
+          "native_segment_id": "5a90c8cbc5a7486082db3a9cb8444385",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 16083333,
+          "source_out_us": 17333333,
+          "target_start_us": 16083333,
+          "target_end_us": 17333333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "5b6179dbfdcd42da9fceb9aea61ed182",
+          "native_segment_id": "5b6179dbfdcd42da9fceb9aea61ed182",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 17333333,
+          "source_out_us": 19416666,
+          "target_start_us": 17333333,
+          "target_end_us": 19416666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "4d45b12d0f074fd488237e3d500897a0",
+          "native_segment_id": "4d45b12d0f074fd488237e3d500897a0",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 19416666,
+          "source_out_us": 21050000,
+          "target_start_us": 19416666,
+          "target_end_us": 21050000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "09495f91c2344ba1b1f39d3fd30162d6",
+          "native_segment_id": "09495f91c2344ba1b1f39d3fd30162d6",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 21050000,
+          "source_out_us": 23083333,
+          "target_start_us": 21050000,
+          "target_end_us": 23083333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "f8073797367d47e38b56d027a49b4007",
+          "native_segment_id": "f8073797367d47e38b56d027a49b4007",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 0,
+          "source_out_us": 3366667,
+          "target_start_us": 23083333,
+          "target_end_us": 26450000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "3adbd90d43464590812faef6522a0837",
+          "native_segment_id": "3adbd90d43464590812faef6522a0837",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 3383333,
+          "source_out_us": 6716666,
+          "target_start_us": 26450000,
+          "target_end_us": 29783333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "b76abd59d2c14c209e01c90deff9dff9",
+          "native_segment_id": "b76abd59d2c14c209e01c90deff9dff9",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 6716666,
+          "source_out_us": 10216666,
+          "target_start_us": 29783333,
+          "target_end_us": 33283333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "73ef559ed3bf4e588c8adb403f034816",
+          "native_segment_id": "73ef559ed3bf4e588c8adb403f034816",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 10216666,
+          "source_out_us": 12750000,
+          "target_start_us": 33283333,
+          "target_end_us": 35816666,
+          "speed": 1,
+          "native_rounding_delta_us": -1
+        },
+        {
+          "id": "24890cea9c314461b64fa829034d5aa2",
+          "native_segment_id": "24890cea9c314461b64fa829034d5aa2",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 12750000,
+          "source_out_us": 15000000,
+          "target_start_us": 35816666,
+          "target_end_us": 38066666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "53090ea1db7946239f6cda0899b1c790",
+          "native_segment_id": "53090ea1db7946239f6cda0899b1c790",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 15000000,
+          "source_out_us": 17383333,
+          "target_start_us": 38066666,
+          "target_end_us": 40450000,
+          "speed": 1,
+          "native_rounding_delta_us": 1
+        },
+        {
+          "id": "b712bf82dcb7471aa231ce0947136ca8",
+          "native_segment_id": "b712bf82dcb7471aa231ce0947136ca8",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 17383333,
+          "source_out_us": 19216666,
+          "target_start_us": 40450000,
+          "target_end_us": 42283333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "4548799cbc05473a8952bf205a793296",
+          "native_segment_id": "4548799cbc05473a8952bf205a793296",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 19216666,
+          "source_out_us": 21066666,
+          "target_start_us": 42283333,
+          "target_end_us": 44133333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "041f1a676f97403aa37ee3dc7ccc3dbd",
+          "native_segment_id": "041f1a676f97403aa37ee3dc7ccc3dbd",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 0,
+          "source_out_us": 2833333,
+          "target_start_us": 44133333,
+          "target_end_us": 46966666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "581c4cdbecae42b5ba1ffebe003582d1",
+          "native_segment_id": "581c4cdbecae42b5ba1ffebe003582d1",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 2850000,
+          "source_out_us": 4716666,
+          "target_start_us": 46966666,
+          "target_end_us": 48833333,
+          "speed": 1,
+          "native_rounding_delta_us": 1
+        },
+        {
+          "id": "20f3658debcc45bcabb24a4c36ef7223",
+          "native_segment_id": "20f3658debcc45bcabb24a4c36ef7223",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 4716666,
+          "source_out_us": 6850000,
+          "target_start_us": 48833333,
+          "target_end_us": 50966666,
+          "speed": 1,
+          "native_rounding_delta_us": -1
+        },
+        {
+          "id": "06c0de3529844dff9cd024880cba526e",
+          "native_segment_id": "06c0de3529844dff9cd024880cba526e",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 6850000,
+          "source_out_us": 9133333,
+          "target_start_us": 50966666,
+          "target_end_us": 53250000,
+          "speed": 1,
+          "native_rounding_delta_us": 1
+        },
+        {
+          "id": "cb99dd034b5444bea1bd0597b07b81a6",
+          "native_segment_id": "cb99dd034b5444bea1bd0597b07b81a6",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 9133333,
+          "source_out_us": 10850000,
+          "target_start_us": 53250000,
+          "target_end_us": 54966666,
+          "speed": 1,
+          "native_rounding_delta_us": -1
+        },
+        {
+          "id": "c305c3a5b4404117bf5f793abea00a90",
+          "native_segment_id": "c305c3a5b4404117bf5f793abea00a90",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 10850000,
+          "source_out_us": 13050000,
+          "target_start_us": 54966666,
+          "target_end_us": 57166666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "ad4ad6f98b224740afc08430b514848d",
+          "native_segment_id": "ad4ad6f98b224740afc08430b514848d",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 13050000,
+          "source_out_us": 15100000,
+          "target_start_us": 57166666,
+          "target_end_us": 59216666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "0ac896f7f2304565941d853ca1e1c6e7",
+          "native_segment_id": "0ac896f7f2304565941d853ca1e1c6e7",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 15100000,
+          "source_out_us": 18066667,
+          "target_start_us": 59216666,
+          "target_end_us": 62183333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "d998d13b2157474987b0c45f8df34201",
+          "native_segment_id": "d998d13b2157474987b0c45f8df34201",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 0,
+          "source_out_us": 4866667,
+          "target_start_us": 62183333,
+          "target_end_us": 67050000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "a81935cc99554c28ba7d6e38b52dede0",
+          "native_segment_id": "a81935cc99554c28ba7d6e38b52dede0",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 4883333,
+          "source_out_us": 7683333,
+          "target_start_us": 67050000,
+          "target_end_us": 69850000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "df12e63b12ee423ba17a62631b4609b8",
+          "native_segment_id": "df12e63b12ee423ba17a62631b4609b8",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 7683333,
+          "source_out_us": 9800000,
+          "target_start_us": 69850000,
+          "target_end_us": 71966666,
+          "speed": 1,
+          "native_rounding_delta_us": -1
+        },
+        {
+          "id": "c1e063740a4e4b34a47bbedbe221c6ad",
+          "native_segment_id": "c1e063740a4e4b34a47bbedbe221c6ad",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 9800000,
+          "source_out_us": 12350000,
+          "target_start_us": 71966666,
+          "target_end_us": 74516666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "235bcd13e66e41be82718801bb6a172c",
+          "native_segment_id": "235bcd13e66e41be82718801bb6a172c",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 12350000,
+          "source_out_us": 14766666,
+          "target_start_us": 74516666,
+          "target_end_us": 76933333,
+          "speed": 1,
+          "native_rounding_delta_us": 1
+        },
+        {
+          "id": "a2efa3438a614cc7b359e4b65b8d09d4",
+          "native_segment_id": "a2efa3438a614cc7b359e4b65b8d09d4",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 14766666,
+          "source_out_us": 17383333,
+          "target_start_us": 76933333,
+          "target_end_us": 79550000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "798ce8ec1a8c4275959c54776d3bce6a",
+          "native_segment_id": "798ce8ec1a8c4275959c54776d3bce6a",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 17383333,
+          "source_out_us": 20083333,
+          "target_start_us": 79550000,
+          "target_end_us": 82250000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "5d1ab2603cd74dcd9e7ce8770376e184",
+          "native_segment_id": "5d1ab2603cd74dcd9e7ce8770376e184",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 0,
+          "source_out_us": 2650000,
+          "target_start_us": 82250000,
+          "target_end_us": 84900000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "fb20ec4164f5442489ef768ef76a5273",
+          "native_segment_id": "fb20ec4164f5442489ef768ef76a5273",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 2666666,
+          "source_out_us": 5216666,
+          "target_start_us": 84900000,
+          "target_end_us": 87450000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "b40eeb784a004d78b1956fc27d471b77",
+          "native_segment_id": "b40eeb784a004d78b1956fc27d471b77",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 5216666,
+          "source_out_us": 7666666,
+          "target_start_us": 87450000,
+          "target_end_us": 89900000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "4fb51588f36242fa8af0e3be481a56ac",
+          "native_segment_id": "4fb51588f36242fa8af0e3be481a56ac",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 7666666,
+          "source_out_us": 9966666,
+          "target_start_us": 89900000,
+          "target_end_us": 92200000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "4327f50abcf74626bf022b48429ab780",
+          "native_segment_id": "4327f50abcf74626bf022b48429ab780",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 9966666,
+          "source_out_us": 11550000,
+          "target_start_us": 92200000,
+          "target_end_us": 93783333,
+          "speed": 1,
+          "native_rounding_delta_us": -1
+        },
+        {
+          "id": "06ae9b5910c54f27b61d4a385cd40ae5",
+          "native_segment_id": "06ae9b5910c54f27b61d4a385cd40ae5",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 11550000,
+          "source_out_us": 15083333,
+          "target_start_us": 93783333,
+          "target_end_us": 97316666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "9d0266ab1cfb421b9e2970febf78ce38",
+          "native_segment_id": "9d0266ab1cfb421b9e2970febf78ce38",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 15083333,
+          "source_out_us": 17750000,
+          "target_start_us": 97316666,
+          "target_end_us": 99983333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "df68eed5d8ef4aa7919c90e066128f7e",
+          "native_segment_id": "df68eed5d8ef4aa7919c90e066128f7e",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 17750000,
+          "source_out_us": 20633333,
+          "target_start_us": 99983333,
+          "target_end_us": 102866666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "6216d9415d8b405f997e0e633abb6a32",
+          "native_segment_id": "6216d9415d8b405f997e0e633abb6a32",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 20633333,
+          "source_out_us": 25000000,
+          "target_start_us": 102866666,
+          "target_end_us": 107233333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "a88e70e21fe649b39cd079a2420414e4",
+          "native_segment_id": "a88e70e21fe649b39cd079a2420414e4",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 25000000,
+          "source_out_us": 28083333,
+          "target_start_us": 107233333,
+          "target_end_us": 110316666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "9970714bec6447c5a5f30e4c3eeaa3b3",
+          "native_segment_id": "9970714bec6447c5a5f30e4c3eeaa3b3",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 0,
+          "source_out_us": 3566667,
+          "target_start_us": 110316666,
+          "target_end_us": 113883333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "8feb1027b539470f87e1c518eab8f4b0",
+          "native_segment_id": "8feb1027b539470f87e1c518eab8f4b0",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 3583333,
+          "source_out_us": 6666666,
+          "target_start_us": 113883333,
+          "target_end_us": 116966666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "e0e87259aaae4200b1578852f7eaefa8",
+          "native_segment_id": "e0e87259aaae4200b1578852f7eaefa8",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 6666666,
+          "source_out_us": 8916666,
+          "target_start_us": 116966666,
+          "target_end_us": 119216666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "8783ad81e7e14281b3cdd9bb71819a2c",
+          "native_segment_id": "8783ad81e7e14281b3cdd9bb71819a2c",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 8916666,
+          "source_out_us": 13300000,
+          "target_start_us": 119216666,
+          "target_end_us": 123600000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "093b5dfcbab641b7bd0395fd80bca974",
+          "native_segment_id": "093b5dfcbab641b7bd0395fd80bca974",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 13300000,
+          "source_out_us": 15550000,
+          "target_start_us": 123600000,
+          "target_end_us": 125850000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "e5428ddc92904aeda201307d64256d05",
+          "native_segment_id": "e5428ddc92904aeda201307d64256d05",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 15550000,
+          "source_out_us": 17050000,
+          "target_start_us": 125850000,
+          "target_end_us": 127350000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "0436b66b6a9a463fb43ed4a6a3438f0d",
+          "native_segment_id": "0436b66b6a9a463fb43ed4a6a3438f0d",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 17050000,
+          "source_out_us": 18666666,
+          "target_start_us": 127350000,
+          "target_end_us": 128966666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "5926797bccc64902a13e63eb9683a3db",
+          "native_segment_id": "5926797bccc64902a13e63eb9683a3db",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 18666666,
+          "source_out_us": 21066666,
+          "target_start_us": 128966666,
+          "target_end_us": 131366666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        }
+      ]
+    },
+    {
+      "project_id": "read_only_fixture",
+      "episode": 2,
+      "timeline_id": "2BF19922-AC1B-4EF5-8D82-5E333F8935AD",
+      "timeline_name": "2",
+      "picture_version": "frozen-fixture",
+      "duration_us": 131366666,
+      "fps": "60/1",
+      "draft_root": "/synthetic",
+      "kind": "saved_picture_snapshot",
+      "status": "SAVED_READBACK",
+      "review_method": "read-only EP2 numeric projection fixture; no actual native write or media approval",
+      "mapping_mode": "native_us_rounding_v1",
+      "native_files": [
+        {
+          "path": "/synthetic/native.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "native_readback_source": {
+        "path": "/synthetic/native.json",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "segments": [
+        {
+          "id": "2e03d957dd7c43e38e3acbdfa3a86ace",
+          "native_segment_id": "2e03d957dd7c43e38e3acbdfa3a86ace",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 0,
+          "source_out_us": 4000000,
+          "target_start_us": 0,
+          "target_end_us": 4000000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "6fa62d9c0466476089209002e40c9782",
+          "native_segment_id": "6fa62d9c0466476089209002e40c9782",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 4000000,
+          "source_out_us": 7700000,
+          "target_start_us": 4000000,
+          "target_end_us": 7700000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "a088c19201dc4c3a8c6ec4134f782caa",
+          "native_segment_id": "a088c19201dc4c3a8c6ec4134f782caa",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 7700000,
+          "source_out_us": 10550000,
+          "target_start_us": 7700000,
+          "target_end_us": 10550000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "a81c5223825a4acc8b8a4c153281869e",
+          "native_segment_id": "a81c5223825a4acc8b8a4c153281869e",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 10550000,
+          "source_out_us": 12666666,
+          "target_start_us": 10550000,
+          "target_end_us": 12666666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "a1915a68becf4cd1a5f9b6ba45ef6984",
+          "native_segment_id": "a1915a68becf4cd1a5f9b6ba45ef6984",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 12666666,
+          "source_out_us": 14083333,
+          "target_start_us": 12666666,
+          "target_end_us": 14083333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "1deeefb15fab4682bcab7ca8be474535",
+          "native_segment_id": "1deeefb15fab4682bcab7ca8be474535",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 14083333,
+          "source_out_us": 16083333,
+          "target_start_us": 14083333,
+          "target_end_us": 16083333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "5a90c8cbc5a7486082db3a9cb8444385",
+          "native_segment_id": "5a90c8cbc5a7486082db3a9cb8444385",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 16083333,
+          "source_out_us": 17333333,
+          "target_start_us": 16083333,
+          "target_end_us": 17333333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "5b6179dbfdcd42da9fceb9aea61ed182",
+          "native_segment_id": "5b6179dbfdcd42da9fceb9aea61ed182",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 17333333,
+          "source_out_us": 19416666,
+          "target_start_us": 17333333,
+          "target_end_us": 19416666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "4d45b12d0f074fd488237e3d500897a0",
+          "native_segment_id": "4d45b12d0f074fd488237e3d500897a0",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 19416666,
+          "source_out_us": 21050000,
+          "target_start_us": 19416666,
+          "target_end_us": 21050000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "09495f91c2344ba1b1f39d3fd30162d6",
+          "native_segment_id": "09495f91c2344ba1b1f39d3fd30162d6",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 21050000,
+          "source_out_us": 23083333,
+          "target_start_us": 21050000,
+          "target_end_us": 23083333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "f8073797367d47e38b56d027a49b4007",
+          "native_segment_id": "f8073797367d47e38b56d027a49b4007",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 0,
+          "source_out_us": 3366667,
+          "target_start_us": 23083333,
+          "target_end_us": 26450000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "3adbd90d43464590812faef6522a0837",
+          "native_segment_id": "3adbd90d43464590812faef6522a0837",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 3383333,
+          "source_out_us": 6716666,
+          "target_start_us": 26450000,
+          "target_end_us": 29783333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "b76abd59d2c14c209e01c90deff9dff9",
+          "native_segment_id": "b76abd59d2c14c209e01c90deff9dff9",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 6716666,
+          "source_out_us": 10216666,
+          "target_start_us": 29783333,
+          "target_end_us": 33283333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "73ef559ed3bf4e588c8adb403f034816",
+          "native_segment_id": "73ef559ed3bf4e588c8adb403f034816",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 10216666,
+          "source_out_us": 12750000,
+          "target_start_us": 33283333,
+          "target_end_us": 35816666,
+          "speed": 1,
+          "native_rounding_delta_us": -1
+        },
+        {
+          "id": "24890cea9c314461b64fa829034d5aa2",
+          "native_segment_id": "24890cea9c314461b64fa829034d5aa2",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 12750000,
+          "source_out_us": 15000000,
+          "target_start_us": 35816666,
+          "target_end_us": 38066666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "53090ea1db7946239f6cda0899b1c790",
+          "native_segment_id": "53090ea1db7946239f6cda0899b1c790",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 15000000,
+          "source_out_us": 17383333,
+          "target_start_us": 38066666,
+          "target_end_us": 40450000,
+          "speed": 1,
+          "native_rounding_delta_us": 1
+        },
+        {
+          "id": "b712bf82dcb7471aa231ce0947136ca8",
+          "native_segment_id": "b712bf82dcb7471aa231ce0947136ca8",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 17383333,
+          "source_out_us": 19216666,
+          "target_start_us": 40450000,
+          "target_end_us": 42283333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "4548799cbc05473a8952bf205a793296",
+          "native_segment_id": "4548799cbc05473a8952bf205a793296",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 19216666,
+          "source_out_us": 21066666,
+          "target_start_us": 42283333,
+          "target_end_us": 44133333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "041f1a676f97403aa37ee3dc7ccc3dbd",
+          "native_segment_id": "041f1a676f97403aa37ee3dc7ccc3dbd",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 0,
+          "source_out_us": 2833333,
+          "target_start_us": 44133333,
+          "target_end_us": 46966666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "581c4cdbecae42b5ba1ffebe003582d1",
+          "native_segment_id": "581c4cdbecae42b5ba1ffebe003582d1",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 2850000,
+          "source_out_us": 4716666,
+          "target_start_us": 46966666,
+          "target_end_us": 48833333,
+          "speed": 1,
+          "native_rounding_delta_us": 1
+        },
+        {
+          "id": "20f3658debcc45bcabb24a4c36ef7223",
+          "native_segment_id": "20f3658debcc45bcabb24a4c36ef7223",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 4716666,
+          "source_out_us": 6850000,
+          "target_start_us": 48833333,
+          "target_end_us": 50966666,
+          "speed": 1,
+          "native_rounding_delta_us": -1
+        },
+        {
+          "id": "06c0de3529844dff9cd024880cba526e",
+          "native_segment_id": "06c0de3529844dff9cd024880cba526e",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 6850000,
+          "source_out_us": 9133333,
+          "target_start_us": 50966666,
+          "target_end_us": 53250000,
+          "speed": 1,
+          "native_rounding_delta_us": 1
+        },
+        {
+          "id": "cb99dd034b5444bea1bd0597b07b81a6",
+          "native_segment_id": "cb99dd034b5444bea1bd0597b07b81a6",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 9133333,
+          "source_out_us": 10850000,
+          "target_start_us": 53250000,
+          "target_end_us": 54966666,
+          "speed": 1,
+          "native_rounding_delta_us": -1
+        },
+        {
+          "id": "c305c3a5b4404117bf5f793abea00a90",
+          "native_segment_id": "c305c3a5b4404117bf5f793abea00a90",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 10850000,
+          "source_out_us": 13050000,
+          "target_start_us": 54966666,
+          "target_end_us": 57166666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "ad4ad6f98b224740afc08430b514848d",
+          "native_segment_id": "ad4ad6f98b224740afc08430b514848d",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 13050000,
+          "source_out_us": 15100000,
+          "target_start_us": 57166666,
+          "target_end_us": 59216666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "0ac896f7f2304565941d853ca1e1c6e7",
+          "native_segment_id": "0ac896f7f2304565941d853ca1e1c6e7",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 15100000,
+          "source_out_us": 18066667,
+          "target_start_us": 59216666,
+          "target_end_us": 62183333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "d998d13b2157474987b0c45f8df34201",
+          "native_segment_id": "d998d13b2157474987b0c45f8df34201",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 0,
+          "source_out_us": 4866667,
+          "target_start_us": 62183333,
+          "target_end_us": 67050000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "a81935cc99554c28ba7d6e38b52dede0",
+          "native_segment_id": "a81935cc99554c28ba7d6e38b52dede0",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 4883333,
+          "source_out_us": 7683333,
+          "target_start_us": 67050000,
+          "target_end_us": 69850000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "df12e63b12ee423ba17a62631b4609b8",
+          "native_segment_id": "df12e63b12ee423ba17a62631b4609b8",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 7683333,
+          "source_out_us": 9800000,
+          "target_start_us": 69850000,
+          "target_end_us": 71966666,
+          "speed": 1,
+          "native_rounding_delta_us": -1
+        },
+        {
+          "id": "c1e063740a4e4b34a47bbedbe221c6ad",
+          "native_segment_id": "c1e063740a4e4b34a47bbedbe221c6ad",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 9800000,
+          "source_out_us": 12350000,
+          "target_start_us": 71966666,
+          "target_end_us": 74516666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "235bcd13e66e41be82718801bb6a172c",
+          "native_segment_id": "235bcd13e66e41be82718801bb6a172c",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 12350000,
+          "source_out_us": 14766666,
+          "target_start_us": 74516666,
+          "target_end_us": 76933333,
+          "speed": 1,
+          "native_rounding_delta_us": 1
+        },
+        {
+          "id": "a2efa3438a614cc7b359e4b65b8d09d4",
+          "native_segment_id": "a2efa3438a614cc7b359e4b65b8d09d4",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 14766666,
+          "source_out_us": 17383333,
+          "target_start_us": 76933333,
+          "target_end_us": 79550000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "798ce8ec1a8c4275959c54776d3bce6a",
+          "native_segment_id": "798ce8ec1a8c4275959c54776d3bce6a",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 17383333,
+          "source_out_us": 20083333,
+          "target_start_us": 79550000,
+          "target_end_us": 82250000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "5d1ab2603cd74dcd9e7ce8770376e184",
+          "native_segment_id": "5d1ab2603cd74dcd9e7ce8770376e184",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 0,
+          "source_out_us": 2650000,
+          "target_start_us": 82250000,
+          "target_end_us": 84900000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "fb20ec4164f5442489ef768ef76a5273",
+          "native_segment_id": "fb20ec4164f5442489ef768ef76a5273",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 2666666,
+          "source_out_us": 5216666,
+          "target_start_us": 84900000,
+          "target_end_us": 87450000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "b40eeb784a004d78b1956fc27d471b77",
+          "native_segment_id": "b40eeb784a004d78b1956fc27d471b77",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 5216666,
+          "source_out_us": 7666666,
+          "target_start_us": 87450000,
+          "target_end_us": 89900000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "4fb51588f36242fa8af0e3be481a56ac",
+          "native_segment_id": "4fb51588f36242fa8af0e3be481a56ac",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 7666666,
+          "source_out_us": 9966666,
+          "target_start_us": 89900000,
+          "target_end_us": 92200000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "4327f50abcf74626bf022b48429ab780",
+          "native_segment_id": "4327f50abcf74626bf022b48429ab780",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 9966666,
+          "source_out_us": 11550000,
+          "target_start_us": 92200000,
+          "target_end_us": 93783333,
+          "speed": 1,
+          "native_rounding_delta_us": -1
+        },
+        {
+          "id": "06ae9b5910c54f27b61d4a385cd40ae5",
+          "native_segment_id": "06ae9b5910c54f27b61d4a385cd40ae5",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 11550000,
+          "source_out_us": 15083333,
+          "target_start_us": 93783333,
+          "target_end_us": 97316666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "9d0266ab1cfb421b9e2970febf78ce38",
+          "native_segment_id": "9d0266ab1cfb421b9e2970febf78ce38",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 15083333,
+          "source_out_us": 17750000,
+          "target_start_us": 97316666,
+          "target_end_us": 99983333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "df68eed5d8ef4aa7919c90e066128f7e",
+          "native_segment_id": "df68eed5d8ef4aa7919c90e066128f7e",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 17750000,
+          "source_out_us": 20633333,
+          "target_start_us": 99983333,
+          "target_end_us": 102866666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "6216d9415d8b405f997e0e633abb6a32",
+          "native_segment_id": "6216d9415d8b405f997e0e633abb6a32",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 20633333,
+          "source_out_us": 25000000,
+          "target_start_us": 102866666,
+          "target_end_us": 107233333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "a88e70e21fe649b39cd079a2420414e4",
+          "native_segment_id": "a88e70e21fe649b39cd079a2420414e4",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 25000000,
+          "source_out_us": 28083333,
+          "target_start_us": 107233333,
+          "target_end_us": 110316666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "9970714bec6447c5a5f30e4c3eeaa3b3",
+          "native_segment_id": "9970714bec6447c5a5f30e4c3eeaa3b3",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 0,
+          "source_out_us": 3566667,
+          "target_start_us": 110316666,
+          "target_end_us": 113883333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "8feb1027b539470f87e1c518eab8f4b0",
+          "native_segment_id": "8feb1027b539470f87e1c518eab8f4b0",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 3583333,
+          "source_out_us": 6666666,
+          "target_start_us": 113883333,
+          "target_end_us": 116966666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "e0e87259aaae4200b1578852f7eaefa8",
+          "native_segment_id": "e0e87259aaae4200b1578852f7eaefa8",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 6666666,
+          "source_out_us": 8916666,
+          "target_start_us": 116966666,
+          "target_end_us": 119216666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "8783ad81e7e14281b3cdd9bb71819a2c",
+          "native_segment_id": "8783ad81e7e14281b3cdd9bb71819a2c",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 8916666,
+          "source_out_us": 13300000,
+          "target_start_us": 119216666,
+          "target_end_us": 123600000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "093b5dfcbab641b7bd0395fd80bca974",
+          "native_segment_id": "093b5dfcbab641b7bd0395fd80bca974",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 13300000,
+          "source_out_us": 15550000,
+          "target_start_us": 123600000,
+          "target_end_us": 125850000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "e5428ddc92904aeda201307d64256d05",
+          "native_segment_id": "e5428ddc92904aeda201307d64256d05",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 15550000,
+          "source_out_us": 17050000,
+          "target_start_us": 125850000,
+          "target_end_us": 127350000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "0436b66b6a9a463fb43ed4a6a3438f0d",
+          "native_segment_id": "0436b66b6a9a463fb43ed4a6a3438f0d",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 17050000,
+          "source_out_us": 18666666,
+          "target_start_us": 127350000,
+          "target_end_us": 128966666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "5926797bccc64902a13e63eb9683a3db",
+          "native_segment_id": "5926797bccc64902a13e63eb9683a3db",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 18666666,
+          "source_out_us": 21066666,
+          "target_start_us": 128966666,
+          "target_end_us": 131366666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        }
+      ]
+    },
+    {
+      "sources": {
+        "SRC_fafd73e0a60d42858f78715ca2a3c36f": {
+          "duration_us": 23083333,
+          "native_material_id": "fafd73e0a60d42858f78715ca2a3c36f"
+        },
+        "SRC_a47e7749ab784980b0ae1356b646e3c9": {
+          "duration_us": 21066666,
+          "native_material_id": "a47e7749ab784980b0ae1356b646e3c9"
+        },
+        "SRC_8319dd18c0a74b8a83401f59aa775bd7": {
+          "duration_us": 18066667,
+          "native_material_id": "8319dd18c0a74b8a83401f59aa775bd7"
+        },
+        "SRC_c63459ad18ad487aa99201007f620858": {
+          "duration_us": 20083333,
+          "native_material_id": "c63459ad18ad487aa99201007f620858"
+        },
+        "SRC_2b1932d92a91490b884c5e30c3c0dffa": {
+          "duration_us": 28083333,
+          "native_material_id": "2b1932d92a91490b884c5e30c3c0dffa"
+        },
+        "SRC_80063bcca0ee42a58b2b977c5c14b30e": {
+          "duration_us": 21066666,
+          "native_material_id": "80063bcca0ee42a58b2b977c5c14b30e"
+        }
+      }
+    },
+    {
+      "mapping_mode": "native_us_rounding_v1",
+      "target_timeline_name": "2",
+      "segments": [
+        {
+          "id": "2e03d957dd7c43e38e3acbdfa3a86ace",
+          "native_segment_id": "2e03d957dd7c43e38e3acbdfa3a86ace",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 0,
+          "source_out_us": 4000000,
+          "target_start_us": 0,
+          "target_end_us": 4000000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "6fa62d9c0466476089209002e40c9782",
+          "native_segment_id": "6fa62d9c0466476089209002e40c9782",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 4000000,
+          "source_out_us": 7700000,
+          "target_start_us": 4000000,
+          "target_end_us": 7700000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "a088c19201dc4c3a8c6ec4134f782caa",
+          "native_segment_id": "a088c19201dc4c3a8c6ec4134f782caa",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 7700000,
+          "source_out_us": 10550000,
+          "target_start_us": 7700000,
+          "target_end_us": 10550000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "a81c5223825a4acc8b8a4c153281869e",
+          "native_segment_id": "a81c5223825a4acc8b8a4c153281869e",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 10550000,
+          "source_out_us": 12666666,
+          "target_start_us": 10550000,
+          "target_end_us": 12666666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "a1915a68becf4cd1a5f9b6ba45ef6984",
+          "native_segment_id": "a1915a68becf4cd1a5f9b6ba45ef6984",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 12666666,
+          "source_out_us": 14083333,
+          "target_start_us": 12666666,
+          "target_end_us": 14083333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "1deeefb15fab4682bcab7ca8be474535",
+          "native_segment_id": "1deeefb15fab4682bcab7ca8be474535",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 14083333,
+          "source_out_us": 16083333,
+          "target_start_us": 14083333,
+          "target_end_us": 16083333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "5a90c8cbc5a7486082db3a9cb8444385",
+          "native_segment_id": "5a90c8cbc5a7486082db3a9cb8444385",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 16083333,
+          "source_out_us": 17333333,
+          "target_start_us": 16083333,
+          "target_end_us": 17333333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "5b6179dbfdcd42da9fceb9aea61ed182",
+          "native_segment_id": "5b6179dbfdcd42da9fceb9aea61ed182",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 17333333,
+          "source_out_us": 19416666,
+          "target_start_us": 17333333,
+          "target_end_us": 19416666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "4d45b12d0f074fd488237e3d500897a0",
+          "native_segment_id": "4d45b12d0f074fd488237e3d500897a0",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 19416666,
+          "source_out_us": 21050000,
+          "target_start_us": 19416666,
+          "target_end_us": 21050000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "09495f91c2344ba1b1f39d3fd30162d6",
+          "native_segment_id": "09495f91c2344ba1b1f39d3fd30162d6",
+          "source_id": "SRC_fafd73e0a60d42858f78715ca2a3c36f",
+          "source_in_us": 21050000,
+          "source_out_us": 23083333,
+          "target_start_us": 21050000,
+          "target_end_us": 23083333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "f8073797367d47e38b56d027a49b4007",
+          "native_segment_id": "f8073797367d47e38b56d027a49b4007",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 0,
+          "source_out_us": 3366667,
+          "target_start_us": 23083333,
+          "target_end_us": 26450000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "3adbd90d43464590812faef6522a0837",
+          "native_segment_id": "3adbd90d43464590812faef6522a0837",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 3383333,
+          "source_out_us": 6716666,
+          "target_start_us": 26450000,
+          "target_end_us": 29783333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "b76abd59d2c14c209e01c90deff9dff9",
+          "native_segment_id": "b76abd59d2c14c209e01c90deff9dff9",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 6716666,
+          "source_out_us": 10216666,
+          "target_start_us": 29783333,
+          "target_end_us": 33283333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "73ef559ed3bf4e588c8adb403f034816",
+          "native_segment_id": "73ef559ed3bf4e588c8adb403f034816",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 10216666,
+          "source_out_us": 12750000,
+          "target_start_us": 33283333,
+          "target_end_us": 35816666,
+          "speed": 1,
+          "native_rounding_delta_us": -1
+        },
+        {
+          "id": "24890cea9c314461b64fa829034d5aa2",
+          "native_segment_id": "24890cea9c314461b64fa829034d5aa2",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 12750000,
+          "source_out_us": 15000000,
+          "target_start_us": 35816666,
+          "target_end_us": 38066666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "53090ea1db7946239f6cda0899b1c790",
+          "native_segment_id": "53090ea1db7946239f6cda0899b1c790",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 15000000,
+          "source_out_us": 17383333,
+          "target_start_us": 38066666,
+          "target_end_us": 40450000,
+          "speed": 1,
+          "native_rounding_delta_us": 1
+        },
+        {
+          "id": "b712bf82dcb7471aa231ce0947136ca8",
+          "native_segment_id": "b712bf82dcb7471aa231ce0947136ca8",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 17383333,
+          "source_out_us": 19216666,
+          "target_start_us": 40450000,
+          "target_end_us": 42283333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "4548799cbc05473a8952bf205a793296",
+          "native_segment_id": "4548799cbc05473a8952bf205a793296",
+          "source_id": "SRC_a47e7749ab784980b0ae1356b646e3c9",
+          "source_in_us": 19216666,
+          "source_out_us": 21066666,
+          "target_start_us": 42283333,
+          "target_end_us": 44133333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "041f1a676f97403aa37ee3dc7ccc3dbd",
+          "native_segment_id": "041f1a676f97403aa37ee3dc7ccc3dbd",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 0,
+          "source_out_us": 2833333,
+          "target_start_us": 44133333,
+          "target_end_us": 46966666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "581c4cdbecae42b5ba1ffebe003582d1",
+          "native_segment_id": "581c4cdbecae42b5ba1ffebe003582d1",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 2850000,
+          "source_out_us": 4716666,
+          "target_start_us": 46966666,
+          "target_end_us": 48833333,
+          "speed": 1,
+          "native_rounding_delta_us": 1
+        },
+        {
+          "id": "20f3658debcc45bcabb24a4c36ef7223",
+          "native_segment_id": "20f3658debcc45bcabb24a4c36ef7223",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 4716666,
+          "source_out_us": 6850000,
+          "target_start_us": 48833333,
+          "target_end_us": 50966666,
+          "speed": 1,
+          "native_rounding_delta_us": -1
+        },
+        {
+          "id": "06c0de3529844dff9cd024880cba526e",
+          "native_segment_id": "06c0de3529844dff9cd024880cba526e",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 6850000,
+          "source_out_us": 9133333,
+          "target_start_us": 50966666,
+          "target_end_us": 53250000,
+          "speed": 1,
+          "native_rounding_delta_us": 1
+        },
+        {
+          "id": "cb99dd034b5444bea1bd0597b07b81a6",
+          "native_segment_id": "cb99dd034b5444bea1bd0597b07b81a6",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 9133333,
+          "source_out_us": 10850000,
+          "target_start_us": 53250000,
+          "target_end_us": 54966666,
+          "speed": 1,
+          "native_rounding_delta_us": -1
+        },
+        {
+          "id": "c305c3a5b4404117bf5f793abea00a90",
+          "native_segment_id": "c305c3a5b4404117bf5f793abea00a90",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 10850000,
+          "source_out_us": 13050000,
+          "target_start_us": 54966666,
+          "target_end_us": 57166666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "ad4ad6f98b224740afc08430b514848d",
+          "native_segment_id": "ad4ad6f98b224740afc08430b514848d",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 13050000,
+          "source_out_us": 15100000,
+          "target_start_us": 57166666,
+          "target_end_us": 59216666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "0ac896f7f2304565941d853ca1e1c6e7",
+          "native_segment_id": "0ac896f7f2304565941d853ca1e1c6e7",
+          "source_id": "SRC_8319dd18c0a74b8a83401f59aa775bd7",
+          "source_in_us": 15100000,
+          "source_out_us": 18066667,
+          "target_start_us": 59216666,
+          "target_end_us": 62183333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "d998d13b2157474987b0c45f8df34201",
+          "native_segment_id": "d998d13b2157474987b0c45f8df34201",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 0,
+          "source_out_us": 4866667,
+          "target_start_us": 62183333,
+          "target_end_us": 67050000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "a81935cc99554c28ba7d6e38b52dede0",
+          "native_segment_id": "a81935cc99554c28ba7d6e38b52dede0",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 4883333,
+          "source_out_us": 7683333,
+          "target_start_us": 67050000,
+          "target_end_us": 69850000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "df12e63b12ee423ba17a62631b4609b8",
+          "native_segment_id": "df12e63b12ee423ba17a62631b4609b8",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 7683333,
+          "source_out_us": 9800000,
+          "target_start_us": 69850000,
+          "target_end_us": 71966666,
+          "speed": 1,
+          "native_rounding_delta_us": -1
+        },
+        {
+          "id": "c1e063740a4e4b34a47bbedbe221c6ad",
+          "native_segment_id": "c1e063740a4e4b34a47bbedbe221c6ad",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 9800000,
+          "source_out_us": 12350000,
+          "target_start_us": 71966666,
+          "target_end_us": 74516666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "235bcd13e66e41be82718801bb6a172c",
+          "native_segment_id": "235bcd13e66e41be82718801bb6a172c",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 12350000,
+          "source_out_us": 14766666,
+          "target_start_us": 74516666,
+          "target_end_us": 76933333,
+          "speed": 1,
+          "native_rounding_delta_us": 1
+        },
+        {
+          "id": "a2efa3438a614cc7b359e4b65b8d09d4",
+          "native_segment_id": "a2efa3438a614cc7b359e4b65b8d09d4",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 14766666,
+          "source_out_us": 17383333,
+          "target_start_us": 76933333,
+          "target_end_us": 79550000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "798ce8ec1a8c4275959c54776d3bce6a",
+          "native_segment_id": "798ce8ec1a8c4275959c54776d3bce6a",
+          "source_id": "SRC_c63459ad18ad487aa99201007f620858",
+          "source_in_us": 17383333,
+          "source_out_us": 20083333,
+          "target_start_us": 79550000,
+          "target_end_us": 82250000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "5d1ab2603cd74dcd9e7ce8770376e184",
+          "native_segment_id": "5d1ab2603cd74dcd9e7ce8770376e184",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 0,
+          "source_out_us": 2650000,
+          "target_start_us": 82250000,
+          "target_end_us": 84900000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "fb20ec4164f5442489ef768ef76a5273",
+          "native_segment_id": "fb20ec4164f5442489ef768ef76a5273",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 2666666,
+          "source_out_us": 5216666,
+          "target_start_us": 84900000,
+          "target_end_us": 87450000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "b40eeb784a004d78b1956fc27d471b77",
+          "native_segment_id": "b40eeb784a004d78b1956fc27d471b77",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 5216666,
+          "source_out_us": 7666666,
+          "target_start_us": 87450000,
+          "target_end_us": 89900000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "4fb51588f36242fa8af0e3be481a56ac",
+          "native_segment_id": "4fb51588f36242fa8af0e3be481a56ac",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 7666666,
+          "source_out_us": 9966666,
+          "target_start_us": 89900000,
+          "target_end_us": 92200000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "4327f50abcf74626bf022b48429ab780",
+          "native_segment_id": "4327f50abcf74626bf022b48429ab780",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 9966666,
+          "source_out_us": 11550000,
+          "target_start_us": 92200000,
+          "target_end_us": 93783333,
+          "speed": 1,
+          "native_rounding_delta_us": -1
+        },
+        {
+          "id": "06ae9b5910c54f27b61d4a385cd40ae5",
+          "native_segment_id": "06ae9b5910c54f27b61d4a385cd40ae5",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 11550000,
+          "source_out_us": 15083333,
+          "target_start_us": 93783333,
+          "target_end_us": 97316666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "9d0266ab1cfb421b9e2970febf78ce38",
+          "native_segment_id": "9d0266ab1cfb421b9e2970febf78ce38",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 15083333,
+          "source_out_us": 17750000,
+          "target_start_us": 97316666,
+          "target_end_us": 99983333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "df68eed5d8ef4aa7919c90e066128f7e",
+          "native_segment_id": "df68eed5d8ef4aa7919c90e066128f7e",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 17750000,
+          "source_out_us": 20633333,
+          "target_start_us": 99983333,
+          "target_end_us": 102866666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "6216d9415d8b405f997e0e633abb6a32",
+          "native_segment_id": "6216d9415d8b405f997e0e633abb6a32",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 20633333,
+          "source_out_us": 25000000,
+          "target_start_us": 102866666,
+          "target_end_us": 107233333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "a88e70e21fe649b39cd079a2420414e4",
+          "native_segment_id": "a88e70e21fe649b39cd079a2420414e4",
+          "source_id": "SRC_2b1932d92a91490b884c5e30c3c0dffa",
+          "source_in_us": 25000000,
+          "source_out_us": 28083333,
+          "target_start_us": 107233333,
+          "target_end_us": 110316666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "9970714bec6447c5a5f30e4c3eeaa3b3",
+          "native_segment_id": "9970714bec6447c5a5f30e4c3eeaa3b3",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 0,
+          "source_out_us": 3566667,
+          "target_start_us": 110316666,
+          "target_end_us": 113883333,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "8feb1027b539470f87e1c518eab8f4b0",
+          "native_segment_id": "8feb1027b539470f87e1c518eab8f4b0",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 3583333,
+          "source_out_us": 6666666,
+          "target_start_us": 113883333,
+          "target_end_us": 116966666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "e0e87259aaae4200b1578852f7eaefa8",
+          "native_segment_id": "e0e87259aaae4200b1578852f7eaefa8",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 6666666,
+          "source_out_us": 8916666,
+          "target_start_us": 116966666,
+          "target_end_us": 119216666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "8783ad81e7e14281b3cdd9bb71819a2c",
+          "native_segment_id": "8783ad81e7e14281b3cdd9bb71819a2c",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 8916666,
+          "source_out_us": 13300000,
+          "target_start_us": 119216666,
+          "target_end_us": 123600000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "093b5dfcbab641b7bd0395fd80bca974",
+          "native_segment_id": "093b5dfcbab641b7bd0395fd80bca974",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 13300000,
+          "source_out_us": 15550000,
+          "target_start_us": 123600000,
+          "target_end_us": 125850000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "e5428ddc92904aeda201307d64256d05",
+          "native_segment_id": "e5428ddc92904aeda201307d64256d05",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 15550000,
+          "source_out_us": 17050000,
+          "target_start_us": 125850000,
+          "target_end_us": 127350000,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "0436b66b6a9a463fb43ed4a6a3438f0d",
+          "native_segment_id": "0436b66b6a9a463fb43ed4a6a3438f0d",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 17050000,
+          "source_out_us": 18666666,
+          "target_start_us": 127350000,
+          "target_end_us": 128966666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        },
+        {
+          "id": "5926797bccc64902a13e63eb9683a3db",
+          "native_segment_id": "5926797bccc64902a13e63eb9683a3db",
+          "source_id": "SRC_80063bcca0ee42a58b2b977c5c14b30e",
+          "source_in_us": 18666666,
+          "source_out_us": 21066666,
+          "target_start_us": 128966666,
+          "target_end_us": 131366666,
+          "speed": 1,
+          "native_rounding_delta_us": 0
+        }
+      ]
+    },
+    {
+      "id": "2BF19922-AC1B-4EF5-8D82-5E333F8935AD",
+      "fps": 60.0,
+      "duration": 131366666,
+      "materials": {
+        "speeds": [
+          {
+            "id": "3acc447e821a4238a4b5afe9683fb024",
+            "type": "speed"
+          },
+          {
+            "id": "6647303c37db45e79eb05860eb8f0f3d",
+            "type": "speed"
+          },
+          {
+            "id": "4b3c490293054eceb1426b092c76c2b0",
+            "type": "speed"
+          },
+          {
+            "id": "ea808bcca4524fd396bd5b91a8422d6d",
+            "type": "speed"
+          },
+          {
+            "id": "a769831074ed47199e16f159f1a395b2",
+            "type": "speed"
+          },
+          {
+            "id": "8e505a4bae474847b412959a49310aca",
+            "type": "speed"
+          },
+          {
+            "id": "a35fa6e3d73f48a0a53ec6ad42e233ca",
+            "type": "speed"
+          },
+          {
+            "id": "6c23f7b717f84a4c9dd7043e44722ddc",
+            "type": "speed"
+          },
+          {
+            "id": "d2e30abdc4014c7594237d302134c6df",
+            "type": "speed"
+          },
+          {
+            "id": "4053006cb4b84862ab1389588ce19ba9",
+            "type": "speed"
+          },
+          {
+            "id": "0378ab7be86a4931acaee9e2c4bf95d1",
+            "type": "speed"
+          },
+          {
+            "id": "baae80fd618747ec9d172fed6decf6e3",
+            "type": "speed"
+          },
+          {
+            "id": "1a6359a5daa84bf7bcdf65bf95d54987",
+            "type": "speed"
+          },
+          {
+            "id": "cf79a15285f64e37a1c42dfd9ead7e17",
+            "type": "speed"
+          },
+          {
+            "id": "49dccd01080e4fdd858372b4497fcb53",
+            "type": "speed"
+          },
+          {
+            "id": "dac2a67bab184a03a8a57118f6479cb7",
+            "type": "speed"
+          },
+          {
+            "id": "49425a2eb5f046189a93bf8a68afcb9b",
+            "type": "speed"
+          },
+          {
+            "id": "96410cf82b944d92905a41ab997ef4a0",
+            "type": "speed"
+          },
+          {
+            "id": "4133881b6fc44922adfeafe60f4e7233",
+            "type": "speed"
+          },
+          {
+            "id": "c84c48ca5195407388cbb1d27de7a018",
+            "type": "speed"
+          },
+          {
+            "id": "f01518dce37a4e6e957a90ed0052e21a",
+            "type": "speed"
+          },
+          {
+            "id": "8b93ad0b9d8441efa24b0b0eb52ce604",
+            "type": "speed"
+          },
+          {
+            "id": "964e32441bb040c69b0c73d3a300c471",
+            "type": "speed"
+          },
+          {
+            "id": "81d149776c89476483f641b35b14a571",
+            "type": "speed"
+          },
+          {
+            "id": "07ccfe83c93c488280526d5b571b0c2c",
+            "type": "speed"
+          },
+          {
+            "id": "97fc77628020428bbb8f1d56c2c00d4e",
+            "type": "speed"
+          },
+          {
+            "id": "f66650dd966d437388f731e5385e4fab",
+            "type": "speed"
+          },
+          {
+            "id": "aff1929d342a4569a3698a463e7dadd2",
+            "type": "speed"
+          },
+          {
+            "id": "9aaa66c54014469489b8b4759a664558",
+            "type": "speed"
+          },
+          {
+            "id": "f19824a75be9452680da7aa4f658c939",
+            "type": "speed"
+          },
+          {
+            "id": "ee33cab1fabe49c3bda02cb1286f6f04",
+            "type": "speed"
+          },
+          {
+            "id": "1e3cb26da5b34ed6b3eaee8981fd81b8",
+            "type": "speed"
+          },
+          {
+            "id": "4f0756b1132441f989aa9a9d1a15aed6",
+            "type": "speed"
+          },
+          {
+            "id": "3e1a3020291c4b239a0d84dcfc1d3363",
+            "type": "speed"
+          },
+          {
+            "id": "aa2f34377ca64282810be65d86088d02",
+            "type": "speed"
+          },
+          {
+            "id": "b93657acce95445e85a073d5ed675a12",
+            "type": "speed"
+          },
+          {
+            "id": "5f284be53fe94f60ac9a8d819882515e",
+            "type": "speed"
+          },
+          {
+            "id": "fd59c4680b8144ab87deb5074d807d55",
+            "type": "speed"
+          },
+          {
+            "id": "e93a71c153e146ac97424f17001a5fc7",
+            "type": "speed"
+          },
+          {
+            "id": "1212d446349b4d00b25bdfa126c9d34f",
+            "type": "speed"
+          },
+          {
+            "id": "a01f19bebc8b461bba181c2c0403b2dd",
+            "type": "speed"
+          },
+          {
+            "id": "4f86f0dc03d14d11905cefd96999bf19",
+            "type": "speed"
+          },
+          {
+            "id": "92b2fd2b7e38486ca16a96868cc8e651",
+            "type": "speed"
+          },
+          {
+            "id": "e28e81d854e0440c91f2ed86d44c6866",
+            "type": "speed"
+          },
+          {
+            "id": "dca56062061f42668cbcae9d3a876d5c",
+            "type": "speed"
+          },
+          {
+            "id": "b2b1dc4ca388492bbf08409f6107ac86",
+            "type": "speed"
+          },
+          {
+            "id": "a1b7b27ea93b468e9acdf69f8476db8d",
+            "type": "speed"
+          },
+          {
+            "id": "c33bc57a24704f61a1e86b563273fde1",
+            "type": "speed"
+          },
+          {
+            "id": "bf587ccd9a034320af4263ed80e2db38",
+            "type": "speed"
+          },
+          {
+            "id": "3b880a726be54a2a8cb6cd3c408938ac",
+            "type": "speed"
+          },
+          {
+            "id": "1278f5db56a8481c899b936b24ad3da7",
+            "type": "speed"
+          },
+          {
+            "id": "9949D7AF-4C46-51E1-8E93-9581A211F0BE",
+            "type": "speed"
+          },
+          {
+            "id": "0EB317C6-5E80-546E-A357-C0C7450DFAE5",
+            "type": "speed"
+          },
+          {
+            "id": "B9822924-0E77-51C1-AD9F-15A310FC0BB3",
+            "type": "speed"
+          },
+          {
+            "id": "D1F996FE-3432-5BC7-8C86-1425763486D3",
+            "type": "speed"
+          },
+          {
+            "id": "FC40C8F5-E73C-5849-827A-C09F06D2529E",
+            "type": "speed"
+          },
+          {
+            "id": "1951457B-5D5C-5FAC-A264-FAB7539BFCD3",
+            "type": "speed"
+          },
+          {
+            "id": "80C0B0C2-84B1-53A7-8AD3-0BAEBBCC993C",
+            "type": "speed"
+          },
+          {
+            "id": "9EDEEA97-1666-51C2-AC6C-BD4F6D2F31CC",
+            "type": "speed"
+          },
+          {
+            "id": "7C119F99-CC5D-55F9-82F6-6540762C7ABF",
+            "type": "speed"
+          },
+          {
+            "id": "9602AB05-1314-5A89-B367-83EAD9D093B1",
+            "type": "speed"
+          },
+          {
+            "id": "E05F7F76-B69D-5E96-B531-8DF57ACBEBDE",
+            "type": "speed"
+          },
+          {
+            "id": "C770B65E-6084-5FDA-88EC-9F57704337E3",
+            "type": "speed"
+          },
+          {
+            "id": "3B48F7F6-55CA-59DD-BC44-2232746C8B67",
+            "type": "speed"
+          },
+          {
+            "id": "3D62787C-7CC5-5470-B906-C45D8F4E2115",
+            "type": "speed"
+          },
+          {
+            "id": "9DD8DD6C-71C0-5272-81F2-62DBD8E1FCCA",
+            "type": "speed"
+          },
+          {
+            "id": "2A62E362-3557-5195-A664-2227A2F5D6AD",
+            "type": "speed"
+          },
+          {
+            "id": "A63EE0C9-0C80-53AC-ADE7-3480A9B493DD",
+            "type": "speed"
+          },
+          {
+            "id": "F0A6857E-EF3C-5DAB-B721-BE0A5ECE1AF1",
+            "type": "speed"
+          },
+          {
+            "id": "33C6BCB2-6EF0-5BC8-BA2E-F7C71911F670",
+            "type": "speed"
+          },
+          {
+            "id": "84AD6572-007F-5CF6-9158-A851A0D56E94",
+            "type": "speed"
+          },
+          {
+            "id": "BF1B0446-0E3A-5937-AD8D-D9E4D7605A5C",
+            "type": "speed"
+          },
+          {
+            "id": "17B15B6C-D5DA-5466-B8B1-F0F3E482D8DC",
+            "type": "speed"
+          },
+          {
+            "id": "1CE3BED7-6349-5E30-94CB-7C95184E3F41",
+            "type": "speed"
+          },
+          {
+            "id": "CC5C2A40-0D00-5A3C-B4E9-BDB5BF52310B",
+            "type": "speed"
+          },
+          {
+            "id": "8F670165-5299-5AA1-A2CD-10B99E2C6736",
+            "type": "speed"
+          },
+          {
+            "id": "18ADBC93-DA13-55AA-B5FB-A1A6CC651854",
+            "type": "speed"
+          },
+          {
+            "id": "0DA09890-708F-589B-9931-CC96EFC196C6",
+            "type": "speed"
+          },
+          {
+            "id": "B42E9B51-D1B3-59E4-B0D6-934E2E555F2F",
+            "type": "speed"
+          },
+          {
+            "id": "46881C5A-A6FE-5024-BD8C-6C37DC990118",
+            "type": "speed"
+          },
+          {
+            "id": "D814D09B-EC64-5F95-9DE8-986AE94C51DA",
+            "type": "speed"
+          },
+          {
+            "id": "33A48AE5-C806-55FA-89BD-69963E2717DE",
+            "type": "speed"
+          },
+          {
+            "id": "230C80DA-645E-52E2-8127-F5CCA38782C2",
+            "type": "speed"
+          }
+        ]
+      },
+      "tracks": [
+        {
+          "type": "video",
+          "segments": [
+            {
+              "id": "2e03d957dd7c43e38e3acbdfa3a86ace",
+              "material_id": "fafd73e0a60d42858f78715ca2a3c36f",
+              "source_timerange": {
+                "duration": 4000000
+              },
+              "target_timerange": {
+                "duration": 4000000
+              },
+              "extra_material_refs": [
+                "3acc447e821a4238a4b5afe9683fb024",
+                "9A801212-5E40-4ced-A11F-7B223A7F7D67",
+                "1105D3E8-80B9-409e-B25A-53B4773214FD",
+                "1B412D84-F41D-4ab6-801E-0EDD818A870B",
+                "5F72E88F-DF56-4efc-8855-3520D9B10AD5",
+                "A1B543DD-EC7B-447d-A6AD-68722005E31E"
+              ]
+            },
+            {
+              "id": "6fa62d9c0466476089209002e40c9782",
+              "material_id": "fafd73e0a60d42858f78715ca2a3c36f",
+              "source_timerange": {
+                "start": 4000000,
+                "duration": 3700000
+              },
+              "target_timerange": {
+                "start": 4000000,
+                "duration": 3700000
+              },
+              "extra_material_refs": [
+                "6647303c37db45e79eb05860eb8f0f3d",
+                "1F214BC6-B721-4492-8925-AEF73C203F86",
+                "14E1ED05-40B6-4c2b-A521-48A62CB86D44",
+                "4FAD3BAD-8630-4ec8-9AFB-0D83B20F7A07",
+                "59241F33-57D1-4d33-8B88-871467FA009F",
+                "B42B865F-6904-473b-B738-20ADA66BD174"
+              ]
+            },
+            {
+              "id": "a088c19201dc4c3a8c6ec4134f782caa",
+              "material_id": "fafd73e0a60d42858f78715ca2a3c36f",
+              "source_timerange": {
+                "start": 7700000,
+                "duration": 2850000
+              },
+              "target_timerange": {
+                "start": 7700000,
+                "duration": 2850000
+              },
+              "extra_material_refs": [
+                "4b3c490293054eceb1426b092c76c2b0",
+                "6633BD87-338A-4093-87A8-0BDDE9F4355F",
+                "19DDE3D3-0C3B-4ec8-B599-B0076C688B61",
+                "4EEFD6C3-993A-4e3f-94A6-C3020E6AF87C",
+                "787FE10E-1164-481d-880D-D911261EAB23",
+                "02499D67-FF8E-48d1-9624-DAC7A7320B13"
+              ]
+            },
+            {
+              "id": "a81c5223825a4acc8b8a4c153281869e",
+              "material_id": "fafd73e0a60d42858f78715ca2a3c36f",
+              "source_timerange": {
+                "start": 10550000,
+                "duration": 2116666
+              },
+              "target_timerange": {
+                "start": 10550000,
+                "duration": 2116666
+              },
+              "extra_material_refs": [
+                "ea808bcca4524fd396bd5b91a8422d6d",
+                "3EDFE340-C7CC-4ce8-94E4-0386C70ECC7F",
+                "B9416CFA-5D52-4eb8-93A8-45D16180CD2F",
+                "160A490E-B4BC-4706-B21B-168C50C12D9C",
+                "B849958D-029A-4be9-8E7E-5CB516CF4F7F",
+                "E7752F06-2972-4af4-8264-6E3B58D06BB4"
+              ]
+            },
+            {
+              "id": "a1915a68becf4cd1a5f9b6ba45ef6984",
+              "material_id": "fafd73e0a60d42858f78715ca2a3c36f",
+              "source_timerange": {
+                "start": 12666666,
+                "duration": 1416667
+              },
+              "target_timerange": {
+                "start": 12666666,
+                "duration": 1416667
+              },
+              "extra_material_refs": [
+                "a769831074ed47199e16f159f1a395b2",
+                "4A872416-47F3-4219-AEE3-9E569812B85B",
+                "3E3795D6-B379-41eb-B174-1F44A304562D",
+                "35A555ED-A077-492e-99F3-725E92DA7A1E",
+                "58CBF328-362D-4e95-8350-D19C59AC4EB5",
+                "160FC1A0-B741-4446-AB08-33138E30335A"
+              ]
+            },
+            {
+              "id": "1deeefb15fab4682bcab7ca8be474535",
+              "material_id": "fafd73e0a60d42858f78715ca2a3c36f",
+              "source_timerange": {
+                "start": 14083333,
+                "duration": 2000000
+              },
+              "target_timerange": {
+                "start": 14083333,
+                "duration": 2000000
+              },
+              "extra_material_refs": [
+                "8e505a4bae474847b412959a49310aca",
+                "78B1F2F0-7EC4-4719-8FF1-CD70228F77C7",
+                "88D283EA-5C82-434f-9D25-6BB7101CB9E0",
+                "00160AFF-A9F9-4913-9C8B-C5025F20FC86",
+                "47853F68-0F68-4a0e-AE50-19B13244BFB2",
+                "61DA91F5-43BC-465d-A748-3F7FED239EDC"
+              ]
+            },
+            {
+              "id": "5a90c8cbc5a7486082db3a9cb8444385",
+              "material_id": "fafd73e0a60d42858f78715ca2a3c36f",
+              "source_timerange": {
+                "start": 16083333,
+                "duration": 1250000
+              },
+              "target_timerange": {
+                "start": 16083333,
+                "duration": 1250000
+              },
+              "extra_material_refs": [
+                "a35fa6e3d73f48a0a53ec6ad42e233ca",
+                "AA51F2A0-5299-441d-A974-20EB02EA5399",
+                "F2504139-C621-4f9a-9920-30810F024E80",
+                "EAD6DCC9-1DEB-4211-BF41-EA24F8D708C5",
+                "E5F107B7-4AD5-4b7b-BFE7-F2A56165796A",
+                "711AFAEE-F896-4980-96DD-C5296EA95E19"
+              ]
+            },
+            {
+              "id": "5b6179dbfdcd42da9fceb9aea61ed182",
+              "material_id": "fafd73e0a60d42858f78715ca2a3c36f",
+              "source_timerange": {
+                "start": 17333333,
+                "duration": 2083333
+              },
+              "target_timerange": {
+                "start": 17333333,
+                "duration": 2083333
+              },
+              "extra_material_refs": [
+                "6c23f7b717f84a4c9dd7043e44722ddc",
+                "BB3E7673-6926-47c2-AED6-F1775F9B69C5",
+                "A9711D03-39BD-4018-9E40-E86D538D2DEF",
+                "6BCD3C7F-7730-4ce2-A924-A1A9C0E5EA0F",
+                "5CB1C2B2-D3DE-4866-8D90-B22C9C043B9E",
+                "B82E9C4B-9009-4f01-AE7C-925C4FD339E4"
+              ]
+            },
+            {
+              "id": "4d45b12d0f074fd488237e3d500897a0",
+              "material_id": "fafd73e0a60d42858f78715ca2a3c36f",
+              "source_timerange": {
+                "start": 19416666,
+                "duration": 1633334
+              },
+              "target_timerange": {
+                "start": 19416666,
+                "duration": 1633334
+              },
+              "extra_material_refs": [
+                "d2e30abdc4014c7594237d302134c6df",
+                "8A5A3041-0A11-49df-9B76-41B85D073A33",
+                "C8ED7161-6EE9-4dfc-B161-14B62BA594A7",
+                "AA120094-6F32-4397-B8B2-AC6E08FCD611",
+                "09D46AF9-D4D3-4ab7-BF23-1EC68846A1CE",
+                "A96A62C0-F80F-48a8-A1ED-B800EC3BCBF8"
+              ]
+            },
+            {
+              "id": "09495f91c2344ba1b1f39d3fd30162d6",
+              "material_id": "fafd73e0a60d42858f78715ca2a3c36f",
+              "source_timerange": {
+                "start": 21050000,
+                "duration": 2033333
+              },
+              "target_timerange": {
+                "start": 21050000,
+                "duration": 2033333
+              },
+              "extra_material_refs": [
+                "4053006cb4b84862ab1389588ce19ba9",
+                "CF8E581D-E47B-46a3-8FA2-1DB686DC3C3D",
+                "9E6CD6DE-A9E0-4781-8A27-57EBAED7300A",
+                "CF040104-C2DE-49e2-AC76-31DAAAAA27B3",
+                "1BF8EC7D-AE24-404e-9B5C-5D8E4290D23A",
+                "F324D649-2095-4dcf-B75E-4D72264A9283"
+              ]
+            },
+            {
+              "id": "f8073797367d47e38b56d027a49b4007",
+              "material_id": "a47e7749ab784980b0ae1356b646e3c9",
+              "source_timerange": {
+                "duration": 3366667
+              },
+              "target_timerange": {
+                "start": 23083333,
+                "duration": 3366667
+              },
+              "extra_material_refs": [
+                "0378ab7be86a4931acaee9e2c4bf95d1",
+                "DF1DB46A-E7C7-4396-8A41-D3DDC0122382",
+                "A26B7F1F-70B6-427c-9BD7-3DAB5B6CDEAE",
+                "58ECFA2D-FE89-46b8-A9DB-A7D06DAA7221",
+                "4644928D-6F3F-4083-92B3-565EFB96EC06",
+                "9B7B7EF0-0267-48f3-B0FB-2117E7344340"
+              ]
+            },
+            {
+              "id": "3adbd90d43464590812faef6522a0837",
+              "material_id": "a47e7749ab784980b0ae1356b646e3c9",
+              "source_timerange": {
+                "start": 3383333,
+                "duration": 3333333
+              },
+              "target_timerange": {
+                "start": 26450000,
+                "duration": 3333333
+              },
+              "extra_material_refs": [
+                "baae80fd618747ec9d172fed6decf6e3",
+                "87B71932-D23E-47f5-B8A1-D0D3E8253C39",
+                "9AC007A1-7B23-496b-BD9D-483CE8D06A78",
+                "E7F74F86-9447-4a76-B256-6EFAA3851C5F",
+                "7871D085-091B-496f-A3AF-08347BD79104",
+                "7A04D119-BA92-4cf3-AD56-27B2F134D7C3"
+              ]
+            },
+            {
+              "id": "b76abd59d2c14c209e01c90deff9dff9",
+              "material_id": "a47e7749ab784980b0ae1356b646e3c9",
+              "source_timerange": {
+                "start": 6716666,
+                "duration": 3500000
+              },
+              "target_timerange": {
+                "start": 29783333,
+                "duration": 3500000
+              },
+              "extra_material_refs": [
+                "1a6359a5daa84bf7bcdf65bf95d54987",
+                "4D50DE5C-063F-45e0-BF22-A0202EE52AE3",
+                "D2BF1549-4A7C-43ec-9D57-74FCCEAAD9C0",
+                "6F78C156-2C4A-4dbb-B1BA-9271C74E56B8",
+                "16AD256B-66A5-46a5-9867-69024A3039D8",
+                "B7B84E10-34F5-4375-A3D9-8AA60BC6CC6A"
+              ]
+            },
+            {
+              "id": "73ef559ed3bf4e588c8adb403f034816",
+              "material_id": "a47e7749ab784980b0ae1356b646e3c9",
+              "source_timerange": {
+                "start": 10216666,
+                "duration": 2533334
+              },
+              "target_timerange": {
+                "start": 33283333,
+                "duration": 2533333
+              },
+              "extra_material_refs": [
+                "cf79a15285f64e37a1c42dfd9ead7e17",
+                "63120F5E-3B88-4762-8E46-15119AE155B9",
+                "A75731DA-4812-4f46-B364-1B8D3E175B61",
+                "737A6C27-0C09-454d-983A-9390719FADC1",
+                "A52B1FD7-715E-4c3b-B1E2-CABE3D8E5D54",
+                "E55212B5-02EC-4215-9513-B066CE8E6EB1"
+              ]
+            },
+            {
+              "id": "24890cea9c314461b64fa829034d5aa2",
+              "material_id": "a47e7749ab784980b0ae1356b646e3c9",
+              "source_timerange": {
+                "start": 12750000,
+                "duration": 2250000
+              },
+              "target_timerange": {
+                "start": 35816666,
+                "duration": 2250000
+              },
+              "extra_material_refs": [
+                "49dccd01080e4fdd858372b4497fcb53",
+                "0E7420AF-556E-4f10-BE7D-B97812EC5522",
+                "90808083-AE59-468e-A09E-290BBBD6ADA0",
+                "28368DE1-9C88-4ed2-9626-A4CC4886080F",
+                "330D8E6E-3148-4338-BDB2-DB3B8F40DE20",
+                "44B9AE66-1758-4c04-91EF-66213C431C68"
+              ]
+            },
+            {
+              "id": "53090ea1db7946239f6cda0899b1c790",
+              "material_id": "a47e7749ab784980b0ae1356b646e3c9",
+              "source_timerange": {
+                "start": 15000000,
+                "duration": 2383333
+              },
+              "target_timerange": {
+                "start": 38066666,
+                "duration": 2383334
+              },
+              "extra_material_refs": [
+                "dac2a67bab184a03a8a57118f6479cb7",
+                "79E3950D-6761-4c48-B57E-E5233466F168",
+                "D1C45F01-3624-4ce8-BC39-12479CF23E46",
+                "390B082A-1C7E-43d7-8A2F-8A7994A96F67",
+                "AB617634-16F9-4aff-84BC-09887F1CFB2B",
+                "F1B0D6EB-2638-446c-88EE-8550655D29A1"
+              ]
+            },
+            {
+              "id": "b712bf82dcb7471aa231ce0947136ca8",
+              "material_id": "a47e7749ab784980b0ae1356b646e3c9",
+              "source_timerange": {
+                "start": 17383333,
+                "duration": 1833333
+              },
+              "target_timerange": {
+                "start": 40450000,
+                "duration": 1833333
+              },
+              "extra_material_refs": [
+                "49425a2eb5f046189a93bf8a68afcb9b",
+                "9B03FD60-39D8-4e6f-9721-9900EF4EDE57",
+                "7ED987DE-947B-4cbb-83ED-041BF161309E",
+                "D9E7B60E-FA49-45e5-99DC-E863EA48E9A0",
+                "38D979C5-DD39-4242-AB54-C6662029EAA6",
+                "EA77688D-DDB8-44f6-9CD2-D1B881CB46E2"
+              ]
+            },
+            {
+              "id": "4548799cbc05473a8952bf205a793296",
+              "material_id": "a47e7749ab784980b0ae1356b646e3c9",
+              "source_timerange": {
+                "start": 19216666,
+                "duration": 1850000
+              },
+              "target_timerange": {
+                "start": 42283333,
+                "duration": 1850000
+              },
+              "extra_material_refs": [
+                "96410cf82b944d92905a41ab997ef4a0",
+                "2231A76B-B031-40e8-8935-2CA1F0325C22",
+                "8F86635F-1EBB-4f24-8D53-86A7E8601CA6",
+                "006A1079-0C99-4e23-B95F-48B457C869C6",
+                "2C80CE6B-CD6D-41eb-8412-3766EC095008",
+                "DC57BE74-446B-4dca-BCAD-F40A41E993AA"
+              ]
+            },
+            {
+              "id": "041f1a676f97403aa37ee3dc7ccc3dbd",
+              "material_id": "8319dd18c0a74b8a83401f59aa775bd7",
+              "source_timerange": {
+                "duration": 2833333
+              },
+              "target_timerange": {
+                "start": 44133333,
+                "duration": 2833333
+              },
+              "extra_material_refs": [
+                "4133881b6fc44922adfeafe60f4e7233",
+                "2FD5786B-9BA6-4f93-9E8D-FB33380039EC",
+                "E56D86B0-DC9B-4939-AF28-EEE50C6C0EBA",
+                "BAF23051-AE7E-4be2-9C77-5A8E0EEBBFD5",
+                "B39F0F44-945F-415c-A542-A0E0E5D2BAC2",
+                "760F6E6A-D469-4d7e-BEFC-7350128A1046"
+              ]
+            },
+            {
+              "id": "581c4cdbecae42b5ba1ffebe003582d1",
+              "material_id": "8319dd18c0a74b8a83401f59aa775bd7",
+              "source_timerange": {
+                "start": 2850000,
+                "duration": 1866666
+              },
+              "target_timerange": {
+                "start": 46966666,
+                "duration": 1866667
+              },
+              "extra_material_refs": [
+                "c84c48ca5195407388cbb1d27de7a018",
+                "00228BA4-ABA0-469a-86B3-6056FD4F093B",
+                "E09830C1-9419-4dae-AD6C-462B3BF3805D",
+                "981F61F8-4862-4629-8DA2-6EF9218D663E",
+                "A7C15F84-6AB3-436b-A6DF-BFE29A9A8960",
+                "8CD522DB-6E09-4e18-A17F-EEE204FBD30B"
+              ]
+            },
+            {
+              "id": "20f3658debcc45bcabb24a4c36ef7223",
+              "material_id": "8319dd18c0a74b8a83401f59aa775bd7",
+              "source_timerange": {
+                "start": 4716666,
+                "duration": 2133334
+              },
+              "target_timerange": {
+                "start": 48833333,
+                "duration": 2133333
+              },
+              "extra_material_refs": [
+                "f01518dce37a4e6e957a90ed0052e21a",
+                "EBE6FDAD-9BC3-4880-8A6C-7466FB4FF0CD",
+                "C7420FF3-D2FF-4f92-AD83-97B693C23593",
+                "D9A164D2-B359-418e-B2F2-92F40D2679E9",
+                "D124C98F-DEBC-42e1-A88D-FA7C4A43FAB5",
+                "1F3D059E-CEE6-483c-8D22-0A8B0C18B6B5"
+              ]
+            },
+            {
+              "id": "06c0de3529844dff9cd024880cba526e",
+              "material_id": "8319dd18c0a74b8a83401f59aa775bd7",
+              "source_timerange": {
+                "start": 6850000,
+                "duration": 2283333
+              },
+              "target_timerange": {
+                "start": 50966666,
+                "duration": 2283334
+              },
+              "extra_material_refs": [
+                "8b93ad0b9d8441efa24b0b0eb52ce604",
+                "6151F8A9-2499-4c93-AAEC-04972920E554",
+                "55E5620D-56EB-4223-A414-C8F80F82505E",
+                "42BB291F-2B4B-470f-BD1E-B7EACFC22580",
+                "03DF78DC-3F23-4344-BADD-74091B3CA60F",
+                "65A11C85-BA96-4eb5-94CD-9BD0E90CF595"
+              ]
+            },
+            {
+              "id": "cb99dd034b5444bea1bd0597b07b81a6",
+              "material_id": "8319dd18c0a74b8a83401f59aa775bd7",
+              "source_timerange": {
+                "start": 9133333,
+                "duration": 1716667
+              },
+              "target_timerange": {
+                "start": 53250000,
+                "duration": 1716666
+              },
+              "extra_material_refs": [
+                "964e32441bb040c69b0c73d3a300c471",
+                "AB3C69E5-C98B-40cd-AEE5-7228FADF5C02",
+                "8E36D129-38D4-4f88-916E-A83A2D9B9D15",
+                "E52A1BAB-B9A7-4e9e-AB7D-35C3A72D5DB0",
+                "1E4AC33A-D606-4dd6-8E9F-FA679CFB0B5D",
+                "A3ECBDAD-92DB-4065-AAB6-B76754BFC3C9"
+              ]
+            },
+            {
+              "id": "c305c3a5b4404117bf5f793abea00a90",
+              "material_id": "8319dd18c0a74b8a83401f59aa775bd7",
+              "source_timerange": {
+                "start": 10850000,
+                "duration": 2200000
+              },
+              "target_timerange": {
+                "start": 54966666,
+                "duration": 2200000
+              },
+              "extra_material_refs": [
+                "81d149776c89476483f641b35b14a571",
+                "D8BE2123-B410-4ab0-86DD-A9BA144889EC",
+                "A34F13E1-20E2-4a31-BBF5-90343F35DA30",
+                "89368652-ED6B-4d9b-8D04-1DD98FCEF006",
+                "2D66F8B7-CBA5-4016-A6D6-DF901F7BEE47",
+                "B7C7D7B4-AB37-4365-8E73-3B4200BA98B3"
+              ]
+            },
+            {
+              "id": "ad4ad6f98b224740afc08430b514848d",
+              "material_id": "8319dd18c0a74b8a83401f59aa775bd7",
+              "source_timerange": {
+                "start": 13050000,
+                "duration": 2050000
+              },
+              "target_timerange": {
+                "start": 57166666,
+                "duration": 2050000
+              },
+              "extra_material_refs": [
+                "07ccfe83c93c488280526d5b571b0c2c",
+                "6F7C1F94-5FB6-40eb-897E-F1441EC30CC6",
+                "EF57D116-56D5-4cc9-AD94-6D696DF80F7D",
+                "3BCD0745-256A-49bd-804C-C8898C45D63B",
+                "C6698A0C-848C-45dc-8200-23377F7A8898",
+                "254B6B1B-9A1C-43e2-9BD7-1A12551501A9"
+              ]
+            },
+            {
+              "id": "0ac896f7f2304565941d853ca1e1c6e7",
+              "material_id": "8319dd18c0a74b8a83401f59aa775bd7",
+              "source_timerange": {
+                "start": 15100000,
+                "duration": 2966667
+              },
+              "target_timerange": {
+                "start": 59216666,
+                "duration": 2966667
+              },
+              "extra_material_refs": [
+                "97fc77628020428bbb8f1d56c2c00d4e",
+                "470C97BB-5DFD-4a2f-ADC4-AE3375C3DA0E",
+                "09D20F34-8407-454f-85C3-335DA17CBE22",
+                "41EFB990-ADC2-49c8-B1BD-D907BB3D62B5",
+                "5B215A3A-73D7-42ed-B007-FAB7CD4E0ED5",
+                "91EAFBD0-253D-4b51-9ADF-06B3D5CB98CA"
+              ]
+            },
+            {
+              "id": "d998d13b2157474987b0c45f8df34201",
+              "material_id": "c63459ad18ad487aa99201007f620858",
+              "source_timerange": {
+                "duration": 4866667
+              },
+              "target_timerange": {
+                "start": 62183333,
+                "duration": 4866667
+              },
+              "extra_material_refs": [
+                "f66650dd966d437388f731e5385e4fab",
+                "44E9C92D-EB33-4602-A76F-73C2784217F3",
+                "929EAE74-8592-4270-806D-3649BF6CF09F",
+                "A75E345E-60A6-4b10-B644-126D4F94F0B1",
+                "8EED143F-0BBD-458a-8D4D-FC2860EB7656",
+                "1E253308-8605-453f-8E93-1DCD0A27D1EE"
+              ]
+            },
+            {
+              "id": "a81935cc99554c28ba7d6e38b52dede0",
+              "material_id": "c63459ad18ad487aa99201007f620858",
+              "source_timerange": {
+                "start": 4883333,
+                "duration": 2800000
+              },
+              "target_timerange": {
+                "start": 67050000,
+                "duration": 2800000
+              },
+              "extra_material_refs": [
+                "aff1929d342a4569a3698a463e7dadd2",
+                "8F921534-13DB-4643-A942-8A3E5EBB0D81",
+                "A7FE7CC0-B21A-4e3e-AE3C-5F06B5643D30",
+                "919DCB0B-1D84-465d-BC2F-BC714756F4F2",
+                "3A0AF41F-A6A6-4531-B78A-BE61DC1FF944",
+                "316B63F3-AFCB-4e08-93A3-B476FD07D1CC"
+              ]
+            },
+            {
+              "id": "df12e63b12ee423ba17a62631b4609b8",
+              "material_id": "c63459ad18ad487aa99201007f620858",
+              "source_timerange": {
+                "start": 7683333,
+                "duration": 2116667
+              },
+              "target_timerange": {
+                "start": 69850000,
+                "duration": 2116666
+              },
+              "extra_material_refs": [
+                "9aaa66c54014469489b8b4759a664558",
+                "99DE286F-82C3-4bb6-84CD-601620DDCCC2",
+                "9D7748EF-F494-4a42-AA95-FB70BD6391FB",
+                "F89B7CD0-AB88-46b9-847A-0B245DB24473",
+                "8867D12F-CC6A-4aae-BCCD-58EF6B9314F3",
+                "13FFAA1F-0439-48af-8244-36D45FB1C5CA"
+              ]
+            },
+            {
+              "id": "c1e063740a4e4b34a47bbedbe221c6ad",
+              "material_id": "c63459ad18ad487aa99201007f620858",
+              "source_timerange": {
+                "start": 9800000,
+                "duration": 2550000
+              },
+              "target_timerange": {
+                "start": 71966666,
+                "duration": 2550000
+              },
+              "extra_material_refs": [
+                "f19824a75be9452680da7aa4f658c939",
+                "2C441C95-3187-4ec6-9366-7E46B04899A6",
+                "7D0324F6-2C0E-40e4-894A-AB619BEA6B73",
+                "63D06250-9CA2-4653-8692-A767BB599A16",
+                "786D1E8A-8C7C-4650-9AF0-13192D30F211",
+                "A831994B-BCF0-4001-9273-7529678D8E8D"
+              ]
+            },
+            {
+              "id": "235bcd13e66e41be82718801bb6a172c",
+              "material_id": "c63459ad18ad487aa99201007f620858",
+              "source_timerange": {
+                "start": 12350000,
+                "duration": 2416666
+              },
+              "target_timerange": {
+                "start": 74516666,
+                "duration": 2416667
+              },
+              "extra_material_refs": [
+                "ee33cab1fabe49c3bda02cb1286f6f04",
+                "9C7247BC-69E5-470e-A119-E38C5C3F863D",
+                "F2588797-2A8B-45d1-9FEC-1F8BEB7DC1B2",
+                "E89E7462-CC80-47a2-89BB-21FACF234FD5",
+                "490F7645-70B3-4a36-B37E-ADA82855D97D",
+                "89857564-E30A-4c28-9D61-384C8A9D978B"
+              ]
+            },
+            {
+              "id": "a2efa3438a614cc7b359e4b65b8d09d4",
+              "material_id": "c63459ad18ad487aa99201007f620858",
+              "source_timerange": {
+                "start": 14766666,
+                "duration": 2616667
+              },
+              "target_timerange": {
+                "start": 76933333,
+                "duration": 2616667
+              },
+              "extra_material_refs": [
+                "1e3cb26da5b34ed6b3eaee8981fd81b8",
+                "356297EE-D86E-48a6-9A35-131F5C41746E",
+                "7B6B7220-DF37-4c5f-AF7E-46F9BF3572FF",
+                "81F62453-6730-44b3-B850-F661FCE7A9E9",
+                "61E6AFC3-334B-4d15-A7AB-52B3101F04D0",
+                "047EB8E9-EDFC-40b0-9696-C3785784DCFF"
+              ]
+            },
+            {
+              "id": "798ce8ec1a8c4275959c54776d3bce6a",
+              "material_id": "c63459ad18ad487aa99201007f620858",
+              "source_timerange": {
+                "start": 17383333,
+                "duration": 2700000
+              },
+              "target_timerange": {
+                "start": 79550000,
+                "duration": 2700000
+              },
+              "extra_material_refs": [
+                "4f0756b1132441f989aa9a9d1a15aed6",
+                "76F8E708-74B8-484e-AA8B-B4F3F73AFA84",
+                "115DC306-ACF0-4f60-8579-68027C594F35",
+                "8BDE42F0-73B7-48c9-85D8-95C8172CB393",
+                "36920C37-6D3B-4806-9589-C92EF01FF102",
+                "A8451C57-A3C5-4b42-9349-94F08CEA7542"
+              ]
+            },
+            {
+              "id": "5d1ab2603cd74dcd9e7ce8770376e184",
+              "material_id": "2b1932d92a91490b884c5e30c3c0dffa",
+              "source_timerange": {
+                "duration": 2650000
+              },
+              "target_timerange": {
+                "start": 82250000,
+                "duration": 2650000
+              },
+              "extra_material_refs": [
+                "3e1a3020291c4b239a0d84dcfc1d3363",
+                "4539E134-DB21-490d-A031-A5114643A159",
+                "DD25BC0E-CF6C-4507-9B93-190110510524",
+                "D4CA7D7A-84C1-44a6-8025-5ABECDF49D14",
+                "ED5673F8-FAD9-40ba-B992-BC44FC5FDBCA",
+                "9812CAC8-7A27-41fb-845F-2C38404C645A"
+              ]
+            },
+            {
+              "id": "fb20ec4164f5442489ef768ef76a5273",
+              "material_id": "2b1932d92a91490b884c5e30c3c0dffa",
+              "source_timerange": {
+                "start": 2666666,
+                "duration": 2550000
+              },
+              "target_timerange": {
+                "start": 84900000,
+                "duration": 2550000
+              },
+              "extra_material_refs": [
+                "aa2f34377ca64282810be65d86088d02",
+                "F8D011CB-705F-4d11-8172-C8B2879928F0",
+                "2C28446B-0CAD-4077-8E2C-D33002F3AB78",
+                "10D8AC99-86C7-4c7e-94E5-B84AF0BA6053",
+                "34409FC4-A2E4-42a4-AB21-A45F4D3C180A",
+                "94988114-2BF8-430a-AE93-DE96072A3DB5"
+              ]
+            },
+            {
+              "id": "b40eeb784a004d78b1956fc27d471b77",
+              "material_id": "2b1932d92a91490b884c5e30c3c0dffa",
+              "source_timerange": {
+                "start": 5216666,
+                "duration": 2450000
+              },
+              "target_timerange": {
+                "start": 87450000,
+                "duration": 2450000
+              },
+              "extra_material_refs": [
+                "b93657acce95445e85a073d5ed675a12",
+                "43DCE4EF-067C-42b2-B07B-43C861D371A5",
+                "30FBFE4A-2CFB-462e-BC52-102157F791E9",
+                "58540E61-634E-463d-A0C7-21E56002441B",
+                "671BCD0B-5747-49f4-A568-A35FCCE72D6D",
+                "8583C66D-21C2-4bda-AB36-0ED2E7F52703"
+              ]
+            },
+            {
+              "id": "4fb51588f36242fa8af0e3be481a56ac",
+              "material_id": "2b1932d92a91490b884c5e30c3c0dffa",
+              "source_timerange": {
+                "start": 7666666,
+                "duration": 2300000
+              },
+              "target_timerange": {
+                "start": 89900000,
+                "duration": 2300000
+              },
+              "extra_material_refs": [
+                "5f284be53fe94f60ac9a8d819882515e",
+                "67BB2989-C74C-4352-A2CD-7BE7442827AC",
+                "892F0ED9-4F1E-49fe-A2D6-502CDD3F58D2",
+                "874CF390-854D-4788-B146-FEDED944F33D",
+                "E467B8B7-2F19-4182-855E-41CD7EDF6EBC",
+                "0DCD205D-0F35-4cb2-884B-C5F5BF9A42BD"
+              ]
+            },
+            {
+              "id": "4327f50abcf74626bf022b48429ab780",
+              "material_id": "2b1932d92a91490b884c5e30c3c0dffa",
+              "source_timerange": {
+                "start": 9966666,
+                "duration": 1583334
+              },
+              "target_timerange": {
+                "start": 92200000,
+                "duration": 1583333
+              },
+              "extra_material_refs": [
+                "fd59c4680b8144ab87deb5074d807d55",
+                "DF90F345-DB69-416e-AEF7-076D397BFF26",
+                "5C8F1728-9A04-46e8-B243-4053E49710B4",
+                "59B30302-ABC4-449d-809A-24F19725F471",
+                "D1F29615-0D64-4616-8A33-800C9B2D19F1",
+                "4389C225-9CBA-4c50-A314-1A3DC490F63C"
+              ]
+            },
+            {
+              "id": "06ae9b5910c54f27b61d4a385cd40ae5",
+              "material_id": "2b1932d92a91490b884c5e30c3c0dffa",
+              "source_timerange": {
+                "start": 11550000,
+                "duration": 3533333
+              },
+              "target_timerange": {
+                "start": 93783333,
+                "duration": 3533333
+              },
+              "extra_material_refs": [
+                "e93a71c153e146ac97424f17001a5fc7",
+                "23388BFA-7E25-4da2-922F-CC90D513927A",
+                "23592A75-080B-47bd-8825-49CFC8AED247",
+                "2A8F377C-C545-4419-BD99-5AB1C80A6ADA",
+                "06CDDF58-A3C9-4ef6-9ECB-8E10CD5CC7CC",
+                "526C47A9-E91E-49eb-913A-1BDAC024C4DB"
+              ]
+            },
+            {
+              "id": "9d0266ab1cfb421b9e2970febf78ce38",
+              "material_id": "2b1932d92a91490b884c5e30c3c0dffa",
+              "source_timerange": {
+                "start": 15083333,
+                "duration": 2666667
+              },
+              "target_timerange": {
+                "start": 97316666,
+                "duration": 2666667
+              },
+              "extra_material_refs": [
+                "1212d446349b4d00b25bdfa126c9d34f",
+                "76C92142-415C-42fc-A40D-1150410F0457",
+                "4C457C77-DBB3-4ff5-AB55-DC7D6C770FA2",
+                "F3FD814C-4111-4a42-8771-4489C7FD3607",
+                "2D910F87-31AA-4829-9A92-4B9468E3BA37",
+                "8278CB92-EF2E-48ac-B0D4-9EB5FC5D65DB"
+              ]
+            },
+            {
+              "id": "df68eed5d8ef4aa7919c90e066128f7e",
+              "material_id": "2b1932d92a91490b884c5e30c3c0dffa",
+              "source_timerange": {
+                "start": 17750000,
+                "duration": 2883333
+              },
+              "target_timerange": {
+                "start": 99983333,
+                "duration": 2883333
+              },
+              "extra_material_refs": [
+                "a01f19bebc8b461bba181c2c0403b2dd",
+                "ADF97210-0C9F-4f42-B472-02413081F55C",
+                "C1864615-C8FF-40b4-89BE-81FEAD484E87",
+                "8B6C4F76-07F9-44c0-A985-A203FD17F90A",
+                "2317C5F7-1C0A-44bd-8FB4-CFFB06ACE659",
+                "CC8C3F2E-9F4C-4a01-984B-62DF992A3C9A"
+              ]
+            },
+            {
+              "id": "6216d9415d8b405f997e0e633abb6a32",
+              "material_id": "2b1932d92a91490b884c5e30c3c0dffa",
+              "source_timerange": {
+                "start": 20633333,
+                "duration": 4366667
+              },
+              "target_timerange": {
+                "start": 102866666,
+                "duration": 4366667
+              },
+              "extra_material_refs": [
+                "4f86f0dc03d14d11905cefd96999bf19",
+                "4AC79ED0-8066-485e-9E82-2872523EA3DF",
+                "A6190C6D-1443-4353-8354-6F2043345EFD",
+                "C6924EF1-CA04-416d-A0E1-3F462C22084A",
+                "B3575A83-16C1-48f4-868C-B4563BB7128D",
+                "119930B4-F3BD-4900-9772-02563DEA8952"
+              ]
+            },
+            {
+              "id": "a88e70e21fe649b39cd079a2420414e4",
+              "material_id": "2b1932d92a91490b884c5e30c3c0dffa",
+              "source_timerange": {
+                "start": 25000000,
+                "duration": 3083333
+              },
+              "target_timerange": {
+                "start": 107233333,
+                "duration": 3083333
+              },
+              "extra_material_refs": [
+                "92b2fd2b7e38486ca16a96868cc8e651",
+                "C6391714-1C4F-4ac9-B573-B06E3AAD02A2",
+                "9895CED8-7CFC-4670-900C-86B0318CC57E",
+                "D89F506B-D516-4ac7-A7DE-9F2E2F98C193",
+                "2F6B66D5-9804-46df-AD6F-5FE343742B15",
+                "E39B9158-80D6-40b4-A494-710354078D2D"
+              ]
+            },
+            {
+              "id": "9970714bec6447c5a5f30e4c3eeaa3b3",
+              "material_id": "80063bcca0ee42a58b2b977c5c14b30e",
+              "source_timerange": {
+                "duration": 3566667
+              },
+              "target_timerange": {
+                "start": 110316666,
+                "duration": 3566667
+              },
+              "extra_material_refs": [
+                "e28e81d854e0440c91f2ed86d44c6866",
+                "A1619081-216A-4dbc-91C3-9728640A8B74",
+                "E2C32CE9-6CC4-436f-A2C1-38B2C67CE25F",
+                "B1EE0EB0-45BF-4293-A0BC-56BAD6DDF270",
+                "E1E98A42-8A3D-42e4-9DA8-CCB012B0F08F",
+                "AA56DE38-CA75-4273-87DA-7544F889E2C7"
+              ]
+            },
+            {
+              "id": "8feb1027b539470f87e1c518eab8f4b0",
+              "material_id": "80063bcca0ee42a58b2b977c5c14b30e",
+              "source_timerange": {
+                "start": 3583333,
+                "duration": 3083333
+              },
+              "target_timerange": {
+                "start": 113883333,
+                "duration": 3083333
+              },
+              "extra_material_refs": [
+                "dca56062061f42668cbcae9d3a876d5c",
+                "9F71CF6B-7EE8-4568-B400-D1B452D3266B",
+                "5B5CEDA8-E581-447d-BE88-EF7D271F474A",
+                "676EE72C-189C-46e8-ACB9-48C850F6D283",
+                "028463C5-DEAD-45ad-9841-000378258945",
+                "7E2E47F7-CBC9-4447-ADE3-C8E3C1BEE1EB"
+              ]
+            },
+            {
+              "id": "e0e87259aaae4200b1578852f7eaefa8",
+              "material_id": "80063bcca0ee42a58b2b977c5c14b30e",
+              "source_timerange": {
+                "start": 6666666,
+                "duration": 2250000
+              },
+              "target_timerange": {
+                "start": 116966666,
+                "duration": 2250000
+              },
+              "extra_material_refs": [
+                "b2b1dc4ca388492bbf08409f6107ac86",
+                "73BC3464-662B-4e81-B37B-9517354B2F75",
+                "BC09691D-EACC-4aa1-9FC4-57B9B3832DE4",
+                "8B4CEE29-A73D-4041-838B-D9641A0972AE",
+                "41246017-068F-491e-AA63-0F3B57E5701D",
+                "68CD5643-E347-408d-BCE6-38CA8E12E671"
+              ]
+            },
+            {
+              "id": "8783ad81e7e14281b3cdd9bb71819a2c",
+              "material_id": "80063bcca0ee42a58b2b977c5c14b30e",
+              "source_timerange": {
+                "start": 8916666,
+                "duration": 4383334
+              },
+              "target_timerange": {
+                "start": 119216666,
+                "duration": 4383334
+              },
+              "extra_material_refs": [
+                "a1b7b27ea93b468e9acdf69f8476db8d",
+                "5F4710DA-5EE1-4dce-8DE5-BA7CA3F5E9BD",
+                "07385011-E9DE-4cd0-9ECC-E0B2E130DC15",
+                "A3168CDD-AFE2-4931-A4E8-CFF8E2F48DBF",
+                "908DE781-B103-4242-857F-CEEBBF05C40A",
+                "3CBB78D0-7366-4d23-99A1-CBA0B8A4E08F"
+              ]
+            },
+            {
+              "id": "093b5dfcbab641b7bd0395fd80bca974",
+              "material_id": "80063bcca0ee42a58b2b977c5c14b30e",
+              "source_timerange": {
+                "start": 13300000,
+                "duration": 2250000
+              },
+              "target_timerange": {
+                "start": 123600000,
+                "duration": 2250000
+              },
+              "extra_material_refs": [
+                "c33bc57a24704f61a1e86b563273fde1",
+                "1E33F9AB-EF74-4c8b-9BF9-9743E24B9125",
+                "842C7178-A33C-4c15-98D6-278B4158DFD9",
+                "B2D4D4C5-FE41-4270-9284-27BB1AE14ECB",
+                "64DB8ED1-F412-4577-9637-25A2156200E9",
+                "E2EA0EB8-875A-45cd-95D3-0D4B8C669FC1"
+              ]
+            },
+            {
+              "id": "e5428ddc92904aeda201307d64256d05",
+              "material_id": "80063bcca0ee42a58b2b977c5c14b30e",
+              "source_timerange": {
+                "start": 15550000,
+                "duration": 1500000
+              },
+              "target_timerange": {
+                "start": 125850000,
+                "duration": 1500000
+              },
+              "extra_material_refs": [
+                "bf587ccd9a034320af4263ed80e2db38",
+                "E379903B-26C5-4cec-97C5-EAAA7AF46D2A",
+                "84CAED9E-5E9C-4daa-928D-E5AD3970BAEA",
+                "F0257E67-4D93-464c-96B2-BE5DEE53FDC3",
+                "5AC1E117-AD0F-403f-AA51-61F3DD89FD08",
+                "D74BFD0A-749A-490d-BE39-2ED54D142520"
+              ]
+            },
+            {
+              "id": "0436b66b6a9a463fb43ed4a6a3438f0d",
+              "material_id": "80063bcca0ee42a58b2b977c5c14b30e",
+              "source_timerange": {
+                "start": 17050000,
+                "duration": 1616666
+              },
+              "target_timerange": {
+                "start": 127350000,
+                "duration": 1616666
+              },
+              "extra_material_refs": [
+                "3b880a726be54a2a8cb6cd3c408938ac",
+                "AE0444C9-959B-4073-BDA7-6673BB6230E5",
+                "1BF6AE59-86F9-4c4e-AC60-94643A28508C",
+                "F660324D-6355-4ebc-B66C-B9AC5CA25453",
+                "488BCA54-4B73-49ba-AB2A-BB9E8DDFCC1B",
+                "68F18F20-EF65-41cb-95B4-7DF6AE6209C5"
+              ]
+            },
+            {
+              "id": "5926797bccc64902a13e63eb9683a3db",
+              "material_id": "80063bcca0ee42a58b2b977c5c14b30e",
+              "source_timerange": {
+                "start": 18666666,
+                "duration": 2400000
+              },
+              "target_timerange": {
+                "start": 128966666,
+                "duration": 2400000
+              },
+              "extra_material_refs": [
+                "1278f5db56a8481c899b936b24ad3da7",
+                "A8DE1D47-164D-42db-8320-D15F2DE6BF1B",
+                "D2866248-F594-4b43-AE15-0FB068A4421B",
+                "D15FCAB7-3986-466c-92A0-BDF5DA6801C9",
+                "7A2BE831-7BDE-4e0d-8C5B-6ACDCB73D245",
+                "04070C44-338A-4f56-83E4-B0A8A6A256DE"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

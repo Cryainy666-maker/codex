@@ -1,0 +1,23 @@
+{
+  "new_snapshot_sha256": "fb0ead288373be5c5a0951bd4e0a8648a0f661aa1e118d08b861be6d80348032",
+  "current_files_sha256": {
+    "manifest.json": "0f2982b4a24979903b4b200361e738c753e51aed29afa98485bcee0b17e56f55",
+    "SKILL.md": "5bc28bd4bca322746eb81c6a1712133adb04761e253c9fb40c616ddf3e71f37c",
+    "agents/openai.yaml": "48d6961d68b36a1cf51f1456667cb4ebceec6ec8fc2db5c805c83a5d360fbb8b",
+    "references/native-write.md": "cda219db669719982ca8344e2c8943144f9468cf7a18c47f419a3b974f8dc803",
+    "references/picture-handoff-validation-20261021.md": "89511b8d2fd3ee0a2e12d0ca01a07371e9c379c61032d5e3f65ab13752d728be",
+    "references/sound-handoff.md": "735079a90546012aef97f6c5aaa5c4db59af0283dd26fb1bf2589d482e259a6c",
+    "references/two-line-profile.example.json": "c4dfdbf5971a16041aa3615772e7e3d1a88a8e1c2d1a7a556652e3434dbefad9",
+    "references/usage.md": "75c6eb245192466eebff0c1658ec8279de0df5930e22014c21448e11789f46a3",
+    "scripts/captions.py": "b200747425e38ee894647832d783fe92e39f627cf32057cc94d2f47ed059b8c4",
+    "scripts/edl.py": "696f4651daaa0ef267724e7896b671852fadf6e2631d7a83fbe531c33bf48771",
+    "scripts/native_captions.py": "5fa2a13794367d2cf64885aa94486a905ba552cd69400f984bc99aad60f39805",
+    "scripts/picture_contract.py": "590523b12b3044d37a1fe82c21bedca4e9c1aebcc70e51c23c6e0feb8ae0e8e7",
+    "scripts/preflight.py": "b48e524823e10dcd77c6b2d355828c9da0a6cdd15a100ca22dd95799d6739649",
+    "scripts/sound_handoff.py": "2bdc8a43e175926678f2c2ab7cbf79963606d16ec22a797ce3995d31d62a2ac0",
+    "scripts/transaction.py": "575d265b7a47c4749583aaac8bad11d54d6465a697e0375e23e72f4f23b6895f",
+    "tests/picture-handoff-before.json": "dbf2fcbe4de3c6167c9d4c277b6ad4c33f0c32e57c6adb1724f930bd7624e2d5",
+    "tests/picture-handoff-validation.json": "e855d6d5745a9a03dad2fe77eaa75be0622c275e3c28a345b44d49a673e45d02",
+    "tests/test_sound_handoff.py": "10074929d89c359443c3bdcebb4803dfe10bedaab1aacbe06e7b493d060c1708"
+  }
+}

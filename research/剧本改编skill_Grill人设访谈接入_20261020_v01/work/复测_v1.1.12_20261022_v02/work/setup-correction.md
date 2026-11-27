@@ -1,0 +1,1 @@
+初次prepare真实报READ_RECEIPT_REQUIRED_FOR_CURRENT_RULE_PLAN，尚未执行测试或修改源。已实际读取R21并写入读取回执，补绑定后重新登记。原BLOCKED日志保留；这是本轮治理登记遗漏，不是技能业务漏洞，不往技能加规则。

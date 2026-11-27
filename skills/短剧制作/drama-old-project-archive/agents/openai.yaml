@@ -1,0 +1,5 @@
+interface:
+  display_name: "短剧归档与精简"
+  short_description: "只留主配角定稿图、人物音色和提示词 HTML，人设和音色同步入库，其余移到待删除区"
+  default_prompt: "使用 $drama-old-project-archive 精简我指定的短剧，只留主角和主要配角定稿图、人物音色和最新提示词 HTML，人设和音色同步分类入库，其余移到待删除区。"
+

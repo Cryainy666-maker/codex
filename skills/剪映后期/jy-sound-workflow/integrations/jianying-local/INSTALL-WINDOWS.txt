@@ -1,0 +1,18 @@
+剪映操作 0.3.1 集成版（Windows）
+
+本目录位于现行剪辑技能包的 integrations/jianying-local。先按包根目录的 先读我.md 和 README-集成说明.md 配置当前 11.7 粗剪流程，再按下面步骤启用字幕与草稿文件操作插件。
+
+1. 将整个剪辑技能包解压到新目录。不要把插件目录单独复制到旧的 F: 路径。
+2. 安装并登录 ChatGPT/Codex 桌面端，安装 Python 3.10+ 和剪映专业版。
+3. 在 PowerShell 执行。把 <包根目录> 换成解压后的剪辑技能包绝对路径。
+   codex plugin marketplace add '<包根目录>\integrations\jianying-local'
+   codex plugin add jianying-operations@jianying-local
+   codex plugin list --marketplace jianying-local
+4. 安装字幕服务依赖：
+   python -m pip install -r '<包根目录>\integrations\jianying-local\jianying-operations\server\requirements.txt'
+5. 对加密草稿，先按现行剪辑技能的 references/backend-117.md 配置和验证当前 11.7 隔离副本。插件自己的 draft_ops.py 仅作为通用草稿文件读写辅助，不替换当前 11.7 粗剪、声音写回和保存重开验收链。需要单独使用插件时，可在 %USERPROFILE%\.codex\config\jianying-draft-editor.json 配置 codec_dir、font_path 和 default_style。
+6. 插件自检：
+   python '<包根目录>\integrations\jianying-local\jianying-operations\skills\jianying-draft-editor\scripts\draft_ops.py' doctor --self-test
+7. 重启桌面端，在新聊天中选择“剪映操作”。在现有剪辑技能入口中，字幕证据和草稿文件操作按集成说明路由。
+
+注意：集成包不含剪映程序 DLL、字体、识别模型、草稿或个人配置。插件的 11.5 原生库记录不构成跨版本兼容证明。当前 11.7 草稿写回仍须使用现行剪辑技能规定的隔离副本和重开回读流程。

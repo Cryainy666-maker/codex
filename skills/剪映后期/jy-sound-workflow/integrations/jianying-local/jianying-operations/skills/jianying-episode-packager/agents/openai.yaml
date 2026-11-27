@@ -1,0 +1,4 @@
+interface:
+  display_name: "剪映分集操作"
+  short_description: "按用户已分好的候选区封装分集，一段对应一集，保留字幕、音乐、效果与备份"
+  default_prompt: "使用 $jianying-episode-packager 按我已分好的候选区封装复合片段，每个候选区对应一集，保留现有轨道和可恢复备份。"

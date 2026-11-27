@@ -1,0 +1,56 @@
+# 2.3 运行合同与回归入口
+
+版本 2.3.0，drama-flow/1 接口保留，core 1.3.0，随包本地化模块 1.2.0。整个包自包含，安装区只读；输入、回执、实物、测试和报告均写到包外任务目录。本版在当前 2.2.0 副本修复 N01–N07，不读取外部旧技能，不自动生成媒体、安装依赖、付费或操作平台。
+
+## 正常执行
+
+1. 用 init_asset_task.py 接真实决定和来源，填写当前采用基准、完整需求、已有素材与实际能力。初始化只建待填记录及 downloads/work/outputs，不代造授权或通过。
+2. 资产独立流程保留 settings.workflow_focus=assets，无需下游分段。联合流程按共同协议冻结真实段落和 prompt 覆盖。两者的资产任务都必须有真实 requirement_ids，执行相同的接收、回执、媒体、本地化及范围门。
+3. 需求先记录在 requirements。新生成或编辑完整填写 plan、研究、真实输入、身份锁、目标规格、首次审阅及必要独审。通过 plan 返回的摘要只是当前记录身份，实际审阅后才可填 first_review/discussion。
+4. neutral-spanish/latam/spain 分支挂接实际 localization_profile。生成前用 production 检查当前完整 prompt、分步 prompt、真实来源摘要和本地化配置。semantic_review 要有当前 subject、非空 reviewer/scope 与当前非空证据。general 不强套西语门。
+5. 调用前为实际需求保存新的成功回执。新合同 precall_contract=2；方案摘要绑定 design_profile 和本地化配置正文。semantic_review 条目更新本身不会使其他未变需求的方案失效，配置内容、分支、来源或提示词变更则必须重新审阅和取得回执。
+
+```text
+python scripts/asset_plan.py check --project /任务/project.json --action plan
+python scripts/asset_plan.py check --project /任务/project.json --action pre_generate --requirement CHR01 --report /任务/work/CHR01_pre_v01.json
+```
+
+6. 仅在真实授权和能力具备时实际调用，并保存新版本。provenance.precall_receipt 用 path/sha256 指向成功报告；calls 记录 requirement_id、plan_sha256、step_id、实际 tool、完整 prompt、actual_inputs 和原生调用标识/真实不可得原因。默认 main 调用或显式 call_steps 必须全部匹配冻结计划，所有必要输入确实进入相应步骤。程序核记录与文件，不证明服务端真正消费图片或真人执行。
+7. 逐图实际审阅、技术检查及采用事实完成后执行交付。当前权限撤回不倒推历史调用未获准；旧权限和能力记录仅适用于同版已核方案，不能拿它们掩盖当前配置降级。
+
+```text
+python scripts/asset_plan.py check --project /任务/project.json --action deliver
+python scripts/asset_flow.py export-handoff --project /任务/project.json --mode production --out /任务/outputs/资产交接_v01.json
+```
+
+## 任务、输入、母版与交接范围
+
+每个 asset task 的实际图像资源必须是其需求的已映射输出，或 plan.inputs 明确声明的已有输入；不能把无需求归属的生成图塞入 task.resource_ids。输入母图仍须实际解码和具备当前有效检查。作为任务输入的新生成媒体也需在当前依赖闭包中有真实需求和回执，不能借“输入”标签逃过生成门。音频事实继续由 core 核身份和听审，本技能不认证声音生成来源。
+
+身份锁必须代表相同 entity/kind，变体实际传入已核母版；edit 至少一张真实计划底图，同时进入 edit_sources 和 actual_inputs。research reference、资源输入与编辑底图分别保留。衣装 2–3 图按文件 SHA 去重，一图可以多用途，不可重复同文件凑数；不同文件是否视觉上同图仍需实际看图。
+
+check --task-id 只核选中任务及真实依赖闭包，无关 pending 不误拦。export-handoff 输出完整交接，因此即使带 --task-id，也必须再通过全批专业门；其他需求 pending 时不得写出全量 production 交接。通用 core handoff 若含 asset task 也调用同一全量资产门；纯提示词结构用途保持通用协议。
+
+record 需要完整当前工具和规则身份集合，并重跑当前专业适配器；status 检查当前方案、输入、输出和依赖是否过期。共用 resources JSON 更新可使输出记录 stale，不表示未变图片要重生成。工具 hash 和可编辑 JSON 不是密码学执行证明。
+
+## 实物与规格
+
+实际图片必须解码，核实际像素、比例与格式。plan.target_spec 和 target_specification 是同一目标的结构与文字表达；明确数值互相冲突、多组文字目标冲突或像素与比例冲突均阻断，不能静默优先数值字段。等价比例 32:18 与 16:9 可共存，JPG/JPEG 等同义格式按同一格式核。资源目标也不得覆盖或降低需求目标。人物、动物、道具默认实际 16:9；明确变更落到当前计划并重审。
+
+标准 PNG 使用标准库核真实数据流/CRC/滤镜/像素；Windows 可用隐藏 GDI+ 解码 JPEG 等格式，其他环境可用已存在的 Pillow。缺解码器或超过 64M 像素/256MiB 预算明确阻断，不安装依赖、不以 hash 当解码。TXT/MD 需非空 UTF-8，DOCX 核 ZIP/CRC/必需成员/XML/非空正文。PDF 等其他来源仍需实际阅读能力，不声称通用 hash 已完成所有容器解析。
+
+## 语言判断
+
+中文、英文、西语明确 Spain-only 或 Latin-only 目标均与双区域国际化西语冲突，短指令不需另加 language/voice 关键词。否定旧目标可跨引号、Markdown 标记和“不要只采用”等限定词；有明确来源归属的历史引述按材料处理。引号本身不能让当前指令免检，历史引述后出现的当前排他指令仍阻断。source/reference/history 的材料角色和实际 prompt 分开。
+
+这是有界的显式表达检查，不是任意自然语言语义证明。地域、来源、剧情对白、引用标签与语言生产目标须分别判断，当前 semantic_review 仍必需；歧义和未覆盖表达交实际语义审阅，不伪称已自动证明质量。
+
+## 迁移与验证
+
+原 2.2.0 包、全部失败证据与原状态保留。当前工具/规则变化会使旧回执及状态需要复核；不补造历史通过。真实已有素材可以 import + 当前 source_index 接入，不伪造过去调用；新生成/编辑不得伪改为 import。
+
+```text
+python scripts/run_tests.py --work-dir /任务/work/test-temp --report /任务/outputs/新回归报告.json
+```
+
+包根 unittest discover 收齐资产、本地化、F01–F15 和 N01–N07 四套，标准 runner 拒绝零测试、不足 137 或漏套件。所有回归资料是 SYNTHETIC，不执行生图/收费/平台操作，不证明真实审图、真人独审、用户采用或平台效果。

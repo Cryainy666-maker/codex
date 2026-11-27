@@ -1,0 +1,375 @@
+{
+  "date": "2026-10-21",
+  "status": "DIRECTORY_LOCAL_PASS_NOT_MEDIA_APPROVAL",
+  "test_groups": [
+    {
+      "skill": "jy-sound-workflow",
+      "path": "tests/test_scoped_regressions.py",
+      "sha256": "4d2b510c27d725a4a9020e88ddcc75d11d2531140c798b8b84c21398e105b981",
+      "tests_run": 81,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": [
+        "scoped_jy_sound_workflow_test_scoped_regressions.CommitSnapshotTests.test_accepted_snapshot_is_the_exact_transaction_input",
+        "scoped_jy_sound_workflow_test_scoped_regressions.CommitSnapshotTests.test_after_commit_change_reports_committed_verification_blocked",
+        "scoped_jy_sound_workflow_test_scoped_regressions.CommitSnapshotTests.test_change_after_guard_save_blocks_before_engine_call",
+        "scoped_jy_sound_workflow_test_scoped_regressions.CommitSnapshotTests.test_change_immediately_after_snapshot_read_blocks_before_commit",
+        "scoped_jy_sound_workflow_test_scoped_regressions.CommitSnapshotTests.test_change_while_validating_editor_evidence_blocks_before_commit",
+        "scoped_jy_sound_workflow_test_scoped_regressions.CommitSnapshotTests.test_changed_candidate_evidence_remains_blocked",
+        "scoped_jy_sound_workflow_test_scoped_regressions.CommitSnapshotTests.test_committed_review_cannot_be_replaced_with_a_new_accepted_review",
+        "scoped_jy_sound_workflow_test_scoped_regressions.CommitSnapshotTests.test_during_write_change_rolls_back_and_reports_actual_state",
+        "scoped_jy_sound_workflow_test_scoped_regressions.CommitSnapshotTests.test_post_commit_change_still_reports_failure_without_new_evidence",
+        "scoped_jy_sound_workflow_test_scoped_regressions.CommitSnapshotTests.test_rejected_review_never_reaches_commit",
+        "scoped_jy_sound_workflow_test_scoped_regressions.CommitSnapshotTests.test_same_committed_review_can_retry_without_rewriting",
+        "scoped_jy_sound_workflow_test_scoped_regressions.CommitSnapshotTests.test_utf8_bom_is_hashed_and_parsed_from_the_same_bytes",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AuditedJsonShaTests.test_boundary_embedded_space_is_rejected_before_read",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AuditedJsonShaTests.test_boundary_leading_whitespace_is_rejected_before_read",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AuditedJsonShaTests.test_boundary_trailing_newline_is_rejected_before_read",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AuditedJsonShaTests.test_boundary_unicode_hex_lookalike_is_rejected_before_read",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AuditedJsonShaTests.test_explicit_null_is_rejected_before_source_read",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AuditedJsonShaTests.test_matching_hash_uses_one_byte_snapshot_and_keeps_its_identity",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AuditedJsonShaTests.test_mixed_case_expected_sha_preserves_the_source_and_canonical_identity",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AuditedJsonShaTests.test_omitted_expected_sha_still_allows_an_unlinked_snapshot",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AuditedJsonShaTests.test_wrong_well_formed_hash_is_rejected_without_recording_evidence",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_actual_transaction_cannot_hide_a_different_prior_baseline",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_changed_unmodified_prior_file_is_rejected",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_committed_transaction_reference_cannot_be_replaced_before_parsing",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_compilation_authentication_must_return_the_frozen_documents",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_evidence_references_remain_the_audited_byte_identities",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_exact_root_remap_is_accepted_without_registration_or_target_writes",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_extra_prior_file_is_rejected",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_extra_transaction_write_is_rejected",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_late_change_of_adapter_baseline_blocks_registration",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_late_change_of_adapter_receipt_blocks_registration",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_late_change_of_committed_transaction_blocks_registration",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_late_change_of_compiled_baseline_blocks_registration",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_late_change_of_compiled_candidate_blocks_registration",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_late_change_of_compiled_plan_blocks_registration",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_late_change_of_compiled_prepared_blocks_registration",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_late_change_of_compiled_receipt_blocks_registration",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_late_change_of_compiled_requirements_blocks_registration",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_late_change_of_compiled_runtime_blocks_registration",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_late_change_of_compiled_transaction_blocks_registration",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_late_change_of_mapped_source_blocks_registration",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_late_change_of_mapping_baseline_blocks_registration",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_late_change_of_mapping_blocks_registration",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_late_change_of_mapping_candidate_blocks_registration",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_late_change_of_mapping_metadata_blocks_registration",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_late_external_audio_change_is_preserved_and_not_registered",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_mapping_change_immediately_after_its_read_is_not_rehashed_as_evidence",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_mapping_change_while_certificate_is_saved_blocks_registration",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_metadata_changes_beyond_root_remap_are_rejected",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_missing_compiled_baseline_backup_is_rejected",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_readonly_audit_also_rechecks_evidence_before_ready_report",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_registration_rechecks_after_reading_an_existing_certificate",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_root_remap_handles_both_path_separators_and_not_similar_prefixes",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_self_consistent_forged_candidate_and_base_are_rejected",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_staged_compiler_bytes_must_match_authenticated_hash",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_supplied_baseline_must_equal_the_authenticated_compiled_baseline",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_array",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_boolean_false",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_boolean_true",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_correct_lowercase",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_correct_mixed_case",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_correct_uppercase",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_embedded_space",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_empty_string",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_float",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_integer",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_leading_whitespace",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_long_hex",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_missing_field",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_non_hex",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_null",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_object",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_short_hex",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_trailing_newline",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_unicode_hex_lookalike",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_whitespace",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_wrong_hash",
+        "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_verified_adoption_registers_only_in_memory_state",
+        "scoped_jy_sound_workflow_test_scoped_regressions.ShaFaultInjectionTests.test_missing_field_skip_regression_is_detected",
+        "scoped_jy_sound_workflow_test_scoped_regressions.ShaFaultInjectionTests.test_null_skip_regression_is_detected",
+        "scoped_jy_sound_workflow_test_scoped_regressions.ShaFaultInjectionTests.test_removed_hash_comparison_regression_is_detected"
+      ],
+      "fault_injections": [
+        {
+          "fault": "missing_field_becomes_omitted",
+          "detected": true,
+          "targets": [
+            "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_missing_field"
+          ],
+          "positive_controls_before": 1,
+          "positive_controls_after": 1,
+          "injected_failures": 2,
+          "injected_errors": 0,
+          "source_override_restored": true,
+          "path_patches_restored": true,
+          "on_disk_source_modified": false
+        },
+        {
+          "fault": "null_skips_binding",
+          "detected": true,
+          "targets": [
+            "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_null",
+            "scoped_jy_sound_workflow_test_scoped_regressions.AuditedJsonShaTests.test_explicit_null_is_rejected_before_source_read"
+          ],
+          "positive_controls_before": 2,
+          "positive_controls_after": 2,
+          "injected_failures": 3,
+          "injected_errors": 0,
+          "source_override_restored": true,
+          "path_patches_restored": true,
+          "on_disk_source_modified": false
+        },
+        {
+          "fault": "hash_comparison_removed",
+          "detected": true,
+          "targets": [
+            "scoped_jy_sound_workflow_test_scoped_regressions.AdapterProofTests.test_transaction_sha_wrong_hash",
+            "scoped_jy_sound_workflow_test_scoped_regressions.AuditedJsonShaTests.test_wrong_well_formed_hash_is_rejected_without_recording_evidence"
+          ],
+          "positive_controls_before": 2,
+          "positive_controls_after": 2,
+          "injected_failures": 3,
+          "injected_errors": 0,
+          "source_override_restored": true,
+          "path_patches_restored": true,
+          "on_disk_source_modified": false
+        }
+      ]
+    },
+    {
+      "skill": "jy-sound-workflow",
+      "path": "tests/test_bgm_flow_contract.py",
+      "sha256": "7c26ef10c236049a89a7afe3f5c2c0fe76790944b23ab43fd69417d058d045ca",
+      "tests_run": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": [
+        "scoped_jy_sound_workflow_test_bgm_flow_contract.BgmFlowContractTests.test_estimate_is_not_source_or_locked_edit",
+        "scoped_jy_sound_workflow_test_bgm_flow_contract.BgmFlowContractTests.test_library_first_and_project_snapshot_are_required",
+        "scoped_jy_sound_workflow_test_bgm_flow_contract.BgmFlowContractTests.test_library_insufficiency_and_single_package_limit_are_explicit",
+        "scoped_jy_sound_workflow_test_bgm_flow_contract.BgmFlowContractTests.test_library_sufficient_does_not_waive_project_analysis",
+        "scoped_jy_sound_workflow_test_bgm_flow_contract.BgmFlowContractTests.test_reintroduced_unconditional_numeric_check_is_detected",
+        "scoped_jy_sound_workflow_test_bgm_flow_contract.BgmFlowContractTests.test_reintroduced_unscoped_stage_is_detected",
+        "scoped_jy_sound_workflow_test_bgm_flow_contract.BgmFlowContractTests.test_research_and_production_stage_contract",
+        "scoped_jy_sound_workflow_test_bgm_flow_contract.BgmFlowContractTests.test_research_recommendations_do_not_finalize_selection",
+        "scoped_jy_sound_workflow_test_bgm_flow_contract.BgmFlowContractTests.test_timing_applicability_contract",
+        "scoped_jy_sound_workflow_test_bgm_flow_contract.BgmFlowContractTests.test_unknown_cannot_exempt_other_known_timebases",
+        "scoped_jy_sound_workflow_test_bgm_flow_contract.BgmFlowContractTests.test_unknown_duration_is_not_zero_or_a_fabricated_duration"
+      ],
+      "fault_injections": []
+    },
+    {
+      "skill": "bgm-emotion-library",
+      "path": "tests/test_library.py",
+      "sha256": "7feb8d529c8f4cd841e678dfecca30a04c4da0c49f3fb330ede1ab2b993d063b",
+      "tests_run": 39,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": [
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_accepting_conditions_returns_members_without_approval",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_catalog_load_never_opens_provenance_or_project",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_changing_display_title_does_not_create_new_source_record",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_checked_in_views_match_authoritative_json",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_chinese_pool_name_resolves_same_records",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_cli_returns_library_identity_and_gap",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_condition_caution_cannot_be_deleted",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_counts_cannot_claim_unique_recordings_or_more_tracks",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_current_catalog_can_remove_a_record_without_pinning_seed_ids",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_distinct_source_libraries_may_share_entry_id",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_duplicate_member_in_one_pool_rejected",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_duplicate_track_rejected",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_duration_filter_reports_gap",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_fabricated_audio_hash_or_excerpt_rejected",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_false_audition_or_license_approval_rejected",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_invalid_duration_and_source_hash_rejected",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_invalid_query_limits_and_durations_are_rejected",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_javascript_source_link_is_rejected",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_legal_removal_of_shared_version_cleans_every_pool",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_legal_removal_of_unavailable_version_updates_query_and_views",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_missing_member_target_rejected",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_new_emotion_reports_gap_without_inventing_tracks",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_orphan_track_rejected",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_pool_shortage_is_allowed_and_reported",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_project_timeline_data_rejected",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_query_does_not_mutate_catalog",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_query_returns_preferred_and_reports_conditional_gap",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_removal_leaving_dangling_reference_rejected",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_removal_leaving_orphan_record_rejected",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_rendered_views_escape_titles_and_keep_shared_ids",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_same_source_alias_across_pools_rejected",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_same_source_alias_in_pool_rejected",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_seed_counts_are_slots_and_library_records",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_shared_tracks_across_pools_are_valid",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_source_entry_id_case_remains_significant",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_source_library_case_and_outer_whitespace_do_not_hide_duplicate",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_two_aliases_cannot_fill_ten_of_twelve_shortfall",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_unknown_duration_not_sufficient_for_requested_length",
+        "scoped_bgm_emotion_library_test_library.LibraryTests.test_versioned_title_is_preserved"
+      ],
+      "fault_injections": []
+    }
+  ],
+  "total_tests": 131,
+  "sources_sha256": {
+    "jy-sound-workflow\\SKILL.md": "c23e858a2f81057928c7e15d81fc0fc43e8b4b2a2c129dda916c733e3200843d",
+    "jy-sound-workflow\\agents\\openai.yaml": "df984e11ea3b7fe73965d47a0dfb7540be3d52baf496f34fbdbdd0d0f3596e00",
+    "jy-sound-workflow\\references\\bgm-candidate-package.md": "74f9629276d3cec80eb24b95c024269e140f061821037dd571aca13b9a4b7b05",
+    "jy-sound-workflow\\references\\bgm-handoff-repair-20261021.md": "a1efb13e35c3432071a556312d5ca1c13fe9da36d4f559c8c917dc432aa1f57d",
+    "jy-sound-workflow\\references\\bgm-package-update-20261021.md": "f8e51a3c8a175e677619879dd450f75a1ea544d0183e68a9578dd38bc7494748",
+    "jy-sound-workflow\\references\\execution.md": "cff5218e99576316a820be5debf18f75f3b88a33ae0b4b9e3d1d784f9323f206",
+    "jy-sound-workflow\\references\\identity-removal-repair-20261021.md": "7fff46f69b2d0114dc4c4b88679fe1392738a791e5333f923f77d363e42ade83",
+    "jy-sound-workflow\\references\\library-first-update-20261021.md": "466b106ea1106f72d07ea0bd711babac6e9bf3374ce03061a535f988dbfe25fc",
+    "jy-sound-workflow\\references\\ownership.md": "315f280c6ee322102493f84e36b9823c553f681f0278c1c5851e1d7634c520c3",
+    "jy-sound-workflow\\references\\repair-validation-20261020.md": "92139c9251635cd56d5d71faede1641ae9d2c7696c34a729cbd8df835dc9373f",
+    "jy-sound-workflow\\scripts\\sound_workflow.py": "612259a21f226507962157de79aff1e05fbf4df8441313eaedd1dc60b81affdb",
+    "jy-sound-workflow\\tests\\build_adapter_fixture.py": "a12c6252c3f60666855f491d92a4597a0ca199e2fd9b359d150793296237ba39",
+    "jy-sound-workflow\\tests\\test_bgm_flow_contract.py": "7c26ef10c236049a89a7afe3f5c2c0fe76790944b23ab43fd69417d058d045ca",
+    "jy-sound-workflow\\tests\\test_scoped_regressions.py": "4d2b510c27d725a4a9020e88ddcc75d11d2531140c798b8b84c21398e105b981",
+    "jy-sound-workflow\\tests\\test_workflow.py": "c83c02183b0faa7812c658b2d0f27ab3a8ef07265ea1d39279f0fdc987f97b85",
+    "bgm-emotion-library\\SKILL.md": "276e86c3e8d4d28d859ac98f63a8e068a4176062dbb5c0d4a594db481c54b3de",
+    "bgm-emotion-library\\agents\\openai.yaml": "c5e75ee8f7fb61372f5be6c717a352b529972ed84945ebe89af54c1c3f42b83a",
+    "bgm-emotion-library\\catalog\\candidates.csv": "eefd918a20d3ee0668403780b41823f53badaa5389b99fc64cf13648305d83e0",
+    "bgm-emotion-library\\catalog\\index.html": "be5ca3dba71662e5a68f66ddc29d842eee75405af12329a23fd712d49c880d7f",
+    "bgm-emotion-library\\catalog\\library.json": "3993e6a414b6237822dcf90b9380f0235e073e6204197a6a4e28515255ef1cfb",
+    "bgm-emotion-library\\references\\creation-validation-20261021.md": "a03bb0a20c43b282a56427f3a5a538a78c905346dadfe98ca498e422487afaa3",
+    "bgm-emotion-library\\references\\identity-removal-repair-20261021.md": "2cdd5e0d28eee2cea3c9a932956c07a2a8b931ebc16f40a7d76e38cdeca398c5",
+    "bgm-emotion-library\\references\\maintenance.md": "e056c967730b775005092d2edb23586a32e869c25226a4f9bcb11591ebadfcaa",
+    "bgm-emotion-library\\references\\selection-lessons.md": "4e3b51682292717932e1593db23eac3073ea0d613523caacffdc20b7b97276f7",
+    "bgm-emotion-library\\scripts\\library.py": "82c790697974a7ea46424fd2b5514e03a5a26868aa0a76e9e13c57510806ad8c",
+    "bgm-emotion-library\\tests\\test_library.py": "7feb8d529c8f4cd841e678dfecca30a04c4da0c49f3fb330ede1ab2b993d063b"
+  },
+  "catalog_sha256": "3993e6a414b6237822dcf90b9380f0235e073e6204197a6a4e28515255ef1cfb",
+  "catalog_records_and_memberships_unchanged_except_version": true,
+  "summary": {
+    "pool_count": 6,
+    "candidate_slots": 72,
+    "unique_library_records": 55,
+    "actual_music_audition_pass_count": 0,
+    "recording_identity_verified": false
+  },
+  "protected_workflow_sha256": {
+    "scripts/sound_workflow.py": "612259a21f226507962157de79aff1e05fbf4df8441313eaedd1dc60b81affdb",
+    "references/compatibility.json": "dd87c4550aeca1d1d207d4db4a73f659a043faca1be8122cf948376fb65f2bb7",
+    "tests/test_scoped_regressions.py": "4d2b510c27d725a4a9020e88ddcc75d11d2531140c798b8b84c21398e105b981",
+    "tests/test_bgm_flow_contract.py": "7c26ef10c236049a89a7afe3f5c2c0fe76790944b23ab43fd69417d058d045ca"
+  },
+  "existing_evidence_json_unchanged": true,
+  "source_identity_fault_injection": {
+    "fault": "source_identity_check_removed_in_memory",
+    "detected": true,
+    "targets": [
+      "test_same_source_alias_in_pool_rejected",
+      "test_same_source_alias_across_pools_rejected",
+      "test_source_library_case_and_outer_whitespace_do_not_hide_duplicate",
+      "test_changing_display_title_does_not_create_new_source_record",
+      "test_two_aliases_cannot_fill_ten_of_twelve_shortfall"
+    ],
+    "before_passed": 5,
+    "injected_test_failures": 6,
+    "injected_errors": 0,
+    "after_restore_passed": 5,
+    "api_restored": true,
+    "path_restored": true,
+    "disk_source_unchanged": true
+  },
+  "syntax_checked": [
+    "jy-sound-workflow\\scripts\\sound_workflow.py",
+    "jy-sound-workflow\\tests\\build_adapter_fixture.py",
+    "jy-sound-workflow\\tests\\test_bgm_flow_contract.py",
+    "jy-sound-workflow\\tests\\test_scoped_regressions.py",
+    "jy-sound-workflow\\tests\\test_workflow.py",
+    "bgm-emotion-library\\scripts\\library.py",
+    "bgm-emotion-library\\tests\\test_library.py"
+  ],
+  "local_links_checked": [
+    {
+      "source": "jy-sound-workflow\\SKILL.md",
+      "target": "references/bgm-candidate-package.md"
+    },
+    {
+      "source": "jy-sound-workflow\\SKILL.md",
+      "target": "../bgm-emotion-library/SKILL.md"
+    },
+    {
+      "source": "jy-sound-workflow\\SKILL.md",
+      "target": "references/execution.md"
+    },
+    {
+      "source": "jy-sound-workflow\\SKILL.md",
+      "target": "references/ownership.md"
+    },
+    {
+      "source": "jy-sound-workflow\\references\\execution.md",
+      "target": "bgm-candidate-package.md"
+    },
+    {
+      "source": "jy-sound-workflow\\references\\execution.md",
+      "target": "repair-validation-20261020.md"
+    },
+    {
+      "source": "jy-sound-workflow\\references\\execution.md",
+      "target": "bgm-handoff-repair-20261021.md"
+    },
+    {
+      "source": "jy-sound-workflow\\references\\execution.md",
+      "target": "library-first-update-20261021.md"
+    },
+    {
+      "source": "bgm-emotion-library\\SKILL.md",
+      "target": "catalog/library.json"
+    },
+    {
+      "source": "bgm-emotion-library\\SKILL.md",
+      "target": "catalog/index.html"
+    },
+    {
+      "source": "bgm-emotion-library\\SKILL.md",
+      "target": "catalog/candidates.csv"
+    },
+    {
+      "source": "bgm-emotion-library\\SKILL.md",
+      "target": "scripts/library.py"
+    },
+    {
+      "source": "bgm-emotion-library\\SKILL.md",
+      "target": "references/maintenance.md"
+    },
+    {
+      "source": "bgm-emotion-library\\SKILL.md",
+      "target": "references/selection-lessons.md"
+    },
+    {
+      "source": "bgm-emotion-library\\SKILL.md",
+      "target": "references/import-provenance.json"
+    },
+    {
+      "source": "bgm-emotion-library\\SKILL.md",
+      "target": "tests/identity-removal-validation.json"
+    },
+    {
+      "source": "bgm-emotion-library\\SKILL.md",
+      "target": "references/identity-removal-repair-20261021.md"
+    },
+    {
+      "source": "bgm-emotion-library\\SKILL.md",
+      "target": "tests/validation.json"
+    }
+  ],
+  "all_tested_files_unchanged_after_tests": true,
+  "old_skills_read": false,
+  "historical_backups_read": false,
+  "external_dependencies_or_projects_read": false,
+  "draft_accessed": false,
+  "limitations": [
+    "Only in-memory removal/duplicate fixtures; no actual candidate removed",
+    "No live catalog, music audition, licensing or production compiler/editor integration verification"
+  ],
+  "skill": "bgm-emotion-library",
+  "version": "1.0.1"
+}

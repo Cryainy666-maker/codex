@@ -1,0 +1,27 @@
+{
+  "version": "1.0.1",
+  "width": 1080,
+  "height": 1920,
+  "font_size_px": 64,
+  "max_line_width_px": 900,
+  "max_lines": 2,
+  "bottom_margin_px": 480,
+  "outline_px": 2.5,
+  "shadow_px": 1.5,
+  "shadow_opacity": 0.1,
+  "lead_ms": 60,
+  "tail_ms": 80,
+  "pause_split_ms": 600,
+  "reference_jianying_ui": {
+    "font": "Noto Sans-Regular",
+    "size": 14,
+    "bold": false,
+    "letter_spacing": 0,
+    "line_spacing": 0,
+    "fill": "white",
+    "outline": {"color": "black", "opacity": 100, "thickness": 15},
+    "shadow": {"color": "black", "opacity": 10, "blur": 10, "distance": 5, "angle": -45},
+    "position": "lower area, horizontally centered"
+  },
+  "calibration": "ASS uses its own pixel coordinates. These defaults are a portable visual preset, not a verified conversion of Jianying UI units. Confirm one representative sample for each canvas/template; reuse the confirmed profile. lead_ms/tail_ms and pause_split_ms are adjustable algorithm defaults, not universal speech timing rules. Actual ASR segment boundaries are also retained as cue breaks."
+}

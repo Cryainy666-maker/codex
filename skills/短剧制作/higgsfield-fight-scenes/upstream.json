@@ -1,0 +1,31 @@
+{
+  "repo": "https://github.com/pixelab-ch/higgsfield-skills",
+  "commit": "2f6aa1090ffe1fb3230df41c4f909f042b7ef258",
+  "upstream_path": "skills/05-fight-scenes",
+  "license": "MIT",
+  "adapter": "local-action-design-and-existing-prompt-handoff/1",
+  "adapter_date": "2026-11-13",
+  "upstream_entry_sha256": "516004baa3f4ee1e540653d08f5a80ed15fb11131487f68c904a48a80406ffd4",
+  "files": [
+    {
+      "path": "references/upstream/choreography.md",
+      "sha256": "04514502ca8d14b7bc1713c26142acc480a220ffbbf94467250b3475b9398851",
+      "role": "optional_craft_reference_subject_to_local_adapter"
+    },
+    {
+      "path": "references/upstream/examples.md",
+      "sha256": "3b75cc1cc9ef848f4bd5fbd66175447eb074d9b0c2d710a839d8a2a05193a2a5",
+      "role": "optional_craft_reference_subject_to_local_adapter"
+    },
+    {
+      "path": "references/upstream/hooks.md",
+      "sha256": "4c1ed90baefe0cb21f9c8ff3ff3dbbd85f304578d95b795cc9ccc98a6310d5f6",
+      "role": "optional_craft_reference_subject_to_local_adapter"
+    },
+    {
+      "path": "references/upstream/model-specs.md",
+      "sha256": "0f574c894cb22cb7d056e1bf9151cee9f1b166236ef544dccd9b22cc52ae0014",
+      "role": "historical_product_snapshot_not_runtime_parameters"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "通用BGM情绪候选库"
+  short_description: "指定用户音频库优先；历史元数据只作排重与来源核对"
+  default_prompt: "使用本模块前先读父包当前入口。用户已指定音频库时用父包user_bgm_library工具在库内初筛，保留原始平台、试听和项目资格；不自动补外站。未指定用户库的Artlist路线才执行官网扩选。旧catalog只是历史元数据，不能代替真实音频索引或项目候选；不写草稿。"
+policy:
+  allow_implicit_invocation: false

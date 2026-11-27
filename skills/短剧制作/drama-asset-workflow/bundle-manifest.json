@@ -1,0 +1,438 @@
+{
+  "schema_version": 1,
+  "package_name": "drama-asset-workflow",
+  "version": "2.5.8-novel-direct.22",
+  "entrypoint": "开始使用.md",
+  "skill_entrypoint": "SKILL.md",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 24931,
+      "sha256": "ddac8110372cc6afcc9e700c11719a8abacab369ab5e166f90eb177c0ff4f1e1"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 371,
+      "sha256": "d6b103c1288c9c2f2151544c463a97e66b6d8a624702af6b3a5c9c5ba0623dfa"
+    },
+    {
+      "path": "assets/photography/20261019-191806.jpg",
+      "bytes": 289647,
+      "sha256": "a9814f0f7ac4161f5832a221d7f2d851e0127688a892c5d32892d6d16a9ed824"
+    },
+    {
+      "path": "assets/photography/20261019-191810.jpg",
+      "bytes": 232598,
+      "sha256": "b164796097551a2c5128507cd7c8e55ed705f939baf383568ec2095bcefff14a"
+    },
+    {
+      "path": "assets/photography/20261019-191813.jpg",
+      "bytes": 266361,
+      "sha256": "39edf1d5ad90d84d1cc8805e6b6463ae4516ac4d4d125cb2820bc7eed55e2f82"
+    },
+    {
+      "path": "assets/photography/20261019-191815.jpg",
+      "bytes": 233503,
+      "sha256": "9f869845e7ed852d524e3b92ca78a047ce9dc592872f4a170d8bd1e02bf9a536"
+    },
+    {
+      "path": "assets/photography/20261019-191818.jpg",
+      "bytes": 232600,
+      "sha256": "e0df3cfb535ac0bf7551f782804a3d36499a58a35c1fb092aba27e680814f4c7"
+    },
+    {
+      "path": "assets/photography/20261019-191821.jpg",
+      "bytes": 177874,
+      "sha256": "c03f7b4e393efa7c3ccef6985bb11211c7b300a0780c9cff1bdbf8ad50781862"
+    },
+    {
+      "path": "localization-sync.json",
+      "bytes": 1913,
+      "sha256": "c788fdbf67f2831eadf9f8aed2b455438214d73f1e403323f49e896912539003"
+    },
+    {
+      "path": "references/acceptance-scope.md",
+      "bytes": 3819,
+      "sha256": "9515d4228264526c3552ddf1e0b5ae90a0ac48f3bda4eb27e98a7ce3c08edb83"
+    },
+    {
+      "path": "references/asset-provenance.md",
+      "bytes": 6559,
+      "sha256": "d19cffe67e121346cfccbeeedd30f5530b5652c11bbcba441084f97af7433f03"
+    },
+    {
+      "path": "references/asset-standard.md",
+      "bytes": 12262,
+      "sha256": "567d12e796c2cdd9c5e884f43ba60bd7968a2fdf34f8ed2e1fd56b62873ad03a"
+    },
+    {
+      "path": "references/character-scene-design.md",
+      "bytes": 25817,
+      "sha256": "90cf52ecf3112236e3e862f3d784e64040c2d68939cf6821cf89f1186a947e61"
+    },
+    {
+      "path": "references/cli-batch-reference.md",
+      "bytes": 2523,
+      "sha256": "57cdd74c1cb23daaaf1393fc4f117b02d0ff5778757d49d9c2f2caa3b8fbfd9c"
+    },
+    {
+      "path": "references/design-learning.md",
+      "bytes": 4120,
+      "sha256": "23e29b28abe1113ad46fb7a82e504fc40be93e8a54425fe7249575d1a91486c8"
+    },
+    {
+      "path": "references/flow-protocol.json",
+      "bytes": 5280,
+      "sha256": "7343be935eb856842c693d9288543f45f19d194025e1f3a0eb2388b8c7e078c9"
+    },
+    {
+      "path": "references/flow-protocol.md",
+      "bytes": 6534,
+      "sha256": "a717146db2e6a4c6ad61d31ae2d654fa2357c1a60c54920f36727befb27bf09b"
+    },
+    {
+      "path": "references/historical-producer-1.0.1.json",
+      "bytes": 4064,
+      "sha256": "315cc53dbad2e995199c57a964a56648224ac5e38132142f9ea304cb5f7436bf"
+    },
+    {
+      "path": "references/historical-producer-formal-2.json",
+      "bytes": 4066,
+      "sha256": "0b56f6dbbe6f330fcb6b3fabe407164b731d4d66fe39f5166280f9cb270f8c3f"
+    },
+    {
+      "path": "references/historical-producers-unified.json",
+      "bytes": 101745,
+      "sha256": "e1467b7158addb413d7b36748a8ba207804176bdfa601ebefeee733a076e8c5d"
+    },
+    {
+      "path": "references/image-naming.md",
+      "bytes": 2137,
+      "sha256": "f56b416165aef6f3792e4cca0434d935ba2bd3cad52d7ccaf7a6bc1ba387c3fd"
+    },
+    {
+      "path": "references/latam-design.md",
+      "bytes": 3888,
+      "sha256": "217c924cb45efc05c5a27d75f95067d8e956c1e28ca6a6664e4678035b87fea1"
+    },
+    {
+      "path": "references/localization/SKILL.md",
+      "bytes": 3770,
+      "sha256": "e00dafa4e2293682ba0435352c526562b9f067a8e64387d2e030b41691f48afa"
+    },
+    {
+      "path": "references/localization/bundle-manifest.json",
+      "bytes": 1981,
+      "sha256": "1c29d99de50c6e347b925aa01d1c8e6540635443dd84dfc67ba333ecc2635bc1"
+    },
+    {
+      "path": "references/localization/references/concepts.md",
+      "bytes": 6181,
+      "sha256": "3bd2110a234895b8f9a5da0704d4dab963d51ac5dccc1ca939ad78176414b16c"
+    },
+    {
+      "path": "references/localization/references/language.md",
+      "bytes": 4897,
+      "sha256": "0853b8aebdc6d225c69425712197e673456a255499e525296f4b57d3db917c1c"
+    },
+    {
+      "path": "references/localization/references/markets.md",
+      "bytes": 3151,
+      "sha256": "ff562d4724c8389bf20bb620afdf9f9bac171f8d8f62a8386391913889dcbf76"
+    },
+    {
+      "path": "references/localization/references/regions.md",
+      "bytes": 6423,
+      "sha256": "7193ddff8fddf025e9bde0c64b703d991febcc3b7efdbfb9c55cff42e843c6c8"
+    },
+    {
+      "path": "references/localization/references/sources.json",
+      "bytes": 70742,
+      "sha256": "66a1d03fb5c7e6c8c88f25c584518c19b45f75a50225801e8ed1ed9af4b7ae05"
+    },
+    {
+      "path": "references/localization/references/workflow.md",
+      "bytes": 5365,
+      "sha256": "3b938f52179f38715dadfabe31096ae61e74a1abceaee9c5721881aaa12bb034"
+    },
+    {
+      "path": "references/localization/scripts/check_localization.py",
+      "bytes": 70101,
+      "sha256": "169744c3a855934eb23853085faef2833073caaec8d37884034556f9c4ec4718"
+    },
+    {
+      "path": "references/localization/scripts/test_localization.py",
+      "bytes": 11288,
+      "sha256": "43370939fb2c47b0ea23dfbbbe9fc034183de831fef16c41d47fa3390f8d28dc"
+    },
+    {
+      "path": "references/localization/templates/plan-example.json",
+      "bytes": 1744,
+      "sha256": "0c39f3a53168cdd78734515fc99ba1bc1aafaa4474eaa61bfd15d663ffa82264"
+    },
+    {
+      "path": "references/localization/templates/project-profile.json",
+      "bytes": 932,
+      "sha256": "0d448787d5a84a068594b91e96fe284058474c4879594733f993292d16697b23"
+    },
+    {
+      "path": "references/novel-direct-assets.md",
+      "bytes": 4185,
+      "sha256": "21a20e7921434a9de9d0f781e22cced363c63c955538037b3de04930a1f63246"
+    },
+    {
+      "path": "references/project-records.md",
+      "bytes": 11435,
+      "sha256": "a920d0d506e90c23e7b60c1ed93082a029de7c95262d39d21552293ac5ef1575"
+    },
+    {
+      "path": "references/prompt-patterns.md",
+      "bytes": 8526,
+      "sha256": "138f55029b943c1932f3f303f77e4482c50571b11c64ad7ddbc0a9dda26c0341"
+    },
+    {
+      "path": "references/regression-roster.json",
+      "bytes": 51852,
+      "sha256": "12019f6702ccc3150168e105f09f2c49753850677e69aeeec5ae187bc24091d0"
+    },
+    {
+      "path": "references/release-2.5.md",
+      "bytes": 20079,
+      "sha256": "1336225abb76484b079ae3937d66938d9c265d1e1366a149e61b19fb599ec37d"
+    },
+    {
+      "path": "references/script-intake.md",
+      "bytes": 16561,
+      "sha256": "a557dfe45fbee5998bacee2164a1f945763694d4d6ecc529520905d0d1572466"
+    },
+    {
+      "path": "references/single-design-intake.md",
+      "bytes": 3908,
+      "sha256": "5e66cf4e2c205848673d9a35c6397c93bd5dcd11127e1f2cb87d4b3f53480473"
+    },
+    {
+      "path": "references/spanish-design.md",
+      "bytes": 1152,
+      "sha256": "2b4479a77c8ab676ac180ae54398974a3ddc640e3dad3ed40815be4dcd355431"
+    },
+    {
+      "path": "references/vendor/mattpocock/LICENSE.txt",
+      "bytes": 1068,
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    {
+      "path": "references/vendor/mattpocock/grill-me/SKILL.md",
+      "bytes": 157,
+      "sha256": "caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637"
+    },
+    {
+      "path": "references/vendor/mattpocock/grill-me/agents/openai.yaml",
+      "bytes": 137,
+      "sha256": "c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b"
+    },
+    {
+      "path": "references/vendor/mattpocock/grilling/SKILL.md",
+      "bytes": 2049,
+      "sha256": "befdff1e27a1dfe2a294d5871169ac1afe16d983911daa4f32627514a48c1e15"
+    },
+    {
+      "path": "references/vendor/mattpocock/grilling/agents/openai.yaml",
+      "bytes": 113,
+      "sha256": "1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b"
+    },
+    {
+      "path": "references/vendor/mattpocock/source.json",
+      "bytes": 843,
+      "sha256": "aa051d55994b6997332a38e52e622a8419163799af96875b8baf64a313b68fb3"
+    },
+    {
+      "path": "scripts/asset_bundle.py",
+      "bytes": 16364,
+      "sha256": "f91f8db2ce30dd7ba80062be2fe91a81333be6ad33bcf0d29dedf42bb01df0f9"
+    },
+    {
+      "path": "scripts/asset_flow.py",
+      "bytes": 21604,
+      "sha256": "be07ca9a07733bb6f2bf1496fa068d695ca3a850aa568f29582fbf6231b3439a"
+    },
+    {
+      "path": "scripts/asset_plan.py",
+      "bytes": 37699,
+      "sha256": "fc6296134c5be787513034eb95af14bc0e2198ade61d84e3905792b8c350bfd8"
+    },
+    {
+      "path": "scripts/asset_release.py",
+      "bytes": 15952,
+      "sha256": "0318b088531a9f2d8371ebc661c45b594c63608e3f363bc80c19558e64388fa2"
+    },
+    {
+      "path": "scripts/flow_core.py",
+      "bytes": 40197,
+      "sha256": "703549b0a6dea8543f92a10f7daf94c2180352b30820c536a9a2ca527fe71eba"
+    },
+    {
+      "path": "scripts/guards.py",
+      "bytes": 7606,
+      "sha256": "b04f13a6a42f6fd5cc4a8b924169e040ae8f4043344d69986eb4067a69d6b791"
+    },
+    {
+      "path": "scripts/init_asset_task.py",
+      "bytes": 3120,
+      "sha256": "9440ae0196966f2fc64d540b22d7667837b13997a33bf336740ff656c2d7b28c"
+    },
+    {
+      "path": "scripts/init_task.py",
+      "bytes": 4504,
+      "sha256": "7776cddf2daeacab267662cd2ddc2e22b5dfb42dfa969853d6dd0476e6138ddb"
+    },
+    {
+      "path": "scripts/media_check.py",
+      "bytes": 24940,
+      "sha256": "90977d2917e8c0df9e35ebb70a1b114ac382f1717e10a8dbd1908b7152d1acfe"
+    },
+    {
+      "path": "scripts/novel_direct.py",
+      "bytes": 20124,
+      "sha256": "e404f2a0bac6aeca6216c85b215c94c5759eaf860c1edcd4b4a755b4fd5d144a"
+    },
+    {
+      "path": "scripts/run_tests.py",
+      "bytes": 7364,
+      "sha256": "80c7f3ac8a905728f9850f390848a48ef3793035ce5770861db54a8524c7dbf7"
+    },
+    {
+      "path": "scripts/workflow_intake.py",
+      "bytes": 17420,
+      "sha256": "d41fd8a0399980ec95f0847df37214960f676dd2f028d11dab8f84f6ccbd40eb"
+    },
+    {
+      "path": "templates/flow/batch.template.json",
+      "bytes": 158,
+      "sha256": "cdbcbcf393d36601a614c4ed6d679f1263869e66fada91e0509f2f81cb706e47"
+    },
+    {
+      "path": "templates/flow/project.template.json",
+      "bytes": 277,
+      "sha256": "814395b55cecdb272a7b55068a39b64c090add2c23ca2fda23396fd29e5e2ce6"
+    },
+    {
+      "path": "templates/flow/resources.template.json",
+      "bytes": 87,
+      "sha256": "9238594f0a42c0f0971d308f052e96787bb32ce63055598038eb4b9e36c74fa8"
+    },
+    {
+      "path": "templates/project-record.json",
+      "bytes": 642,
+      "sha256": "df7c0337a0dba14250f003dfbf8df1ce010d6f297b100f109332a9ee96c3618b"
+    },
+    {
+      "path": "tests/__init__.py",
+      "bytes": 80,
+      "sha256": "3c060854af0b12b204b61290e584ef846500dd689da39785032aff3a0cf4d834"
+    },
+    {
+      "path": "tests/fixtures/synthetic.jpg",
+      "bytes": 631,
+      "sha256": "4bf67350c347c81b12a5d625f8c251652fab28c5765994e0d662ea12d5d4396a"
+    },
+    {
+      "path": "tests/test_asset_intake.py",
+      "bytes": 58289,
+      "sha256": "6e393e46f0257fc750caf4c7543ec4bbc6e7522b371ed25538a81c867746c72f"
+    },
+    {
+      "path": "tests/test_closure.py",
+      "bytes": 23162,
+      "sha256": "b109e2a4d72ebcd875be2539a21df80bffdd0e7c1c715d297b66827ec67863d6"
+    },
+    {
+      "path": "tests/test_group_resource_interface.py",
+      "bytes": 612,
+      "sha256": "08da7384db512d5b2e2c1a2614c07ab1cd30458c0155d6f7e3a5ff7801ac5d37"
+    },
+    {
+      "path": "tests/test_group_scene_requirement.py",
+      "bytes": 2221,
+      "sha256": "7f25966143a746760ab28948aa1731fa29078b10ad36ece54a7cd9843cd41e19"
+    },
+    {
+      "path": "tests/test_hardening_24.py",
+      "bytes": 21277,
+      "sha256": "1e3b566e2cebed3752985b345b8073d540f86d2304ceb642f68017f6699a7641"
+    },
+    {
+      "path": "tests/test_hardening_25.py",
+      "bytes": 14491,
+      "sha256": "7ecd3b1aae4036346399acc7a526e30856344b92378a2caa91c9e816ec9c08ca"
+    },
+    {
+      "path": "tests/test_language_24.py",
+      "bytes": 28120,
+      "sha256": "cb86095a2e5c1ad4d7a2d2084b21da5e9ec08f11ed871a5e01797718d929e95b"
+    },
+    {
+      "path": "tests/test_language_25.py",
+      "bytes": 145602,
+      "sha256": "a15df5f5e086bfcfecfe74370d4a797859ac555bbcf4556d947497d58bfd4f3b"
+    },
+    {
+      "path": "tests/test_localization.py",
+      "bytes": 520,
+      "sha256": "8dc10e56e68f5baddad5776778776735420c3b4aa75405228e68f39f010467aa"
+    },
+    {
+      "path": "tests/test_novel_direct.py",
+      "bytes": 22813,
+      "sha256": "3be528d2a35bbccb267dc9cd266ba29b254fb73f4235691f8ea564d3206e576d"
+    },
+    {
+      "path": "tests/test_reference_geometry.py",
+      "bytes": 8384,
+      "sha256": "e7e87dd0399c96606315df9b565d6510e88a44b01d491a28770b01555df12595"
+    },
+    {
+      "path": "tests/test_release.py",
+      "bytes": 25166,
+      "sha256": "0e352130a0b892f2b5051a4e7c341d50724502c930a6d341d30c955b9c0b6965"
+    },
+    {
+      "path": "开始使用.md",
+      "bytes": 5283,
+      "sha256": "161c9330b5df4e98dd19b99e85d07643abe8894c372e7df6286391d32b56e0e5"
+    }
+  ],
+  "distribution_profile": "novel-video-portable/1",
+  "local_only": [
+    {
+      "path": "assets/photography/20261019-191806.jpg",
+      "sha256": "a9814f0f7ac4161f5832a221d7f2d851e0127688a892c5d32892d6d16a9ed824",
+      "reason": "Local photography reference; excluded from portable distribution"
+    },
+    {
+      "path": "assets/photography/20261019-191810.jpg",
+      "sha256": "b164796097551a2c5128507cd7c8e55ed705f939baf383568ec2095bcefff14a",
+      "reason": "Local photography reference; excluded from portable distribution"
+    },
+    {
+      "path": "assets/photography/20261019-191813.jpg",
+      "sha256": "39edf1d5ad90d84d1cc8805e6b6463ae4516ac4d4d125cb2820bc7eed55e2f82",
+      "reason": "Local photography reference; excluded from portable distribution"
+    },
+    {
+      "path": "assets/photography/20261019-191815.jpg",
+      "sha256": "9f869845e7ed852d524e3b92ca78a047ce9dc592872f4a170d8bd1e02bf9a536",
+      "reason": "Local photography reference; excluded from portable distribution"
+    },
+    {
+      "path": "assets/photography/20261019-191818.jpg",
+      "sha256": "e0df3cfb535ac0bf7551f782804a3d36499a58a35c1fb092aba27e680814f4c7",
+      "reason": "Local photography reference; excluded from portable distribution"
+    },
+    {
+      "path": "assets/photography/20261019-191821.jpg",
+      "sha256": "c03f7b4e393efa7c3ccef6985bb11211c7b300a0780c9cff1bdbf8ad50781862",
+      "reason": "Local photography reference; excluded from portable distribution"
+    }
+  ],
+  "local_profile_note": "Local private photography is retained and not distributed."
+}

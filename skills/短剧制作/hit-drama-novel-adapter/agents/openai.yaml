@@ -1,0 +1,4 @@
+interface:
+  display_name: "爆火短剧与小说改编"
+  short_description: "原稿评价、小说直出提示词、西语推文改编与英文定稿翻译，按当前委托交付"
+  default_prompt: "使用 $hit-drama-novel-adapter，按当前任务选择原稿评价、小说直接出提示词、创作改编或英文定稿翻译；沿用已定语言、范围及用户决定，按对应入口执行并核真实结果。"

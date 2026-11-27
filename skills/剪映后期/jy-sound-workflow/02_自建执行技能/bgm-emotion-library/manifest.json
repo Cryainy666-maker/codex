@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "name": "bgm-emotion-library",
+  "entry": "scripts/library.py",
+  "media_quality_verified_by_program": false,
+  "production_draft_write": false,
+  "version": "1.0.6",
+  "files_sha256": {
+    "agents/openai.yaml": "4f15e2f3406f13462163ccee47f1bfff2dc7780bd2d017f52459d990fe1ecd50",
+    "catalog/candidates.csv": "37c2b6128a51126581ed7e48bf009a439f976e370a59747683d210d102191c0e",
+    "catalog/index.html": "46b18237ef0ab8232a4221f532f97fedb1eab49a6534d842d5c42bf59b9b7b21",
+    "catalog/library.json": "7d5fd07781d824b762f4623f45cb3ad0264d015a8f8c1245a72f557b0da743fa",
+    "references/import-provenance.json": "5025cc1897521971964b480c9ec8c3edcc5ed64b1704250b95df1c5b8120aeb3",
+    "references/maintenance.md": "51c6bb6e25ac695070841a37f35a4ded7c34417ec48937954e8fec54997ecd96",
+    "references/selection-lessons.md": "ae651fe09a96cd21cae9010703a541cc3d531f938b2bc1f3e43eb6b2c571e84d",
+    "scripts/library.py": "403396ead252631c661d0e051f4d77236f91f50a635c0de11de7de42d1dae75e",
+    "SKILL.md": "c2655f0fe2c861701d7be333c53c34bf66e187c2050b1640126f7bdba5145a2a",
+    "tests/test_library.py": "7b7339f952068e128eea5b19130c4f75c0161d9ad5bf451cc863ce6e08f56622"
+  },
+  "catalog_sha256": "7d5fd07781d824b762f4623f45cb3ad0264d015a8f8c1245a72f557b0da743fa",
+  "workflow_role": "generic_music_library_module",
+  "primary_entry_skill": "jy-sound-workflow",
+  "share_copy": true
+}

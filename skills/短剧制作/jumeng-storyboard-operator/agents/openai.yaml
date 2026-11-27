@@ -1,0 +1,4 @@
+interface:
+  display_name: "剧梦填写、生成与高清下载"
+  short_description: "按已确认映射整批填词、MP3引用与逐卡回读，接续授权的生成与下载"
+  default_prompt: "使用 $jumeng-storyboard-operator，沿用已确认的音频方式和采用源；支持范围内优先统一批处理，核正文与逐项引用，仅处理变化和失败项，再按授权接续后续操作。"

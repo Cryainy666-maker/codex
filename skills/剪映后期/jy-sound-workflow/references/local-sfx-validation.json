@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "version": "1.8.4-artlist-sfx",
+  "baseline_version": "1.8.3-local-sfx",
+  "scope": "Artlist only, ten per emotion; conditional local SFX workflow; copy capability consistency",
+  "status": "AUTOMATED_AND_INDEPENDENT_REVIEW_PASS",
+  "test_runs": [
+    {
+      "name": "test_unified_entry",
+      "count": 92,
+      "status": "PASS"
+    },
+    {
+      "name": "test_scoped_regressions",
+      "count": 81,
+      "status": "PASS"
+    },
+    {
+      "name": "test_bgm_flow_contract",
+      "count": 17,
+      "status": "PASS"
+    },
+    {
+      "name": "test_picture_handoff",
+      "count": 44,
+      "status": "PASS"
+    },
+    {
+      "name": "test_artlist_qualification",
+      "count": 6,
+      "status": "PASS"
+    },
+    {
+      "name": "test_portability",
+      "count": 9,
+      "status": "PASS"
+    },
+    {
+      "name": "test_library",
+      "count": 41,
+      "status": "PASS"
+    }
+  ],
+  "real_user_sfx_library_read": false,
+  "real_draft_access": false,
+  "sfx_library_included": false,
+  "media_files_included": [],
+  "media_quality_verified": false,
+  "automatic_semantic_classification": false,
+  "compiler_changes": "New BGM qualification requires an Artlist individual song; forbidden source raises before trial acceptance.",
+  "bundled_python_ffmpeg_unchanged": true,
+  "limitations": [
+    "Instruction scenarios are synthetic, not listening evidence.",
+    "11.7 native save/reopen was not retested; no real draft was opened or written.",
+    "Library identity freeze protects actually referenced records; semantic recognition remains executor review."
+  ],
+  "test_execution_count": 290,
+  "test_count_note": "Sum of suite executions, not a claim of independent semantic scenarios.",
+  "regressions": [
+    "Artlist10 preflight and prepare pass",
+    "5+5 blocked before compiler",
+    "quota/type overrides blocked",
+    "9/10 genuine shortage retained",
+    "same works and cross-pool duplicates rejected",
+    "pure BGM control changes do not request an SFX library",
+    "forbidden source cannot be downgraded to trial pending",
+    "share copy scope agrees with doctor; original draft protected",
+    "local recognition inputs stay frozen",
+    "existing SHA fault injection still detects and restores all three faults"
+  ],
+  "independent_review": {
+    "agent": "artlist_sfx_fix_partner",
+    "status": "PASS",
+    "scope": "current 1.8.4 package only",
+    "confirmed": [
+      "Artlist integer quota and pool quota",
+      "BGM-only does not request SFX inventory",
+      "Known forbidden source blocked before pending qualification",
+      "share copy capability consistent"
+    ],
+    "preflight_memory_cases": [
+      "Artlist10 PASS",
+      "5+5 BLOCKED",
+      "Artlist9 with explicit shortage PASS; shortage not fabricated"
+    ],
+    "instruction_scenarios": [
+      "existing BGM fade only",
+      "SHORT selection from authorized library",
+      "roughcut only"
+    ],
+    "scenario_evidence_level": "instruction simulation; not natural trigger benchmark or audio listening",
+    "qualification_suite_independent_execution": "6 tests PASS"
+  }
+}

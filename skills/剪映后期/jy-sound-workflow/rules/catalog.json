@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "R09",
+      "path": "01_记忆与规则/Obsidian/codex/01-通用要求/视频剪辑与配乐通用规则.md",
+      "status": "active"
+    },
+    {
+      "id": "R05",
+      "path": "01_记忆与规则/Obsidian/codex/01-通用要求/声音选材与六候选比较流程.md",
+      "status": "active"
+    },
+    {
+      "id": "R21",
+      "path": "rules/R21_双遍自检.md",
+      "status": "active"
+    },
+    {
+      "id": "R44",
+      "path": "rules/R44_声音流程遗漏检查.md",
+      "status": "active"
+    }
+  ]
+}

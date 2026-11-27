@@ -1,0 +1,28 @@
+{
+  "protocol": "workflow-intake/1",
+  "project_id": null,
+  "source_kind": null,
+  "route_decision": {"choice": null, "user_decision": null, "evidence": null},
+  "sources": [],
+  "scope": {"description": null, "episodes": []},
+  "goals": [],
+  "localization": {
+    "mode": null,
+    "production_language": null,
+    "target_readers": [],
+    "setting": {"country": null, "period": null},
+    "accent": null,
+    "decision": null
+  },
+  "paywall": {
+    "status": "pending",
+    "basis": null,
+    "scan": {"coverage": "not_checked", "finding": "not_checked", "sources": [], "scope": null, "locations": [], "evidence": null},
+    "last_free_episode": null,
+    "first_paid_episode": null,
+    "mapping_required": false,
+    "mapping": [],
+    "decision": null
+  },
+  "authorization": {"actions": [], "evidence": null}
+}

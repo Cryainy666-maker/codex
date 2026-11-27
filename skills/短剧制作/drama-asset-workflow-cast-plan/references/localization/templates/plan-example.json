@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "project": "示例_仅计划_不是真实项目",
+  "language": {
+    "profile": "neutral-spanish",
+    "display_name": "国际化西班牙语",
+    "pronouns": "按人物关系选择tú/usted；复数推荐ustedes",
+    "pronunciation": "具体发音目标按项目声音设计；seseo可作相容建议",
+    "generation_locale": null
+  },
+  "research_scope": "spain-and-latin-america",
+  "setting": {
+    "country": null,
+    "city_or_fictional_prototype": null,
+    "period": null,
+    "climate_and_social_context": null,
+    "language_context": null
+  },
+  "setting_choice": {
+    "basis": null,
+    "reason": "示例尚未选背景；正式采用前核真实证据",
+    "market_evidence_ids": []
+  },
+  "market_evidence": [],
+  "research": [
+    {
+      "id": "REF_EXAMPLE",
+      "url": null,
+      "text_verification": "not_read",
+      "image_review_status": "NOT_VIEWED"
+    }
+  ],
+  "uses": [
+    {
+      "source_id": "REF_EXAMPLE",
+      "translation": "拟研究门厅通行和光源，尚未采用",
+      "requires_text": true,
+      "requires_image": true
+    }
+  ],
+  "audio_references": [],
+  "semantic_review": {
+    "status": "pending",
+    "evidence": []
+  },
+  "target_readers": [
+    "spain",
+    "latin-america"
+  ],
+  "concept_adaptations": [
+    {
+      "id": "CONCEPT_EXAMPLE",
+      "source_element": "示例中的打脸",
+      "plot_function": "需先核究竟揭穿还是羞辱",
+      "target_expression": null,
+      "strategy": "contextual_equivalent",
+      "status": "proposed",
+      "used_in_current_output": false,
+      "reader_notes": {
+        "spain": null,
+        "latin_america": null
+      }
+    }
+  ]
+}

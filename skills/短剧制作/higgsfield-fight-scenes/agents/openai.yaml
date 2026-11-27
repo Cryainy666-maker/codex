@@ -1,0 +1,3 @@
+interface:
+  display_name: "打戏动作设计"
+  short_description: "按采用源设计打斗攻防、接触受力与连续动作，回交现有提示词流程"

@@ -1,0 +1,1 @@
+New actual draft bytes without updated review or output hash.

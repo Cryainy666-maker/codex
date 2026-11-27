@@ -1,0 +1,22 @@
+{
+  "purpose": "Current authorized package before roughcut-sound handoff change",
+  "sha256": {
+    "manifest.json": "a44e127caf2b0101ce4c7f1618c9fa9ecba370adf1a99ad83797aeb2848801b6",
+    "SKILL.md": "276e86c3e8d4d28d859ac98f63a8e068a4176062dbb5c0d4a594db481c54b3de",
+    "agents/openai.yaml": "c5e75ee8f7fb61372f5be6c717a352b529972ed84945ebe89af54c1c3f42b83a",
+    "catalog/candidates.csv": "eefd918a20d3ee0668403780b41823f53badaa5389b99fc64cf13648305d83e0",
+    "catalog/index.html": "be5ca3dba71662e5a68f66ddc29d842eee75405af12329a23fd712d49c880d7f",
+    "catalog/library.json": "3993e6a414b6237822dcf90b9380f0235e073e6204197a6a4e28515255ef1cfb",
+    "references/creation-validation-20261021.md": "a03bb0a20c43b282a56427f3a5a538a78c905346dadfe98ca498e422487afaa3",
+    "references/identity-removal-repair-20261021.md": "2cdd5e0d28eee2cea3c9a932956c07a2a8b931ebc16f40a7d76e38cdeca398c5",
+    "references/import-provenance.json": "135442eb8d0be2c470a44dfac59d1dc771f7ffb354a7c4d5e840098eb9ef7907",
+    "references/maintenance.md": "e056c967730b775005092d2edb23586a32e869c25226a4f9bcb11591ebadfcaa",
+    "references/selection-lessons.md": "4e3b51682292717932e1593db23eac3073ea0d613523caacffdc20b7b97276f7",
+    "scripts/library.py": "82c790697974a7ea46424fd2b5514e03a5a26868aa0a76e9e13c57510806ad8c",
+    "tests/identity-removal-before.json": "26d99b6eae5d95667bc4b107aca2ddc039ddbd40a1ac86b7a2c146d9f597aa0c",
+    "tests/identity-removal-validation.json": "64725d21ec3108b90c1d7a1b6c949ce8d0a3b04d51eb9c1f87a57875003d4a60",
+    "tests/test_library.py": "7feb8d529c8f4cd841e678dfecca30a04c4da0c49f3fb330ede1ab2b993d063b",
+    "tests/validation.json": "49de2f5891b63905234a42472975f9df838132f2f7c3cd5c32d068f5dca4450c"
+  },
+  "new_snapshot_sha256": "a5762ca6e498e664babdac1b7e4c3bbffbcc47873d80935414619d3349bc6b90"
+}

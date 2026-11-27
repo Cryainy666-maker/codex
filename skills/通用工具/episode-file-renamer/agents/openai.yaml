@@ -1,0 +1,4 @@
+interface:
+  display_name: "分集文件批量改名"
+  short_description: "按原集数改为编号-n，保留扩展名，检查重复集并记录可回查的改名映射"
+  default_prompt: "使用 $episode-file-renamer，把指定文件夹的分集文件改成我给的编号-n形式；重复集按我当次说明处理。"

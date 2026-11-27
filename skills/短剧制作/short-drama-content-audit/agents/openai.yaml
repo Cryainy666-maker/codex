@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧内容审核预审"
+  short_description: "预审提示词与台词的画面、声音和字幕风险"
+  default_prompt: "使用 $short-drama-content-audit 审核短剧提示词和台词，预测可能违规的画面与声音并记录驳回案例。"

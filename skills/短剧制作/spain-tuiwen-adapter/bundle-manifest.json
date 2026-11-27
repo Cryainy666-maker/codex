@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "package_name": "spain-tuiwen-adapter",
+  "version": "1.1.0",
+  "portable_revision": "1.1.0",
+  "entrypoint": "SKILL.md",
+  "skill_entrypoint": "SKILL.md",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 11203,
+      "sha256": "6b6ec11234e6fc8f5a7c581a2594f58a301a161acca27ca11311709ce558bb0d"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 372,
+      "sha256": "eb05960290bfc4b34de45297d0ae487f61fa249ec8e5270a03100bc4d81851df"
+    },
+    {
+      "path": "localization-sync.json",
+      "bytes": 2239,
+      "sha256": "8e27e154e59710192896b341c953900455362466fe34d5a97320dc7f7603390a"
+    },
+    {
+      "path": "references/localization/SKILL.md",
+      "bytes": 3802,
+      "sha256": "618a1efd890777decab1f3c1415b6423ef3fc05219a12c140901d3377524c9da"
+    },
+    {
+      "path": "references/localization/bundle-manifest.json",
+      "bytes": 2474,
+      "sha256": "2ebe007b26de221282372e43571090c538104f830a2dc8c1955daae865f5886d"
+    },
+    {
+      "path": "references/localization/references/concepts.md",
+      "bytes": 6181,
+      "sha256": "3bd2110a234895b8f9a5da0704d4dab963d51ac5dccc1ca939ad78176414b16c"
+    },
+    {
+      "path": "references/localization/references/language.md",
+      "bytes": 4897,
+      "sha256": "0853b8aebdc6d225c69425712197e673456a255499e525296f4b57d3db917c1c"
+    },
+    {
+      "path": "references/localization/references/markets.md",
+      "bytes": 3139,
+      "sha256": "d9bcc48819986a4a439b1a3cf5a7da91118e6d7919936dbfc9b7f7a56fdce1fd"
+    },
+    {
+      "path": "references/localization/references/regions.md",
+      "bytes": 6393,
+      "sha256": "f7c374d32ea8bfc7030522a13e779487bba67e46170e2a5db4e95a1956f0058f"
+    },
+    {
+      "path": "references/localization/references/workflow.md",
+      "bytes": 5324,
+      "sha256": "cd9d624897deb0c129130ffc6b27936f910870923fc0858a8e53b7cbaab4ea27"
+    },
+    {
+      "path": "references/localization/scripts/check_localization.py",
+      "bytes": 70101,
+      "sha256": "169744c3a855934eb23853085faef2833073caaec8d37884034556f9c4ec4718"
+    },
+    {
+      "path": "references/localization/scripts/test_localization.py",
+      "bytes": 11288,
+      "sha256": "43370939fb2c47b0ea23dfbbbe9fc034183de831fef16c41d47fa3390f8d28dc"
+    },
+    {
+      "path": "references/localization/templates/plan-example.json",
+      "bytes": 1744,
+      "sha256": "0c39f3a53168cdd78734515fc99ba1bc1aafaa4474eaa61bfd15d663ffa82264"
+    },
+    {
+      "path": "references/localization/templates/project-profile.json",
+      "bytes": 932,
+      "sha256": "0d448787d5a84a068594b91e96fe284058474c4879594733f993292d16697b23"
+    },
+    {
+      "path": "references/planning-and-localization.md",
+      "bytes": 6778,
+      "sha256": "c8ab6a8b8d7bea780009c6df8f0cacc4ffd59b9fef4721c30396b823987fa4f2"
+    },
+    {
+      "path": "references/review-and-delivery.md",
+      "bytes": 6815,
+      "sha256": "f9a2ed88ed033b693251a743d184e5a17e12b84e2fa6fb770c8000a947570798"
+    },
+    {
+      "path": "references/localization/references/sources.json",
+      "sha256": "66a1d03fb5c7e6c8c88f25c584518c19b45f75a50225801e8ed1ed9af4b7ae05",
+      "bytes": 70742
+    }
+  ],
+  "distribution_profile": "novel-video-local/1",
+  "local_only": [
+    {
+      "path": "references/localization/references/sources.json",
+      "sha256": "66a1d03fb5c7e6c8c88f25c584518c19b45f75a50225801e8ed1ed9af4b7ae05",
+      "reason": "Legacy 1.0 local research; historical and non-default, not current 1.4 evidence."
+    }
+  ],
+  "local_profile_note": "Portable 1.4 content plus separately retained historical local data."
+}

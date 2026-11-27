@@ -1,0 +1,4 @@
+interface:
+  display_name: "Subtitle Studio 字幕制作与复核"
+  short_description: "根据音频和当前剧本制作英文对白字幕，检查名称、换人和气口并保留修改记录"
+  default_prompt: "使用 $subtitle-studio 根据当前剧本制作或校对英文对白字幕，核对名称、换人和气口后导出新版 SRT。"

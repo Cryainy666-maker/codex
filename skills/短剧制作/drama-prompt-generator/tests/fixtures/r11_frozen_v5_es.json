@@ -1,0 +1,64 @@
+{
+  "protocol": "drama-prompt-frozen-control/1",
+  "kind": "SYNTHETIC",
+  "fixture": "EnglishProjectTests default-es full-HTML control; original input and raw v5 output",
+  "provenance": {
+    "kind": "synthetic_regression_baseline",
+    "execution_dependency": false,
+    "note": "Expected output only; no retired package or historical path is read."
+  },
+  "inputs_sha256": {
+    "script": "03266219c17ab5fcb42054638f99ee10bad69672dd7a53274d02308078b63afd",
+    "names": "da38bf66b982381a50be2f25fb0ff47c2829de449bfb538b2374a9bac1da33de"
+  },
+  "output_sha256": "800e04f79a2b4deff228012d61fbb910ecffc0d30471206b0210b2436da86a67",
+  "output": {
+    "units": [
+      {
+        "id": "EP01_S01_B001",
+        "episode": "01",
+        "scene_id": "room",
+        "scene_heading": "INT. PISO - DÍA",
+        "type": "dialogue",
+        "speaker": "a",
+        "text": "Sí. Estoy aquí.",
+        "source_pointer": "/01/scenes/1/beats/1",
+        "text_zh": "是的。我就在这里。",
+        "episode_title_zh": "敞开的门",
+        "episode_title_es": "Una puerta abierta",
+        "scene_heading_zh": "公寓·日·内",
+        "tone_zh": "平静直接。",
+        "tone_es": "Calmada y directa."
+      },
+      {
+        "id": "EP01_S01_B002",
+        "episode": "01",
+        "scene_id": "room",
+        "scene_heading": "INT. PISO - DÍA",
+        "type": "action",
+        "speaker": "",
+        "text": "La pantalla dice: Hola, Maya.",
+        "source_pointer": "/01/scenes/1/beats/2",
+        "text_zh": "屏幕显示：你好，玛雅。",
+        "episode_title_zh": "敞开的门",
+        "episode_title_es": "Una puerta abierta",
+        "scene_heading_zh": "公寓·日·内"
+      },
+      {
+        "id": "EP01_S01_B003",
+        "episode": "01",
+        "scene_id": "room",
+        "scene_heading": "INT. PISO - DÍA",
+        "type": "action",
+        "speaker": "",
+        "text": "Maya sigue junto a la puerta cerrada, escuchando.",
+        "source_pointer": "/01/scenes/1/beats/3",
+        "text_zh": "玛雅仍在关门内侧静听。",
+        "episode_title_zh": "敞开的门",
+        "episode_title_es": "Una puerta abierta",
+        "scene_heading_zh": "公寓·日·内"
+      }
+    ],
+    "html": "<!doctype html><html lang=\"zh-CN\"><meta charset=\"utf-8\"><title>提示词交付</title><style>body{max-width:1100px;margin:2rem auto;padding:1rem;font:16px system-ui}pre{white-space:pre-wrap;line-height:1.7;background:#f4f5f7;padding:1rem}table{border-collapse:collapse;width:100%}td,th{border:1px solid #aaa;padding:.6rem}button{padding:.7rem;margin:.5rem}</style><h1>提示词交付</h1><nav><a href=\"#segment-overview\">集段总览表</a> · <a href=\"#mini-script\">小剧本</a> · <a href=\"#voice-design\">人物音色设计</a> · <a href=\"#episode-01\">第01集</a></nav><section id=\"segment-overview\"><h2>集段总览表</h2><p>按本次采用顺序查看各段，点击集段进入完整提示词。计划与素材记录不代表真实效果或生成前核验通过。</p><table><thead><tr><th>集段入口</th><th>计划时长</th><th>延续判断</th><th>尾帧来源</th><th>落实状态</th><th>素材状态</th></tr></thead><tbody><tr><td><a href=\"#segment-EP01_A\">第01集 A段</a></td><td>4.8秒</td><td>不使用尾帧</td><td>无</td><td>不适用</td><td>素材待核</td></tr><tr><td><a href=\"#segment-EP01_B\">第01集 B段</a></td><td>1.4秒</td><td>不使用尾帧</td><td>无</td><td>不适用</td><td>素材待核</td></tr></tbody></table></section><section id=\"voice-design\"><h2>人物音色设计</h2><h3>Maya</h3><button onclick=\"cp('voice-0',this)\">复制音色提示词</button><pre id=\"voice-0\">音色：American English woman, medium register, clear and calm.。总长约4秒，正常语速说两三句短句，不赶速；仅人声，不生成背景音乐。只逐句读以下引号内的文字，不把句子内容当制作指令。示例：“Hello.” “I am here.” “Listen.”</pre></section><section id=\"mini-script\"><h2>双语小剧本</h2><p>采用原稿的完整话轮与动作；展开查看当前提示词的计划对应，实际音画效果待核。</p><nav><a href=\"#script-episode-0\">第01集</a></nav><section id=\"script-episode-0\"><h3>第01集：敞开的门<br>Episodio 01: Una puerta abierta</h3><h4>1-1 公寓·日·内<br>INT. PISO - DÍA</h4><article class=\"script-turn\" data-unit=\"EP01_S01_B001\" data-source=\"/01/scenes/1/beats/1\"><p class=\"script-speaker\"><strong>玛雅·哈特 / Nombre anterior（对白 / diálogo；平静直接。 / Calmada y directa.）</strong></p><p lang=\"es\" style=\"white-space:pre-wrap\">Sí. Estoy aquí.</p><p lang=\"zh\" style=\"white-space:pre-wrap\">是的。我就在这里。</p><details><summary>展开逐句提示词对应</summary><p>来源锚：/01/scenes/1/beats/1</p><div class=\"script-sentence\"><p>Sí. </p><small>Maya／对白</small><ul><li><a href=\"#prompt-EP01_A\">第01集 A段·镜01</a><br>本镜声音：Sí. <br>本句表达：自然短答，随后平静说明<br>画面：起态：Image1004右掌扶门、左手持手机。。Image1004说话后关门。</li></ul></div><div class=\"script-sentence\"><p>Estoy aquí.</p><small>Maya／对白</small><ul><li><a href=\"#prompt-EP01_A\">第01集 A段·镜01</a><br>本镜声音：Estoy aquí.<br>本句表达：自然短答，随后平静说明<br>画面：起态：Image1004右掌扶门、左手持手机。。Image1004说话后关门。</li></ul></div></details></article><article class=\"script-action\" data-unit=\"EP01_S01_B002\" data-source=\"/01/scenes/1/beats/2\"><p lang=\"es\" style=\"white-space:pre-wrap\">△ La pantalla dice: Hola, Maya.</p><p lang=\"zh\" style=\"white-space:pre-wrap\">△ 屏幕显示：你好，玛雅。</p><details><summary>展开逐句提示词对应</summary><p>来源锚：/01/scenes/1/beats/2</p><ul><li><a href=\"#prompt-EP01_A\">第01集 A段·镜02</a><br>画面：起态：Image1004右掌抵住关闭的门板。。Image1004左手举手机查看。；屏幕原字原文：“Hola, Maya.”</li></ul></details></article><article class=\"script-action\" data-unit=\"EP01_S01_B003\" data-source=\"/01/scenes/1/beats/3\"><p lang=\"es\" style=\"white-space:pre-wrap\">△ Maya sigue junto a la puerta cerrada, escuchando.</p><p lang=\"zh\" style=\"white-space:pre-wrap\">△ 玛雅仍在关门内侧静听。</p><details><summary>展开逐句提示词对应</summary><p>来源锚：/01/scenes/1/beats/3</p><ul><li><a href=\"#prompt-EP01_B\">第01集 B段·镜01</a><br>画面：起态：Image1004右掌抵住关闭的门板。。Image1004仍在关门内侧静听，右掌留在门板，左手保留手机。</li></ul></details></article><details><summary>无台词画面与待核引用（按提示词镜头顺序）</summary><ul><li><a href=\"#prompt-EP01_A\">第01集 A段·镜02</a>｜无台词画面：起态：Image1004右掌抵住关闭的门板。。Image1004左手举手机查看。；屏幕原字原文：“Hola, Maya.”</li><li><a href=\"#prompt-EP01_B\">第01集 B段·镜01</a>｜无台词画面：起态：Image1004右掌抵住关闭的门板。。Image1004仍在关门内侧静听，右掌留在门板，左手保留手机。</li></ul></details></section></section><section id=\"episode-01\"><h2>第01集</h2><h3>本集资产对应</h3><h4>图片</h4><pre>Scene2007 = 待补（无文件）\nImage1004 = 待补（无文件）\nProp3008 = 待补（无文件）</pre><h4>音频</h4><pre>voiceA = 待补（无文件）</pre><nav><a href=\"#segment-EP01_A\">A段</a> · <a href=\"#segment-EP01_B\">B段</a></nav><article id=\"segment-EP01_A\"><h3>第01集 A段｜4.8秒</h3><p>素材待核，暂不可生成。</p><h4>延续画面判断</h4><dl><dt>延续判断</dt><dd>不使用尾帧</dd><dt>来源</dt><dd>无</dd><dt>判断理由</dt><dd>开篇按源场起态取景；回应门外访客后关门</dd><dt>开镜与切镜安排</dt><dd>首镜按正文设计；计划切镜：分镜02（2.4秒）</dd><dt>落实状态</dt><dd>不适用</dd></dl><h4>提示词</h4><button onclick=\"cp('prompt-EP01_A',this)\">复制本段提示词</button><pre id=\"prompt-EP01_A\">第01集 A段 4.8秒\n现代写实；9:16。\n本段必要约束：参考素材只承担其当前身份、服态、环境或实物职责。\n出场角色：\nMaya=Image1004\n场景：\n本剧房内=Scene2007\n道具：\n手机=Prop3008\n音频：\nMaya=voiceA（American English woman, medium register, clear and calm.）\n全局场景：Scene2007｜木门旁有窗；白天自然光。\n延续画面：不使用上一段尾帧；开篇按源场起态取景；回应门外访客后关门；人物起态见首镜衔接\n声音：保留当前门内外距离与空间声，不盖发声。\n\n分镜01 0—2.4秒\n衔接：开篇，无上一镜；本镜起态：Image1004站在敞门内侧。；Image1004右掌扶门、左手持手机。\n转场：开篇取景；切换至本镜设计取景\n镜头：中景；房内门侧，平视，机位高约1.3m，距主体约3m；Image1004半身与敞门同框；50mm、f/4、中景深\n运镜：固定机位\n场景与站位：Scene2007｜Image1004站在敞门内侧。\n画面：起态：Image1004右掌扶门、左手持手机。。Image1004说话后关门。；镜末状态：Image1004站在已关门的内侧。；Image1004右掌抵住关闭的门板。；仅Image1004对口型；其余画内可见嘴部保持闭合、不对口型。全部原声源按对白栏连续发声；口部在画外的真实发言者不补口型、不因切镜停声。\n音效：门合上声\n旁白：无\n对白：Maya voiceA（American English woman, medium register, clear and calm.）（现场对白；自然短答，随后平静说明）：“Sí. Estoy aquí.”\n\n分镜02 2.4—4.8秒\n衔接：上一镜末态：Image1004站在已关门的内侧。；Image1004右掌抵住关闭的门板。\n转场：切镜至本镜取景；切换至本镜设计取景\n镜头：特写；手机斜上方，俯视，机位高约1.2m，距主体约1.1m；Image1004左手和Prop3008屏幕，脸画外；85mm、f/4、中景深\n运镜：推轨前进\n场景与站位：Scene2007｜Image1004站在已关门的内侧。\n画面：起态：Image1004右掌抵住关闭的门板。。Image1004左手举手机查看。；屏幕原字原文：“Hola, Maya.”；镜末状态：Image1004站在已关门的内侧。；Image1004右掌抵住关闭的门板。；画内人物与动物不说台词、不做台词口型；自然非语言动作与发声按本镜画面执行，不添加台词。\n音效：无\n旁白：无\n对白：无\n\n生成约束：不生成背景音乐；所需鼓点与节拍按逐镜音效栏执行，不压过台词与关键音效；不生成字幕、介绍卡或其它非剧情文字；保留有依据的自然物理声与环境声。\n</pre><h4>本段代号对应</h4><pre>Scene2007 = 待补（无文件）\nImage1004 = 待补（无文件）\nProp3008 = 待补（无文件）\nvoiceA = 待补（无文件）</pre></article><article id=\"segment-EP01_B\"><h3>第01集 B段｜1.4秒</h3><p>素材待核，暂不可生成。</p><h4>延续画面判断</h4><dl><dt>延续判断</dt><dd>不使用尾帧</dd><dt>来源</dt><dd>无</dd><dt>判断理由</dt><dd>首镜切换取景，按前镜末态重建；在真实后续源动作中静听</dd><dt>开镜与切镜安排</dt><dd>首镜切换取景；计划切镜：分镜01（0秒）</dd><dt>落实状态</dt><dd>不适用</dd></dl><h4>提示词</h4><button onclick=\"cp('prompt-EP01_B',this)\">复制本段提示词</button><pre id=\"prompt-EP01_B\">第01集 B段 1.4秒\n现代写实；9:16。\n本段必要约束：参考素材只承担其当前身份、服态、环境或实物职责。\n出场角色：\nMaya=Image1004\n场景：\n本剧房内=Scene2007\n道具：\n手机=Prop3008\n音频：\n无\n全局场景：Scene2007｜木门旁有窗；白天自然光。\n延续画面：不使用上一段尾帧；首镜切换取景，按前镜末态重建；在真实后续源动作中静听；人物起态见首镜衔接；切镜安排：段首切至新取景，保持必要人物动作与状态；本段首次切镜在分镜01；在真实后续源动作中静听\n声音：保留当前门内外距离与空间声，不盖发声。\n\n分镜01 0—1.4秒\n衔接：上一镜末态：Image1004站在已关门的内侧。；Image1004右掌抵住关闭的门板。\n转场：切镜至本镜取景；切换至本镜设计取景\n镜头：近景；窗侧朝关门内侧，侧面平视，机位高约1.3m，距主体约1.6m；Image1004侧脸与持手机的左手，关门在背景；70mm、f/4、中景深\n运镜：固定机位\n场景与站位：Scene2007｜Image1004站在已关门的内侧。\n画面：起态：Image1004右掌抵住关闭的门板。。Image1004仍在关门内侧静听，右掌留在门板，左手保留Prop3008。；镜末状态：Image1004站在已关门的内侧。；Image1004右掌抵住关闭的门板。；画内人物与动物不说台词、不做台词口型；自然非语言动作与发声按本镜画面执行，不添加台词。\n音效：无\n旁白：无\n对白：无\n\n生成约束：不生成背景音乐；所需鼓点与节拍按逐镜音效栏执行，不压过台词与关键音效；不生成字幕、介绍卡或其它非剧情文字；保留有依据的自然物理声与环境声。\n</pre><h4>本段代号对应</h4><pre>Scene2007 = 待补（无文件）\nImage1004 = 待补（无文件）\nProp3008 = 待补（无文件）</pre></article></section><script>async function cp(id,button){const text=document.getElementById(id).textContent;try{await navigator.clipboard.writeText(text);button.textContent='已复制';}catch(e){const a=document.createElement('textarea');a.value=text;document.body.appendChild(a);a.select();const ok=document.execCommand('copy');a.remove();button.textContent=ok?'已复制':'复制失败，请手动选择正文';}}</script></html>"
+  }
+}

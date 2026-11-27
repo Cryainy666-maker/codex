@@ -1,0 +1,8 @@
+{
+  "project_id": 0,
+  "source_dir": "../../outputs/音色",
+  "manifest": "voices.csv",
+  "language": "es",
+  "use_system_proxy": false,
+  "state_dir": "state"
+}

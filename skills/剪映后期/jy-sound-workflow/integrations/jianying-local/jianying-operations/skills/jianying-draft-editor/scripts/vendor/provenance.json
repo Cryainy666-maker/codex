@@ -1,0 +1,7 @@
+{
+  "source": "https://github.com/aoguai/pyJianYingDraft",
+  "license": "Apache-2.0",
+  "module": "draft_crypto.py",
+  "sha256": "06babfc60028f627344ef9f59ffd175928b83a8213c35b76e6217a04062c63a5",
+  "native_binaries_bundled": false
+}

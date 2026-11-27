@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "version": "1.4.0",
+  "source_module": "neutral-spanish-localization",
+  "export_root": "references/localization",
+  "files": [
+    {
+      "path": "bundle-manifest.json",
+      "sha256": "1c29d99de50c6e347b925aa01d1c8e6540635443dd84dfc67ba333ecc2635bc1"
+    },
+    {
+      "path": "references/concepts.md",
+      "sha256": "3bd2110a234895b8f9a5da0704d4dab963d51ac5dccc1ca939ad78176414b16c"
+    },
+    {
+      "path": "references/language.md",
+      "sha256": "0853b8aebdc6d225c69425712197e673456a255499e525296f4b57d3db917c1c"
+    },
+    {
+      "path": "references/markets.md",
+      "sha256": "ff562d4724c8389bf20bb620afdf9f9bac171f8d8f62a8386391913889dcbf76"
+    },
+    {
+      "path": "references/regions.md",
+      "sha256": "7193ddff8fddf025e9bde0c64b703d991febcc3b7efdbfb9c55cff42e843c6c8"
+    },
+    {
+      "path": "references/sources.json",
+      "sha256": "66a1d03fb5c7e6c8c88f25c584518c19b45f75a50225801e8ed1ed9af4b7ae05"
+    },
+    {
+      "path": "references/workflow.md",
+      "sha256": "3b938f52179f38715dadfabe31096ae61e74a1abceaee9c5721881aaa12bb034"
+    },
+    {
+      "path": "scripts/check_localization.py",
+      "sha256": "169744c3a855934eb23853085faef2833073caaec8d37884034556f9c4ec4718"
+    },
+    {
+      "path": "scripts/test_localization.py",
+      "sha256": "43370939fb2c47b0ea23dfbbbe9fc034183de831fef16c41d47fa3390f8d28dc"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "e00dafa4e2293682ba0435352c526562b9f067a8e64387d2e030b41691f48afa"
+    },
+    {
+      "path": "templates/plan-example.json",
+      "sha256": "0c39f3a53168cdd78734515fc99ba1bc1aafaa4474eaa61bfd15d663ffa82264"
+    },
+    {
+      "path": "templates/project-profile.json",
+      "sha256": "0d448787d5a84a068594b91e96fe284058474c4879594733f993292d16697b23"
+    }
+  ],
+  "note": "Bundled optional text reference, unchanged checker. Asset 2.5.1 does not call its production gate."
+}
