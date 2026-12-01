@@ -20,6 +20,8 @@ from xml.etree import ElementTree
 from zipfile import BadZipFile, ZipFile
 
 from live_action_text import SEGMENT_MAX_SECONDS, check_segment_duration, segment_duration_error
+from source_attachments import submission_files
+import asset_scope
 
 
 LEGACY_SCHEMA = "china-live-action-pilot/1"
@@ -299,6 +301,7 @@ def graph(state, revision=None):
             record = state["items"].get(key)
             plan[key] = ["direction", "assets"] if (
                 revision == key or not record or record.get("review_contract")
+                or state["items"].get("assets", {}).get("recheck_unbound_shots")
             ) else ["direction"]
         plan["text"] = ["assets", *["shots:" + s for s in segments]]
     if goal in ("sample", "draft", "final") and (not footage or goal == "sample"):
@@ -442,6 +445,24 @@ def update_timing(state, args):
         state["timing"] = new
 
 
+def changed_dependencies(state, deps, record, result):
+    changed = []
+    for dep in deps:
+        same_stamp = record["upstream"].get(dep) == result[dep].get("stamp")
+        stored_reviews = record.get("upstream_reviews", {})
+        same_review = dep not in stored_reviews or (dep in state["items"]
+                      and stored_reviews[dep] == review_digest(state["items"][dep]))
+        current = same_stamp and same_review
+        if (dep == "assets" and record.get("image_use") and dep in record["upstream"]
+                and dep in stored_reviews and record.get("review_contract", 0) >= 3):
+            inventory = asset_scope.inventory_for(state["items"].get(dep))
+            current = asset_scope.scope_current(record["image_use"], inventory) and (not same_stamp or same_review)
+        if not current:
+            changed.append(dep)
+    changed.extend(dep for dep in record["upstream"] if dep not in deps)
+    return changed
+
+
 def inspect(state):
     plan = graph(state)
     roles = config("reviewers.json")["roles"]
@@ -481,13 +502,9 @@ def inspect(state):
         invalid.extend(ref["path"] for ref in record.get("audit_inputs", {}).values() if not current(ref))
         if record.get("receipt") and not current(record["receipt"]):
             invalid.append(record["receipt"]["path"])
-        mismatches = [d for d in deps if record["upstream"].get(d) != result[d].get("stamp")]
+        mismatches = changed_dependencies(state, deps, record, result)
         if record.get("rebind_receipts"):
             mismatches.append("工作根已变化，请核对回执内的来源路径并按本版 stamp 重新提交")
-        mismatches.extend(d for d in record["upstream"] if d not in deps)
-        for dep, digest in record.get("upstream_reviews", {}).items():
-            if dep in state["items"] and dep not in mismatches and digest != review_digest(state["items"][dep]):
-                mismatches.append(dep)
         if record.get("time_scope") != time_scope(state, key):
             mismatches.append("timing")
         if invalid or mismatches:
@@ -529,6 +546,14 @@ def inspect(state):
                     or vote.get("upstream", record["upstream"]) != record["upstream"]
                     or (vote.get("evidence") and not current(vote["evidence"]))):
                 missing.append(role)
+        continuity = reviews.get("continuity", {})
+        neighbor = continuity.get("camera_continues_in")
+        if neighbor and "continuity" not in missing:
+            from prompt_review import next_camera
+            if next_camera(state, key.partition(":")[2]) != neighbor:
+                missing.append("continuity")
+        if "transition_stats" in continuity and "continuity" not in missing and continuity["decision"] == "pass":
+            details["transition_stats"] = continuity["transition_stats"]
         returned_by = [role for role in details["review_roles"] if reviews.get(role, {}).get("decision") == "revise"]
         if returned_by:
             details.update(state="revision_requested", returned_by=returned_by, needs=missing)
@@ -589,11 +614,12 @@ def prompt_job(state, segment=None):
             "adopted_script": materials[script_key]["files"][0], "materials": materials,
             "task": "打开返回的现行真人提示词技能及其引用的通用正片规范，按同版台本写分镜。"
                     "沿用已有导演和资产。从同版台本按段标必须听清的原句、声主、必须看清的动作和影响的后一拍。先按观众能看到和听到的证据排人物知情、决定、后果。必要默戏用本项目采用依据。每句先按每秒5.5个发音单位估时，再按表演拆镜；"
-                    "每镜最多2秒，纯反应最多0.8秒，同一句跨镜原声继续。"
+                    "普通镜默认2秒，纯反应默认0.8秒。需多留一拍时，在镜头栏写留镜至“画面栏的动作实引”，"
+                    "连续摄影按实拍一镜核总时长，在收镜处标明落点。同一句跨镜原声继续。"
                     "完整首集优先试3段，4段也可，能用更少就按戏收。要另开卡须有具体缘由。"
                     "达到5段就逐界查能否合并。"
                     f"每个生成段最多{SEGMENT_MAX_SECONDS}秒，合并后也须在上限内。"
-                    "单段核无承接直切，整集连同段界核三种常用转场。"
+                    "单段核无承接直切。整集统计三种常用转场，按已有声画选择接法。"
                     "所有卡用默认智能时长，段内秒表只给排戏。交回同版参考台本和可复制十栏，按项目岗位送审。"}
 
 
@@ -672,7 +698,7 @@ def frozen_script_evidence(receipt_ref, source_refs):
         require(actual["sha256"] == declared.get("sha256"), f"冻结回执的 {key} 文件已变化。")
         evidence[key] = actual
     readable = evidence["readable_script"]
-    require(source_refs == [readable], "真人来源须为此冻结回执引用的可读台本。")
+    require(source_refs[:1] == [readable], "真人主稿须为此冻结回执引用的可读台本。")
     master = read_evidence(evidence["master"])
     episodes = receipt.get("episodes")
     require(isinstance(episodes, list) and all(re.fullmatch(r"\d+", str(i)) for i in episodes)
@@ -857,8 +883,13 @@ def audited_sound(state, key, candidate, evidence):
         scope = silence_scope(read_evidence(evidence["silence"]), state["project_id"]) if "silence" in evidence else {}
         name = key.partition(":")[2]
         require(not scope or name in scope, "默戏记录未覆盖本次提交段。")
-        report = analyze_segment(part, shot_dialogue=True, silence=scope)
+        from live_action_text import check_camera_timing
+        from prompt_review import next_camera
+        report = analyze_segment(part, shot_dialogue=True, silence=scope, batch_timing=True)
         require(report["segment"] == name, "分镜正文段号与当前提交的段号不同。")
+        # A draft may precede the next card. Signing it requires the actual next shot.
+        check_camera_timing([report], open_end=next_camera(state, name) is not False,
+                            open_start=name != segments[0], signed_review=True)
         from screenplay import check_segment_lines
         check_segment_lines(script, report)
         if "shot_assets" in evidence or IMAGE_CODE.search(part):
@@ -908,7 +939,8 @@ def audited_sound(state, key, candidate, evidence):
     from prompt_guard import verify_post_notes
     for path in note_paths:
         verify_post_notes(path, ledger)
-    report = audit_episode(parts, segments=segments, ledger=ledger, shot_dialogue=True, silence=silence)
+    report = audit_episode(parts, segments=segments, ledger=ledger, shot_dialogue=True, silence=silence,
+                           signed_review=True)
     from screenplay import compare_to_shots
     compare_to_shots(script, parts, ledger)
     report["segment_sources"] = sources
@@ -920,6 +952,8 @@ def submit(state, args):
     plan = graph(state)
     key = args.item
     require(key in plan, f"这个阶段不在本项目当前路线内：{key}")
+    explicit_images = getattr(args, "image_refs_complete", False)
+    require(not explicit_images or key.startswith("shots:"), "--image-refs-complete 只用于分段分镜。")
     if state["entry"] == "novel" and key == "script":
         require(state["route"], "写稿前先用 choose 记录剧情首集或真人演绎简介。")
     require(args.author.strip(), "需要本次产物作者。")
@@ -937,7 +971,7 @@ def submit(state, args):
     require(all(result[d]["state"] == "approved" for d in plan[key]),
             "请先核准上游：" + ", ".join(result[key]["blocked_by"]))
     upstream = {d: result[d]["stamp"] for d in plan[key]}
-    files = refs([args.file, *args.ref])
+    files = submission_files(state, args, refs)
     receipt = file_ref(args.receipt) if args.receipt else None
     evidence = {name: file_ref(path) for name, path in (("scope", args.scope), ("ledger", args.ledger),
                                                         ("shot_assets", args.shot_assets),
@@ -1003,13 +1037,17 @@ def submit(state, args):
         require(receipt, "成片必须附上真实剪映验收回执。")
         candidate["receipt"] = receipt
         verify_final(state, candidate)
+    if "assets" in graph(state, revision=key)[key]:
+        scope = asset_scope.consumer_scope(state, key, candidate, evidence, explicit_images)
+        if scope is not None:
+            candidate["image_use"] = scope
     old = state["items"].get(key)
     if old:
-        identical = (old["files"] == files and old["upstream"] == upstream and old.get("receipt") == receipt
+        identical = (old["files"] == files and not changed_dependencies(state, plan[key], old, result)
+                     and old.get("receipt") == receipt
                      and old.get("time_scope") == candidate["time_scope"]
                      and old.get("audit_inputs", {}) == evidence
-                     and all(digest == review_digest(state["items"][dep])
-                             for dep, digest in old.get("upstream_reviews", {}).items()))
+                     and (not args.replace or old.get("image_use") == candidate.get("image_use")))
         if identical and not old.get("rebind_receipts"):
             require(old["author"] == candidate["author"], "同一产物已登记；不能只换作者取得新版本。")
             rechecking_script = key == "script" and "key_actions" not in old.get("scene_audit", {})
@@ -1029,6 +1067,10 @@ def submit(state, args):
     candidate["upstream_reviews"] = {dep: review_digest(state["items"][dep]) for dep in deps}
     candidate["review_contract"] = 3
     candidate["audit_inputs"] = evidence
+    if key == "assets":
+        candidate["image_inventory"] = asset_scope.new_inventory(candidate, old, file_ref)
+        if old:
+            candidate["recheck_unbound_shots"] = True
     if key == "script":
         require("scope" in evidence, "小说剧本须附 --scope，记录原著边界及事件的原文行证据。")
         from screenplay import analyze_script
@@ -1040,7 +1082,8 @@ def submit(state, args):
     elif adopted_direction:
         from screenplay import adopted_thoughts
         notes = read_evidence(evidence["scene_thoughts"]) if "scene_thoughts" in evidence else None
-        candidate["screenplay"] = adopted_thoughts(state["items"]["source"]["files"], notes, frozen_source)
+        sources = state["items"]["source"]["files"]
+        candidate["screenplay"] = adopted_thoughts(sources[:1] if frozen_source else sources, notes, frozen_source)
     if key.startswith("shots:") or key in ("text", "final"):
         candidate["sound_audit"] = audited_sound(state, key, candidate, evidence)
         if key != "final":
@@ -1102,7 +1145,8 @@ def review(state, args):
     if old:
         same_receipt = all(old.get(key) == vote.get(key) for key in
                            ("reviewer", "decision", "observation", "stamp", "upstream", "evidence"))
-        if same_receipt and (old.get("pacing") or {}).get("judgment") == vote.get("pacing", {}).get("judgment"):
+        changed_camera = old.get("camera_continues_in") and args.role in row.get("needs", [])
+        if same_receipt and not changed_camera and (old.get("pacing") or {}).get("judgment") == vote.get("pacing", {}).get("judgment"):
             # Retrying a frozen receipt must not import measurements from later stages.
             return rec["stamp"]
     live_roughcut = args.item == "roughcut" and state["goal"] != "draft" and not rec.get("native_draft_receipt")
@@ -1122,7 +1166,11 @@ def review(state, args):
             from prompt_review import current_prompt_skill, review_prompt
             require(rec["prompt_skill"].get("fingerprint") == current_prompt_skill(SKILL)["fingerprint"],
                     "真人提示词技能已换版。先对照新版复核稿件，用当前 stamp 重新提交再审。")
-            review_prompt(state, args.item, args.role, evidence)
+            stats = review_prompt(state, args.item, args.role, evidence)
+            if args.item.startswith("shots:") and stats and stats.get("continued_in"):
+                vote["camera_continues_in"] = stats["continued_in"]
+            if args.item == "text" and stats is not None:
+                vote["transition_stats"] = stats
         else:
             require(old and row["state"] == "approved" and old["decision"] == "pass"
                     and old["reviewer"] == reviewer and old["observation"] == args.note.strip()
@@ -1132,6 +1180,8 @@ def review(state, args):
         state["history"].append({"item": args.item, "stamp": rec["stamp"], "role": args.role,
                                  "previous_vote": old})
     rec["reviews"][args.role] = vote
+    if args.item == "assets":
+        asset_scope.record_vote(rec, old)
     return rec["stamp"]
 
 
@@ -1215,6 +1265,8 @@ def cli():
     put.add_argument("--item", required=True)
     put.add_argument("--file", required=True)
     put.add_argument("--ref", action="append", default=[])
+    put.add_argument("--remove-ref", action="append", default=[], help="换文字来源时明确移除已登记附件，可重复")
+    put.add_argument("--image-refs-complete", action="store_true", help="已逐项核全此段图片引用，并用 --ref 附实际采用图片")
     put.add_argument("--author", required=True)
     put.add_argument("--replace")
     put.add_argument("--receipt")

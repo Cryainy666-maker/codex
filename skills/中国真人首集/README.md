@@ -2,12 +2,24 @@
 
 | 技能 | 版本 |
 | --- | --- |
-| [中国真人首集工作流](china-live-action-pilot-workflow/SKILL.md) | v1.3.0-rc.1 |
-| [真人提示词](chinese-live-action-prompts/SKILL.md) | v1.3.17 |
+| [中国真人首集工作流](china-live-action-pilot-workflow/SKILL.md) | v1.3.0-rc.3 |
+| [真人提示词](chinese-live-action-prompts/SKILL.md) | v1.3.18-rc.1 |
 
 两份技能一起装入同一个技能目录，与[通用短剧分镜技能](../短剧制作/drama-prompt-generator/SKILL.md)并列。小说转内部台本时使用本机正式的 `short-drama-write`。已有剧本按本包的已定剧本入口接入。导演依赖见[固定版导演安装说明](china-live-action-pilot-workflow/references/director.md)。
 
-本包随附首集工作流 v1.3.0-rc.1 和真人提示词 v1.3.17。新小说使用本包标准演员正文。项目命名审阅者随包更新；桌面按正式 brief 得到三个岗位的当前提示。每个生成段最多 30 秒。新提交先读高风险段实际看听回执。批次放行需要接收者自己机器当前剪映的分轨和保存重开回执。已有的普通话试听索引由实际使用机器提供，共享包不含本机索引或试听样本。真人执笔还会读取已安装的 `drama-prompt-generator` 正文和对应的写稿、摄影、声音与交付参考。
+本候选版随附首集工作流 v1.3.0-rc.3 和真人提示词 v1.3.18-rc.1。新小说使用本包标准演员正文。项目命名审阅者随包更新；桌面按正式 brief 得到三个岗位的当前提示。每个生成段最多 30 秒。新提交先读高风险段实际看听回执。批次放行需要接收者自己机器当前剪映的分轨和保存重开回执。已有的普通话试听索引由实际使用机器提供，共享包不含本机索引或试听样本。真人执笔还会读取已安装的 `drama-prompt-generator` 正文和对应的写稿、摄影、声音与交付参考。
+
+## 手里有什么，从哪开始
+
+| 手头材料和目标 | 起步方式 | 到哪一步 |
+| --- | --- | --- |
+| 只想看文字规则或示例 | 直接读[演员剧本模板](china-live-action-pilot-workflow/templates/首集内部剧本.md)和[真人分镜十栏](chinese-live-action-prompts/SKILL.md#真人复制块)。 | 可以直接对照台本和分镜的写法。 |
+| 有采用台本，要交首集文字稿 | 按下节安装三个技能，用 `--entry script --goal text` 建档。 | 沿用该版台词，完成导演和资产交接后拆镜。交各段分镜、整集连读稿和缺图清单，由故事岗、连续性岗审阅。 |
+| 只有小说原文 | 建档时用 `--entry novel --goal text`，用 `--source` 指向原文或阅读记录。小说改编阶段需本机的 `short-drama-write`。 | 先锁定取材范围、写内部台本并过故事审，再接上面的导演和分镜流程。 |
+| 已有实拍或生成的视频 | 用 `--entry footage` 登记片段。目标选 `--goal draft`（可编辑草稿）或 `--goal final`（成片）。每个视频各传一次 `--source`。 | 登记片段后直接接剪映。检查实片时需 FFmpeg、FFprobe，写回原生草稿时需匹配的剪映运行组件。 |
+| 已拿到完整制作发行包 | 从下方[发行包安装步骤](#从完整制作发行包安装)进入，在发行包根目录运行安装脚本，再放入两个真人技能。 | 按手头的小说、台本或实片选择上述入口。已有项目先用 `status` 查到当前阶段。 |
+
+已有台本可先建档、查状态。进入导演阶段时配置[固定版导演](china-live-action-pilot-workflow/references/director.md)。文字交付到审稿结束，后续需要生成原片时再接剧梦。各起点的完整命令见[项目指令](china-live-action-pilot-workflow/references/commands.md)。
 
 ## 从 Git 源码安装首集文字工作流
 

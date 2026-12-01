@@ -11,7 +11,7 @@ from pathlib import Path
 import re
 import sys
 
-from live_action_text import BOUND_VOICE, FOOTER, SOURCE_TEXT_TAIL, SEG, SPAN, analyze_segment, audit_episode, decimal, speech_rate_report, silence_scope
+from live_action_text import BOUND_VOICE, FOOTER, SHOT_REVIEW_SECONDS, SOURCE_TEXT_TAIL, SEG, SPAN, analyze_segment, audit_episode, decimal, speech_rate_report, silence_scope
 
 FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,})(.*)$")
 
@@ -21,14 +21,16 @@ def require(test, message):
         raise ValueError(message)
 
 
-def guard(text, *, legacy_voices=False, shot_dialogue=False, silence=None):
+def guard(text, *, legacy_voices=False, shot_dialogue=False, silence=None, batch_timing=False):
     require(not any(FENCE.match(line) for line in text.splitlines()), "单段投喂正文里不能夹带 Markdown 代码围栏。")
-    analyze_segment(text, legacy_voices=legacy_voices, shot_dialogue=shot_dialogue, silence=silence)
+    analyze_segment(text, legacy_voices=legacy_voices, shot_dialogue=shot_dialogue, silence=silence,
+                    batch_timing=batch_timing)
     return text
 
 
-def check_shot_timing(part, *, legacy_voices=False):
-    return len(analyze_segment(part, legacy_voices=legacy_voices, shot_timing=True)["shots"])
+def check_shot_timing(part, *, legacy_voices=False, historical=False):
+    return len(analyze_segment(part, legacy_voices=legacy_voices, shot_timing=True,
+                               historical_timing=historical)["shots"])
 
 
 IMAGE_CODE = re.compile(r"(?<![A-Za-z0-9_-])(?:[CPS]\d+|(?i:image|scene|prop|character)(?:[A-Z]|\d)[A-Za-z0-9_-]*)(?![A-Za-z0-9_-])")
@@ -221,7 +223,7 @@ def verify_saved(batch, manifest, report, *, ledger=None, complete=False, shot_a
         require(row.get("name") == target["name"] and row.get("status") in ("saved", "unchanged"),
                 "缺少目标卡成功保存或原样回读的证据：" + key)
         source, matches, cues = batch.prepared_source(target, manifest["assets"], readback=True)
-        guard(source, shot_dialogue=shot_dialogue, silence=silence)
+        guard(source, shot_dialogue=shot_dialogue, silence=silence, batch_timing=True)
         check_bound_voices(source, matches, manifest["assets"])
         if shot_assets is not None:
             check_shot_assets(source, shot_assets, manifest["assets"])
@@ -256,7 +258,9 @@ def verify_saved(batch, manifest, report, *, ledger=None, complete=False, shot_a
         checked.append({"card": key, "source_sha256": digest, "native_nodes": len(audit["nodes"]),
                         "expected_shot_assets_checked": shot_assets is not None})
     require(checked, "批次缺少需要验证的目标卡。")
-    audit_episode(parts, ledger=ledger, complete=complete, shot_dialogue=shot_dialogue, silence=silence)
+    episode = audit_episode(parts, ledger=ledger, complete=complete, shot_dialogue=shot_dialogue, silence=silence)
+    for result, segment in zip(checked, episode["segments"]):
+        result["performance_holds"] = [hold for hold in episode["performance_holds"] if hold["segment"] == segment]
     return checked
 
 
@@ -270,7 +274,7 @@ def fill(batch, manifest, args):
 
     def guarded(target, *params, **kwargs):
         result = original(target, *params, **kwargs)
-        guard(result[0], shot_dialogue=True, silence=silence)
+        guard(result[0], shot_dialogue=True, silence=silence, batch_timing=True)
         check_bound_voices(result[0], result[1], manifest["assets"])
         if shot_assets is not None:
             check_shot_assets(result[0], shot_assets, manifest["assets"])
@@ -281,7 +285,7 @@ def fill(batch, manifest, args):
     parts = [guarded(target, manifest["assets"])[0] for target in manifest["cards"]]
     ledger = read_ledger(args) if args else None
     complete = bool(args and args.episode)
-    audit_episode(parts, ledger=ledger, complete=complete, shot_dialogue=True, silence=silence)
+    episode = audit_episode(parts, ledger=ledger, complete=complete, shot_dialogue=True, silence=silence)
     batch.prepared_source = guarded
     try:
         options = [args.phase, "--manifest", str(args.manifest)]
@@ -294,9 +298,14 @@ def fill(batch, manifest, args):
         summary = io.StringIO()
         with redirect_stdout(summary):
             status = batch.main(options)
-        if status or args.phase == "plan":
+        if status:
             print(summary.getvalue(), end="")
             return status
+        if args.phase == "plan":
+            result = json.loads(summary.getvalue())
+            result["performance_holds"] = episode["performance_holds"]
+            print(json.dumps(result, ensure_ascii=False))
+            return 0
         directory = args.state_dir or args.manifest.resolve().parent / "剧梦批处理" / manifest["batch_id"]
         checked = verify_saved(batch, manifest, batch.read_json(directory / "report.json"), ledger=ledger,
                                complete=complete, shot_assets=shot_assets, shot_dialogue=True, silence=silence)
@@ -347,7 +356,7 @@ def main():
     check.add_argument("--file", required=True, type=Path)
     check.add_argument("--legacy-voices", action="store_true", help="只读核旧稿的文字音色占位格式")
     check.add_argument("--legacy-shot-dialogue-read-only", action="store_true", help="只读回查采用旧逐镜对白规则的历史稿")
-    check.add_argument("--shot-timing", action="store_true", help="核新真人稿声明的单镜时码是否超过2秒")
+    check.add_argument("--shot-timing", action="store_true", help="核新真人稿的单镜时码及超出常规时长的留镜落点")
     check.add_argument("--export", type=Path, help="实测账表对应的首集导出文件")
     check.add_argument("--planned-ledger", type=Path, help="有后配心声时提供采用稿原计划供实测回指")
     prep = sub.add_parser("prepare")
@@ -386,9 +395,11 @@ def main():
         checked_shots = 0
         legacy_shot_dialogue = args.legacy_voices or args.legacy_shot_dialogue_read_only
         for part in parts:
-            guard(part, legacy_voices=args.legacy_voices, shot_dialogue=not legacy_shot_dialogue, silence=silence)
             if args.shot_timing:
-                checked_shots += check_shot_timing(part, legacy_voices=args.legacy_voices)
+                if legacy_shot_dialogue:
+                    checked_shots += check_shot_timing(part, legacy_voices=args.legacy_voices, historical=True)
+                else:
+                    checked_shots += len(analyze_segment(part)["shots"])
             if shot_assets is not None:
                 check_shot_assets(part, shot_assets)
         ledger = read_ledger(args)
@@ -401,12 +412,17 @@ def main():
         if args.episode and not args.export:
             verify_post_notes(args.file, ledger)
         planned = json.loads(args.planned_ledger.read_text(encoding="utf-8-sig")) if args.planned_ledger else None
+        episode = audit_episode(parts, ledger=ledger, complete=args.episode, measured_duration_seconds=measured,
+                                planned_ledger=planned, legacy_voices=args.legacy_voices,
+                                shot_dialogue=not legacy_shot_dialogue, silence=silence)
+        timing = {}
+        if args.shot_timing:
+            timing = {"shot_timing_checked": checked_shots, "shot_review_seconds": float(SHOT_REVIEW_SECONDS)}
+            if not episode["performance_holds"]:
+                timing["max_shot_seconds"] = float(SHOT_REVIEW_SECONDS)
         print(json.dumps({"verified_copy_blocks": len(parts), "legacy_voices_read_only": args.legacy_voices,
                           "shot_dialogue_checked": not legacy_shot_dialogue,
-                          **({"shot_timing_checked": checked_shots, "max_shot_seconds": 2} if args.shot_timing else {}),
-                          **audit_episode(parts, ledger=ledger,
-                          complete=args.episode, measured_duration_seconds=measured, planned_ledger=planned,
-                          legacy_voices=args.legacy_voices, shot_dialogue=not legacy_shot_dialogue, silence=silence)}, ensure_ascii=False))
+                          **timing, **episode}, ensure_ascii=False))
     else:
         batch = operator(args.skills_root)
         try:

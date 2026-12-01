@@ -219,6 +219,7 @@ def build_brief(state, item, role):
                              "risk_notes 核画面实引、触发和结果，判断不用补词能否读懂。")
             lines.append("另给 header、tail（段首必要约束和固定末行的实稿引句）。shots 从首镜到末镜逐条填 "
                          "shot、start、end、visible（本镜画面引句）、sound（真实声栏引句）、cut（这个画面接上了什么、为何在此切）。"
+                         "留镜时在末镜的 cut 引用镜头栏「留镜至」标出的画面动作，说明为什么要等到这一拍。"
                          "切点判断用本镜具体词或动作来写，多镜用相同判断时引用本镜依据。纯反应镜另写 trigger，指出当时确实听见的词或看见的动作，核是否要等整句说完。"
                          "察看段首必要约束是否把出镜人数和发声人数混为一谈。只有极短首尾声窗时结合画面和台本判断是否是一刀自然的声画接续。")
         elif role == "story":
@@ -244,7 +245,7 @@ def build_brief(state, item, role):
         elif stage == "text":
             lines.append("复用已签的各段逐镜证据，对每个 joins 补 edge。对照库核分段交界的主运镜、取景变化。"
                          "整集连同段界核遮挡、相似物匹配、"
-                         "轮廓遮罩合计至少25%。一个接点只计一次。")
+                         "轮廓遮罩的实际使用数和可设计接点数。25%供复盘，同一接点只计一次。")
             if pilot.segment_plan_review(state["segments"])["review_required"]:
                 lines.append("segment_review 填最值得合并的一对相邻段 left、right、具体 reason 和 result。"
                              "有据需分开填 keep_separate；可同卡填 merge 并退回。纸面阶段可用 segments --merge LEFT RIGHT 合段。")

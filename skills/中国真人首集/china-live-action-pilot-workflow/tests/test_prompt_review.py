@@ -8,7 +8,7 @@ from pathlib import Path
 from test_pilot import fixture_prompt_receipt, workflow_segment
 from test_prompt_guard import sample_segment
 from live_action_text import analyze_segment
-from prompt_review import current_prompt_skill, review_prompt
+from prompt_review import TRANSITION_REVIEW, current_prompt_skill, review_prompt, shot_pass
 
 
 class PromptSkillSourceTest(unittest.TestCase):
@@ -107,6 +107,42 @@ class PromptReceiptTest(unittest.TestCase):
                 self.verify(data)
         data["risk_notes"] = {"反应-01": "触发是门响，看到手指在响声后收紧。"}
         self.verify(data)
+
+    def test_extended_shot_cut_must_name_its_held_action_and_add_judgment(self):
+        record = self.state["items"]["shots:A"]
+        record["transition_review"] = TRANSITION_REVIEW
+        path = Path(record["files"][0]["path"])
+        for name, seconds in (("中景", 3), ("纯反应镜，近景", 1)):
+            with self.subTest(name=name):
+                cue = "她攥紧了钥匙"
+                content = sample_segment("A", seconds, picture="门响，她攥紧了钥匙。").replace(
+                    "镜头：中景，平视。", f"镜头：{name}，平视。留镜至“{cue}”。")
+                path.write_text(content, encoding="utf-8")
+                data = fixture_prompt_receipt(self.state, "shots:A", "continuity")
+                row = data["shots"][0]
+                row["trigger"] = "门响"
+                for wrong in (cue, "等到门响再切，这样观众听得清。", "“钥匙”的位置足够清楚才切。"):
+                    row["cut"] = wrong
+                    with self.assertRaisesRegex(ValueError, "末镜切点判断"):
+                        shot_pass(record, data)
+                row["cut"] = f"留到“{cue}”再切，这时观众才看清她做了决定。"
+                shot_pass(record, data)
+
+    def test_contract_hold_needs_a_judgment_beyond_the_entire_quoted_action(self):
+        record = self.state["items"]["shots:A"]
+        record["transition_review"] = TRANSITION_REVIEW
+        cue = "五指收回，合同仍在对方手里"
+        content = sample_segment("A", 3, picture=f"她伸手。{cue}。").replace(
+            "镜头：中景，平视。", f"镜头：中景，平视。留镜至“{cue}”。")
+        Path(record["files"][0]["path"]).write_text(content, encoding="utf-8")
+        data = fixture_prompt_receipt(self.state, "shots:A", "continuity")
+        row = data["shots"][0]
+        for copy in (cue, f"（“{cue}”）。", f"「{cue}」；{cue}！", f"{cue}。五指收回、合同仍在对方手里。"):
+            with self.subTest(cut=copy), self.assertRaisesRegex(ValueError, "末镜切点判断"):
+                row["cut"] = copy
+                shot_pass(record, data)
+        row["cut"] = f"等到“{cue}”才切，早切会让人误以为她已接过合同。"
+        shot_pass(record, data)
 
     def test_tiny_spoken_overlap_can_be_explained_by_its_actual_duration(self):
         record = self.state["items"]["shots:A"]

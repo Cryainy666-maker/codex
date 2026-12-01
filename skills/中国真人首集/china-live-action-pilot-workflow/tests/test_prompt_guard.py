@@ -1,4 +1,6 @@
 import hashlib
+from contextlib import redirect_stdout
+import io
 import json
 import os
 from pathlib import Path
@@ -68,7 +70,9 @@ class GuardTest(unittest.TestCase):
                 if expected:
                     self.assertIn("A段分镜01 为2.01秒，超过2秒", result.stderr)
                 elif options:
-                    self.assertEqual(json.loads(result.stdout)["max_shot_seconds"], 2)
+                    report = json.loads(result.stdout)
+                    self.assertEqual(report["shot_review_seconds"], 2)
+                    self.assertEqual(report["max_shot_seconds"], 2)
             out = self.root / f"试稿-{duration}.txt"
             result = subprocess.run(prefix + ["prepare", "--file", str(self.source), "--out", str(out)],
                                     capture_output=True, text=True, encoding="utf-8", check=False)
@@ -79,6 +83,46 @@ class GuardTest(unittest.TestCase):
                                                          "--legacy-shot-dialogue-read-only"],
                                             check=True, capture_output=True)
                 self.assertFalse(json.loads(historical.stdout)["shot_dialogue_checked"])
+
+    def test_explicit_hold_uses_the_current_shot_picture_and_keeps_sound_and_duration_checks(self):
+        picture = "她松开门把，指尖落回身侧。"
+        camera = "中景，平视，留镜至“指尖落回身侧”。"
+        line = "本段0—1秒，甲：“别走。”"
+        part = sample_segment(duration="3.25", picture=picture, dialogue=line).replace("中景，平视。", camera)
+        shot = pg.analyze_segment(part, shot_dialogue=True)["shots"][0]
+        self.assertEqual(shot["hold_cue"], "指尖落回身侧")
+        self.source.write_text(part, encoding="utf-8")
+        out = self.root / "采用单段.txt"
+        pg.prepare(self.source, out)
+        self.assertEqual(out.read_text(encoding="utf-8"), part)
+        command = [sys.executable, "-B", "-X", "utf8", str(SCRIPTS / "prompt_guard.py"),
+                   "check", "--file", str(out), "--shot-timing"]
+        report = json.loads(subprocess.run(command, check=True, capture_output=True).stdout)
+        self.assertEqual(report["performance_holds"],
+                         [{"segment": "A", "shot": 1, "start": 0, "end": 3.25, "cue": "指尖落回身侧"}])
+        self.assertNotIn("max_shot_seconds", report)
+        for bad in ("留镜至", "留镜至“”", "留镜至“　”", "留镜至“。”", "留镜至“松”", "留镜至“指尖收拢”",
+                    "留镜至“指尖落回身侧”又留镜至“她松开门把”", "不留镜至“她松开门把”", "留镜至“动作”"):
+            with self.subTest(bad=bad), self.assertRaisesRegex(ValueError, "留镜"):
+                pg.guard(part.replace(camera, "中景，" + bad).replace(picture, picture + "动作。"), shot_dialogue=True)
+        for bad, message in ((part.replace("3.25", "30.001"), "超过单个生成段"),
+                             (part.replace("0—1秒，甲", "4—5秒，甲"), "正时长"),
+                             (part.replace("0—1秒，甲", "0—1秒，乙"), "真实角色"),
+                             (part.replace(line, "无"), "缺可听见")):
+            with self.subTest(message=message), self.assertRaisesRegex(ValueError, message):
+                pg.guard(bad, shot_dialogue=True)
+
+    def test_historical_read_only_check_keeps_free_form_camera_notes(self):
+        part = sample_segment(duration=2, dialogue="本镜0—1秒，甲：“好。”").replace("中景，平视。", "中景，留镜至移开视线。")
+        self.source.write_text(part, encoding="utf-8")
+        archived = [sys.executable, "-B", "-X", "utf8", str(SCRIPTS / "prompt_guard.py"), "check",
+                    "--file", str(self.source), "--legacy-shot-dialogue-read-only"]
+        for flags in ([], ["--shot-timing"]):
+            report = json.loads(subprocess.run(archived + flags, check=True, capture_output=True).stdout)
+            self.assertFalse(report["shot_dialogue_checked"])
+            self.assertEqual(report["performance_holds"], [])
+        with self.assertRaisesRegex(ValueError, "画面实引"):
+            pg.prepare(self.source, self.root / "新稿.txt")
 
     def test_speech_rate_reports_whole_sentence_across_cuts_and_flags_short_windows(self):
         onset = "本段0—2.2秒，甲：“那位家长，往后退，走旁边大门。”"
@@ -115,6 +159,30 @@ class GuardTest(unittest.TestCase):
         dialogue = pg.analyze_segment(scene, shot_dialogue=True)["dialogue"]
         self.assertEqual(len(dialogue), 1)
         self.assertEqual(dialogue[0]["line"], "这把钥匙你明早记得交给她。")
+
+    def test_continuous_take_closes_on_the_real_cut_in_one_or_two_cards(self):
+        line = "本镜0—0.3秒，甲：“好。”"
+        picture = "她伸手，五指收回，合同仍在对方手里。"
+        method = "同一镜头不切镜，从她的手跟到合同。"
+        cue = "留镜至“五指收回，合同仍在对方手里”。"
+        first = sample_segment("A", 2.1, dialogue=line, picture=picture)
+        last = sample_segment("B", 1.4, dialogue=line, picture=picture).replace(
+            "直接入画。", method).replace("镜头：中景，平视。", "镜头：中景，平视。" + cue)
+        head, first_shot, tail = first.split("\n\n", 2)
+        last_shot = last.split("\n\n", 2)[1].replace("分镜01 0—1.4秒", "分镜02 2.1—3.5秒")
+        draft = "\n\n".join((head.replace("2.1秒", "3.5秒"), first_shot, last_shot, tail))
+        self.assertEqual(pg.check_shot_timing(draft), 2)
+        self.assertEqual(pg.audit_episode([first, last], shot_dialogue=True)["performance_holds"][0]["segment"], "B")
+        for source in (draft.replace(cue, ""), draft.replace(method, "承接上一句对白。"),
+                       draft.replace(method, "连续摄影"), draft.replace(method, "同一镜头不切镜，但随后硬切到合同。")):
+            with self.subTest(source=source), self.assertRaisesRegex(ValueError, "超过2秒"):
+                pg.check_shot_timing(source)
+        with self.assertRaisesRegex(ValueError, "超过2秒"):
+            pg.check_shot_timing(draft, historical=True)
+        with self.assertRaisesRegex(ValueError, "超过2秒"):
+            pg.audit_episode([first], complete=False, shot_dialogue=True)
+        with self.assertRaisesRegex(ValueError, "合计3.5秒"):
+            pg.audit_episode([first, last.replace(cue, "")], shot_dialogue=True)
 
     def test_every_shot_needs_spoken_words_new_check_and_prepare_but_old_readback_remains(self):
         self.source.write_text(sample_segment(duration=1, monologue="甲（随片内心，不张口）：“钥匙在这儿。”"),
@@ -196,8 +264,12 @@ class GuardTest(unittest.TestCase):
         valid = pg.analyze_segment(reaction(2.8), shot_dialogue=True)
         self.assertEqual(len(valid["dialogue"]), 1)
         self.assertEqual(len(valid["shots"]), 2)
-        with self.assertRaisesRegex(ValueError, "A段分镜02 纯反应镜最长0.8秒"):
+        with self.assertRaisesRegex(ValueError, "A段分镜02 纯反应镜默认至多0.8秒"):
             pg.analyze_segment(reaction(2.81), shot_dialogue=True)
+        with self.assertRaisesRegex(ValueError, "纯反应镜默认至多"):
+            pg.check_shot_timing(reaction(2.81))
+        held = reaction(3).replace("纯反应：乙中景", "纯反应：乙中景，留镜至“她放下钥匙”")
+        self.assertEqual(pg.analyze_segment(held, shot_dialogue=True)["shots"][1]["hold_cue"], "她放下钥匙")
         command = [sys.executable, "-B", "-X", "utf8", str(SCRIPTS / "prompt_guard.py"),
                    "check", "--shot-timing", "--file", str(self.source)]
         self.source.write_text(reaction(2.8), encoding="utf-8")
@@ -205,7 +277,7 @@ class GuardTest(unittest.TestCase):
         self.source.write_text(reaction(2.81), encoding="utf-8")
         blocked = subprocess.run(command, capture_output=True, text=True, encoding="utf-8")
         self.assertEqual(blocked.returncode, 2)
-        self.assertIn("纯反应镜最长0.8秒", blocked.stderr)
+        self.assertIn("纯反应镜默认至多0.8秒", blocked.stderr)
         self.source.write_text(reaction(3), encoding="utf-8")
         historical = subprocess.run(command + ["--legacy-shot-dialogue-read-only"],
                                     check=True, capture_output=True)
@@ -564,11 +636,15 @@ class GuardTest(unittest.TestCase):
                                         'data-node-type-inline-mention data-node-type="inline-mention"'))
 
     def test_native_readback_uses_effective_prompt_and_original_nodes(self):
-        skills = Path(os.getenv("CODEX_HOME") or Path.home() / ".codex") / "skills"
+        skills = SCRIPTS.parents[2] / "短剧制作"
+        if not (skills / "jumeng-storyboard-operator/scripts/batch_fill.py").is_file():
+            skills = Path(os.getenv("CODEX_HOME") or Path.home() / ".codex") / "skills"
         if not (skills / "jumeng-storyboard-operator/scripts/batch_fill.py").is_file():
             self.skipTest("原生节点集成测试需要已安装的剧梦分镜技能。")
-        self.good = sample_segment(duration=2, picture=self.scene, dialogue="本镜0—1秒，甲：“等一下。”")
+        self.good = sample_segment(duration=3, picture=self.scene, dialogue="本镜0—1秒，甲：“等一下。”")
+        self.good = self.good.replace("中景，平视。", "中景，平视，留镜至“看一眼药盒上的药名”。")
         self.source.write_text(self.good, encoding="utf-8")
+        self.source = Path(pg.prepare(self.source, self.root / "采用A.txt"))
         batch = pg.operator(skills)
         target = {"series_id": 2, "series_name": "首集", "storyboard_id": 3, "name": "本段", "source_file": str(self.source)}
         props = {"fileType": 1, "materialId": 99, "materialType": 1}
@@ -583,10 +659,11 @@ class GuardTest(unittest.TestCase):
         shot_assets = self.root / "逐镜用图.json"
         shot_assets.write_text(json.dumps({"A": {"01": {"画面": ["C1"]}}}), encoding="utf8")
         plan = subprocess.run([sys.executable, "-B", "-X", "utf8", str(SCRIPTS / "prompt_guard.py"),
-                               "fill", "plan", "--manifest", str(manifest_path),
+                               "fill", "plan", "--manifest", str(manifest_path), "--skills-root", str(skills),
                                "--shot-assets", str(shot_assets), "--state-dir", str(self.root / "plan")],
                               capture_output=True, check=True)
         self.assertFalse(json.loads(plan.stdout)["network_used"])
+        self.assertEqual(json.loads(plan.stdout)["performance_holds"][0]["cue"], "看一眼药盒上的药名")
         source, matches, _ = batch.prepared_source(target, manifest["assets"])
         html = batch.render(source, matches, assets)
         def fields(prompt, workspace=None, saved_ref=None):
@@ -598,7 +675,9 @@ class GuardTest(unittest.TestCase):
                "after": {"fields": fields(html)}}
         report = {"schema_version": 1, "project_id": 1, "batch_id": "book-A", "cards": [row],
                   "resolved_assets": assets}
-        self.assertEqual(pg.verify_saved(batch, manifest, report)[0]["native_nodes"], 1)
+        checked = pg.verify_saved(batch, manifest, report, shot_dialogue=True)[0]
+        self.assertEqual(checked["native_nodes"], 1)
+        self.assertEqual(checked["performance_holds"], json.loads(plan.stdout)["performance_holds"])
         self.assertTrue(pg.verify_saved(batch, manifest, report, shot_assets=pg.json.loads(
             shot_assets.read_text(encoding="utf8")))[0]["expected_shot_assets_checked"])
         with patch.dict(manifest["assets"]["C1"], asset_id=81), self.assertRaisesRegex(ValueError, "父资产身份.*C1"):
@@ -630,6 +709,20 @@ class GuardTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "逐镜用图"):
             pg.fill(batch, manifest, args)
         args.shot_assets = shot_assets
+        args.cli = self.root / "offline-test-cli"
+        args.state_dir = self.root / "本地回读"
+        card = {"id": 3, "seriesId": 2}
+        with patch.object(batch, "Backend", autospec=True) as backend_class:
+            backend = backend_class.return_value
+            backend.card.side_effect = lambda *_: card.copy()
+            backend.save_card.side_effect = card.update
+            backend.image.return_value = {"props": props.copy(), "reference": ref.copy()}
+            with redirect_stdout(io.StringIO()) as output:
+                self.assertEqual(pg.fill(batch, manifest, args), 0)
+            backend.save_card.assert_called_once()
+            saved = json.loads(output.getvalue())["saved_prompts_verified"][0]
+            self.assertEqual(saved["performance_holds"], checked["performance_holds"])
+            self.assertIn("看一眼药盒上的药名", card["videoPrompt"])
         with patch.object(batch, "main", side_effect=change_before_write):
             with self.assertRaisesRegex(ValueError, "改动"):
                 pg.fill(batch, manifest, args)

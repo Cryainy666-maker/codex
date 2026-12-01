@@ -265,6 +265,24 @@ class PilotTest(unittest.TestCase):
         self.assertTrue(self.call("status")["goal_complete"])
         self.assertFalse(any(k.startswith("sample:") for k in revised["items"]))
 
+    def test_review_and_status_report_transition_counts_with_a_performance_hold(self):
+        self.adopt_fixture(main=4)
+        self.init("script", "text", self.source, "--target-seconds", "4")
+        self.call("timing", "--plan", "main=4")
+        self.accept("direction")
+        self.accept("assets")
+        draft = workflow_segment("main", 4).replace("0—2秒", "0—3秒").replace("2—4秒", "3—4秒")
+        draft = draft.replace("镜头：中景，平视。", "镜头：中景，平视，留镜至“手腕停住”。", 1)
+        draft = draft.replace(MATCH, HAND)
+        self.accept("shots:main", path=self.file("长镜稿.txt", draft))
+        stamp = self.submit("text")["stamp"]
+        self.vote("text", "story", stamp)
+        reviewed = self.vote("text", "continuity", stamp)
+        self.assertEqual(reviewed["state"], "approved")
+        expected = {"eligible": 1, "preferred": 0, "applicable": True, "below_reference": True}
+        self.assertEqual(reviewed["transition_stats"], expected)
+        self.assertEqual(self.call("status")["items"]["text"]["transition_stats"], expected)
+
     def test_new_prompt_submission_requires_ordered_ten_columns_and_live_sound_lanes(self):
         self.adopt_fixture(main=2)
         self.init("script")
@@ -700,7 +718,8 @@ class PilotTest(unittest.TestCase):
         data = {"status": "SCRIPT_MASTER_FROZEN", "snapshot_id": "current", "episodes": ["1", "2"],
                 "master": pilot.file_ref(master), "readable_script": pilot.file_ref(self.source)}
         receipt = self.file("receipt.json", json.dumps(data))
-        self.init("script")
+        character_notes = self.file("角色附件.md", "甲伸出的是右手。")
+        self.init("script", "text", self.source, "--source", character_notes)
         scene = {"source": str(self.source), "lines": [1, 4], "cast": ["甲"], "analysis": ["无｜直接伸手。"]}
         notes = self.file("notes.json", json.dumps({"duration_seconds": 60, "scenes": [scene]}))
         receipt.write_text(json.dumps(dict(data, episodes=["2"])), encoding="utf8")
@@ -710,6 +729,10 @@ class PilotTest(unittest.TestCase):
         stamp = self.submit("direction", "--scene-thoughts", notes, "--frozen-script", receipt)
         self.assertEqual([cue["line"] for cue in stamp["screenplay"]["dialogue"]], ["给我。"])
         self.vote("direction", "story", stamp["stamp"])
+        original = character_notes.read_bytes()
+        character_notes.write_text("甲改用左手。", encoding="utf8")
+        self.assertEqual(self.call("status")["items"]["source"]["state"], "stale")
+        character_notes.write_bytes(original)
         master.write_text("{}", encoding="utf8")
         self.assertEqual(self.call("status")["items"]["direction"]["state"], "stale")
         with self.assertRaisesRegex(ValueError, "master 文件已变化"):
@@ -1241,6 +1264,31 @@ class PilotTest(unittest.TestCase):
             self.submit("script", "--scope", path, path=script)
         path.write_text(json.dumps(dict(scope, basis="specified_episode", bounds=[1, 5])), encoding="utf8")
         self.assertEqual(self.submit("script", "--scope", path, path=script)["adaptation_scope"]["bounds"], [1, 5])
+
+    def test_sample_cannot_reuse_a_hold_approval_after_the_following_card_changes(self):
+        self.adopt_fixture(A=1, B=1)
+        self.init("script", "sample", self.source, "--segments", "A", "B", "--pilot-segment", "A")
+        self.call("timing", "--plan", "A=2.1", "B=1.4")
+        self.accept("direction")
+        self.accept("assets")
+        a = workflow_segment("A", 1).replace("A段 1秒", "A段 2.1秒").replace("分镜01 0—1秒", "分镜01 0—2.1秒")
+        method = "同一镜头不切镜，顺着她的手腕继续拍钥匙。"
+        b = workflow_segment("B", 1).replace("B段 1秒", "B段 1.4秒").replace("分镜01 0—1秒", "分镜01 0—1.4秒")
+        b = b.replace(MATCH, method).replace("镜头：中景，平视。", "镜头：中景，平视。留镜至“钥匙孔圆边”。")
+        stamp = self.submit("shots:A", path=self.file("A.txt", a))["stamp"]
+        with self.assertRaisesRegex(ValueError, "超过2"):
+            self.vote("shots:A", "continuity", stamp)
+        right = self.file("B.txt", b)
+        right_stamp = self.submit("shots:B", path=right)["stamp"]
+        self.vote("shots:A", "continuity", stamp)
+        self.assertEqual(self.call("status")["items"]["shots:A"]["state"], "approved")
+        right.write_text(b.replace(method, MATCH), encoding="utf-8")
+        self.assertEqual(self.call("status")["items"]["shots:A"]["needs"], ["continuity"])
+        self.submit("shots:B", "--replace", right_stamp, path=right)
+        items = self.call("status")["items"]
+        self.assertIn("shots:A", items["sample:A"]["blocked_by"])
+        with self.assertRaisesRegex(ValueError, "超过2"):
+            self.vote("shots:A", "continuity", stamp)
 
     def test_new_shots_depend_on_current_asset_reviews_and_reject_stale_master(self):
         self.adopt_fixture(A=5, B=5)

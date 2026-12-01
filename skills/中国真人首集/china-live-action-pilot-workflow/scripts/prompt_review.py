@@ -8,7 +8,8 @@ from collections import Counter
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
-from live_action_text import COLS, COLUMN_FIELD, PURE_REACTION_MAX_SECONDS, SHOT, fields
+from live_action_text import (COLS, COLUMN_FIELD, PURE_REACTION, PURE_REACTION_MAX_SECONDS, SHOT,
+                              SHOT_REVIEW_SECONDS, continuous_camera, fields, hold_cue)
 from pilot import read_evidence, require, segment_plan_review
 from prompt_guard import single
 from scene_audit import key_actions_for
@@ -70,6 +71,7 @@ def review_sources(record):
         lanes = [key + "：" + cols[key] for key in ("人声与动物声", "音效", "独白", "对白")]
         voice = "\n".join(spoken) or "\n".join(lanes[-2:])
         shots.append({"shot": int(match[1]), "start": float(match[2]), "end": float(match[3]),
+                      "duration": Decimal(match[3]) - Decimal(match[2]),
                       "visible": cols["画面"], "voice": voice, "sound_lanes": lanes,
                       "sound": "\n".join(spoken or ambience) or voice,
                       "camera": cols["镜头"], "move": cols["运镜"], "transition": cols["转场"],
@@ -125,7 +127,7 @@ def anchored_comment(note, sources):
     return False
 
 
-def shot_pass(record, data):
+def shot_pass(record, data, *, signed_timing=False):
     source = review_sources(record)
     risks = record.get("sound_audit", {}).get("review_risks", [])
     for risk in risks:
@@ -162,11 +164,14 @@ def shot_pass(record, data):
         if judgments[cut_keys[i]] > 1:
             require(anchored_comment(cut, [shot["visible"], shot["sound"], shot["join"], *shot["sound_lanes"]]),
                     label + "多镜复用相同切点判断，须写明这镜实际接住的原词或动作。")
-        if re.match(r"^[【\[]?纯反应(?:镜头|镜)?(?:[】\]:：\s，,]|$)", shot["camera"]):
+        if PURE_REACTION.match(shot["camera"]):
             candidates = [shot[key] for key in ("visible", "sound", "camera", "join")] + shot["sound_lanes"]
             if i:
                 candidates += [shots[i - 1][key] for key in ("visible", "sound")] + shots[i - 1]["sound_lanes"]
             excerpt(row.get("trigger"), candidates, label + "反应触发依据")
+    if record.get("transition_review") == TRANSITION_REVIEW and not signed_timing:
+        for run in camera_review_runs(shots, reports):
+            camera_span(run)
     notes = data.get("risk_notes", {})
     require(isinstance(notes, dict) and set(notes) == {r["id"] for r in risks},
             "risk_notes 须逐项对应本版派工单列出的风险编号。")
@@ -296,11 +301,8 @@ def edge_review(library, first, second, edge, first_mode, second_mode):
     excerpt(method, [second["transition"], second["join"]], "实际转场做法")
     skipped = "graphic" in (first_mode, second_mode) or first_mode == second_mode == "protected"
     if kind == "continue":
-        require(re.search(r"连续摄影|同一(?:镜头|镜内)|一镜到底|不切镜|未切镜|不停机|长镜头延续", method),
-                "同一真实连续摄影才能免计，台词或动作继续不足以证明未切镜。")
-        require(not re.search(r"硬切|切到|切至|直接切换|跳切|换机位|并非(?:一镜到底|连续摄影)", second["transition"])
-                and method.strip(" 。：:") not in ("连续摄影", "不切镜", "一镜到底"),
-                "须按实稿证明摄影连续，不能用标签覆盖真实切镜。")
+        require(continuous_camera(second["transition"], second["join"], method),
+                "须按实稿证明同一真实连续摄影，台词、标签或动作延续不能覆盖真实切镜。")
     elif not skipped:
         require(basis and ("none" not in basis or (basis == ["none"] and kind == "hard_cut")),
                 "确无承接的直接切换只填 hard_cut / [none]。")
@@ -350,11 +352,58 @@ def edge_review(library, first, second, edge, first_mode, second_mode):
     return 1, int(basis == ["none"]), int(preferred)
 
 
-def camera_span(shots):
-    seconds = sum(Decimal(str(s["end"])) - Decimal(str(s["start"])) for s in shots)
-    pure = all(re.match(r"^(?:【|\[)?纯反应(?:镜头|镜)?(?:】|\]|[:：\s，,]|$)", s["camera"]) for s in shots)
-    limit = PURE_REACTION_MAX_SECONDS if pure else 2
-    require(seconds <= limit, f"同一连续摄影合计{seconds}秒，超过{limit}秒。")
+def camera_review_runs(shots, rows):
+    runs = []
+    for shot, row in zip(shots, rows):
+        edge = row.get("edge") or {}
+        if not runs or edge.get("kind") != "continue" or not continuous_camera(
+                shot["transition"], shot["join"], edge.get("method")):
+            runs.append([])
+        runs[-1].append((shot, row))
+    return runs
+
+
+def next_camera(state, segment):
+    """Only the registered, unchanged next draft can establish an outgoing continuation."""
+    segments = state["segments"]
+    index = segments.index(segment) + 1
+    if index == len(segments):
+        return False
+    record = state["items"].get("shots:" + segments[index])
+    if not record:
+        return None
+    ref = record["files"][0]
+    path = Path(ref["path"])
+    if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != ref.get("sha256"):
+        return False
+    try:
+        first = review_sources(record)["shots"][0]
+    except ValueError:
+        return False
+    if continuous_camera(first["transition"], first["join"]):
+        return {"segment": segments[index], "sha256": ref["sha256"]}
+    return False
+
+
+def camera_span(run, *, open_start=False):
+    seconds = sum(shot["duration"] for shot, row in run)
+    pure = not open_start and all(PURE_REACTION.match(shot["camera"]) for shot, row in run)
+    limit = PURE_REACTION_MAX_SECONDS if pure else SHOT_REVIEW_SECONDS
+    if seconds <= limit:
+        return
+    last, row = run[-1]
+    cue = hold_cue(last["camera"], last["visible"])
+    require(cue, f"同一连续摄影合计{seconds}秒，超过{limit}秒。请在末镜写清留镜至哪个可见动作。")
+    cut = statement(row.get("cut"), "末镜留镜切点判断")
+    # Strip the entire cited action, including repetitions with different punctuation.
+    cue_words = "".join(ch for ch in cue if ch.isalnum())
+    cut_words = "".join(ch for ch in cut if ch.isalnum())
+    require(cue in cut and meaningful(cut_words.replace(cue_words, "")),
+            "末镜切点判断须引用留镜至的实际动作，并说明为何在该处切。")
+    for shot, row in run[:-1]:
+        cut = statement(row.get("cut"), "连续摄影的逐镜判断")
+        require(anchored_comment(cut, [shot["visible"], shot["camera"], shot["join"], shot["sound"]]),
+                f"连续摄影分镜{shot['shot']:02}的切点判断须结合本镜原文，说明为何继续留镜。")
 
 
 def transition_segment(record, data, *, state=None):
@@ -384,9 +433,23 @@ def transition_segment(record, data, *, state=None):
             f"{segment}段无承接直接切换 {unconnected}/{eligible}，超过段内真实可设计接点的25%。")
     editable = [group for group in groups if any(modes[i] in ("fixed", "moving") for i in group)]
     fixed = [group for group in editable if all(modes[i] != "moving" for i in group)]
-    for group in editable:
-        if len(group) > 1:
-            camera_span([source[i] for i in group])
+    segments = state["segments"] if state else []
+    continued_in = None
+    for group in groups:
+        if group not in editable:
+            for i in group:
+                camera_span([(source[i], rows[i])])
+            continue
+        first = source[group[0]]
+        crosses_first = group[0] == 0 and segment in segments[1:] and continuous_camera(
+            first["transition"], first["join"])
+        try:
+            camera_span([(source[i], rows[i]) for i in group], open_start=crosses_first)
+        except ValueError:
+            if group[-1] == len(source) - 1 and segment in segments[:-1]:
+                continued_in = next_camera(state, segment)
+            if not continued_in:
+                raise
     if len(fixed) * 4 > len(editable):
         for group in fixed:
             i = next(i for i in group if modes[i] == "fixed")
@@ -396,7 +459,8 @@ def transition_segment(record, data, *, state=None):
             require(anchored_comment(purpose, [source[i]["visible"], source[i]["camera"], source[i]["staging"]]),
                     "固定摄影超复核线时，逐个单元写清取景实际留住的动作、反应或证据。")
     return {"eligible": eligible, "unconnected": unconnected, "preferred": preferred,
-            "camera_units": len(editable), "fixed": len(fixed)}
+            "camera_units": len(editable), "fixed": len(fixed),
+            **({"continued_in": continued_in} if continued_in else {})}
 
 
 def key_action_shots(state, segment, data, shots):
@@ -468,7 +532,6 @@ def transition_episode(state, data):
     action_positions = {}
     previous = None
     run = []
-    editable_run = False
     joins = object_rows(data, "joins")
     require([(r.get("left"), r.get("right")) for r in joins] == list(zip(segments, segments[1:])),
             "整集转场须按实际相邻段界核对。")
@@ -511,22 +574,21 @@ def transition_episode(state, data):
         for j, (shot, row) in enumerate(zip(shots, signed["shots"])):
             incoming = row.get("edge") if j else (joins[i-1]["edge"] if i else None)
             if not incoming or incoming["kind"] != "continue":
+                if any(r["photo"]["mode"] in ("moving", "fixed") for _, r in run):
+                    camera_span(run)
                 run = []
-                editable_run = False
-            run.append(shot)
-            editable_run |= row["photo"]["mode"] in ("fixed", "moving")
-            if editable_run and len(run) > 1:
-                camera_span(run)
+            run.append((shot, row))
         previous = shots[-1], signed["shots"][-1]["photo"]["mode"]
+    if any(r["photo"]["mode"] in ("moving", "fixed") for _, r in run):
+        camera_span(run)
     for link in key_actions_for(state):
         beat = link["beat"]
         action, result = action_positions.get((beat, "action")), action_positions.get((beat, "result"))
         require(action and result, f"整集取材第{beat}条缺能看清的动作或结果，补核实际对应镜头。")
         require(action[:2] <= result[:2] and action != result,
                 f"整集取材第{beat}条须分别定位动作和结果，并核对先后。")
-    require(preferred * 4 >= eligible,
-            f"整集库内三种常用转场 {preferred}/{eligible}，至少需 {(eligible+3)//4} 处；请修有真实两端的镜对后重审。")
-    return {"eligible": eligible, "preferred": preferred, "applicable": bool(eligible)}
+    return {"eligible": eligible, "preferred": preferred, "applicable": bool(eligible),
+            "below_reference": preferred * 4 < eligible}
 
 
 
@@ -539,13 +601,13 @@ def review_prompt(state, item, role, evidence):
     require(data.get("prompt_skill_sha256") == record["prompt_skill"]["sha256"],
             "真人提示词回执的专业技能指纹与送审版本不符。")
     if item.startswith("shots:") and role == "continuity":
-        shot_pass(record, data)
+        shot_pass(record, data, signed_timing=record.get("transition_review") == TRANSITION_REVIEW)
         if key_actions_for(state):
             key_action_shots(state, item.partition(":")[2], data, review_sources(record)["shots"])
         if record.get("transition_review") == TRANSITION_REVIEW:
-            transition_segment(record, data, state=state)
+            return transition_segment(record, data, state=state)
     else:
         require(item == "text" and role in ("story", "continuity"), "不适用于该产物或岗位。")
         text_pass(state, role, data)
         if record.get("transition_review") == TRANSITION_REVIEW and role == "continuity":
-            transition_episode(state, data)
+            return transition_episode(state, data)

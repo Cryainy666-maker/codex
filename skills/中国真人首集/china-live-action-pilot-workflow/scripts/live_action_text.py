@@ -13,7 +13,11 @@ HEAD = "本段必要约束 出场角色 群像参考 场景 道具 音频 全局
 COLS = "衔接 转场 镜头 运镜 场景与站位 画面 人声与动物声 音效 独白 对白".split()
 SPEECH_RATE = Decimal("5.5")
 SEGMENT_MAX_SECONDS = Decimal("30")
+SHOT_REVIEW_SECONDS = Decimal("2")
 PURE_REACTION_MAX_SECONDS = Decimal("0.8")
+PURE_REACTION = re.compile(r"^(?:【|\[)?纯反应(?:镜头|镜)?(?:】|\]|[:：\s，,]|$)")
+CONTINUOUS_CAMERA = re.compile(r"连续摄影|同一(?:镜头|镜内)|一镜到底|不切镜|未切镜|不停机|长镜头延续")
+CUT_CAMERA = re.compile(r"硬切|切到|切至|直接切换|跳切|换机位|(?:并非|不是|并不|不是用|不采用)(?:一镜到底|连续摄影|同一镜头|不切镜)")
 NUMBER = r"\d+(?:\.\d+)?"
 SPAN = rf"({NUMBER})\s*秒?\s*[-—–~～至]\s*({NUMBER})\s*秒"
 SEG = re.compile(rf"第\s*0*1\s*集\s*[｜|·]?\s*([^\s｜|]+?)段\s*[｜|·]?\s*(?:计划)?\s*({NUMBER})\s*秒")
@@ -52,6 +56,66 @@ def check_segment_duration(name, value):
     duration = decimal(value, "本段时长")
     need(duration <= SEGMENT_MAX_SECONDS, segment_duration_error(name, duration))
     return duration
+
+
+def hold_cue(camera, visible):
+    """Read an explicit end beat from the shot, preserving the author's exact picture text."""
+    if "留镜至" not in camera:
+        return ""
+    cue = re.search(r'(?:^|[，,。；;：:\s])留镜至\s*(?:“([^“”\n]+)”|"([^"\n]+)"|「([^「」\n]+)」)', camera)
+    need(camera.count("留镜至") == 1 and cue, "镜头栏须只写一次留镜至“本镜画面实引”。")
+    quote = next(part for part in cue.groups() if part is not None)
+    words = "".join(c for c in quote if c.isalpha())
+    need(len(words) >= 2 and quote == quote.strip() and
+         words not in {"无", "待定", "动作", "反应", "表情", "变化", "结束", "动作完成", "表演结束", "情绪到位"}
+         and quote in visible, "留镜至须逐字引用本镜画面里具体可见的动作或变化。")
+    return quote
+
+
+def continuous_camera(transition, join, method=None):
+    if CUT_CAMERA.search(transition + "\n" + join):
+        return False
+    for text in (transition, join) if method is None else (method,):
+        if CONTINUOUS_CAMERA.search(text) and any(ch.isalnum() for ch in CONTINUOUS_CAMERA.sub("", text)):
+            return True
+    return False
+
+
+def check_camera_timing(records, *, open_end=False, open_start=False, signed_review=False):
+    """A number or a card boundary only ends a take if the next shot cuts."""
+    runs = []
+    for record in records:
+        for shot in record["shots"]:
+            visual = shot["visual"]
+            if not runs or not continuous_camera(visual["转场"], visual["衔接"]):
+                runs.append([])
+            runs[-1].append((record["segment"], shot))
+    for index, run in enumerate(runs):
+        if open_end and index == len(runs) - 1:
+            continue
+        name, last = run[-1]
+        seconds = sum(Decimal(shot["duration_text"]) for _, shot in run)
+        pure = all(PURE_REACTION.match(shot["visual"]["镜头"]) for _, shot in run)
+        if open_start and index == 0:
+            first = run[0][1]["visual"]
+            if continuous_camera(first["转场"], first["衔接"]):
+                pure = False  # The predecessor decides whether the whole take is pure reaction.
+        limit = PURE_REACTION_MAX_SECONDS if pure else SHOT_REVIEW_SECONDS
+        if seconds <= limit or last.get("hold_cue"):
+            continue
+        # Only the project's signed photo rows can establish that a whole run is
+        # protected source footage/graphics. Its original individual limits still apply.
+        if signed_review and len(run) > 1 and all(
+                shot.get("hold_cue") or Decimal(shot["duration_text"]) <= (
+                    PURE_REACTION_MAX_SECONDS if PURE_REACTION.match(shot["visual"]["镜头"]) else SHOT_REVIEW_SECONDS)
+                for _, shot in run):
+            continue
+        location = f"{name}段分镜{last['number']:02} "
+        if len(run) > 1:
+            raise ValueError(f"{location}同一连续摄影合计{seconds:g}秒，超过{limit}秒。请在末镜引用可见落点。")
+        if pure:
+            raise ValueError(f"{location}纯反应镜默认至多{limit}秒。需留镜时引用本镜具体可见的反应变化。")
+        raise ValueError(f"{location}为{seconds:g}秒，超过{limit}秒。需留镜时在镜头栏引用本镜画面中的落点。")
 
 
 def fields(lines, pattern, order, label):
@@ -207,7 +271,8 @@ def silence_shots(name, text, scope):
     return result
 
 
-def analyze_segment(text, *, legacy_voices=False, shot_dialogue=False, shot_timing=False, silence=None):
+def analyze_segment(text, *, legacy_voices=False, shot_dialogue=False, shot_timing=False, historical_timing=False,
+                    silence=None, batch_timing=False):
     lines = [line for line in text.splitlines() if line.strip()]
     need(not any(re.match(r"^ {0,3}(?:`{3,}|~{3,})", line) for line in lines), "单段正文不能夹带代码围栏。")
     need(lines[-2:] == [SOURCE_TEXT_TAIL, FOOTER] and text.count(SOURCE_TEXT_TAIL) == text.count(FOOTER) == 1,
@@ -240,10 +305,13 @@ def analyze_segment(text, *, legacy_voices=False, shot_dialogue=False, shot_timi
         values = fields(lines[index + 1:stop], COLUMN_FIELD, COLS, f"分镜{ordinal:02}")
         need(not any(narration(v) for v in values.values()), "逐镜十栏中发现叙述旁白。")
         location = f"{name}段分镜{ordinal:02} "
-        if shot_dialogue or shot_timing:
+        held_until = ""
+        if shot_dialogue or (shot_timing and not historical_timing):
+            held_until = hold_cue(values["镜头"], values["画面"])
+        if shot_timing and historical_timing:
             length = end - start
-            need(length <= 2, f"{location}为{length:g}秒，超过2秒。"
-                 "在动作或视线变化处切，并写清下一镜接谁。")
+            need(length <= SHOT_REVIEW_SECONDS,
+                 f"{location}为{length:g}秒，超过{SHOT_REVIEW_SECONDS}秒。需留镜时在镜头栏引用本镜画面中的落点。")
         has_words = False
         spoken_durations = []
         continuing_after = False
@@ -330,9 +398,6 @@ def analyze_segment(text, *, legacy_voices=False, shot_dialogue=False, shot_timi
                 need(quiet["picture"] in values["画面"], location + "默戏引用在本镜画面中找不到。")
                 review_risks.append({"id": f"默戏-{ordinal:02}", "shot": ordinal, "detail":
                     f"已提交必要默戏依据。触发 {quiet['trigger']}，画面「{quiet['picture']}」，结果 {quiet['result']}。核首次观看能否读懂。"})
-            if re.match(r"^(?:【|\[)?纯反应(?:镜头|镜)?(?:】|\]|[:：\s，,]|$)", values["镜头"]):
-                need(length <= PURE_REACTION_MAX_SECONDS,
-                     f"{location}纯反应镜最长{PURE_REACTION_MAX_SECONDS}秒，接在听到关键信息后的实际反应上。")
             if continuing_after and "纯反应" in values["镜头"] and "听完整句" in values["镜头"]:
                 review_risks.append({"id": f"反应-{ordinal:02}", "shot": ordinal,
                                      "detail": "镜头写听完整句，本镜承接的原声仍在后镜继续，核实际触发词。"})
@@ -344,8 +409,11 @@ def analyze_segment(text, *, legacy_voices=False, shot_dialogue=False, shot_timi
             if values["衔接"].startswith("承接前镜仍在发生的声音或动作"):
                 review_risks.append({"id": f"衔接-{ordinal:02}", "shot": ordinal,
                                      "detail": "衔接为通用句，从实际前镜末态核本镜第一拍。"})
-        shots.append({"number": ordinal, "start": float(start), "end": float(end),
+        shots.append({"number": ordinal, "start": float(start), "end": float(end), "duration_text": str(end - start),
+                      **({"hold_cue": held_until} if held_until else {}),
                       "visual": {column: values[column] for column in COLS[:6]}})
+    if not batch_timing and (shot_dialogue or (shot_timing and not historical_timing)):
+        check_camera_timing([{"segment": name, "shots": shots}])
     need(not approved_silence, name + "段默戏登记含不存在的镜号。")
     need(previous == duration, "末镜结束秒数与段首总时长不一致。")
     if not legacy_voices:
@@ -406,10 +474,12 @@ def union_seconds(windows):
 
 
 def audit_episode(parts, *, segments=None, ledger=None, complete=True, measured_duration_seconds=None,
-                  planned_ledger=None, legacy_voices=False, shot_dialogue=False, silence=None):
+                  planned_ledger=None, legacy_voices=False, shot_dialogue=False, silence=None, signed_review=False):
     """Plan uses segment-local seconds. Measured windows use the verified final export timeline."""
     records = [analyze_segment(text, legacy_voices=legacy_voices, shot_dialogue=shot_dialogue,
-                               silence=silence) for text in parts]
+                               silence=silence, batch_timing=True) for text in parts]
+    if shot_dialogue:
+        check_camera_timing(records, signed_review=signed_review)
     names = [row["segment"] for row in records]
     need(len(names) == len(set(names)), "同一条审核中的段号重复。")
     if segments is not None and records:
@@ -546,4 +616,7 @@ def audit_episode(parts, *, segments=None, ledger=None, complete=True, measured_
     return {"basis": basis, "status": "episode_checked" if complete else "pending_episode",
             "duration_seconds": float(total), "monologue_seconds": float(amount) if not unknown else None,
             "ratio": float(amount / total) if complete else None, "voices": voices, "segments": names,
-            "unknown_windows": unknown, "monologue_by_segment": concentration}
+            "unknown_windows": unknown, "monologue_by_segment": concentration,
+            "performance_holds": [{"segment": record["segment"], "shot": shot["number"], "start": shot["start"],
+                                   "end": shot["end"], "cue": shot["hold_cue"]}
+                                  for record in records for shot in record["shots"] if "hold_cue" in shot]}
