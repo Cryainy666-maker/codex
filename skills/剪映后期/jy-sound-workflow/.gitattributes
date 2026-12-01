@@ -1,0 +1,10 @@
+# Keep exact byte hashes in the shipping manifests across Git checkout modes.
+.gitattributes text eol=lf
+manifest.json text eol=lf
+分享清单.json text eol=lf
+先读我.md text eol=lf
+tools/codec_116_manifest.json text eol=lf
+tools/draft_copy_check.py text eol=lf
+tools/recover_codec.py text eol=lf
+tools/run_117_check.ps1 text eol=lf
+tests/test_entry_preflight.py text eol=lf

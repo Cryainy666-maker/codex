@@ -30,7 +30,7 @@
 
 查看所选工作流的安装说明，并把所需技能完整目录放进同一个项目技能根。中国真人首集的两个技能要与通用分镜技能并列安装，导演、剧梦、剪映等工具按实际阶段配置。
 
-- [中国真人首集安装与依赖](skills/中国真人首集/README.md)
+- [从仓库安装中国真人首集的三个文字技能](skills/中国真人首集/README.md#从-git-源码安装首集文字工作流)
 - [通用短剧工作流安装和更新](skills/短剧制作/novel-video-workflow-setup/SKILL.md)
 - [剪映环境和入口说明](skills/剪映后期/jy-sound-workflow/README-集成说明.md)
 

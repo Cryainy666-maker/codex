@@ -8,7 +8,7 @@ import hashlib
 import json
 import math
 import os
-from pathlib import Path
+from pathlib import Path, PurePosixPath, PureWindowsPath
 import re
 import shutil
 import subprocess
@@ -22,8 +22,10 @@ from zipfile import BadZipFile, ZipFile
 from live_action_text import SEGMENT_MAX_SECONDS, check_segment_duration, segment_duration_error
 
 
-SCHEMA = "china-live-action-pilot/1"
+LEGACY_SCHEMA = "china-live-action-pilot/1"
+SCHEMA = "china-live-action-pilot/2"
 STATE = "真人首集项目状态.json"
+LEGACY_BACKUP = "真人首集项目状态.v1.json"
 SKILL = Path(__file__).resolve().parent.parent
 GOALS = ("text", "sample", "draft", "final")
 DEFAULT_SECONDS = 60
@@ -151,12 +153,57 @@ def project_lock(root):
         yield
 
 
+def project_binding(root, workspace):
+    workspace = workspace.resolve(strict=True)
+    root = root.resolve(strict=True)
+    require(root.is_relative_to(workspace), "--workspace-root 必须包含 --project 状态目录。")
+    return {"root": str(workspace), "state_at": root.relative_to(workspace).as_posix()}
+
+
+def portable_path(value):
+    # A previous Windows workspace can be bound on POSIX, and vice versa.
+    windows = PureWindowsPath(value)
+    return windows if windows.is_absolute() else PurePosixPath(value)
+
+
+def local_parts(value):
+    require(isinstance(value, str) and value and not PureWindowsPath(value).drive
+            and not PureWindowsPath(value).root and "\\" not in value,
+            "项目相对引用须为相对路径。")
+    parts = PurePosixPath(value).parts
+    require(".." not in parts, "项目相对引用不能离开工作目录。")
+    return parts
+
+
+def map_refs(node, transform):
+    """Transform typed file references only. Notes, hashes and historic records are evidence."""
+    if isinstance(node, list):
+        return [map_refs(v, transform) for v in node]
+    if isinstance(node, dict):
+        mapped = {k: map_refs(v, transform) for k, v in node.items()}
+        if "sha256" in mapped and ("path" in mapped or "project_path" in mapped):
+            transform(mapped)
+        return mapped
+    return node
+
+
+def relative_items(items, previous):
+    def encode(ref):
+        path = portable_path(ref["path"])
+        if path.is_relative_to(previous):
+            ref["project_path"] = path.relative_to(previous).as_posix()
+            del ref["path"]
+    return map_refs(items, encode)
+
+
 def save(root, state):
+    workspace = portable_path(state["workspace"]["root"])
+    stored = {**state, "items": relative_items(state["items"], workspace)}
     with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=root,
                                      prefix=".pilot-", delete=False) as out:
         tmp = Path(out.name)
         try:
-            json.dump(state, out, ensure_ascii=False, indent=2, allow_nan=False)
+            json.dump(stored, out, ensure_ascii=False, indent=2, allow_nan=False)
             out.write("\n")
             out.flush()
             os.fsync(out.fileno())
@@ -170,9 +217,67 @@ def save(root, state):
         tmp.unlink(missing_ok=True)
 
 
+def backup_legacy(root, original):
+    backup = root / LEGACY_BACKUP
+    # Publish a complete independent copy, without replacing an earlier backup.
+    with tempfile.TemporaryDirectory(dir=root, prefix=".pilot-backup-") as directory:
+        pending = Path(directory) / "v1"
+        with pending.open("xb") as stream:
+            stream.write(original)
+            stream.flush()
+            os.fsync(stream.fileno())
+        try:
+            if os.name == "nt":
+                pending.rename(backup)  # On Windows rename never overwrites.
+            else:
+                os.link(pending, backup)
+        except FileExistsError:
+            require(not backup.is_symlink() and backup.is_file() and backup.read_bytes() == original,
+                    f"同名旧版备份与当前原件不符，请先另存核对：{backup}")
+
+
 def read(root):
-    state = json.loads((root / STATE).read_text(encoding="utf-8-sig"))
+    return resolve_state(root, (root / STATE).read_bytes())
+
+
+def resolve_state(root, original, *, legacy_from=None, workspace=None):
+    root = root.resolve()
+    state = json.loads(original.decode("utf-8-sig"))
+    if legacy_from is not None:
+        require(state.get("schema") == LEGACY_SCHEMA, "bind-root 只用于尚无目录绑定的第一版状态。")
+        previous = portable_path(legacy_from)
+        require(previous.is_absolute() and ".." not in previous.parts, "--from 须为原工作根的完整绝对路径。")
+        state["workspace"] = project_binding(root, workspace or root)
+        state["workspace"]["root"] = str(previous)
+        state["items"] = relative_items(state["items"], previous)
+        state["schema"] = SCHEMA
+    require(state.get("schema") != LEGACY_SCHEMA,
+            "旧状态未登记原工作根。请先用 bind-root --project 当前状态目录 --from 原工作根；"
+            "状态放在工作根的子目录时另给 --workspace-root 当前工作根。")
     require(state.get("schema") == SCHEMA, "当前文件不是受支持的独立首集项目状态。")
+    binding = state["workspace"]
+    subdir = local_parts(binding["state_at"])
+    require(len(subdir) < len(root.parts), "状态目录在当前工作根下的层级不符。")
+    here = root.parents[len(subdir) - 1] if subdir else root
+    require(here.joinpath(*subdir) == root, "请保留状态目录在工作根下的相对位置。")
+
+    def expand(ref):
+        if "project_path" in ref:
+            require("path" not in ref, "文件不能同时指定绝对和项目相对路径。")
+            path = here.joinpath(*local_parts(ref.pop("project_path")))
+            require(path.resolve().is_relative_to(here), f"项目引用通过链接离开工作目录：{path}")
+            ref["path"] = str(path)
+    state["items"] = map_refs(state["items"], expand)
+    if portable_path(binding["root"]) != portable_path(str(here)):
+        # A signed native or review receipt may itself contain absolute paths. Never
+        # rewrite it (or its digest) to transfer an approval to the copied materials.
+        for record in state["items"].values():
+            path_bound = {"scope", "silence", "frozen_script"} & record.get("audit_inputs", {}).keys()
+            if (path_bound or record.get("receipt") or record.get("native_draft_receipt")
+                    or any(vote.get("evidence") for vote in record["reviews"].values())):
+                record["rebind_receipts"] = True
+        state["history"].append({"previous_workspace": binding["root"], "workspace": str(here)})
+        binding["root"] = str(here)
     return state
 
 
@@ -345,6 +450,8 @@ def inspect(state):
 
     def current(ref):
         path = ref["path"]
+        if not Path(path).is_absolute():
+            return False
         if path not in checked:
             try:
                 checked[path] = file_ref(path)["sha256"]
@@ -375,6 +482,8 @@ def inspect(state):
         if record.get("receipt") and not current(record["receipt"]):
             invalid.append(record["receipt"]["path"])
         mismatches = [d for d in deps if record["upstream"].get(d) != result[d].get("stamp")]
+        if record.get("rebind_receipts"):
+            mismatches.append("工作根已变化，请核对回执内的来源路径并按本版 stamp 重新提交")
         mismatches.extend(d for d in record["upstream"] if d not in deps)
         for dep, digest in record.get("upstream_reviews", {}).items():
             if dep in state["items"] and dep not in mismatches and digest != review_digest(state["items"][dep]):
@@ -495,7 +604,11 @@ def summary(state):
         end = "sample:" + state["pilot_segment"]
     elif end == "draft":
         end = "roughcut"
+    workspace = state["workspace"]["root"]
+    external_sources = [r["path"] for r in state["items"]["source"]["files"]
+                        if not portable_path(r["path"]).is_relative_to(portable_path(workspace))]
     return {"project_id": state["project_id"], "title": state["title"], "entry": state["entry"],
+            "workspace_root": workspace, "external_sources": external_sources,
             **({"goal_complete_scope": "粗排草稿验收；精剪分轨按原生编辑证据另核"} if state["goal"] == "draft" else {}),
             "route": state["route"], "route_reason": state.get("route_reason"),
             "source_url": state["url"], "segments": state["segments"],
@@ -722,7 +835,8 @@ def start(args):
     }
     timing["segment_plan_seconds"] = {}
     require(not args.source_resolution or args.entry != "footage", "已有实片直接采用源文件。")
-    return {"schema": SCHEMA, "project_id": uuid.uuid4().hex, "title": args.title, "timing": timing,
+    return {"schema": SCHEMA, "workspace": project_binding(args.project, args.workspace_root or args.project),
+            "project_id": uuid.uuid4().hex, "title": args.title, "timing": timing,
             "require_hd_for_delivery": True,
             "generation_resolution": None if args.entry == "footage" else resolution(args.source_resolution or DEFAULT_SOURCE_RESOLUTION),
             "entry": args.entry, "goal": args.goal, "url": input_url(args.url),
@@ -896,7 +1010,7 @@ def submit(state, args):
                      and old.get("audit_inputs", {}) == evidence
                      and all(digest == review_digest(state["items"][dep])
                              for dep, digest in old.get("upstream_reviews", {}).items()))
-        if identical:
+        if identical and not old.get("rebind_receipts"):
             require(old["author"] == candidate["author"], "同一产物已登记；不能只换作者取得新版本。")
             rechecking_script = key == "script" and "key_actions" not in old.get("scene_audit", {})
             rechecking_prompt = candidate.get("prompt_skill") is not None and (
@@ -1052,10 +1166,13 @@ def cli():
     parser = argparse.ArgumentParser(description=__doc__)
     subs = parser.add_subparsers(dest="op", required=True)
     commands = {name: subs.add_parser(name) for name in
-                ("init", "status", "prompt-job", "brief", "submit", "review", "choose", "segments", "timing", "quality", "extend",
+                ("init", "bind-root", "status", "prompt-job", "brief", "submit", "review", "choose", "segments", "timing", "quality", "extend",
                  "generation-check")}
     for cmd in commands.values():
         cmd.add_argument("--project", type=Path, required=True, help="本书独立状态所在的工作目录")
+    for op in ("init", "bind-root"):
+        commands[op].add_argument("--workspace-root", type=Path, help="随书复制的工作根，默认使用状态目录")
+    commands["bind-root"].add_argument("--from", dest="legacy_from", required=True, help="第一版状态的原工作根绝对路径")
     commands["prompt-job"].add_argument("--segment", help="局部返修或仅执笔已登记的该段")
     generation = commands["generation-check"]
     generation.add_argument("--segment", required=True)
@@ -1138,6 +1255,11 @@ def run(args):
             require(not (root / STATE).exists(), "项目已经存在，请用 status 续做。")
             state = start(args)
             answer = summary(state)
+        elif args.op == "bind-root":
+            original = (root / STATE).read_bytes()
+            state = resolve_state(root, original, legacy_from=args.legacy_from, workspace=args.workspace_root)
+            answer = summary(state)
+            backup_legacy(root, original)
         else:
             state = read(root)
             if args.op in ("submit", "review"):
