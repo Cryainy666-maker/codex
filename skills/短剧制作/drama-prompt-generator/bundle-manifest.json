@@ -1,12 +1,12 @@
 {
   "name": "drama-prompt-generator",
   "version": "1.6.7-a",
-  "candidate_revision": 213,
+  "candidate_revision": 214,
   "files": [
     {
       "path": "SKILL.md",
-      "bytes": 30826,
-      "sha256": "b0f41d21aeab9f98440d9d9e7439f916e24cbe8ae1a563d8da28cb4a9578607a"
+      "bytes": 31012,
+      "sha256": "083cef2411a60f22f82c370c4a662b65f4bef7665ea038008f2d2154a94676c7"
     },
     {
       "path": "agents/openai.yaml",
@@ -40,8 +40,8 @@
     },
     {
       "path": "references/camera-library.md",
-      "bytes": 23689,
-      "sha256": "57d761e2ef2b39145165afedeb37c28b20465c45ea0642709d27e4380fcc5dbf"
+      "bytes": 26566,
+      "sha256": "71a45a3ef3c65369cf141dc4d0b10d1519ebbd38b5f7dde6d3c3435ab3c7b51a"
     },
     {
       "path": "references/camera-parameters.md",
@@ -1619,6 +1619,6 @@
       "sha256": "b6c24ef8d1de26282f20e00e02786459b7bbe9f0f9837a082d86dc9eba02c794"
     }
   ],
-  "tree_sha256": "cf88d980bc50782ee81dae77878c73ec5ad8fefcc9cb9b8425b08be0280c5b3c",
+  "tree_sha256": "698eaf2f13578ca7927211e8fd32441e4e62ebb45d6758cbfd4b989a64f50660",
   "distribution_profile": "novel-video-portable/1"
 }

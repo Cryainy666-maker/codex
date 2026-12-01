@@ -1,0 +1,26 @@
+{
+  "project": "lixiaoxiao9888-create/manju-laoli-skill",
+  "repository": "https://github.com/lixiaoxiao9888-create/manju-laoli-skill.git",
+  "version": "8.2.0-SLIM",
+  "functional_revision": "rev23",
+  "functional_commit": "826764bb5a2ce5f7759e3c46cd4ab7272e708a58",
+  "commit": "5b7befe9d5ecde9ee4e624adf4456d4fe89aca2f",
+  "license": "MIT",
+  "file_count": 173,
+  "tree_sha256": "4e3b2dfe50dfcca37412b859bb0726e41462b0f638d0357a77f6182515fbdb55",
+  "entries": {
+    "director": "short-drama-director/SKILL.md",
+    "script": "sd-script-engine/SKILL.md",
+    "blocking": "short-drama-director/references/blocking-direction.md",
+    "spatial_handoff": "short-drama-director/references/cross-segment-spatial-handoff.md",
+    "scene_type": "short-drama-director/references/wenxi-wuxi-storyboard-logic.md",
+    "assets": "sd-asset-engine/SKILL.md",
+    "storyboard": "sd-storyboard-engine/SKILL.md",
+    "acting": "sd-storyboard-engine/references/shot-economy-and-acting.md",
+    "model_input": "sd-feed-engine/SKILL.md",
+    "quality": "sd-qc-engine/SKILL.md",
+    "editorial_continuity": "sd-qc-engine/references/editing-transition-gate.md",
+    "stage_check": "run_stage.py",
+    "license": "LICENSE"
+  }
+}

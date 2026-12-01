@@ -259,21 +259,35 @@ def picture_inputs(row, ep, episode_index, plan, *, check_native_baseline=True):
     return {path: value['sha256'] for path, value in audit.items()}
 
 
+ROUTES = {
+    'roughcut': {'module': 'jy-reference-roughcut-subtitles',
+                 'next': '粗剪、字幕与误对旁白口型评估，声音制作按本次授权接续。'},
+    'subtitles': {'module': 'subtitle_workflow.py', 'next': '走 references/subtitle-117.md 的字幕入口。'},
+    'full_finecut': {'module': 'jy-sound-workflow',
+                     'next': '粗剪后做二次节奏复查及剪口质检，锁画后接本次已授权的声音操作。'},
+    'bgm_candidates': {'module': 'jy-sound-workflow',
+                       'next': '指定剪映站内库就直接在站内选，不扫描本地库。选用本地来源时才核本地索引。'
+                               '未指定且项目无已定来源时用 Artlist。完整候选按情绪整理并排重。'},
+    'sound_finecut': {'module': 'jy-sound-workflow',
+                      'next': '涉及新选或更换 BGM 的声音制作按统一入口处理。音乐与音效各按指定来源选择。'
+                              '现行批量编译仅支持 Artlist 和本地音源，站内原生引用另走已核验的入口。'},
+    'sfx_only': {'module': 'jy-sound-workflow',
+                 'next': '走 references/unified-entry.md 的局部声音入口。只按指定来源加音效。'
+                         '指定剪映站内音效库就直接站内选，不扫描本地库，不重新选 BGM。'},
+    'audio_gain_only': {'module': 'jy-sound-workflow',
+                        'next': '走 references/unified-entry.md 的局部声音入口。定位已有片段，只改指定音量。'
+                                '不查曲库，不重新选曲。'},
+}
+
+
 def route(stage=None):
     """Read-free intake: attachments and old task state never choose the job."""
-    options = {
-        'roughcut': {'module': 'jy-reference-roughcut-subtitles',
-                     'next': '粗剪/字幕与误对旁白口型评估；不自动进入声音写入'},
-        'bgm_candidates': {'module': 'jy-sound-workflow',
-                           'next': '按提示词分析剧情→已指定用户库就在库内筛选，未指定时用Artlist分支→每情绪10首并整包排重→逐集情绪时间轴与对应候选HTML'},
-        'sound_finecut': {'module': 'jy-sound-workflow',
-                         'next': '仅涉及音效/短音乐选材时，确认或复用本地音效库授权范围，先盘点识别SHORT短音乐/CUT切镜音效/CLOSE特写音效并记录试听状态，再按剧情选材；仅调整已有BGM不询问或扫描音效库；核对应BGM候选与选曲依据、已保存画面交接和授权后添加BGM/音效/声音衔接；不改画面；详见references/local-sfx-library.md'},
-    }
-    require(stage is None or stage in options, 'USER_STAGE_INVALID')
+    require(stage is None or stage in ROUTES, 'USER_STAGE_INVALID')
     return {'status': 'ASK_USER_STAGE' if stage is None else 'STAGE_SELECTED_NOT_WRITE_AUTHORIZATION',
-            'question': '本次需要粗剪、BGM候选，还是BGM/声音精剪？' if stage is None else None,
-            'stage': stage, 'options': options if stage is None else options[stage],
-            'candidate_before_sound_finecut': True, 'writes_draft': False}
+            'question': '这次要粗剪、补字幕、做完整精剪，还是处理音乐或音效？' if stage is None else None,
+            'stage': stage, 'options': deepcopy(ROUTES if stage is None else ROUTES[stage]),
+            'candidate_before_sound_finecut': stage in {None, 'bgm_candidates', 'sound_finecut'},
+            'writes_draft': False}
 
 
 TIMEBASES = ('source', 'planned', 'estimated', 'locked_edit')
@@ -1516,7 +1530,7 @@ def main(argv=None):
     p = argparse.ArgumentParser(description='剪映声音固定入口：当前规则→候选→授权写入→真实回读；不操控界面')
     sub = p.add_subparsers(dest='command', required=True)
     intake = sub.add_parser('route')
-    intake.add_argument('--stage', choices=['roughcut', 'bgm_candidates', 'sound_finecut'])
+    intake.add_argument('--stage', choices=ROUTES)
     pre = sub.add_parser('preflight')
     pre.add_argument('--handoff', required=True)
     pre.add_argument('--plan')

@@ -1,0 +1,4 @@
+interface:
+  display_name: "中国真人演绎短剧提示词"
+  short_description: "接通用写镜方法，按采用台本写首集真人十栏"
+  default_prompt: "用 $chinese-live-action-prompts 按正式通用分镜方法，把这版中国真人首集台本写成可逐段复制的十栏。保留原话和发声者，第9栏独白，第10栏对白。先排表演和声窗，按正式库核转场和摄影，再按实际容量装段，剧梦卡片默认智能时长。"

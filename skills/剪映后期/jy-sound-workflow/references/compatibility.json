@@ -11,11 +11,11 @@
   "compatible_rules": {
     "R09": {
       "path": "01_记忆与规则/Obsidian/codex/01-通用要求/视频剪辑与配乐通用规则.md",
-      "sha256": "855c0e27e3af8c50d0a9b413e846e68e9db0d7fe5d4010bed0bb3d07fe13f850"
+      "sha256": "20f1f51cf26f31163c104dd0488133bbef49e44b1ea8c3273fe894d31087c87f"
     },
     "R05": {
       "path": "01_记忆与规则/Obsidian/codex/01-通用要求/声音选材与六候选比较流程.md",
-      "sha256": "1dc3c0e8b7ec7d10b533c4e62b520aa59d67ec88864553e5d7c56cbb6ec4213b"
+      "sha256": "6cb252fccc53fe6b9e73e9fe1a721ad759a5dcbf2160c00c453a7686f02d839b"
     },
     "R21": {
       "path": "rules/R21_双遍自检.md",

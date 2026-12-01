@@ -5,9 +5,11 @@ Separate cases execute the real vendor checker; no real draft/media is accessed.
 """
 from copy import deepcopy
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 from unittest.mock import patch, Mock
 import fnmatch
+import json
 import runpy
 import sys
 import unittest
@@ -15,7 +17,7 @@ import unittest
 BASE=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(BASE/'runtime/jy-batch-sound/v1'))
 from jybatch import engine, native, rhythm
-from jybatch.vendor import check_sound_workflow as sound
+from jybatch.vendor import audio_schema_factory, check_sound_workflow as sound
 SCOPED=runpy.run_path(str(BASE/'tests/test_scoped_regressions.py'),run_name='bgm_scope_memory')
 UNIFIED=runpy.run_path(str(BASE/'tests/test_unified_entry.py'),run_name='bgm_scope_unified')
 
@@ -94,6 +96,46 @@ class ValidatorScopeTests(unittest.TestCase):
         for edit,code in [(lambda p:p['episodes'][0]['cues'].append({'id':'s','kind':'SFX','role':'CUT'}),'BGM_ONLY_NON_BGM_CUE'),
                           (lambda p:p['episodes'][0]['sound_tasks'].append({'decision':'add','kind':'SHORT'}),'BGM_ONLY_NON_BGM_TASK')]:
             with self.assertRaisesRegex(ValueError,code):self.inspect('bgm_only',edit)
+
+    def test_saved_trimmed_music_rejects_clip_relative_fade_keyframes(self):
+        # Both fades converge at the same two timeline positions despite different source trims.
+        specs = (
+            ('a', 10_000_000, 0, 34_000_000, 0, 1_500_000),
+            ('b', 24_000_000, 32_500_000, 26_000_000, 1_500_000, 0),
+        )
+        snapshot = {'tracks': [], 'materials': {'audios': []}}
+        cues = []
+        for cue_id, source, target, length, fade_in, fade_out in specs:
+            bundle = audio_schema_factory.build_audio_bundle(
+                source_path=fr'C:\fixture\{cue_id}.wav', full_duration_us=100_000_000,
+                duration_us=length, target_start_us=target, source_offset_us=source,
+                gain_db=-18, fade_in_us=fade_in, fade_out_us=fade_out, source_sha256=cue_id*64,
+                recording_identity=cue_id, cue_id=cue_id, current_project='synthetic trim review',
+            )
+            segment = bundle['track']['segments'][0]
+            self.assertEqual(segment.pop('volume'),1.0)  # Default field can be elided by native save.
+            snapshot['tracks'].append(bundle['track'])
+            snapshot['materials']['audios'].extend(bundle['materials']['audios'])
+            cues.append({'id':cue_id,'kind':'BGM','role':'BGM','origin':'assistant','layer':'main_bed',
+                        'start_s':target/1e6,'end_s':(target+length)/1e6,'base_gain_db':-18,
+                        'kf_fade_in_s':fade_in/1e6,'kf_fade_out_s':fade_out/1e6,
+                        'native_segment_id':segment['id'],'recording_sha256':cue_id*64})
+        plan = {'episodes':[{'episode':1,'duration_s':58.5,'cues':cues}]}
+        with TemporaryDirectory() as output:
+            path = Path(output)/'EP1.json'
+
+            def issues(document):
+                path.write_text(json.dumps(document),encoding='utf-8')
+                report = sound.inspect(plan,native_snapshots_dir=output)
+                return [item for item in report['issues'] if item['code']=='BGM_KEYFRAMES_NOT_FADE_ONLY']
+
+            self.assertEqual(issues(snapshot), [])
+            for i,(cue_id,source,*_) in enumerate(specs):
+                wrong = deepcopy(snapshot)
+                for point in wrong['tracks'][i]['segments'][0]['common_keyframes'][0]['keyframe_list']:
+                    point['time_offset'] -= source
+                found = issues(wrong)
+                self.assertEqual([item['cue_id'] for row in found for item in row['items']], [cue_id])
 
     def test_invalid_scope_fails_closed_in_each_checker(self):
         for value in [None,True,[],{},'','BGM','bgm-only']:

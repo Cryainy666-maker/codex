@@ -1,0 +1,4 @@
+interface:
+  display_name: "中国真人首集测试工作流"
+  short_description: "60–90秒中国真人首集，从小说完整转剧本，到对白或心声推进的真人十栏和剪映草稿或成片"
+  default_prompt: "用 $china-live-action-pilot-workflow 从我给的小说、剧本或已有实片接着做，按本次目标交付真人首集测试结果，新项目整集目标60–90秒。"

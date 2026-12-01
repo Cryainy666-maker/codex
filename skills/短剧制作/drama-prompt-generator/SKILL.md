@@ -4,7 +4,7 @@ name: drama-prompt-generator
 description: 小说直接在本技能整理为当前声画稿与回指；收到采用剧本后先核图片需求并设计代号，有图或无图都可写正片十栏提示词，后补图片保留原码；粗分段盘点人物及音色，以当前审稿账本核连续性，支持续做、局部复查和统一HTML。实际资产、平台与视频生成另行授权。
 metadata:
   version: "1.6.7-a"
-  revision: 213
+  revision: 214
 ---
 
 <!-- portable-workflow-rules -->
@@ -78,7 +78,7 @@ metadata:
 |修正与交付|[批量执行](references/batch-delivery.md)、[质量一致性](references/quality-consistency.md)、[检查](references/checks.md)、[交付](references/delivery.md)、[回归反例](references/issue-regressions.md)|
 |西语项目|加[西语](references/spanish.md)|
 
-摄影选型从当前观看任务、已有动作和清晰对象出发，查[参数参考](references/camera-parameters.md)后填回原镜头/body/optics/time_mode等字段；转场核真实两端，不只报名称。新init支持宽景，旧项目配置与复刻保护不变。定格、抽帧和精确倍速以摄影字段明确记录并编入运镜栏，作为后期交接；最终镜长、动作预算、原声与摄影整链仍受原规则约束，实际效果需另验。生成异常或文字矛盾只选读对应[定向修复](references/prompt-repairs.md)，保留非目标事实，避免锁焦妨碍移焦、锁手妨碍交接或清背景删必要人物。快推与张力沿原read的fast_narration及规则指纹接入；两份参考沿原read（camera_parameters / repairs）、rules-search及来源指纹接入，参数与修复参考均按需读取，不另加每镜参数表或参数配额；快推和张力沿其已采用比例执行，质量仍原六项。
+摄影选型从当前观看任务、已有动作和清晰对象出发。需要用构图、运动或切镜来改变观众感受时，按[剧情选镜示例](references/camera-library.md#按剧情选构图运镜和切镜)比较拍法，可保留平视固定。查[参数参考](references/camera-parameters.md)后填回原镜头/body/optics/time_mode等字段；转场核真实两端，不只报名称。新init支持宽景，旧项目配置与复刻保护不变。定格、抽帧和精确倍速以摄影字段明确记录并编入运镜栏，作为后期交接；最终镜长、动作预算、原声与摄影整链仍受原规则约束，实际效果需另验。生成异常或文字矛盾只选读对应[定向修复](references/prompt-repairs.md)，保留非目标事实，避免锁焦妨碍移焦、锁手妨碍交接或清背景删必要人物。快推与张力沿原read的fast_narration及规则指纹接入；两份参考沿原read（camera_parameters / repairs）、rules-search及来源指纹接入，参数与修复参考均按需读取，不另加每镜参数表或参数配额；快推和张力沿其已采用比例执行，质量仍原六项。
 
 
 ## 固定边界

@@ -95,8 +95,9 @@ class UnifiedEntryTests(SCOPED['ScopedCase']):
         self.assertEqual(result['status'],'ASK_USER_STAGE');self.assertEqual(before,self.fs.files)
         self.w.environment.assert_not_called()
 
-    def test_explicit_three_choices_need_no_repeated_question(self):
-        for stage in ['roughcut','bgm_candidates','sound_finecut']:
+    def test_explicit_choices_need_no_repeated_question(self):
+        for stage in ['roughcut', 'subtitles', 'full_finecut', 'bgm_candidates',
+                      'sound_finecut', 'sfx_only', 'audio_gain_only']:
             r=self.w.route(stage);self.assertEqual(r['stage'],stage);self.assertIsNone(r['question']);self.assertFalse(r['writes_draft'])
 
     def test_unrecognized_stage_rejected(self):
@@ -526,13 +527,16 @@ class UnifiedEntryTests(SCOPED['ScopedCase']):
             self.package['pools'][0]['platform_targets']=quota
             self.publish();self.reject('BGM_POOL_PLATFORM_TARGET_MISMATCH')
 
-    def test_finecut_route_describes_conditional_library_scope_without_io(self):
-        before=dict(self.fs.files)
-        result=self.w.route('sound_finecut')
-        hint=result['options']['next']
-        self.assertIn('仅涉及音效/短音乐选材时',hint)
-        self.assertIn('仅调整已有BGM不询问或扫描音效库',hint)
-        self.assertEqual(before,self.fs.files)
+    def test_catalog_and_local_edits_route_without_candidate_or_library_io(self):
+        before = dict(self.fs.files)
+        for stage in ('bgm_candidates', 'sfx_only'):
+            self.assertIn('不扫描本地库', self.w.route(stage)['options']['next'])
+        for stage in ('sfx_only', 'audio_gain_only', 'roughcut', 'subtitles', 'full_finecut'):
+            result = self.w.route(stage)
+            self.assertFalse(result['candidate_before_sound_finecut'])
+            self.assertFalse(result['writes_draft'])
+        self.assertTrue(self.w.route('sound_finecut')['candidate_before_sound_finecut'])
+        self.assertEqual(before, self.fs.files)
         self.w.environment.assert_not_called()
 
     def test_cross_pool_reuse_is_rejected(self):

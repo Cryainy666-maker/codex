@@ -18,7 +18,7 @@ import sys
 import uuid
 import tempfile
 
-VERSION = '0.3.24'
+VERSION = '0.3.25'
 PROMPT_REVIEW_PROTOCOL = 'prompt-segment-review/1'
 PROMPT_FULL_RUN_TIMEOUT = 1800
 PROMPT_REVIEW_COMMANDS = ('prompt-segment-submit', 'prompt-review-claim', 'prompt-review-submit', 'prompt-review-release')

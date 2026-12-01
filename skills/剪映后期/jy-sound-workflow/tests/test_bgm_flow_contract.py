@@ -93,7 +93,8 @@ def precision_contract(reference):
 
 def local_library_scope_contract(skill, execution):
     scope=section(skill,'草稿声音制作：范围与来源')
-    assert '3. 涉及音效/短音乐选材时，先完成本批本地库盘点/识别' in scope
+    assert '3. 涉及音效/短音乐选材时，按上文确定的来源选材' in scope
+    assert '指定剪映站内音效时直接在站内选' in execution
     assert '仅调整已有BGM的音量、淡化或续接时，不询问或扫描音效库' in scope
     assert '仅粗剪、字幕、BGM候选或仅调整已有BGM不询问或扫描库' in execution
 
@@ -112,7 +113,7 @@ class BgmFlowContractTests(unittest.TestCase):
         local_library_scope_contract(self.skill,self.execution)
 
     def test_unconditional_local_inventory_regression_is_detected(self):
-        anchor='3. 涉及音效/短音乐选材时，先完成本批本地库盘点/识别'
+        anchor='3. 涉及音效/短音乐选材时，按上文确定的来源选材'
         self.assertEqual(self.skill.count(anchor),1)
         bad=self.skill.replace(anchor,'3. 先完成本批本地库盘点/识别')
         with self.assertRaises(AssertionError):

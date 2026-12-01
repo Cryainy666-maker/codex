@@ -267,19 +267,19 @@
     {
       "id": "CONTROLLER",
       "path": "drama-novel-video-controller/SKILL.md",
-      "sha256": "4badc46730ca60924abb0dd4453ebb55d2aca49b61e05d506609ccf337f49fad",
+      "sha256": "ecf4a6ee0e555643edcf4242645e5fd155b9c434aaf5e9330a8f586e61adaeaf",
       "prompt_contract_version": "ten-column/1"
     },
     {
       "id": "METHOD_44A976937BA5F4EE",
       "path": "drama-novel-video-controller/references/controller.md",
-      "sha256": "422346ba32e6c81bd77f1660f82e0faef76702c36f61e7652a466deb364e4fb9",
+      "sha256": "9db25266cc1885046023104e377cf4727607341142a6d58adf294d8ecb3d43fb",
       "prompt_contract_version": "ten-column/1"
     },
     {
       "id": "PROMPT",
       "path": "drama-prompt-generator/SKILL.md",
-      "sha256": "b0f41d21aeab9f98440d9d9e7439f916e24cbe8ae1a563d8da28cb4a9578607a",
+      "sha256": "083cef2411a60f22f82c370c4a662b65f4bef7665ea038008f2d2154a94676c7",
       "prompt_contract_version": "ten-column/1"
     },
     {
@@ -302,7 +302,7 @@
     {
       "id": "METHOD_E8DF9D54A71E289B",
       "path": "drama-prompt-generator/references/camera-library.md",
-      "sha256": "57d761e2ef2b39145165afedeb37c28b20465c45ea0642709d27e4380fcc5dbf",
+      "sha256": "71a45a3ef3c65369cf141dc4d0b10d1519ebbd38b5f7dde6d3c3435ab3c7b51a",
       "prompt_contract_version": "ten-column/1"
     },
     {
@@ -665,7 +665,7 @@
     {
       "id": "METHOD_B5F334BC275415EA",
       "path": "novel-video-workflow-setup/references/intake.md",
-      "sha256": "882073f87bbf4dbc183e343b910762ab039853e84df2ed7e6978c3a461fd663e",
+      "sha256": "1300cc112ed2d5d649d7a3cc7b993241ee205ecc8da50e356fc44c3ca853e8fa",
       "prompt_contract_version": "1.6.7-a"
     },
     {
@@ -1274,7 +1274,7 @@
       "object_id": "OBJECT_838F960A17FFE43F",
       "syntax": "markdown",
       "token": "../templates/intake.example.json",
-      "source_sha256": "882073f87bbf4dbc183e343b910762ab039853e84df2ed7e6978c3a461fd663e",
+      "source_sha256": "1300cc112ed2d5d649d7a3cc7b993241ee205ecc8da50e356fc44c3ca853e8fa",
       "source_quote": "[空模板](../templates/intake.example.json)",
       "usage_quote": "统一记录协议为 `workflow-intake/1`，保存在项目工作区；初始化前放 `.novel-video/preflight/`。参考 [空模板](../templates/intake.example.json)，其中空项表示待答，不是采用或通过。每次实质更新另存新版本，由专业项目及总控的 `workflow_intake={path,sha256}` 绑定；源／分集／目标变更先重核影响，再绑定新记录，不能只刷新 SHA。",
       "usage_kind": "research_input"
@@ -1285,18 +1285,18 @@
       "syntax": "markdown",
       "token": "../scripts/route_gate.py",
       "usage_kind": "runtime_path",
-      "source_sha256": "882073f87bbf4dbc183e343b910762ab039853e84df2ed7e6978c3a461fd663e",
+      "source_sha256": "1300cc112ed2d5d649d7a3cc7b993241ee205ecc8da50e356fc44c3ca853e8fa",
       "source_quote": "[制作路线检查器](../scripts/route_gate.py)",
-      "usage_quote": "运行上面的 `workflow.py intake` 时，入口会调用[制作路线检查器](../scripts/route_gate.py)核选择和证据。后续执行检查工具为[共享接收检查器](../scripts/workflow_intake.py)、[工作流运行入口](../scripts/workflow.py)、[原片预检与血缘检查器](../../../06_技能研发记录/总控阶段技能同步_20261028_v01/outputs/复刻总控_v1.3.1/drama-remake-adaptation-pipeline/scripts/unified_remake.py)和[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)。调用前按当前合同选择只读核验或真实创作动作；只读检查不取得创作权限。"
+      "usage_quote": "运行上面的 `workflow.py intake` 时，入口会调用[制作路线检查器](../scripts/route_gate.py)核选择和证据。后续执行检查工具为[共享接收检查器](../scripts/workflow_intake.py)、[工作流运行入口](../scripts/workflow.py)、[原片预检与血缘检查器](../../drama-remake-adaptation-pipeline/scripts/unified_remake.py)和[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)。调用前按当前合同选择只读核验或真实创作动作；只读检查不取得创作权限。"
     },
     {
       "source_id": "METHOD_B5F334BC275415EA",
       "object_id": "OBJECT_783A78A694059921",
       "syntax": "markdown",
       "token": "../scripts/workflow_intake.py",
-      "source_sha256": "882073f87bbf4dbc183e343b910762ab039853e84df2ed7e6978c3a461fd663e",
+      "source_sha256": "1300cc112ed2d5d649d7a3cc7b993241ee205ecc8da50e356fc44c3ca853e8fa",
       "source_quote": "[共享接收检查器](../scripts/workflow_intake.py)",
-      "usage_quote": "运行上面的 `workflow.py intake` 时，入口会调用[制作路线检查器](../scripts/route_gate.py)核选择和证据。后续执行检查工具为[共享接收检查器](../scripts/workflow_intake.py)、[工作流运行入口](../scripts/workflow.py)、[原片预检与血缘检查器](../../../06_技能研发记录/总控阶段技能同步_20261028_v01/outputs/复刻总控_v1.3.1/drama-remake-adaptation-pipeline/scripts/unified_remake.py)和[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)。调用前按当前合同选择只读核验或真实创作动作；只读检查不取得创作权限。",
+      "usage_quote": "运行上面的 `workflow.py intake` 时，入口会调用[制作路线检查器](../scripts/route_gate.py)核选择和证据。后续执行检查工具为[共享接收检查器](../scripts/workflow_intake.py)、[工作流运行入口](../scripts/workflow.py)、[原片预检与血缘检查器](../../drama-remake-adaptation-pipeline/scripts/unified_remake.py)和[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)。调用前按当前合同选择只读核验或真实创作动作；只读检查不取得创作权限。",
       "usage_kind": "runtime_path"
     },
     {
@@ -1304,19 +1304,19 @@
       "object_id": "OBJECT_6AE5AE7D9573C977",
       "syntax": "markdown",
       "token": "../scripts/workflow.py",
-      "source_sha256": "882073f87bbf4dbc183e343b910762ab039853e84df2ed7e6978c3a461fd663e",
+      "source_sha256": "1300cc112ed2d5d649d7a3cc7b993241ee205ecc8da50e356fc44c3ca853e8fa",
       "source_quote": "[工作流运行入口](../scripts/workflow.py)",
-      "usage_quote": "运行上面的 `workflow.py intake` 时，入口会调用[制作路线检查器](../scripts/route_gate.py)核选择和证据。后续执行检查工具为[共享接收检查器](../scripts/workflow_intake.py)、[工作流运行入口](../scripts/workflow.py)、[原片预检与血缘检查器](../../../06_技能研发记录/总控阶段技能同步_20261028_v01/outputs/复刻总控_v1.3.1/drama-remake-adaptation-pipeline/scripts/unified_remake.py)和[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)。调用前按当前合同选择只读核验或真实创作动作；只读检查不取得创作权限。",
+      "usage_quote": "运行上面的 `workflow.py intake` 时，入口会调用[制作路线检查器](../scripts/route_gate.py)核选择和证据。后续执行检查工具为[共享接收检查器](../scripts/workflow_intake.py)、[工作流运行入口](../scripts/workflow.py)、[原片预检与血缘检查器](../../drama-remake-adaptation-pipeline/scripts/unified_remake.py)和[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)。调用前按当前合同选择只读核验或真实创作动作；只读检查不取得创作权限。",
       "usage_kind": "runtime_path"
     },
     {
       "source_id": "METHOD_B5F334BC275415EA",
       "object_id": "OBJECT_DB20DA703239FA9B",
       "syntax": "markdown",
-      "token": "../../../06_技能研发记录/总控阶段技能同步_20261028_v01/outputs/复刻总控_v1.3.1/drama-remake-adaptation-pipeline/scripts/unified_remake.py",
-      "source_sha256": "882073f87bbf4dbc183e343b910762ab039853e84df2ed7e6978c3a461fd663e",
-      "source_quote": "[原片预检与血缘检查器](../../../06_技能研发记录/总控阶段技能同步_20261028_v01/outputs/复刻总控_v1.3.1/drama-remake-adaptation-pipeline/scripts/unified_remake.py)",
-      "usage_quote": "运行上面的 `workflow.py intake` 时，入口会调用[制作路线检查器](../scripts/route_gate.py)核选择和证据。后续执行检查工具为[共享接收检查器](../scripts/workflow_intake.py)、[工作流运行入口](../scripts/workflow.py)、[原片预检与血缘检查器](../../../06_技能研发记录/总控阶段技能同步_20261028_v01/outputs/复刻总控_v1.3.1/drama-remake-adaptation-pipeline/scripts/unified_remake.py)和[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)。调用前按当前合同选择只读核验或真实创作动作；只读检查不取得创作权限。",
+      "token": "../../drama-remake-adaptation-pipeline/scripts/unified_remake.py",
+      "source_sha256": "1300cc112ed2d5d649d7a3cc7b993241ee205ecc8da50e356fc44c3ca853e8fa",
+      "source_quote": "[原片预检与血缘检查器](../../drama-remake-adaptation-pipeline/scripts/unified_remake.py)",
+      "usage_quote": "运行上面的 `workflow.py intake` 时，入口会调用[制作路线检查器](../scripts/route_gate.py)核选择和证据。后续执行检查工具为[共享接收检查器](../scripts/workflow_intake.py)、[工作流运行入口](../scripts/workflow.py)、[原片预检与血缘检查器](../../drama-remake-adaptation-pipeline/scripts/unified_remake.py)和[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)。调用前按当前合同选择只读核验或真实创作动作；只读检查不取得创作权限。",
       "usage_kind": "runtime_path"
     },
     {
@@ -1324,9 +1324,9 @@
       "object_id": "OBJECT_6707FE676F670D2C",
       "syntax": "markdown",
       "token": "../../hit-drama-novel-adapter/scripts/unified_text.py",
-      "source_sha256": "882073f87bbf4dbc183e343b910762ab039853e84df2ed7e6978c3a461fd663e",
+      "source_sha256": "1300cc112ed2d5d649d7a3cc7b993241ee205ecc8da50e356fc44c3ca853e8fa",
       "source_quote": "[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)",
-      "usage_quote": "运行上面的 `workflow.py intake` 时，入口会调用[制作路线检查器](../scripts/route_gate.py)核选择和证据。后续执行检查工具为[共享接收检查器](../scripts/workflow_intake.py)、[工作流运行入口](../scripts/workflow.py)、[原片预检与血缘检查器](../../../06_技能研发记录/总控阶段技能同步_20261028_v01/outputs/复刻总控_v1.3.1/drama-remake-adaptation-pipeline/scripts/unified_remake.py)和[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)。调用前按当前合同选择只读核验或真实创作动作；只读检查不取得创作权限。",
+      "usage_quote": "运行上面的 `workflow.py intake` 时，入口会调用[制作路线检查器](../scripts/route_gate.py)核选择和证据。后续执行检查工具为[共享接收检查器](../scripts/workflow_intake.py)、[工作流运行入口](../scripts/workflow.py)、[原片预检与血缘检查器](../../drama-remake-adaptation-pipeline/scripts/unified_remake.py)和[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)。调用前按当前合同选择只读核验或真实创作动作；只读检查不取得创作权限。",
       "usage_kind": "runtime_path"
     },
     {
@@ -1334,7 +1334,7 @@
       "object_id": "OBJECT_BCAF1C00E042482B",
       "syntax": "markdown",
       "token": "../scripts/skills_root.py",
-      "source_sha256": "882073f87bbf4dbc183e343b910762ab039853e84df2ed7e6978c3a461fd663e",
+      "source_sha256": "1300cc112ed2d5d649d7a3cc7b993241ee205ecc8da50e356fc44c3ca853e8fa",
       "source_quote": "[统一技能根解析器](../scripts/skills_root.py)",
       "usage_quote": "跨技能依赖由[统一技能根解析器](../scripts/skills_root.py)按现有项目配置及明确技能根定位；配置冲突或依赖缺失保持阻断。保留目录联接的逻辑入口，不从其物理目标猜其他技能的位置，也不以旧目录补齐缺项。",
       "usage_kind": "runtime_path"

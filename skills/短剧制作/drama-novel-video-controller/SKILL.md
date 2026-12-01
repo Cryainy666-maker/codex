@@ -2,8 +2,8 @@
 name: drama-novel-video-controller
 description: 统筹 AI 短剧制作。按用户选择从小说、采用剧本、原片复刻或已有成果接入，协调所选产物并登记版本和证据。
 metadata:
-  version: 0.3.24
-  revision: 24
+  version: 0.3.25
+  revision: 25
 ---
 
 <!-- portable-workflow-rules -->
@@ -27,6 +27,8 @@ metadata:
 已选原片复刻时，新创作的 `source-preflight` 强制消费当前源片覆盖证据，并冻结原片证据与生成对照检查器的真实指纹；检查器变化须按原预检/兼容复验链接入。`status` 和旧采用事实不被改写。媒体生成后的原有 `raw` 实际看听 QA 对逐镜复刻增加 `source_comparison`，按当前映射逐目标记录实际视频区间、摄影、动作、接触及连续性；相关证据变化会使复用失效。模板和只读工具见[复刻衔接](../drama-remake-adaptation-pipeline/references/unified-handoff.md)，实际平台输入能力仍须核实，不由这次更新发起生成。
 
 新项目必须绑定真实 `workflow-intake/1`：先核[制作路线](../novel-video-workflow-setup/references/intake.md)。新制作路线未选先问，用户已明确或项目已有选择就直接沿用。目标可以是本地化、剧本、资产、提示词、素材、代填、视频、高清、后期或完整成片。按具体产物依赖和授权执行；小说内部整理仍沿小说回指协议，剧本来源无需伪造小说，用户选定原片复刻才经复刻专业适配器核双父表及真实内部采用；参考视频只登记其用途，已有媒体须先登记实际来源和看听审查。旧项目只读兼容，不自动接管；继续新创作须通过明确接收记录及授权。CLI 只登记、调度、计算与阻断，不后台运行、不主动调用外部平台、不自动消费预算。用户暂停即暂停有关工作。
+
+故事、分镜与剪辑接手时，按[开场、关键动作与剪辑交接](references/controller.md#开场关键动作与剪辑交接)分别核开场追问、动作结果和对手反应，实片用对应版本的实际看听时码收口。
 
 执行者按[并行续跑](../novel-video-workflow-setup/references/core.md#按终点并行续跑)持续调度。用户说“做到代填前为止”选 `materials`；完成规划、部分资产、阶段检查或一次状态回复后，继续处理本次范围内已经具备条件的资产、提示词和音色。
 

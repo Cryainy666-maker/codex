@@ -42,7 +42,7 @@
 
 “面向某国观众”和“故事发生在某国”分别记录。未定给有根据的方案与差异，等待用户决定；已有设定不静默迁国，不从原文语种猜制作语种。具体情节依赖的现实事实按需核原始来源，不为每个项目扫完整研究库。国际化西语沿[现有共同本地化方法](../../drama-asset-workflow/references/localization/SKILL.md)；其他语种建立对应项目依据及语义审阅，不能用西语检查器宣称认证其他语言。
 
-单纯本地化复用共同方法及 [地区改编入口](../../../02_自建执行技能/spain-tuiwen-adapter/SKILL.md) 的适用内容；明确完整创作改编才取 [完整改编入口](../../hit-drama-novel-adapter/SKILL.md)，不串行重复改同一稿，不自动追加小剧场、额外 Word 或 BGM。原片专业方法见 [原片接口](../../../06_技能研发记录/总控阶段技能同步_20261028_v01/outputs/复刻总控_v1.3.1/drama-remake-adaptation-pipeline/references/unified-handoff.md)；统一项目只有一个总控和采用状态，内部采用不冒称用户逐批验收。
+单纯本地化复用共同方法及 [地区改编入口](../../spain-tuiwen-adapter/SKILL.md) 的适用内容；明确完整创作改编才取 [完整改编入口](../../hit-drama-novel-adapter/SKILL.md)，不串行重复改同一稿，不自动追加小剧场、额外 Word 或 BGM。原片专业方法见 [原片接口](../../drama-remake-adaptation-pipeline/references/unified-handoff.md)；统一项目只有一个总控和采用状态，内部采用不冒称用户逐批验收。
 
 ## 卡点先找来源，缺失再问
 
@@ -69,7 +69,7 @@
 
 程序核结构、真实引用及当前版本，不能证明实际读完、用户答复真实、语义正确或媒体看听通过。完成仍需专业产物与当前源／范围／配置的真实审查。恢复复用有效答案，版本变化只撤回受影响检查；已采用作品、历史费用和未知任务保留。
 
-运行上面的 `workflow.py intake` 时，入口会调用[制作路线检查器](../scripts/route_gate.py)核选择和证据。后续执行检查工具为[共享接收检查器](../scripts/workflow_intake.py)、[工作流运行入口](../scripts/workflow.py)、[原片预检与血缘检查器](../../../06_技能研发记录/总控阶段技能同步_20261028_v01/outputs/复刻总控_v1.3.1/drama-remake-adaptation-pipeline/scripts/unified_remake.py)和[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)。调用前按当前合同选择只读核验或真实创作动作；只读检查不取得创作权限。
+运行上面的 `workflow.py intake` 时，入口会调用[制作路线检查器](../scripts/route_gate.py)核选择和证据。后续执行检查工具为[共享接收检查器](../scripts/workflow_intake.py)、[工作流运行入口](../scripts/workflow.py)、[原片预检与血缘检查器](../../drama-remake-adaptation-pipeline/scripts/unified_remake.py)和[文字及提取检查器](../../hit-drama-novel-adapter/scripts/unified_text.py)。调用前按当前合同选择只读核验或真实创作动作；只读检查不取得创作权限。
 
 跨技能依赖由[统一技能根解析器](../scripts/skills_root.py)按现有项目配置及明确技能根定位；配置冲突或依赖缺失保持阻断。保留目录联接的逻辑入口，不从其物理目标猜其他技能的位置，也不以旧目录补齐缺项。
 

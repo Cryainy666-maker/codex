@@ -4,9 +4,9 @@
   "entry": "scripts/sound_handoff.py",
   "native_or_media_quality_verified_by_program": false,
   "production_draft_write_in_this_update": false,
-  "version": "1.2.1-narrative",
+  "version": "1.2.2-narrative",
   "files_sha256": {
-    "SKILL.md": "9c4cda7687ece465ed786cc7b37c42310f7e657677a50ec24ddd56c048bf699b",
+    "SKILL.md": "fe44d9fe27ff577c6e2d5bf032affe43b1f285df447d3b606a2bb7fc42f4c737",
     "agents/openai.yaml": "1263e1687e154766f2b5cc6cff1da673c022d9958fd7901e82390356b0645f13",
     "references/narration-mouth-review.md": "37d5c9c76860b17cf5b4c3fdc64e3dc776033eb80d1d4f857ea8d654c5a72a62",
     "references/native-write.md": "a759fd9898048732b89ea0948416e607f9948dd46019be9b67e5f117b362381d",
