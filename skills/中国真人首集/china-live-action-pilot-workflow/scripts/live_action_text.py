@@ -14,6 +14,7 @@ COLS = "衔接 转场 镜头 运镜 场景与站位 画面 人声与动物声 �
 SPEECH_RATE = Decimal("5.5")
 SEGMENT_MAX_SECONDS = Decimal("30")
 SHOT_REVIEW_SECONDS = Decimal("2")
+MAX_CONTIGUOUS_WORDLESS_SECONDS = Decimal("2")
 PURE_REACTION_MAX_SECONDS = Decimal("0.8")
 PURE_REACTION = re.compile(r"^(?:【|\[)?纯反应(?:镜头|镜)?(?:】|\]|[:：\s，,]|$)")
 CONTINUOUS_CAMERA = re.compile(r"连续摄影|同一(?:镜头|镜内)|一镜到底|不切镜|未切镜|不停机|长镜头延续")
@@ -32,6 +33,18 @@ DIALOGUE_WINDOW = re.compile(rf"^(本镜|本段|段内)?\s*(?:{SPAN}|({NUMBER})\
 NEXT_VOICE = re.compile(r"(?<=[。；;”」』\"])\s*(?=(?:本镜|本段|段内)\s*\d|[（(](?:画外)?现场对白[）)])")
 CONTINUES = re.compile(r"(?:延续|接上|接完|接续)(?:上一镜|前镜|上镜|前一镜|上句|前句|上一句|同一|上段|上一段)")
 QUOTED_CONTINUATION = re.compile(r"(?:延续|接上|接完|接续)(?:上一镜|前镜|上镜|前一镜|上段|上一段)[^。；：:，,]{0,14}(?:原句|对白|独白|台词|同一句)")
+
+
+TRANSLATE_LINE = re.compile(
+    r"^(?:请|须|先)?(?:临场|临时|现场)?(?:先)?"
+    r"(?:(?:将|把)(?:本句|这句|这句话|原句|本段对白|这段对白|对白|台词))?"
+    r"(?:翻译|改译|译|翻)(?:为|成)"
+)
+DIALOGUE_AS_VOICE_SAMPLE = re.compile(
+    r"^(?:请|须)?(?:直接)?(?:将|把|使用|用|拿)(?:这段|这条|本段)?"
+    r"(?:(?:已录|已审|正式)*对白轨|剧情混音|混音对白轨|整段原声|旧成片原声|成片系统播报)"
+    r"(?:直接|拿来)?(?:当作?|用作|作为?|充当)(?:角色|纯)?音色(?:参考|样音)?"
+)
 
 
 def need(ok, message):
@@ -196,6 +209,18 @@ def speaker_for(text, voices):
     return role
 
 
+def check_spoken_directions(labels, location):
+    # Only inspect explicit directions outside the quoted adopted line.
+    for label in labels:
+        cue = re.sub(r"^(?:演法|语气|情绪)\s*[:：]\s*", "", label)
+        for clause in re.split(r"[，,。；;]", cue):
+            clause = clause.strip()
+            need(not TRANSLATE_LINE.match(clause),
+                 location + "演法要求临场翻译台词。按已审语言逐字说原句。")
+            need(not DIALOGUE_AS_VOICE_SAMPLE.match(clause),
+                 location + "演法把对白轨或剧情原声当作音色参考。请按交接记录核素材用途。")
+
+
 def speech_events(value):
     for line in value.strip().splitlines():
         # Protect time instructions spoken as dialogue from becoming a second onset.
@@ -292,6 +317,7 @@ def analyze_segment(text, *, legacy_voices=False, shot_dialogue=False, shot_timi
     need(not narration("\n".join(header)), "真人原片不能另加面向观众的叙述旁白。")
     cues, shots, dialogue, last_voice = [], [], [], {}
     speech_windows = []
+    audible_windows = []
     review_risks = []
     previous = Decimal(0)
     speech_ends = {}
@@ -362,6 +388,9 @@ def analyze_segment(text, *, legacy_voices=False, shot_dialogue=False, shot_timi
                             cue["window"] = [str(origin + decimal(v, "独白声窗")) for v in (window[2], window[3])]
                         cues.append(cue)
                 labels = re.findall(r"[（(]([^）)]+)[）)]", QUOTE.split(text_line, maxsplit=1)[0])
+                if shot_dialogue:
+                    directions_only = re.findall(r"[（(]([^）)]+)[）)]", directions)
+                    check_spoken_directions(directions_only, location + lane + " ")
                 if lane == "独白" and shot_dialogue:
                     need(not any(re.match(r"(?:拟声|气声)(?:[，,：:]|$)", label) for label in labels),
                          location + "拟声和气声不充角色独白。")
@@ -385,8 +414,11 @@ def analyze_segment(text, *, legacy_voices=False, shot_dialogue=False, shot_timi
                     if not quoted and sentence_end is not None and sentence_end > end:
                         continuing_after = True
                     boundaries = [t for t in (local_end, sentence_end) if t is not None]
-                    spoken_durations.append(
-                        min(end, *boundaries) - max(start, local_start) if boundaries else None)
+                    covered_start = max(start, local_start)
+                    covered_end = min(end, *boundaries) if boundaries else None
+                    spoken_durations.append(covered_end - covered_start if covered_end is not None else None)
+                    if covered_end is not None and covered_start < covered_end:
+                        audible_windows.append((covered_start, covered_end))
                 last_voice[lane] = (role, ordinal)
         if shot_dialogue:
             quiet = approved_silence.pop(ordinal, None)
@@ -414,6 +446,8 @@ def analyze_segment(text, *, legacy_voices=False, shot_dialogue=False, shot_timi
                       "visual": {column: values[column] for column in COLS[:6]}})
     if not batch_timing and (shot_dialogue or (shot_timing and not historical_timing)):
         check_camera_timing([{"segment": name, "shots": shots}])
+    if shot_dialogue and not batch_timing:
+        wordless_pacing(audible_windows, duration, name + "段")
     need(not approved_silence, name + "段默戏登记含不存在的镜号。")
     need(previous == duration, "末镜结束秒数与段首总时长不一致。")
     if not legacy_voices:
@@ -433,7 +467,7 @@ def analyze_segment(text, *, legacy_voices=False, shot_dialogue=False, shot_timi
     return {"incoming_dialogue": incoming_dialogue, "outgoing_dialogue": outgoing_dialogue,
             "segment": name, "duration_seconds": float(duration), "duration_text": str(duration), "voices": voices,
             "monologues": cues, "dialogue": dialogue, "shots": shots, "speech_windows": speech_windows,
-            "review_risks": review_risks}
+            "review_risks": review_risks, "audible_windows": audible_windows}
 
 
 def speech_rate_report(records):
@@ -469,12 +503,39 @@ def joined_windows(windows):
     return merged
 
 
+def wordless_pacing(windows, duration, label):
+    """Count actual uncovered timeline, not the number of individually exempted shots."""
+    cursor = Decimal(0)
+    gaps = []
+    for start, end in joined_windows(windows):
+        need(0 <= start < end <= duration, f"{label}发声区间超出有效时长。")
+        if start > cursor:
+            gaps.append((cursor, start))
+        cursor = end
+    if cursor < duration:
+        gaps.append((cursor, duration))
+    if gaps:
+        a, b = max(gaps, key=lambda pair: pair[1] - pair[0])
+        need(b - a <= MAX_CONTIGUOUS_WORDLESS_SECONDS,
+             f"{label}连续默戏/空镜 {a:g}–{b:g}秒（{b-a:g}秒），超过{MAX_CONTIGUOUS_WORDLESS_SECONDS:g}秒；"
+             "必要默戏登记不豁免。压缩停顿或接原对白，确有需要才用简短心声。")
+    return {"max_seconds": float(MAX_CONTIGUOUS_WORDLESS_SECONDS),
+            "longest_seconds": float(max((b - a for a, b in gaps), default=Decimal(0))),
+            "gaps": [[float(a), float(b)] for a, b in gaps]}
+
+
+def segment_wordless(record):
+    return wordless_pacing(record["audible_windows"], decimal(record["duration_text"], "段长"),
+                           record["segment"] + "段")
+
+
 def union_seconds(windows):
     return sum((end - start for start, end in joined_windows(windows)), Decimal(0))
 
 
 def audit_episode(parts, *, segments=None, ledger=None, complete=True, measured_duration_seconds=None,
-                  planned_ledger=None, legacy_voices=False, shot_dialogue=False, silence=None, signed_review=False):
+                  planned_ledger=None, legacy_voices=False, shot_dialogue=False, silence=None, signed_review=False,
+                  adjacent_wordless=False):
     """Plan uses segment-local seconds. Measured windows use the verified final export timeline."""
     records = [analyze_segment(text, legacy_voices=legacy_voices, shot_dialogue=shot_dialogue,
                                silence=silence, batch_timing=True) for text in parts]
@@ -609,6 +670,34 @@ def audit_episode(parts, *, segments=None, ledger=None, complete=True, measured_
                 "ratio": float(amount_here / length) if complete_here else None,
                 "longest_seconds": float(max((b - a for a, b in intervals), default=0)) if complete_here else None,
             }
+    pacing = None
+    if basis == "plan" and shot_dialogue:
+        # The raw card must stand on its own. Planned ADR/post voice is only
+        # credited to the complete edited timeline, never to a raw generation.
+        per_segment = {row["segment"]: segment_wordless(row) for row in records}
+        pacing = {"segments": per_segment}
+        if complete or adjacent_wordless:
+            absolute = [(offsets[row["segment"]] + a, offsets[row["segment"]] + b)
+                        for row in records for a, b in row["audible_windows"]]
+            raw = wordless_pacing(absolute, total, "整集原声（含跨段）")
+            pacing.update({"raw_episode": raw,
+                           "edit_episode": wordless_pacing(absolute + windows, total, "整集计划成片")})
+    elif basis == "measured" and "dialogue_intervals" in ledger:
+        heard = ledger["dialogue_intervals"]
+        need(isinstance(heard, list), "实听对白区间须使用 dialogue_intervals 数组。")
+        measured = []
+        scripted_words = {(cue["speaker"], cue["line"]) for row in records for cue in row["dialogue"]}
+        for cue in heard:
+            need(isinstance(cue, dict) and all(isinstance(cue.get(k), str) and cue[k].strip()
+                 for k in ("speaker", "line")), "实听对白须登记声主、原句和实听时间。")
+            if records:
+                need((cue["speaker"], cue["line"]) in scripted_words,
+                     "实听对白覆盖须对应采用稿的声主和原句，不能以旁白、拟声或未采用台词填空。")
+            a = decimal(cue.get("start"), "实听对白起点")
+            b = decimal(cue.get("end"), "实听对白终点")
+            need(a < b <= total, "实听对白区间无效或超出成片。")
+            measured.append((a, b))
+        pacing = {"measured_episode": wordless_pacing(measured + windows, total, "实际成片（含跨段）")}
     amount = union_seconds(windows)
     if complete:
         need(not unknown, "完整文字稿须给每句随片心声的落点。")
@@ -617,6 +706,7 @@ def audit_episode(parts, *, segments=None, ledger=None, complete=True, measured_
             "duration_seconds": float(total), "monologue_seconds": float(amount) if not unknown else None,
             "ratio": float(amount / total) if complete else None, "voices": voices, "segments": names,
             "unknown_windows": unknown, "monologue_by_segment": concentration,
+            **({"dialogue_pacing": pacing} if pacing is not None else {}),
             "performance_holds": [{"segment": record["segment"], "shot": shot["number"], "start": shot["start"],
                                    "end": shot["end"], "cue": shot["hold_cue"]}
                                   for record in records for shot in record["shots"] if "hold_cue" in shot]}

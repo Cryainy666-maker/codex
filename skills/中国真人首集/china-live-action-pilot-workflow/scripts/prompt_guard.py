@@ -11,7 +11,10 @@ from pathlib import Path
 import re
 import sys
 
-from live_action_text import BOUND_VOICE, FOOTER, SHOT_REVIEW_SECONDS, SOURCE_TEXT_TAIL, SEG, SPAN, analyze_segment, audit_episode, decimal, speech_rate_report, silence_scope
+from live_action_text import (BOUND_VOICE, COLS, COLUMN_FIELD, DIALOGUE_WINDOW, FOOTER, HEAD, HEADER_FIELD,
+                              QUOTE, SEG, SHOT, SHOT_REVIEW_SECONDS, SOURCE_TEXT_TAIL, SPAN, VOICE_CLOCK,
+                              analyze_segment, audit_episode, decimal, fields, silence_scope, speaker_for,
+                              speech_events, speech_rate_report, voice_table)
 
 FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,})(.*)$")
 
@@ -126,6 +129,136 @@ def single(path):
     parts = blocks(path)
     require(len(parts) == 1, "每个 shots 段或平台卡只接一块完整原片提示词。")
     return parts[0]
+
+
+# Strict format for the actual artifact presented to the user. Historic analysis
+# and native platform readback continue to use the existing parser.
+DELIVERY_CODE = re.compile(r"(?:Audio|V)[0-9]+")
+DELIVERY_CLOCK = r"\d+(?:\.\d{1,2})?"
+DELIVERY_HEADING = re.compile(rf"第1集 \S+段 {DELIVERY_CLOCK}秒")
+DELIVERY_SHOT = re.compile(rf"分镜\d{{2,}} {DELIVERY_CLOCK}—{DELIVERY_CLOCK}秒")
+EXTRA_FIELD = re.compile(r"^(?:[\w]+(?:[ \t·/／-][\w]+)*|[【\[].+?[】\]])\s*[:：]")
+VOICE_ORIGINS = r"画外现场对白|现场对白|画外对白|门外对白|电话对白|电话来声|有声自言自语|内心OS|内心独白|内心声"
+VOICE_ORIGIN = re.compile(rf"^(?:[（(](?:{VOICE_ORIGINS})[）)]|(?:{VOICE_ORIGINS})[，,：:])\s*", re.I)
+STATUS_NOTE = re.compile(r"[（(【\[]\s*(?:本地[，,、 ]+)?(?:待绑定|未绑定|待选|待试听|待采用|音频代号待绑定|候选状态)(?=[，,、 \t）)】\]])")
+CORRECT_COLUMNS = ("出场角色", "群像参考", "场景", "道具", "音频")
+
+
+def final_copy_layout(part, opening):
+    lines = [line for line in part.splitlines() if line.strip()]
+    require(len(lines) > 3 and DELIVERY_HEADING.fullmatch(lines[0]),
+            "正式段首用「第1集 A段 29.8秒」，保留本段实际总时长。")
+    segment = SEG.fullmatch(lines[0])[1]
+    require(lines[1] == opening and lines[-2:] == [SOURCE_TEXT_TAIL, FOOTER],
+            segment + "段统一开场及两条段尾须逐字取正式模板。")
+    starts = [(i, match) for i, line in enumerate(lines) if (match := SHOT.fullmatch(line.strip()))]
+    require(starts and all(DELIVERY_SHOT.fullmatch(lines[i]) for i, _ in starts),
+            segment + "段镜标题须沿正式分镜号与起止秒格式，秒数最多两位小数。")
+    header_lines = lines[2:starts[0][0]]
+    current = None
+    for line in header_lines:
+        match = HEADER_FIELD.fullmatch(line)
+        if match:
+            current = match[1]
+        else:
+            require(current in CORRECT_COLUMNS and not EXTRA_FIELD.match(line.strip()),
+                    segment + "段首有额外字段或说明：" + line.strip())
+    head = fields(header_lines, HEADER_FIELD, HEAD, segment + "段首")
+    require(not any(STATUS_NOTE.search(QUOTE.sub("", value)) for value in head.values()),
+            segment + "段首含内部音频状态。将采用、试听、绑定记录留在复制块外。")
+    voices = voice_table(head["音频"], False)
+    require(all(DELIVERY_CODE.fullmatch(code) for code in voices.values()),
+            segment + "段首音频只写「角色｜项目音频代号」，已有项目代号沿用，状态留在交接。")
+    stops = [i for i, _ in starts[1:]] + [len(lines) - 2]
+    shots, cues, onsets = {}, 0, 0
+    for (i, match), stop in zip(starts, stops, strict=True):
+        number = int(match[1])
+        location = f"{segment}段分镜{number:02}"
+        for line in lines[i + 1:stop]:
+            if not COLUMN_FIELD.fullmatch(line.strip()):
+                require(not EXTRA_FIELD.match(line.strip()), location + "有额外字段：" + line.strip())
+        columns = fields(lines[i + 1:stop], COLUMN_FIELD, COLS, location)
+        shots[number] = "\n".join(lines[i:stop])
+        for lane in ("对白", "独白"):
+            for event in speech_events(columns[lane]):
+                if event.rstrip("。") == "无":
+                    continue
+                attribution = QUOTE.split(event, maxsplit=1)[0]
+                clock = DIALOGUE_WINDOW.match(attribution)
+                require(clock and not re.search(r"\.\d{3,}", clock[0]),
+                        location + lane + "须用正式起声或续声时窗，最多两位小数。")
+                role = speaker_for(event, voices)
+                cue = VOICE_CLOCK.sub("", attribution, count=1)
+                cue = VOICE_ORIGIN.sub("", cue, count=1)
+                reference = role + "｜" + voices[role]
+                require(re.match(re.escape(reference) + r"(?=$|[\s（(，,：:。])", cue) and
+                        not STATUS_NOTE.search(attribution),
+                        location + lane + "须按段首写「" + reference + "」，不附状态或额外前缀。")
+                cues += 1
+                onsets += bool(QUOTE.search(event))
+    return {"segment": segment, "shots": shots, "voice_cues": cues, "lines": onsets}
+
+
+def final_copy_identity(path, *, skill=None, parts=None, raw=None):
+    from prompt_review import current_prompt_skill
+    path = Path(path).resolve()
+    raw = path.read_bytes() if raw is None else raw
+    parts = blocks(path) if parts is None else parts
+    require(path.read_bytes() == raw, "检查时最终交件已改变，请重新读取。")
+    skill = skill or current_prompt_skill()
+    gate = hashlib.sha256()
+    for name in ("prompt_guard.py", "live_action_text.py", "prompt_review.py"):
+        gate.update(Path(__file__).with_name(name).read_bytes())
+    return {"path": str(path), "sha256": hashlib.sha256(raw).hexdigest(),
+            "template_fingerprint": skill["fingerprint"], "validator_sha256": gate.hexdigest(),
+            "block_sha256": [hashlib.sha256(part.encode("utf-8")).hexdigest() for part in parts]}
+
+
+def final_copy_record(path, *, ledger=None, silence=None, segments=None, reviews=(), author=None,
+                      signed_review=False):
+    from pilot import writing_template
+    from prompt_review import current_prompt_skill, review_delivery_cuts
+    path = Path(path).resolve()
+    raw = path.read_bytes()
+    parts = blocks(path)
+    skill = current_prompt_skill()
+    opening = writing_template(skill)["UNIFIED_OPENING"]
+    layouts = [final_copy_layout(part, opening) for part in parts]
+    identity = final_copy_identity(path, skill=skill, parts=parts, raw=raw)
+    report = audit_episode(parts, segments=segments, ledger=ledger, shot_dialogue=True, silence=silence,
+                           signed_review=signed_review)
+    checked = {"copy_identity": identity, "skill_version": skill["version"],
+               "shots_checked": sum(len(row["shots"]) for row in layouts),
+               "voice_cues": sum(row["voice_cues"] for row in layouts),
+               "original_lines": sum(row["lines"] for row in layouts)}
+    if not reviews:
+        return {**report, **checked, "delivery_status": "format_checked"}
+    require(isinstance(author, str) and author.strip(), "正式交付须提供实际编写人及独立回执。")
+    by_segment = {row["segment"]: row["shots"] for row in layouts}
+    reviewers, roles = {author.strip().casefold()}, {}
+    for review_path in reviews:
+        receipt = json.loads(Path(review_path).read_text(encoding="utf-8-sig"))
+        role, reviewer = receipt.get("role"), receipt.get("reviewer")
+        require(receipt.get("schema") == "china-pilot/copy-review/2"
+                and receipt.get("decision") == "pass" and receipt.get("copy_identity") == identity,
+                "独立通过票与最终附件、复制块、模板或检查器指纹不符。")
+        require(role in ("story", "continuity") and role not in roles and isinstance(reviewer, str)
+                and reviewer.strip() and reviewer.strip().casefold() not in reviewers,
+                "故事及连续性须由两名与作者不同的独立审阅者分别签回执。")
+        covered = set()
+        for row in receipt.get("observations", []):
+            segment, shot, quote, observation = (row.get(key) for key in ("segment", "shot", "quote", "observation"))
+            actual = by_segment.get(segment, {}).get(shot, "")
+            require(isinstance(quote, str) and quote.strip() and quote in actual and isinstance(observation, str)
+                    and len(observation.strip()) >= 6, "独立回执须引用最终正文中的实际镜头并记录具体观察。")
+            covered.add(segment)
+        require(covered == set(by_segment), "独立回执须覆盖最终交件的每个复制段。")
+        if role == "continuity":
+            review_delivery_cuts([(row["segment"], part) for row, part in zip(layouts, parts)], receipt, skill)
+        reviewers.add(reviewer.strip().casefold())
+        roles[role] = reviewer
+    require(set(roles) == {"story", "continuity"}, "须收齐故事、连续性两岗对同一最终正文的回执。")
+    return {**report, **checked, "delivery_status": "approved", "reviewers": roles}
 
 
 def verify_post_notes(path, ledger):
@@ -286,6 +419,71 @@ def fill(batch, manifest, args):
     ledger = read_ledger(args) if args else None
     complete = bool(args and args.episode)
     episode = audit_episode(parts, ledger=ledger, complete=complete, shot_dialogue=True, silence=silence)
+    original_backend = batch.Backend if args.phase == "apply" else None
+    approved_cards = {}
+    if original_backend:
+        from pilot import inspect, read
+        from repair_approval import repair_check
+
+        pilot_project = getattr(args, "pilot_project", None)
+        require(pilot_project, "剧梦填报须指定 --pilot-project，先核准项目、段号、正式稿及既有卡的返修批准。")
+        context = None
+        original_extra, original_audio = batch.extra_for, batch.resolve_audio
+
+        class ApprovalBackend:
+            def __init__(self, *args):
+                self.backend = original_backend(*args)
+
+            def __getattr__(self, name):
+                return getattr(self.backend, name)
+
+            def card(self, project, target):
+                nonlocal context
+                current = self.backend.card(project, target)
+                context = project, target, current
+                return current
+
+        def check_mutation():
+            try:
+                project, target, current = context
+                source = frozen[(target["series_id"], target["storyboard_id"])]
+                segment = SEG.fullmatch(source.splitlines()[0].strip())[1]
+                item = "shots:" + segment
+                state = read(pilot_project.resolve())
+                record = state["items"].get(item)
+                require(record and inspect(state)[item]["state"] == "approved",
+                        "待核本项目当前正式分镜审查。")
+                ref = record["files"][0]
+                path = Path(ref["path"])
+                require(hashlib.sha256(path.read_bytes()).hexdigest() == ref.get("sha256") and single(path) == source,
+                        "实际分镜与已登记版本、指纹或本次代填正文不符，请只读复核。")
+                card_id = f"{project}:{target['series_id']}:{target['storyboard_id']}"
+                extra = json.loads(current.get("extraJson") or "{}")
+                workspace = extra.get("workspaces", {}).get("omni", {})
+                existing = current.get("videoPrompt") or workspace.get("prompt") or workspace.get("referenceAssets")
+                if (existing or record.get("repair_approval") or "sample:" + segment in state["items"]
+                        or card_id in getattr(args, "repair_card", ())):
+                    approved = repair_check(state, item=item, action="platform-write", target=card_id,
+                                            approval=getattr(args, "repair_approval", None))
+                    require(approved.get("platform_before_sha256") == batch.fingerprint(current),
+                            "实际剧梦卡版本与用户批准的写前版本不同，请只读重新核对。")
+                    approved_cards[card_id] = approved
+            except (ValueError, OSError, KeyError, TypeError, AttributeError) as error:
+                raise batch.BatchError(str(error)) from error
+
+        def checked_extra(raw, prompt, references):
+            proposed = original_extra(raw, prompt, references)
+            current = context[2]
+            if not batch.matches_payload(current, {"videoPrompt": prompt, "extraJson": proposed}):
+                check_mutation()
+            return proposed
+
+        def checked_audio(code, spec, state, backend, ffprobe, apply):
+            if apply and not (state.data["assets"].get(code, {}).get("url") or spec.get("recovery_url")):
+                check_mutation()
+            return original_audio(code, spec, state, backend, ffprobe, apply)
+
+        batch.Backend, batch.extra_for, batch.resolve_audio = ApprovalBackend, checked_extra, checked_audio
     batch.prepared_source = guarded
     try:
         options = [args.phase, "--manifest", str(args.manifest)]
@@ -311,10 +509,14 @@ def fill(batch, manifest, args):
                                complete=complete, shot_assets=shot_assets, shot_dialogue=True, silence=silence)
         result = json.loads(summary.getvalue())
         result["saved_prompts_verified"] = checked
+        if approved_cards:
+            result["repair_approvals"] = approved_cards
         print(json.dumps(result, ensure_ascii=False))
         return 0
     finally:
         batch.prepared_source = original
+        if original_backend:
+            batch.Backend, batch.extra_for, batch.resolve_audio = original_backend, original_extra, original_audio
 
 
 def read_silence(args, manifest=None):
@@ -350,6 +552,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("line")
+    delivery = sub.add_parser("delivery", help="检查最终交件中的每一份复制正文，并按双岗回执放行")
+    delivery.add_argument("--file", required=True, type=Path)
+    delivery.add_argument("--ledger", type=Path)
+    delivery.add_argument("--silence", type=Path)
+    delivery.add_argument("--review", action="append", type=Path, default=[])
+    delivery.add_argument("--author")
     pace = sub.add_parser("pace", help="按5.5发音单位/秒复核整句计划声窗")
     pace.add_argument("--file", required=True, type=Path)
     check = sub.add_parser("check")
@@ -370,6 +578,9 @@ def main():
     for name in ("state-dir", "cli", "ffprobe", "credentials-file"):
         execute.add_argument("--" + name, type=Path)
     execute.add_argument("--yes", action="store_true")
+    execute.add_argument("--pilot-project", type=Path, help="返修对应的真人首集项目状态目录")
+    execute.add_argument("--repair-card", action="append", default=[], help="返修卡的实际项目ID:剧集ID:卡ID，可重复")
+    execute.add_argument("--repair-approval", type=Path, help="同版同卡用户明确批准记录")
     home = Path(os.environ.get("CODEX_HOME") or Path.home() / ".codex")
     for cmd in (saved, execute):
         cmd.add_argument("--manifest", required=True, type=Path)
@@ -383,6 +594,9 @@ def main():
     args = parser.parse_args()
     if args.command == "line":
         print(FOOTER)
+    elif args.command == "delivery":
+        print(json.dumps(final_copy_record(args.file, ledger=read_ledger(args), silence=read_silence(args),
+                                           reviews=args.review, author=args.author), ensure_ascii=False))
     elif args.command == "prepare":
         print(prepare(args.file, args.out, read_silence(args)))
     elif args.command == "pace":

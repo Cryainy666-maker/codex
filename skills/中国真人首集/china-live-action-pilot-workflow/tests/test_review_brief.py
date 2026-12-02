@@ -78,10 +78,10 @@ class ReviewBriefTest(unittest.TestCase):
                      "按表演选切点", "本版各段分镜作者"):
             self.assertIn(name, task["message"])
         self.assertNotIn("故事岗独立发现开头缺线索", task["message"])
-        self.assertIn("25%供复盘", task["message"])
+        self.assertIn("每个切点只核一次", task["message"])
         with self.assertRaisesRegex(ValueError, "不能送审"):
             self.brief("text", "story")
-        revised = p.file("整稿修订.md", "在首句收尾处接收钥匙的手有了反应。")
+        revised = p.file("整稿修订.md", p.final_copy("在首句收尾处接收钥匙的手有了反应。"))
         p.submit("text", "--replace", stamp, path=revised)
         self.assertIn("故事岗独立发现开头缺线索", self.brief("text", "story")["message"])
         self.assertNotIn("故事岗独立发现开头缺线索", self.brief("text", "continuity")["message"])

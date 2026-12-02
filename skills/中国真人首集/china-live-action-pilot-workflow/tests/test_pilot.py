@@ -1,4 +1,5 @@
 from decimal import Decimal
+import hashlib
 import json
 from math import ceil
 import os
@@ -13,8 +14,8 @@ from unittest.mock import patch
 SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 import pilot
-from prompt_guard import FOOTER
-from prompt_review import review_sources
+from prompt_guard import FOOTER, single
+from prompt_review import current_prompt_skill, review_sources
 from test_prompt_guard import sample_segment
 
 
@@ -36,8 +37,12 @@ def fixture_script(segment, duration):
 
 
 def workflow_segment(segment="main", duration=5, *, monologue="无", one_cue=False, **kwargs):
-    clip = sample_segment(segment, duration, monologue=monologue, dialogue="占位", **kwargs)
+    voice = kwargs.pop("voice", "Audio1")
+    clip = sample_segment(segment, duration, voice=voice, monologue=monologue, dialogue="占位", **kwargs)
     head, row, tail = clip.split("\n\n", 2)
+    lines = head.splitlines()
+    lines[1] = pilot.writing_template(current_prompt_skill(pilot.SKILL))["UNIFIED_OPENING"]
+    head = "\n".join(lines)
     rows = []
     for index, start, end, line in fixture_shots(segment, duration):
         speech_end = min(1, end - start)
@@ -45,13 +50,13 @@ def workflow_segment(segment="main", duration=5, *, monologue="无", one_cue=Fal
         shot = shot.replace("画面：", "画面：左上角的挂锁铜环映着光，手腕停住。")
         shot = shot.replace("\n人声与动物声：", "手指向右转动钥匙，最后露出左上角的钥匙孔圆边。\n人声与动物声：")
         if index > 1 or segment not in ("A", "main", "房内"):
-            transition = HAND if index > 1 and index % 2 else MATCH
+            transition = HAND
             shot = shot.replace("衔接：开篇。", "衔接：接前镜钥匙的落点。")
             shot = shot.replace("转场：直接入画。", "转场：" + transition)
-        speech = f"本镜0—{speech_end}秒，甲：“{line}”"
+        speech = f"本镜0—{speech_end}秒，甲｜{voice}：“{line}”"
         if one_cue:
-            speech = (f"本段0—{duration}秒，甲：“钥匙放在{segment}1处。”" if index == 1
-                      else f"本段{start}—{end}秒，甲延续上一镜原句。")
+            speech = (f"本段0—{duration}秒，甲｜{voice}：“钥匙放在{segment}1处。”" if index == 1
+                      else f"本段{start}—{end}秒，甲｜{voice} 延续上一镜原句。")
         shot = shot.replace("对白：占位", "对白：" + speech)
         if index > 1:
             shot = shot.replace(f"独白：{monologue}", "独白：无")
@@ -61,8 +66,8 @@ def workflow_segment(segment="main", duration=5, *, monologue="无", one_cue=Fal
 
 def fixture_edge(incoming):
     if incoming["transition"] == HAND:
-        return {"kind": "action_match", "basis": ["action"], "exit": "手指向右转动钥匙",
-                "entry": "手腕停住", "method": HAND}
+        return {"kind": "action_match", "scene": "same", "basis": ["action"], "exit": "手指向右转动钥匙",
+                "entry": "手腕停住", "method": HAND, "link": "手指向右转动钥匙，转完后手腕停住。"}
     return {"kind": "graphic_match", "basis": ["visual"], "exit": "钥匙孔圆边",
             "entry": "挂锁铜环", "method": MATCH,
             "match": "左上角的钥匙孔圆边切到同位置的挂锁铜环，以两个不同物件的圆形相接。"}
@@ -72,6 +77,8 @@ def fixture_prompt_receipt(state, item, role):
     record = state["items"][item]
     receipt = {"item": item, "role": role, "stamp": record["stamp"],
                "prompt_skill_sha256": record["prompt_skill"]["sha256"]}
+    if item == "text" and (identity := record.get("sound_audit", {}).get("copy_identity")):
+        receipt["copy_identity"] = identity
     if item.startswith("shots:"):
         source = review_sources(record)
         receipt.update(header="钥匙留在桌边。", tail=source["tail"], shots=[])
@@ -113,6 +120,51 @@ def fixture_prompt_receipt(state, item, role):
     return receipt
 
 
+def repair_fixture_args(project, op, arguments, directory):
+    from repair_approval import project_stamp
+    args = list(map(str, arguments))
+    if (op not in ("submit", "choose", "segments", "timing", "quality") or
+            not (project / pilot.STATE).is_file() or "--repair-approval" in args):
+        return args
+    state = pilot.read(project)
+    get = lambda name: args[args.index(name) + 1]
+    item = "project"
+    stamp = project_stamp(state)
+    if op == "submit" and "--replace" in args:
+        item = target = get("--item")
+        stamp = get("--replace")
+        action = "replace"
+    elif op == "choose":
+        item, action, target = "source", "choose", get("--route")
+        stamp = state["items"][item]["stamp"]
+    elif op == "segments" and "--merge" in args:
+        action, target = "merge", "+".join(args[args.index("--merge") + 1:args.index("--merge") + 3])
+    elif op == "quality" and "--source-resolution" in args:
+        try:
+            target = pilot.resolution(get("--source-resolution"))
+        except ValueError:
+            return args
+        action = "quality"
+    elif op == "timing":
+        parsed = pilot.cli().parse_args([op, "--project", str(project), *args])
+        try:
+            change = pilot.timing_change(state, parsed)
+        except ValueError:
+            return args
+        action = "timing"
+        target = json.dumps(change, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    else:
+        return args
+    path = directory / "repair-fixture.json"
+    path.write_text(json.dumps({"schema": "china-pilot/repair-approval/1", "decision": "approved",
+                                "user_message": {"ref": "synthetic-test-message", "quote": "批准所列返修范围。"},
+                                "scopes": [{"project_id": state["project_id"], "item": item,
+                                            "stamp": stamp, "action": action, "target": target,
+                                            "issue": "回归试例", "scope": "在测试工作区完成该条目"}]},
+                               ensure_ascii=False), encoding="utf8")
+    return args + ["--repair-approval", str(path)]
+
+
 class PilotTest(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
@@ -128,7 +180,7 @@ class PilotTest(unittest.TestCase):
         return path
 
     def call(self, op, *arguments):
-        args = [op, "--project", str(self.project), *map(str, arguments)]
+        args = [op, "--project", str(self.project), *repair_fixture_args(self.project, op, arguments, self.work)]
         return pilot.run(self.parser.parse_args(args))
 
     def init(self, entry="novel", goal="text", source=None, *extra):
@@ -139,10 +191,21 @@ class PilotTest(unittest.TestCase):
         self.source.write_text(SILENT_SCRIPT + "".join(fixture_script(name, duration)
                                for name, duration in segments.items()), encoding="utf8")
 
+    def final_copy(self, note=""):
+        current = pilot.read(self.project)
+        keys = [f"shots:{name}" for name in current["segments"]]
+        if not all(key in current["items"] for key in keys):
+            return None
+        parts = [single(current["items"][key]["files"][0]["path"]).rstrip("\n") for key in keys]
+        blocks = "\n\n".join(f"```text\n{part}\n```" for part in parts) + "\n"
+        return f"{note}\n\n{blocks}" if note else blocks
+
     def submit(self, item, *extra, path=None):
         if path is None:
             filename = item.replace(":", "-") + ".md"
             path = self.work / filename
+            if item == "text" and (whole := self.final_copy()) is not None:
+                self.file(filename, whole)
             if not path.exists():
                 text = "本轮成果 " + item
                 if item == "script":
@@ -279,7 +342,7 @@ class PilotTest(unittest.TestCase):
         self.vote("text", "story", stamp)
         reviewed = self.vote("text", "continuity", stamp)
         self.assertEqual(reviewed["state"], "approved")
-        expected = {"eligible": 1, "preferred": 0, "applicable": True, "below_reference": True}
+        expected = {"cuts_reviewed": 1}
         self.assertEqual(reviewed["transition_stats"], expected)
         self.assertEqual(self.call("status")["items"]["text"]["transition_stats"], expected)
 
@@ -348,7 +411,8 @@ class PilotTest(unittest.TestCase):
                         with self.assertRaises(ValueError):
                             self.vote("text", "continuity", stamp, "--evidence", evidence)
                         self.assertEqual(state_file.read_bytes(), before)
-                    data["segment_review"] = {"left": "A", "right": "B", "result": "keep_separate", "reason": observed}
+                    data["segment_review"] = {"left": "A", "right": "B", "result": "keep_separate",
+                                              "reason": observed + " 手指向右转动钥匙后还要保留跨卡读回。"}
                 evidence = self.file(f"{count}段终审.json", json.dumps(data, ensure_ascii=False))
                 self.assertEqual(self.vote("text", "continuity", stamp, "--evidence", evidence)["state"], "approved")
                 self.assertTrue(self.call("status")["goal_complete"])
@@ -397,7 +461,7 @@ class PilotTest(unittest.TestCase):
         cut = workflow_segment("A", 4).replace("钥匙放在A2处。", "钥匙放在B1处。")
         renewed = self.accept("shots:A", path=self.file("合并的A段.txt", cut))
         self.assertNotEqual(renewed, archived["records"]["shots:A"]["stamp"])
-        self.accept("text", path=self.file("合段后的整稿.md", "原五段合为四段，按新段序读完钥匙交接。"))
+        self.accept("text", path=self.file("合段后的整稿.md", self.final_copy("原五段合为四段，按新段序读完钥匙交接。")))
         self.assertTrue(self.call("status")["goal_complete"])
         self.assertIn(archived, pilot.read(self.project)["history"])
 
@@ -507,9 +571,54 @@ class PilotTest(unittest.TestCase):
                   "--pilot-segment", "B", "--max-seconds", "20")
         for key in ("direction", "assets", "shots:A", "shots:B", "shots:D"):
             self.accept(key)
-        def gate(segment):
-            return self.call("generation-check", "--segment", segment, "--standalone")
+        quote = {"observed_at": "当前读回时间", "evidence": "隔离用例的报价证据", "model": "模型A",
+                 "duration_mode": "智能时长", "resolution": "480P", "runs": 1, "points": 411}
+
+        def gate(segment, task_state="never_submitted", *extra):
+            state = pilot.read(self.project)
+            platform = self.file("同卡回读.json", json.dumps({
+                "schema": "china-pilot/platform-generation/1", "pilot_project_id": state["project_id"],
+                "segment": segment, "shots_stamp": state["items"]["shots:" + segment]["stamp"],
+                "card": {"project_id": 1, "series_id": 2, "storyboard_id": 3},
+                "observed_at": "test-readback", "task_state": task_state,
+                "task_id": 17 if task_state != "never_submitted" else None, "quote": quote,
+            }))
+            return self.call("generation-check", "--segment", segment, "--standalone",
+                             "--platform-readback", platform, *extra)
         self.assertEqual(gate("B")["status"], "ready")
+        with self.assertRaisesRegex(ValueError, "待用户批准"):
+            gate("B", "failed")
+        with self.assertRaisesRegex(ValueError, "正在运行或结果不明"):
+            gate("B", "running")
+        state = pilot.read(self.project)
+        media_plan = self.file("单卡原片处置.json", json.dumps(dict(
+            schema="china-pilot/media-triage/1", project_id=state["project_id"], segment="B",
+            adopted_version=state["items"]["shots:B"]["stamp"], defect="submit_failed",
+            location="B卡", evidence="测试回执", disposition="no_media",
+            source_task="17", task_status="failed", next_check="核回读及报价")))
+        approved = self.file("单卡重试批准.json", json.dumps({
+            "schema": "china-pilot/repair-approval/1", "decision": "approved",
+            "user_message": {"ref": "synthetic-generation-message", "quote": "批准只重试任务17。"},
+            "scopes": [{"project_id": state["project_id"], "item": "shots:B",
+                        "stamp": state["items"]["shots:B"]["stamp"], "target": "17",
+                        "action": "retry", "issue": "首笔失败", "scope": "只重试任务17一次",
+                        "media_plan_sha256": hashlib.sha256(media_plan.read_bytes()).hexdigest(),
+                        "max_points": 420, "generation_config": {
+                            k: quote[k] for k in ("model", "duration_mode", "resolution", "runs")
+                        }}]
+        }))
+        with self.assertRaisesRegex(ValueError, "批准"):
+            gate("B", "failed", "--repair-action", "retry", "--repair-target", "1:2:3",
+                 "--repair-approval", approved)
+        checked = gate("B", "failed", "--repair-action", "retry", "--repair-target", "17",
+                       "--repair-approval", approved, "--media-plan", media_plan)
+        self.assertEqual((checked["status"], checked["prior_task"], checked["current_quote"]["points"]),
+                         ("ready", "17", 411))
+        quote["points"] = 421
+        with self.assertRaisesRegex(ValueError, "超出用户批准"):
+            gate("B", "failed", "--repair-action", "retry", "--repair-target", "17",
+                 "--repair-approval", approved, "--media-plan", media_plan)
+        quote["points"] = 412
         for segment in ("A", "D"):
             with self.assertRaisesRegex(ValueError, "高风险 B 段原片"):
                 gate(segment)
@@ -689,7 +798,8 @@ class PilotTest(unittest.TestCase):
                           .replace("音频：甲｜", "音频：乙｜"))
         with self.assertRaisesRegex(ValueError, "声主、顺序或次数"):
             self.submit("shots:main", path=wrong)
-        self.accept("shots:main", path=self.file("台本.txt", sample_segment("main", duration=2, dialogue="本镜0—1秒，甲：“请留步。”")))
+        part = workflow_segment("main", 2).replace("钥匙放在main1处。", "请留步。")
+        self.accept("shots:main", path=self.file("台本.txt", part))
         with self.assertRaisesRegex(ValueError, "心声分析"):
             self.submit("text")
         self.assertEqual(self.source.read_bytes(), original)
@@ -767,7 +877,7 @@ class PilotTest(unittest.TestCase):
         for decision in ("pass", "pending"):
             with self.assertRaisesRegex(ValueError, "已退回"):
                 self.vote("text", "story", stamp, "--decision", decision)
-        updated = self.file("整集修订.md", "收尾改在乙握住钥匙之后，按同版分镜执行。")
+        updated = self.file("整集修订.md", self.final_copy("收尾位置复核：乙握住钥匙之后，按同版分镜执行。"))
         fresh = self.submit("text", "--replace", stamp, "--author", "汇总人", path=updated)
         self.assertEqual(fresh["needs"], ["story", "continuity"])
         with self.assertRaisesRegex(ValueError, "版本"):
@@ -1274,7 +1384,7 @@ class PilotTest(unittest.TestCase):
         a = workflow_segment("A", 1).replace("A段 1秒", "A段 2.1秒").replace("分镜01 0—1秒", "分镜01 0—2.1秒")
         method = "同一镜头不切镜，顺着她的手腕继续拍钥匙。"
         b = workflow_segment("B", 1).replace("B段 1秒", "B段 1.4秒").replace("分镜01 0—1秒", "分镜01 0—1.4秒")
-        b = b.replace(MATCH, method).replace("镜头：中景，平视。", "镜头：中景，平视。留镜至“钥匙孔圆边”。")
+        b = b.replace(HAND, method).replace("镜头：中景，平视。", "镜头：中景，平视。留镜至“钥匙孔圆边”。")
         stamp = self.submit("shots:A", path=self.file("A.txt", a))["stamp"]
         with self.assertRaisesRegex(ValueError, "超过2"):
             self.vote("shots:A", "continuity", stamp)
@@ -1282,7 +1392,7 @@ class PilotTest(unittest.TestCase):
         right_stamp = self.submit("shots:B", path=right)["stamp"]
         self.vote("shots:A", "continuity", stamp)
         self.assertEqual(self.call("status")["items"]["shots:A"]["state"], "approved")
-        right.write_text(b.replace(method, MATCH), encoding="utf-8")
+        right.write_text(b.replace(method, HAND), encoding="utf-8")
         self.assertEqual(self.call("status")["items"]["shots:A"]["needs"], ["continuity"])
         self.submit("shots:B", "--replace", right_stamp, path=right)
         items = self.call("status")["items"]
@@ -1302,7 +1412,7 @@ class PilotTest(unittest.TestCase):
         a_text = (self.work / "shots-A.md").read_text(encoding="utf8")
         b_text = (self.work / "shots-B.md").read_text(encoding="utf8")
         via = self.file("聚合.md", "```text\n" + b_text + "```\n```text\n" + a_text + "```")
-        with self.assertRaisesRegex(ValueError, "实际核准分段"):
+        with self.assertRaisesRegex(ValueError, "已核准分段正文一致"):
             self.submit("text", path=via)
         via.write_text("```text\n" + a_text + "```\n```text\n" + b_text + "```", encoding="utf8")
         sound = self.submit("text", path=via)["sound_audit"]
@@ -1321,11 +1431,11 @@ class PilotTest(unittest.TestCase):
         self.call("timing", "--plan", "A=5", "B=5")
         self.accept("direction")
         self.accept("assets")
-        spoken = workflow_segment("A", monologue="本段0.1—2.1秒，甲（随片内心，不张口）：“" + line + "”")
+        spoken = workflow_segment("A", monologue="本段0.1—2.1秒，甲｜Audio1（随片内心，不张口）：“" + line + "”")
         head, first, second, remainder = spoken.split("\n\n", 3)
-        second = second.replace("独白：无", "独白：本段2—2.1秒，甲延续上一镜独白。")
+        second = second.replace("独白：无", "独白：本段2—2.1秒，甲｜Audio1 延续上一镜独白。")
         self.accept("shots:A", path=self.file("实际A.txt", "\n\n".join((head, first, second, remainder))))
-        second = self.file("实际B.txt", workflow_segment("B").replace("自然中文，中音清楚", "另外的音色"))
+        second = self.file("实际B.txt", workflow_segment("B", voice="Audio2"))
         b = self.accept("shots:B", path=second)
         with self.assertRaisesRegex(ValueError, "跨段不一致"):
             self.submit("text")

@@ -87,7 +87,7 @@ class GuardTest(unittest.TestCase):
     def test_explicit_hold_uses_the_current_shot_picture_and_keeps_sound_and_duration_checks(self):
         picture = "她松开门把，指尖落回身侧。"
         camera = "中景，平视，留镜至“指尖落回身侧”。"
-        line = "本段0—1秒，甲：“别走。”"
+        line = "本段0—1.5秒，甲：“别走。”"
         part = sample_segment(duration="3.25", picture=picture, dialogue=line).replace("中景，平视。", camera)
         shot = pg.analyze_segment(part, shot_dialogue=True)["shots"][0]
         self.assertEqual(shot["hold_cue"], "指尖落回身侧")
@@ -106,8 +106,8 @@ class GuardTest(unittest.TestCase):
             with self.subTest(bad=bad), self.assertRaisesRegex(ValueError, "留镜"):
                 pg.guard(part.replace(camera, "中景，" + bad).replace(picture, picture + "动作。"), shot_dialogue=True)
         for bad, message in ((part.replace("3.25", "30.001"), "超过单个生成段"),
-                             (part.replace("0—1秒，甲", "4—5秒，甲"), "正时长"),
-                             (part.replace("0—1秒，甲", "0—1秒，乙"), "真实角色"),
+                             (part.replace("0—1.5秒，甲", "4—5秒，甲"), "正时长"),
+                             (part.replace("0—1.5秒，甲", "0—1.5秒，乙"), "真实角色"),
                              (part.replace(line, "无"), "缺可听见")):
             with self.subTest(message=message), self.assertRaisesRegex(ValueError, message):
                 pg.guard(bad, shot_dialogue=True)
@@ -711,8 +711,20 @@ class GuardTest(unittest.TestCase):
         args.shot_assets = shot_assets
         args.cli = self.root / "offline-test-cli"
         args.state_dir = self.root / "本地回读"
-        card = {"id": 3, "seriesId": 2}
-        with patch.object(batch, "Backend", autospec=True) as backend_class:
+        args.pilot_project = self.root
+        args.repair_card = []
+        args.repair_approval = None
+        card = {"id": 3, "seriesId": 2,
+                "extraJson": json.dumps({"schemaVersion": 1, "workspaces": {}})}
+        from pilot import file_ref
+        state = {"project_id": "test-repair", "items": {"shots:A": {
+            "stamp": "known-shots-version", "files": [file_ref(self.source)]}}}
+        target["expected_before_sha256"] = batch.fingerprint(card)
+        manifest_path.write_text(json.dumps(manifest, ensure_ascii=False), encoding="utf8")
+        with patch.object(batch, "Backend", autospec=True) as backend_class, \
+                patch("pilot.read", return_value=state), \
+                patch("pilot.inspect", return_value={"shots:A": {"state": "approved"}}):
+
             backend = backend_class.return_value
             backend.card.side_effect = lambda *_: card.copy()
             backend.save_card.side_effect = card.update
@@ -723,6 +735,32 @@ class GuardTest(unittest.TestCase):
             saved = json.loads(output.getvalue())["saved_prompts_verified"][0]
             self.assertEqual(saved["performance_holds"], checked["performance_holds"])
             self.assertIn("看一眼药盒上的药名", card["videoPrompt"])
+            with redirect_stdout(io.StringIO()):
+                self.assertEqual(pg.fill(batch, manifest, args), 0)
+            backend.save_card.assert_called_once()
+
+            card["videoPrompt"] = "现有卡待返修"
+            target["expected_before_sha256"] = batch.fingerprint(card)
+            manifest_path.write_text(json.dumps(manifest, ensure_ascii=False), encoding="utf8")
+            before_repair = card.copy()
+            with redirect_stdout(io.StringIO()):
+                self.assertEqual(pg.fill(batch, manifest, args), 1)
+            self.assertEqual(card, before_repair)
+            backend.save_card.assert_called_once()
+
+            approval = self.root / "获准卡.json"
+            scope = {"project_id": "test-repair", "item": "shots:A", "stamp": "known-shots-version",
+                     "action": "platform-write", "target": "1:2:3", "issue": "已存字段不符",
+                     "scope": "只修卡 3 的复制稿", "platform_before_sha256": batch.fingerprint(card)}
+            approval.write_text(json.dumps({"schema": "china-pilot/repair-approval/1", "decision": "approved",
+                "user_message": {"ref": "synthetic-repair-approval", "quote": "批准仅修卡3复制稿。"},
+                "scopes": [scope]}, ensure_ascii=False), encoding="utf8")
+            args.repair_approval = approval
+            with redirect_stdout(io.StringIO()) as output:
+                self.assertEqual(pg.fill(batch, manifest, args), 0)
+            self.assertEqual(backend.save_card.call_count, 2)
+            self.assertIn("1:2:3", json.loads(output.getvalue())["repair_approvals"])
+
         with patch.object(batch, "main", side_effect=change_before_write):
             with self.assertRaisesRegex(ValueError, "改动"):
                 pg.fill(batch, manifest, args)

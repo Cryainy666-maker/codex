@@ -9,6 +9,7 @@ from prompt_review import (TRANSITION_REVIEW, current_prompt_skill, edge_review,
                            transition_episode, transition_library, transition_segment)
 
 
+PLACE = "厂房的雨篷换成长廊日光，直接切入。"
 MATCH = "左上方的钥匙孔圆边接左上方的铜环，圆形对齐。"
 HAND = "从递出的手腕接到另一只手接稳。"
 HARD = "从门边切到钥匙，之间没有动作或声音承接。"
@@ -28,7 +29,7 @@ class TransitionReviewTest(unittest.TestCase):
         path = self.root / (name + ".txt")
         record = {"prompt_skill": self.skill, "transition_review": TRANSITION_REVIEW, "stamp": name + "01"}
         modes = modes or ["fixed"] * len(methods)
-        head, sample, tail = sample_segment(name, len(methods) * seconds, picture=picture).split("\n\n", 2)
+        head, sample, tail = sample_segment(name, len(methods) * seconds, picture=PIC if isinstance(picture, (list, tuple)) else picture).split("\n\n", 2)
         shots, rows = [], []
         for i, (method, mode) in enumerate(zip(methods, modes)):
             camera = "镜头沿桌面推向手背。" if mode == "moving" else "固定。"
@@ -37,6 +38,8 @@ class TransitionReviewTest(unittest.TestCase):
             if i+1 == hold_at:
                 camera_index = next(j for j, line in enumerate(shot) if line.startswith("镜头："))
                 shot[camera_index] += "留镜至“另一只手接稳”。"
+            if isinstance(picture, (list, tuple)):
+                shot = [part.replace(PIC, picture[i]) for part in shot]
             shots.append("\n".join(shot).replace("转场：直接入画。", "转场：" + method)
                          .replace("运镜：固定。", "运镜：" + camera))
             row = {"shot": i+1, "cut": "“手腕递出钥匙”时要看清递手的方向。",
@@ -64,49 +67,60 @@ class TransitionReviewTest(unittest.TestCase):
 
     def edge(self, method):
         if method == MATCH:
-            return {"kind": "graphic_match", "basis": ["visual"], "method": method, "exit": "钥匙孔圆边",
+            return {"kind": "graphic_match", "scene": "time", "scene_exit": "当晚", "scene_entry": "次日清晨",
+                    "basis": ["visual"], "method": method, "exit": "钥匙孔圆边",
                     "entry": "铜环", "match": "钥匙孔圆边与铜环在同一位置，两幅以圆形呼应。"}
+        if method == PLACE:
+            return {"kind": "hard_cut", "scene": "place", "scene_exit": "厂房的雨篷", "scene_entry": "长廊日光",
+                    "basis": ["none"], "method": method, "exit": "厂房的雨篷", "entry": "长廊日光"}
         kind, basis = {HARD: ("hard_cut", ["none"]), CONT: ("continue", []),
                        HAND: ("action_match", ["action"])}[method]
-        return {"kind": kind, "basis": basis, "method": method, "exit": "手腕递出", "entry": "另一只手接稳"}
+        return {"kind": kind, "scene": "same", "basis": basis, "method": method,
+                "exit": "手腕递出", "entry": "另一只手接稳",
+                "link": "手腕递出后，另一只手接稳，是同一次交接。"}
 
-    def test_exact_segment_limit_and_all_static_units_reviewed(self):
-        rec, data = self.segment("A", [MATCH, HARD, HAND, HAND, HAND])
-        stats = transition_segment(rec, data)
-        self.assertEqual((stats["eligible"], stats["unconnected"], stats["fixed"]), (4, 1, 5))
-        del data["shots"][2]["photo"]["purpose"]
-        with self.assertRaisesRegex(ValueError, "固定摄影"):
-            transition_segment(rec, data)
-        rec, data = self.segment("B", [MATCH, HARD, HAND, HAND])
-        with self.assertRaisesRegex(ValueError, "1/3"):
-            transition_segment(rec, data)
-        rec, data = self.segment("C", [MATCH] * 4, modes=["fixed", "moving", "moving", "moving"])
+    def test_same_scene_cut_break_is_local_regardless_of_denominator(self):
+        for name, methods in (("A", [HAND, HARD]), ("B", [HAND, HARD, HAND, HAND, HAND])):
+            rec, data = self.segment(name, methods)
+            with self.assertRaisesRegex(ValueError, "分镜01→02.*待人工复核"):
+                transition_segment(rec, data)
+            data["shots"][1]["edge"]["decision"] = "broken"
+            with self.assertRaisesRegex(ValueError, "分镜01→02.*确认同场断点"):
+                transition_segment(rec, data)
+        rec, data = self.segment("C", [HAND] * 4, modes=["fixed", "moving", "moving", "moving"])
         del data["shots"][0]["photo"]["purpose"]
         self.assertEqual(transition_segment(rec, data)["fixed"], 1)
         data["shots"][0]["photo"]["mode"] = "moving"
         with self.assertRaisesRegex(ValueError, "摄影运动"):
             transition_segment(rec, data)
 
-    def test_real_episode_cut_and_cross_segment_preferred_reference(self):
-        self.segment("A", [HAND, HAND, HAND])
-        self.segment("B", [MATCH, HAND])
-        join = {"left": "A", "right": "B", "edge": self.edge(MATCH)}
-        self.assertEqual(transition_episode(self.state, {"joins": [join]}),
-                         {"eligible": 4, "preferred": 1, "applicable": True, "below_reference": False})
-        self.segment("C", [HAND])
-        joins = [join, {"left": "B", "right": "C", "edge": self.edge(HAND)}]
-        self.assertEqual(transition_episode(self.state, {"joins": joins}),
-                         {"eligible": 5, "preferred": 1, "applicable": True, "below_reference": True})
-        joins[-1]["edge"]["entry"] = "另一只手挥开了信封"
-        with self.assertRaisesRegex(ValueError, "后镜接入"):
-            transition_episode(self.state, {"joins": joins})
+    def test_real_episode_cut_and_cross_segment_scene(self):
+        self.segment("A", [HAND, HAND], picture=PIC + "厂房的雨篷落水。")
+        self.segment("B", [PLACE, HAND], picture=PIC + "长廊日光照进玻璃窗。")
+        join = {"left": "A", "right": "B", "edge": self.edge(PLACE)}
+        self.assertEqual(transition_episode(self.state, {"joins": [join]}), {"cuts_reviewed": 3})
+        join["edge"]["scene_entry"] = "B卡"
+        with self.assertRaisesRegex(ValueError, "A段分镜02→B段分镜01.*时空变化线索"):
+            transition_episode(self.state, {"joins": [join]})
+        join["edge"].update(scene="same", basis=["none"], decision="broken")
+        with self.assertRaisesRegex(ValueError, "A段分镜02→B段分镜01.*确认同场断点"):
+            transition_episode(self.state, {"joins": [join]})
+
+    def test_clear_change_without_special_and_same_scene_with_special(self):
+        rec, data = self.segment("A", [HAND, MATCH], picture=[PIC + "当晚。", PIC + "次日清晨。"])
+        self.assertEqual(transition_segment(rec, data)["cuts_reviewed"], 1)
+        data["shots"][1]["edge"]["scene"] = "same"
+        with self.assertRaisesRegex(ValueError, "同场.*特殊转场"):
+            transition_segment(rec, data)
+        rec, data = self.segment("B", [HAND, PLACE], picture=[PIC + "厂房的雨篷。", PIC + "长廊日光。"])
+        self.assertEqual(transition_segment(rec, data)["cuts_reviewed"], 1)
 
     def test_single_shot_true_continuation_and_stale_receipts(self):
         rec, data = self.segment("A", [HAND])
-        self.assertFalse(transition_episode(self.state, {"joins": []})["applicable"])
+        self.assertFalse(transition_episode(self.state, {"joins": []})["cuts_reviewed"])
         self.segment("B", [CONT])
         self.assertFalse(transition_episode(self.state, {"joins": [
-            {"left": "A", "right": "B", "edge": self.edge(CONT)}]})["applicable"])
+            {"left": "A", "right": "B", "edge": self.edge(CONT)}]})["cuts_reviewed"])
         vote = rec["reviews"]["continuity"]
         receipt = Path(vote["evidence"]["path"])
         receipt.write_text(receipt.read_text(encoding="utf-8") + " ", encoding="utf-8")
@@ -133,7 +147,7 @@ class TransitionReviewTest(unittest.TestCase):
         self.segment("A", [HAND, CONT, CONT])
         last, receipt = self.segment("B", [CONT, CONT, HAND], hold_at=2)
         joins = [{"left": "A", "right": "B", "edge": self.edge(CONT)}]
-        self.assertTrue(transition_episode(self.state, {"joins": joins})["below_reference"])
+        self.assertEqual(transition_episode(self.state, {"joins": joins})["cuts_reviewed"], 1)
         receipt["shots"][1]["cut"] = "只需看到手腕递出钥匙就可以切走。"
         self.sign(last, receipt)
         with self.assertRaisesRegex(ValueError, "末镜切点判断"):
@@ -149,7 +163,7 @@ class TransitionReviewTest(unittest.TestCase):
         proof = transition_segment(left, receipt, state=self.state)["continued_in"]
         self.assertEqual(proof, {"segment": "B", "sha256": right["files"][0]["sha256"]})
         joins = [{"left": "A", "right": "B", "edge": self.edge(CONT)}]
-        self.assertFalse(transition_episode(self.state, {"joins": joins})["applicable"])
+        self.assertFalse(transition_episode(self.state, {"joins": joins})["cuts_reviewed"])
         # A mistaken cut judgment closes A as a standalone shot again.
         right_path = Path(right["files"][0]["path"])
         right_path.write_text(right_path.read_text(encoding="utf-8").replace(CONT, HAND), encoding="utf-8")
@@ -174,14 +188,14 @@ class TransitionReviewTest(unittest.TestCase):
         last["files"] = [pilot.file_ref(path)]
         result = transition_episode(self.state, {"joins": [
             {"left": "A", "right": "B", "edge": self.edge(CONT)}]})
-        self.assertFalse(result["applicable"])
+        self.assertFalse(result["cuts_reviewed"])
 
     def test_false_labels_and_sound_only_claims(self):
         rec, data = self.segment("A", [HAND, HAND])
         library = transition_library(rec)
         first, second = review_sources(rec)["shots"]
         def check(edge):
-            return edge_review(library, first, second, edge, "fixed", "fixed")
+            return edge_review(library, first, second, edge, location="测试镜对")
         for kind, basis in (("invented_wipe", ["visual"]), ("graphic_match", ["visual"]),
                             ("continue", []), ("action_match", ["sound"])):
             with self.subTest(kind=kind), self.assertRaises(ValueError):
@@ -194,18 +208,20 @@ class TransitionReviewTest(unittest.TestCase):
             with self.subTest(quote=quote), self.assertRaisesRegex(ValueError, "切出"):
                 check(dict(self.edge(HAND), kind="l_cut", basis=["sound"], exit=quote, entry=quote))
         second["transition"] = "以前镜的门框遮挡接纸钱。"
+        first["staging"], second["staging"] = "走廊", "纸店"
+        change = {"scene": "place", "scene_exit": "走廊", "scene_entry": "纸店"}
         first["visible"], second["visible"] = "门框在画面右侧。", "纸钱已经展开。"
         with self.assertRaisesRegex(ValueError, "真实前幅"):
-            check({"kind": "foreground_wipe", "basis": ["visual"], "exit": "门框", "entry": "纸钱",
+            check({**change, "kind": "foreground_wipe", "basis": ["visual"], "exit": "门框", "entry": "纸钱",
                    "match": "由门框移过去揭出纸钱。", "method": second["transition"]})
         first["visible"], second["visible"] = "门框向左遮满画幅。", "门框沿左边移开，露出纸钱。"
-        self.assertEqual(check({"kind": "foreground_wipe", "basis": ["visual"], "exit": "门框", "entry": "门框",
-                                "match": "同一门框左移，前遮后揭。", "method": second["transition"]}), (1,0,1))
+        self.assertTrue(check({**change, "kind": "foreground_wipe", "basis": ["visual"], "exit": "门框", "entry": "门框",
+                                "match": "同一门框左移，前遮后揭。", "method": second["transition"]}))
         first["visible"] = "衣袖外沿向右掠过相框。"
         second["visible"], second["transition"] = "衣袖右侧露出相片。", "沿衣袖边缘右移，逐步揭出相片。"
-        contour = {"kind": "contour_mask_wipe", "basis": ["visual"], "exit": "衣袖外沿", "entry": "相片",
+        contour = {**change, "kind": "contour_mask_wipe", "basis": ["visual"], "exit": "衣袖外沿", "entry": "相片",
                    "match":"沿衣袖外沿向右移动，相片随轮廓显出来。", "method": second["transition"]}
-        self.assertEqual(check(contour), (1,0,1))
+        self.assertTrue(check(contour))
         library["future_type"] = {"label": "新转场", "priority":"常用", "basis":["visual"]}
         with self.assertRaisesRegex(ValueError, "更新真人"):
             check(dict(contour, kind="future_type"))
@@ -217,9 +233,9 @@ class TransitionReviewTest(unittest.TestCase):
         rec["files"].append(pilot.file_ref(scope))
         for row in data["shots"]:
             row["photo"]["source"] = {"path": str(scope), "quote": f"A段分镜{row['shot']:02} 严格保留原片摄影。"}
-        self.assertEqual(transition_segment(rec, data)["eligible"], 0)
+        self.assertEqual(transition_segment(rec, data)["cuts_reviewed"], 0)
         self.sign(rec, data)
-        self.assertFalse(transition_episode(self.state, {"joins": []})["applicable"])
+        self.assertFalse(transition_episode(self.state, {"joins": []})["cuts_reviewed"])
         data["shots"][1]["photo"]["source"] = data["shots"][0]["photo"]["source"]
         with self.assertRaisesRegex(ValueError, "分镜02"):
             transition_segment(rec, data)
@@ -227,8 +243,8 @@ class TransitionReviewTest(unittest.TestCase):
     def test_five_segments_review_most_mergeable_adjacent_pair(self):
         for name in "ABCDE":
             picture = PIC + "C段铜环特写按采用方案独立成卡交付。" if name == "C" else PIC
-            self.segment(name, [MATCH], picture=picture)
-        joins = [{"left": a, "right": b, "edge": self.edge(MATCH)} for a,b in zip("ABCD","BCDE")]
+            self.segment(name, [HAND], picture=picture)
+        joins = [{"left": a, "right": b, "edge": self.edge(HAND)} for a,b in zip("ABCD","BCDE")]
         data = {"joins": joins}
         with self.assertRaisesRegex(ValueError, "达到5"):
             transition_episode(self.state, data)
@@ -245,7 +261,7 @@ class TransitionReviewTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "合卡理由"):
             transition_episode(self.state, data)
         data["segment_review"]["reason"] = "B的钥匙孔圆边可以接到C的铜环，但C段铜环特写按采用方案独立成卡交付。"
-        self.assertEqual(transition_episode(self.state, data)["eligible"], 4)
+        self.assertEqual(transition_episode(self.state, data)["cuts_reviewed"], 4)
 
 
 if __name__ == "__main__":

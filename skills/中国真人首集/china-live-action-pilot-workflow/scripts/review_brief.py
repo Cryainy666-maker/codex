@@ -92,7 +92,19 @@ def build_brief(state, item, role):
         scope.append("本阶段需要当前实片的画面和原声。只有时间线、抽帧或转写时，记明缺少的看听范围并返回 pending。")
     if stage == "sample" or stage == "roughcut" and label != "draft":
         scope.append("审当前媒体时，请完整看画面、听原声并记录具体时码。本人已核本版实片，"
-                     "通过登记用 --seen-heard。若只有后台探测、抽帧或转写，返回 pending。")
+                     "通过登记用 --seen-heard。按实际时码分别核嘴型开合、错读、漏词、吞尾、串声、复读和音画偏移。"
+                     "符合采用语言的自然口音可保留。若只有后台探测、抽帧或转写，返回 pending。")
+    scope.append("发现缺陷给当前版本、实际位置、审批用的最小拟修范围和重跑费用依据；退回只记审查结论。"
+                 "证据不足写 pending。需要修复时立即报用户并等待明确批准，保持原文件、草稿和平台只读。")
+    if stage in ("script", "direction"):
+        scope.append("照原文和实际可排演稿核同场的声画因果，换地点或跳时时核观众可辨的具体线索。")
+    if stage in ("sample", "roughcut", "final") and label != "draft":
+        scope.append("看听实际相邻切点，含可连续播放的跨卡和新增剪口。记录时码、两侧时空关系、承接及故障层。"
+                     "段片另一端尚未齐就记跨卡待复核。分别对照剧本、十栏、实际保存和参数、原片画面/声音及剪辑。")
+        scope.append("按 references/media-triage.md 分列可剪救、明确必须重生、条件候选、待实听或取证、未生成或失败、"
+                     "文字或平台参数问题。已确认旧片空镜单列强制重写与重生，纸面和实际原片按段内、跨段、首尾取对应证据。"
+                     "剪救要能指出已看听的真实素材和拟剪入出点、声轨、必保信息及整集模拟。"
+                     "必须重生要确认缺失的必保声画、已经排查的替代片、最小有效段和当前报价。修前等用户批准。")
     scope.extend(review_timing(state, item))
     key_actions = key_actions_for(state)
     if key_actions and stage in ("script", "direction", "shots", "text", "sample"):
@@ -117,7 +129,8 @@ def build_brief(state, item, role):
                          "有另一份同结构索引时可用 CHINA_LIVE_ACTION_VOICE_INDEX 指定。")
         scope.append("按 production.md 的「普通话选声与试听」核同版台本的实际发声角色与本剧确认依据。"
                      "先集中给用户试听，确认该角色后才发正式剧聊或登记、绑定为采用。"
-                     "同一角色的对白和心声共用一份，其他平台调用样音另核使用授权。")
+                     "同一角色的对白和心声沿用同一采用音色。按现有交接把纯音色参考和正式已录对白轨注明各自用途，"
+                     "换用时核实际来源和可回读记录。其他平台调用样音另核使用授权。")
     if stage in ("direction", "shots", "text") and state["entry"] != "footage":
         plan = pilot.segment_plan_review(state["segments"])
         scope.append(f"当前登记 {plan['count']} 个生成段。完整首集先试3段，4段可用；较短内容可以更少。")
@@ -224,6 +237,9 @@ def build_brief(state, item, role):
                          "察看段首必要约束是否把出镜人数和发声人数混为一谈。只有极短首尾声窗时结合画面和台本判断是否是一刀自然的声画接续。")
         elif role == "story":
             focus = record.get("sound_audit", {}).get("monologue_by_segment", {})
+            pacing = record.get("sound_audit", {}).get("dialogue_pacing")
+            if pacing:
+                lines.append("连续空镜/默戏最多2秒，按相邻段同轴复核；本版机器声窗差集：" + str(pacing))
             for name, row in focus.items():
                 lines.append(f"{name}段心声计划：{row['seconds']} 秒，占本段 {row['ratio']!s}（小数），"
                              f"最长连续 {row['longest_seconds']} 秒。核每段心声承担的事，先看可见证据。")
@@ -234,6 +250,9 @@ def build_brief(state, item, role):
             lines.append("checks 填 continuity、voice、ending 三条，各给 kind、segment、shot、quote、observation。"
                          "joins 逐个列左右相邻生成段的 left、right、left_quote、right_quote、reason、handoff。"
                          "先说明分段缘由，能在默认时长下自然连演的同场戏保留在同一生成段。单段填空数组。")
+    if item == "text" and (identity := record.get("sound_audit", {}).get("copy_identity")):
+        lines.append("直接打开下列登记的最终交件，读其全部实际复制块。同版通过票顶层返回完整 copy_identity。")
+        lines.append(str(identity))
     if record.get("transition_review") and role == "continuity":
         if stage == "shots":
             lines.append("shots 每镜附 photo：mode（fixed/moving/protected/graphic）、quote（本镜运镜原文）。"
@@ -241,18 +260,20 @@ def build_brief(state, item, role):
                          "按实际观看目的、取景变化与两端条件判断，包括段界。"
                          "固定摄影超过25%时，每个固定摄影单元的首镜给 frame（镜头栏引句）、purpose（观看用途）。"
                          "protected/graphic 的豁免同时给 source.path 和 source.quote，回指冻结依据。"
-                         "从第二镜起附 edge。段内无承接直接切换占真实接点最多25%。")
+                          "从第二镜起按真实邻镜附 edge。确认同场断点就退回该镜对，证据不足交人工复核。")
         elif stage == "text":
-            lines.append("复用已签的各段逐镜证据，对每个 joins 补 edge。对照库核分段交界的主运镜、取景变化。"
-                         "整集连同段界核遮挡、相似物匹配、"
-                         "轮廓遮罩的实际使用数和可设计接点数。25%供复盘，同一接点只计一次。")
+            lines.append("复用已签各段证据，每个 joins 补前段末镜到次段首镜的 edge。段卡边界本身不是换场。"
+                         "含跨卡逐个覆盖整集真实切点，每个切点只核一次。照常核段界主运镜与取景。")
             if pilot.segment_plan_review(state["segments"])["review_required"]:
                 lines.append("segment_review 填最值得合并的一对相邻段 left、right、具体 reason 和 result。"
-                             "有据需分开填 keep_separate；可同卡填 merge 并退回。纸面阶段可用 segments --merge LEFT RIGHT 合段。")
+                              "有据需分开填 keep_separate；可同卡填 merge 并退回。用户批准后才执行 segments --merge。")
         if stage in ("shots", "text"):
-            lines.append("edge 填 kind（正式库 ID；连续摄影用 continue）、basis（action/gaze/sound/visual/reveal"
-                         " 或 none 的数组）、exit、entry（前后两镜实引）、method（转场栏实引）。"
-                         "三种常用转场另填 match，写出遮挡物、共同形状或移动边缘在两边怎样接上。")
+            lines.append("edge 填 kind（正式库 ID；真实连续摄影填 continue）、scene（same/place/time/place_time）、"
+                         "basis（action/gaze/sound/visual/reveal 或 none 的数组）、exit、entry（前后两镜实引）、method（转场/衔接栏实引）。"
+                         "同场填 link，解释两侧事实如何形成动作、视线、对白或声画联系。"
+                         "确认断点写 decision=broken，证据不足写 decision=pending 并转人工。通用配乐或标签不得充承接。"
+                         "换场填 scene_exit、scene_entry，两侧引用实际画面、站位或可听内容中的不同线索。"
+                         "没有额外承接的明确换场可用 hard_cut 及 [none]。特殊转场另填 match，写出前后机制。")
     audit = record.get("scene_audit")
     if role == "story" and item == "script" and audit:
         scenes = record["screenplay"]["scenes"]

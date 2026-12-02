@@ -3,6 +3,7 @@ import shutil
 import tempfile
 import unittest
 from pathlib import Path
+from test_pilot import repair_fixture_args
 from unittest.mock import patch
 
 from test_pilot import pilot
@@ -21,7 +22,8 @@ class ProjectRelocationTest(unittest.TestCase):
         self.parser = pilot.cli()
 
     def call(self, root, op, *args):
-        return pilot.run(self.parser.parse_args([op, "--project", str(root), *map(str, args)]))
+        return pilot.run(self.parser.parse_args(
+            [op, "--project", str(root), *repair_fixture_args(root, op, args, self.base)]))
 
     def init(self, *extra):
         return self.call(self.state_dir, "init", "--workspace-root", self.book,

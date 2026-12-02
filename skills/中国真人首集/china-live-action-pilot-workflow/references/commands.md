@@ -69,7 +69,7 @@ python -B -X utf8 $ctl init --project $剪辑工作目录 --title $书名 --entr
 }
 ```
 
-`specified_episode` 用于已指定的分集；原文没有分集标题时，把指定范围的用户原话或已定分集说明写入 `episode_instruction`。`synopsis` 用于真人演绎简介。获准的跨章剧情另列 `cross_chapter_authorization` 的原话和 `authorized_ranges` 的行号区间。线上原著可用同一份已登记且可复核的本地阅读记录；页上只看见一段时保留范围缺口。 
+`specified_episode` 用于已指定的分集；原文没有分集标题时，把指定范围的用户原话或已定分集说明写入 `episode_instruction`。`synopsis` 用于真人演绎简介。获准的跨章剧情另列 `cross_chapter_authorization` 的原话和 `authorized_ranges` 的行号区间。线上原著可用同一份已登记且可复核的本地阅读记录；页上只看见一段时保留范围缺口。
 
 取材记录和场号复用一份。原文和剧本行号及对白起始列均从 1 起算，Word 原文按正文段落计。按剧本原话顺序填 dialogue。句子跨原文行时给起止行和首行起始列，source_text 照原字标点、合并换行。重复句各自回指当次出现。简介或已获准的改编有意再用同一处原话时，在该句的 `change` 写明用意，由故事岗对照采用范围复核。确实没有对白填空列表。逐场留出哪个动作改变了局面、结果能从何处看出来的具体依据。
 
@@ -99,7 +99,7 @@ python -B -X utf8 $ctl init --project $剪辑工作目录 --title $书名 --entr
 
 新项目整集默认允许 60–90 秒，含两端。戏和声音在区间内自然收住就直接采用实际时长。整集文字通过时核分段估时合计，成片通过时核首视频流实长。草稿阶段登记原生轨道的实际时长及剪辑判断。用户给范围时用 `--range-seconds 60 90`，只给上限时用 `--max-seconds 90`，给出单一时长目标时用 `--target-seconds 75`。三者择一，可用于 `init` 和 `timing`。每次 `status`、`submit`、`review` 都带本项目的 `timing`，供总控给下一岗派工。
 
-导演按每秒 5.5 个发音单位逐句估时，再按表演试读，并给走位、反应、切点与尾音留足时间。按照该书实际拆分登记各段估时，下例仅示范两段。
+导演用每秒 5.5 个发音单位估普通话的纸面净台词，再按每个角色已采用的语言试读，给气口、语义重音、走位、反应、切点与完整句尾留足时间。按照该书实际拆分登记各段估时，下例仅示范两段。
 
 ```powershell
 python -B -X utf8 $ctl segments --project $proj --segments A B
@@ -155,18 +155,18 @@ python -B -X utf8 $ctl review --project $proj --item $item --stamp $s.stamp --ro
 
 每个 `--ref` 只挂该件实际依赖的文件。例如 B 段引用 A 段出门时的道具位置，可把交接位置记为独立小文件，再挂入 B；仅 A 中段表情调整时保留 B。审阅引用具体章节、图名、镜号或实际时间码，按[审阅岗位](reviews.md)执行。分镜使用图片代号时，`submit --item shots:A` 同时传 `--shot-assets $逐镜素材`，一旦具体镜的实际用图改变，连同该段一起重审。本版 `--note` 用「位置｜预期｜实见｜处理」，定位到章、场、镜或时码；没有看听的项目按实际待验。作者与本件审阅人须不同。整集文字的两个岗位须由不同的人审核。两人各带本次试读合计、节奏及收尾的具体说明，整集文字通过时 `review --item text` 各加 `--pacing fits`。因时长或节奏返修用 `--decision revise --pacing revise`。
 
-需要返修时给 `--decision revise`，然后只修该件及实际受影响的交接位置。改完用当前 `stamp` 替换这件，取得新版本再送审。文件移位或内容变化会在 `status` 标成 `stale`；先修最早的一件并复核，下游按新版重新登记。上游文件被别人改了或文件遗失时，状态会指出受影响的项目，其他好段保留通过状态。
+需要返修时给 `--decision revise` 保存审查结论。按[返修批准](repair.md)请示同版同范围，批准后才改对应产物和必要接点，再以当前 `stamp` 和批准记录提交新版。`status` 出现 `stale` 时只读追到最早可证的原因，获准修复后再按新版复核下游。上游文件被别人改了或文件遗失时，状态会指出受影响的项目，其他好段保留通过状态。
 
 ```powershell
 $current = python -B -X utf8 $ctl status --project $proj | ConvertFrom-Json
-python -B -X utf8 $ctl submit --project $proj --item 'shots:A' --file $已修分镜 --shot-assets $逐镜素材 --author $本段执笔人 --ref $实际用到的母图 --replace $current.items.'shots:A'.stamp
+python -B -X utf8 $ctl submit --project $proj --item 'shots:A' --file $已修分镜 --shot-assets $逐镜素材 --author $本段执笔人 --ref $实际用到的母图 --replace $current.items.'shots:A'.stamp --repair-approval $用户批准回执
 ```
 
 小说或已定台本换稿时，用 `--file` 给新正文。原有附件按原顺序继续跟踪；新增附件或采用附件的新内容时传 `--ref`，明确移除某份旧附件时传 `--remove-ref`。两个选项都可重复。旧附件丢失或发生未声明的变化时，这次换稿会停下，原记录保留。
 
 ```powershell
 $current = python -B -X utf8 $ctl status --project $proj | ConvertFrom-Json
-python -B -X utf8 $ctl submit --project $proj --item source --file $二稿 --author $编剧 --replace $current.items.source.stamp
+python -B -X utf8 $ctl submit --project $proj --item source --file $二稿 --author $编剧 --replace $current.items.source.stamp --repair-approval $用户批准回执
 ```
 
 已有实片项目换来源时，`--file` 给第一段，其余采用的视频按本次顺序逐个给 `--ref`。用 `status` 查看 `blocked_by`、`review_roles`、`needs`、`changed_files` 或 `changed_inputs` 确定接下来是补文件、重交还是找谁审。状态保存使用项目级锁和原子替换。遇到写入碰撞，重新读取当前版本再提交。
@@ -175,7 +175,9 @@ python -B -X utf8 $ctl submit --project $proj --item source --file $二稿 --aut
 
 先运行 `prompt_guard.py pace --file 当前版` 复核每句计划声窗。短于净说话时间、缺完整起止或含需核念法的数字及外语，回到整句试读后按实际需要调整。新版原片稿用 `prompt_guard.py check --shot-timing --file 当前版` 核声明的镜头时码与本镜实际台词。纯反应镜在十栏「镜头」里标「纯反应：…」。只查旧稿的已采用版本时用 `--legacy-shot-dialogue-read-only`，该选项不用于放行新稿。通过机器核验后，再由独立审稿对照画面设计判断是否确有实际切镜。逐镜核正长度的现场对白或随片独白；没有可用声窗的采用默戏按下节逐镜提交依据。独白在起声镜写明确起止。两类台词都可原声跨镜，分别核原句、声主和时钟。只看原片时，块外后配账本不补本镜随片声音。普通镜超过 2.00 秒或纯反应镜超过 0.80 秒时，在「镜头」栏写 `留镜至“……”`，逐字引用本镜「画面」尾端的可见变化。连续摄影跨编号及跨段按总长核，标记与引文都取末镜。跨段时把相邻两段放进同一份整集稿，按下方整集命令带上 `--episode --shot-timing` 复核。单独一张卡没有后段画面可核。独审在该镜已有 `cut` 写同一画面引文和等到这里才切的理由。独立审阅者逐镜判定是否为纯反应，记录触发这下反应的原话或事件。已采用旧稿以其当时记录回查。
 
-交 `text` 时取全部当前 `shots:<段>` 正文，按同一版原文、剧本、导演稿逐段连读。段首「音频」给各随片发声角色各写一行 `角色名｜固定音色原文`，已确认且能核实际绑定的用「角色名｜Audio1001」（以本剧真实代号为准）；同一角色跨段沿用同一文字或原生引用。新整稿中同一角色有些卡已绑、有些未绑时，先核齐统一的采用绑定再审去描述稿；旧版采用片段保留原记录。对白、独白沿用角色身份；语气、停顿和速度跟着当句另写。用正式文本就能核这一项。对白原句按发声人查，有声自言自语、电话和门外的话都算对白。
+交 `text` 时把实际最终复制正文文件作为主文件提交，必须与已核准分段正文逐段同版。审阅说明、音色候选、绑定和版本备注另存。段首和声栏用本剧已登记的项目音频代号，语气、停顿和速度跟当句。正式通过票的 `copy_identity` 绑定最终文件、每个复制块、正式模板和执行门禁。重新导出后须重检实际交件。
+
+直接交本地纯复制版时，对实际要发送的文件运行 `python -B -X utf8 scripts/prompt_guard.py delivery --file FINAL.md --silence 本版默戏.json`。有计划后配账本加 `--ledger`，无必要默戏省略 `--silence`。返回 `format_checked` 后，故事岗与连续性岗各自核同一实际正文、采用台本和当前模板的全段。故事岗核逐字原句、声主和采用语言。连续性岗核续镜承接、项目音频代号及交接的实际用途。每份 JSON 写 `schema=china-pilot/copy-review/1`、`role`、`reviewer`、`decision`、同一 `copy_identity`，并在 `observations` 按段写 `segment`、整数 `shot`、实际镜内 `quote` 与具体 `observation`。对同一文件再次运行该命令，加 `--author 作者 --review 故事岗.json --review 连续性岗.json`，见 `approved` 后交同一份文件。文字两岗验证与实际视频的嘴瓢、尾音、口型和声画同步分开签收。若导出重新排过行或挪过文字，必要默戏的授权和画面证据都须核到新正文，重新登记真实块指纹。
 
 ```powershell
 python -B -X utf8 $ctl submit --project $proj --item text --author $负责人 --file $整集稿或清单 --ledger $计划独白表
@@ -185,11 +187,13 @@ python -B -X utf8 $ctl submit --project $proj --item text --author $负责人 --
 
 ### 必要默戏
 
-有原声合适就接原声。项目明确采用的短默戏复用同版台本和现有采用记录，逐镜记录触发、实际画面和结果。在分段 submit、离线 check、prepare、fill 或 saved 用 --silence 带同一 JSON。正片文字审自动继承通过的分段证据。
+有原声合适就接原声。连续无词（含有角色但无可懂对白或当前随片心声的动作、停顿）按 2 秒硬上限核，切镜、转场、切段都不清零。按有词声窗取补集并报最长空档的起止；无止声或只写声音占位不能计为覆盖。必要默戏证据只解释保留短镜的理由，不豁免时长；独白仍按整集 20%。项目明确采用的短默戏复用同版台本和现有采用记录，逐镜记录触发、实际画面和结果。在分段 submit、离线 check、prepare、fill 或 saved 用 --silence 带同一 JSON。正片文字审自动继承通过的分段证据。
 
 该 JSON 的 schema 为 china-pilot/necessary-silence/1，project_id 取本项目 pilot status。authorization 含采用记录的绝对 path、文件 sha256 和其中明确授权的 quote。segments 按实际段号列，每段的 sha256 取以换行统一为 LF 后的实际复制块 UTF-8 文本（使用 prompt_guard.single 的输出），shots 每条给正整数 shot、触发 trigger、该镜画面栏实引 picture、结果 result。一句原声还在持续、条目属于别稿或范围对不上时先核实际正文。平台只在采用和独立本版审阅完成后接相同证据；实际 fill 和 saved 另在该 JSON 的 platform 填已回读的数字 project_id 和 series_id，与本批填写清单核对。旧稿的只读分支保持现有用途。
 
 ## 原片投喂与保存后回读
+
+项目卡的返修、填已经保存过的卡、改绑定及参数先过[返修批准](repair.md)。CLI 的 `fill apply` 必带 `--pilot-project`，明确返修空卡用 `--repair-card 平台项目:集:卡`，返修另带 `--repair-approval`；`--yes` 是操作确认。UI 和专业 CLI 同样须在写入前过门。保存稿与采用稿的差异先记录，获准后再改。
 
 每个新交或返修的 `shots:<段>` 提供一个 UTF-8 纯文本复制块，可用单段 TXT 或带一个代码块的 Markdown。整集交带复制块的正式稿时，块的内容、段数和顺序要对应全部已核分段；只交交接清单时仍从每个已核段的实际正文复查。既有冻结件保留原有结论。`prepare` 输出新的单段 TXT，用 `line` 取固定末行。
 
@@ -216,7 +220,7 @@ python -B -X utf8 scripts/prompt_guard.py saved --manifest $实际绑定清单 -
 
 办理整集批次时，给 `fill` 和 `saved` 同时加 `--episode --ledger $计划独白表`；只做一个片段时核该段，把全片占比留给整集。整集示例的分母取各段不重叠的正片时长，导演的纸面目标和实际导出各有自己的记录。
 
-同一批次核项目、集、卡、稿件指纹、实际十栏正文、两条段尾和原生引用。已绑定的角色用对应的 Audio数字代号，省去音色描述，保留声主、原句和当句演法。脚本批填的映射用已确认音源的 kind=audio 和 recovery_url，回读有效正文位置、原生节点和映射身份。批填入口不能取证的角色自动挂载沿专业入口实际回读；未绑定仍用固定文字音色。图片要同时对上采用的图片 ID、所属资产 ID 和类型。有真实保存回读才可登记平台已核；本地 `fill plan` 或离线构造的保存回执只验证交接工具。拿到原片后再看片听声，按具体时码核是否烧字。剪映按该项目需要配字幕。
+同一批次核项目、集、卡、稿件指纹、实际十栏正文、两条段尾和原生引用。已绑定的角色沿用本剧已采用的项目音频代号，保留声主、原句和当句演法。脚本批填的映射用已确认用途的音源 kind=audio 和 recovery_url，回读有效正文位置、原生节点、映射身份和已采用的用途。批填入口不能取证的角色自动挂载沿专业入口实际回读；未绑定仍用固定文字音色。图片要同时对上采用的图片 ID、所属资产 ID 和类型。有真实保存回读才可登记平台已核；本地 `fill plan` 或离线构造的保存回执只验证交接工具。拿到原片后再看片听声，按具体时码核是否烧字。剪映按该项目需要配字幕。
 
 ### 生成前核对本段实图
 
@@ -246,15 +250,17 @@ python -B -X utf8 $ctl review --project $proj --item 'sample:B' --stamp $hd.stam
 
 ## 生成前放行
 
-本专线的原片新提交走下列逐卡入口。总控交本剧实际工作目录、已回读的剧梦项目／集／卡、段号和本批回执给剧梦执行者。执行者在预算预留和点击生成前执行，只有退出码 0 且返回 ready 才能提交对应卡。网页逐卡与获准的单卡 CLI 都使用同一检查。已提交的任务按原记录查队列和结果；保存、高清、下载沿各自原入口。
+重生、补生、失败重试或修复性重跑高清先查上一笔真实结果及费用，再向用户请示。使用 `generation-check` 核返修时另给 `--repair-action regenerate|retry|repair-hd`、`--repair-target <卡号或任务号>`、`--repair-approval`。原片的重生或失败重试再加拟修范围带指纹的 `--media-plan`。同卡回读附当下 `quote`，给报价证据、时间、`model`、`duration_mode`、`resolution`、`runs`（单段一次）及实际 `points`，检查与用户明确批准的配置和上限一致。详见[老片处置与报价](media-triage.md)。
+
+本专线的原片新提交走下列逐卡入口。先在平台实查同卡任务、队列、保存参数和扣点记录，无法确认的只读对账。`--platform-readback` 提交 `china-pilot/platform-generation/1` 证据，包括本地 `pilot_project_id, segment, shots_stamp`，实际 `card.project_id, card.series_id, card.storyboard_id`，`observed_at`、`task_state` 及已有 `task_id`。从未提交填 `never_submitted`，实际失败或完成分别填 `failed`、`completed`，运行中或未知不得提交。总控交本剧实际工作目录、已回读的剧梦项目／集／卡、段号和本批回执给剧梦执行者。执行者在预算预留和点击生成前执行，只有退出码 0 且返回 ready 才能提交对应卡。网页逐卡与获准的单卡 CLI 都使用同一检查。已提交的任务按原记录查队列和结果；保存、高清、下载沿各自原入口。
 
 先按导演选的高风险段生成。即便项目终点是草稿或成片，高风险段也可先用原片送审，不必等它做完高清。一段一条状态。`--pilot-original` 只用于该指定试段，后来从同一条替换为高清。试段的稿、资产、片或审阅证据变化时重新核。
 
 ```powershell
 # 已授权、确为单剧或单段时
-python -B -X utf8 $ctl generation-check --project $proj --segment B --standalone
+python -B -X utf8 $ctl generation-check --project $proj --segment B --platform-readback $同卡任务读回 --standalone
 # 已授权且属于批次时，包括本批每部的高风险试段
-python -B -X utf8 $ctl generation-check --project $proj --segment B --batch-preflight $本机分轨回执 --editor-exe $当前剪映Exe
+python -B -X utf8 $ctl generation-check --project $proj --segment B --platform-readback $同卡任务读回 --batch-preflight $本机分轨回执 --editor-exe $当前剪映Exe
 # 实际原片回来后先审原片，后续交剪时按上节换高清
 $trial = python -B -X utf8 $ctl submit --project $proj --item 'sample:B' --file $试段原片 --pilot-original --author $负责人 | ConvertFrom-Json
 python -B -X utf8 $ctl review --project $proj --item 'sample:B' --stamp $trial.stamp --role continuity --reviewer $独立审阅人 --decision pass --note $本段实际看听 --evidence $本段独立审阅 --seen-heard

@@ -1,4 +1,5 @@
 from pathlib import Path
+from test_pilot import repair_fixture_args
 import shutil
 import tempfile
 import unittest
@@ -25,7 +26,7 @@ class SourceAttachmentsTest(unittest.TestCase):
 
     def call(self, operation, *args):
         return pilot.run(self.parser.parse_args(
-            [operation, "--project", str(self.project), *map(str, args)]))
+            [operation, "--project", str(self.project), *repair_fixture_args(self.project, operation, args, self.book)]))
 
     def init(self, entry="script"):
         data = self.call("init", "--workspace-root", self.book, "--entry", entry,

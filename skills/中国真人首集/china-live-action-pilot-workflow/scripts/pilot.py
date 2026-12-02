@@ -421,7 +421,7 @@ def timing_report(state, rows):
             "export_actual_seconds": measured("final")}
 
 
-def update_timing(state, args):
+def timing_change(state, args):
     requested = requested_duration(args)
     require(requested or args.plan, "请给 --range-seconds、--max-seconds、--target-seconds 或 --plan。")
     old = state.get("timing", {})
@@ -439,9 +439,23 @@ def update_timing(state, args):
             check_segment_duration(name, value)
         plan[name] = seconds(value)
     require(math.isfinite(sum(plan.values())), "分段估时合计无效。")
-    new = {**limits, "segment_plan_seconds": plan}
+    return {**limits, "segment_plan_seconds": plan}
+
+
+def update_timing(state, args):
+    old = state.get("timing", {})
+    new = timing_change(state, args)
     if old != new:
-        state["history"].append({"changed": now(), "old_timing": old or None})
+        history = {"changed": now(), "old_timing": old or None}
+        prior_plan = old.get("segment_plan_seconds", {})
+        replacing = any(new["segment_plan_seconds"].get(name) != value for name, value in prior_plan.items())
+        changed_limits = old and any(new.get(key) != old.get(key) for key in
+                                     ("target_seconds", "target_range_seconds", "target_max_seconds"))
+        if replacing or (changed_limits and set(state["items"]) - {"source"}):
+            from repair_approval import record_repair
+            target = json.dumps(new, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+            history["repair_approval"] = record_repair(state, args, item="project", action="timing", target=target)
+        state["history"].append(history)
         state["timing"] = new
 
 
@@ -613,13 +627,15 @@ def prompt_job(state, segment=None):
             "writing_template": writing_template(skill),
             "adopted_script": materials[script_key]["files"][0], "materials": materials,
             "task": "打开返回的现行真人提示词技能及其引用的通用正片规范，按同版台本写分镜。"
-                    "沿用已有导演和资产。从同版台本按段标必须听清的原句、声主、必须看清的动作和影响的后一拍。先按观众能看到和听到的证据排人物知情、决定、后果。必要默戏用本项目采用依据。每句先按每秒5.5个发音单位估时，再按表演拆镜；"
+                    "沿用已有导演和资产。从同版台本按段标必须听清的原句、声主、必须看清的动作和影响的后一拍。先按观众能看到和听到的证据排人物知情、决定、后果。必要默戏用本项目采用依据。按已审台本锁定说话语言和逐字原句，已有音色沿用。每秒5.5个发音单位只估净台词，试读留气口、重音、反应和句尾。"
                     "普通镜默认2秒，纯反应默认0.8秒。需多留一拍时，在镜头栏写留镜至“画面栏的动作实引”，"
                     "连续摄影按实拍一镜核总时长，在收镜处标明落点。同一句跨镜原声继续。"
                     "完整首集优先试3段，4段也可，能用更少就按戏收。要另开卡须有具体缘由。"
                     "达到5段就逐界查能否合并。"
                     f"每个生成段最多{SEGMENT_MAX_SECONDS}秒，合并后也须在上限内。"
-                    "单段核无承接直切。整集统计三种常用转场，按已有声画选择接法。"
+                    "真人首集按整集相邻真实切点逐点写，含跨卡。同场用真实动作、视线、对白或声画承接直切；"
+                    "地点明确改变或有明确跳时才考虑特殊转场，优先实体遮挡、相似物匹配、轮廓遮罩，能直接交代就直切。"
+                    "用真人专项覆盖通用转场配额和占比字段。返修先告知用户并获明确批准，再改批准范围。"
                     "所有卡用默认智能时长，段内秒表只给排戏。交回同版参考台本和可复制十栏，按项目岗位送审。"}
 
 
@@ -633,8 +649,9 @@ def summary(state):
     workspace = state["workspace"]["root"]
     external_sources = [r["path"] for r in state["items"]["source"]["files"]
                         if not portable_path(r["path"]).is_relative_to(portable_path(workspace))]
+    from repair_approval import project_stamp
     return {"project_id": state["project_id"], "title": state["title"], "entry": state["entry"],
-            "workspace_root": workspace, "external_sources": external_sources,
+            "repair_project_stamp": project_stamp(state), "workspace_root": workspace, "external_sources": external_sources,
             **({"goal_complete_scope": "粗排草稿验收；精剪分轨按原生编辑证据另核"} if state["goal"] == "draft" else {}),
             "route": state["route"], "route_reason": state.get("route_reason"),
             "source_url": state["url"], "segments": state["segments"],
@@ -872,7 +889,7 @@ def start(args):
 
 
 def audited_sound(state, key, candidate, evidence):
-    from prompt_guard import FENCE, FOOTER, IMAGE_CODE, analyze_segment, audit_episode, blocks, single, silence_scope
+    from prompt_guard import IMAGE_CODE, analyze_segment, audit_episode, blocks, single, silence_scope
     segments = state["segments"]
     script = state["items"].get("script" if state["entry"] == "novel" else "direction", {}).get("screenplay")
     if state["entry"] == "script" and key != "final":
@@ -883,7 +900,7 @@ def audited_sound(state, key, candidate, evidence):
         scope = silence_scope(read_evidence(evidence["silence"]), state["project_id"]) if "silence" in evidence else {}
         name = key.partition(":")[2]
         require(not scope or name in scope, "默戏记录未覆盖本次提交段。")
-        from live_action_text import check_camera_timing
+        from live_action_text import check_camera_timing, segment_wordless
         from prompt_review import next_camera
         report = analyze_segment(part, shot_dialogue=True, silence=scope, batch_timing=True)
         require(report["segment"] == name, "分镜正文段号与当前提交的段号不同。")
@@ -900,7 +917,7 @@ def audited_sound(state, key, candidate, evidence):
         require(estimate is None or math.isclose(estimate, report["duration_seconds"], abs_tol=0.000001),
                 "分镜正文时长与本段登记的估时不同。")
         return {"status": "pending_episode", "segment": name, "duration_seconds": report["duration_seconds"],
-                "review_risks": report["review_risks"],
+                "review_risks": report["review_risks"], "dialogue_pacing": segment_wordless(report),
                 **({"silence_scope": scope[name]} if name in scope else {})}
     parts = []
     sources = []
@@ -922,29 +939,31 @@ def audited_sound(state, key, candidate, evidence):
         require(ledger.get("basis") == "measured" and ledger.get("export_sha256") == video["sha256"],
                 "实测账本须标 measured 并绑定本次导出文件的 export_sha256。")
         require(isinstance(ledger.get("intervals"), list), "实测账本须列 intervals，实听零心声可填 []。")
-        plan_ref = state["items"].get("text", {}).get("audit_inputs", {}).get("ledger")
+        text_item = state["items"].get("text", {})
+        if text_item.get("sound_audit", {}).get("dialogue_pacing"):
+            require("dialogue_intervals" in ledger, "新流程成片须按实听登记 dialogue_intervals。")
+        plan_ref = text_item.get("audit_inputs", {}).get("ledger")
         return audit_episode(parts, segments=segments if parts else None, ledger=ledger,
                              measured_duration_seconds=video["video"]["duration_us"] / 1_000_000,
                              planned_ledger=read_evidence(plan_ref) if plan_ref else None)
     master = Path(candidate["files"][0]["path"])
-    require(master.suffix.lower() in (".txt", ".md"), "整集审阅稿请给 UTF-8 TXT 或 Markdown。")
-    content = master.read_text(encoding="utf-8-sig")
-    copy_present = (FOOTER in content or any(FENCE.match(line) for line in content.splitlines())
-                    or re.search(r"^\s*(?:分镜\s*\d+\s+\d|第\s*0*1\s*集[^\n]*段[^\n]*秒)", content, re.M))
-    if copy_present:
-        copies = [copy.rstrip("\n") for copy in blocks(master)]
-        require(copies == [part.rstrip("\n") for part in parts], "整稿复制块与实际核准分段正文或顺序不同。")
+    copies = [copy.rstrip("\n") for copy in blocks(master)]
+    require(copies == [part.rstrip("\n") for part in parts],
+            "整稿须提交实际最终交件。每个复制块和顺序须与已核准分段正文一致。")
     ledger = read_evidence(evidence["ledger"]) if "ledger" in evidence else None
     require(ledger is None or ledger.get("basis") == "plan", "文字审核只使用 plan 计划账本。")
-    from prompt_guard import verify_post_notes
+    from prompt_guard import final_copy_record, verify_post_notes
     for path in note_paths:
         verify_post_notes(path, ledger)
-    report = audit_episode(parts, segments=segments, ledger=ledger, shot_dialogue=True, silence=silence,
-                           signed_review=True)
+    report = final_copy_record(master, ledger=ledger, silence=silence, segments=segments,
+                               signed_review=True)
+    require(report["copy_identity"]["sha256"] == candidate["files"][0]["sha256"]
+            and report["copy_identity"]["template_fingerprint"] == candidate["prompt_skill"]["fingerprint"],
+            "最终交件或实际提示词模板在登记时改变，请回读后重审。")
     from screenplay import compare_to_shots
     compare_to_shots(script, parts, ledger)
     report["segment_sources"] = sources
-    report["review_file_kind"] = "matching_copy" if copy_present else "notes_for_registered_segments"
+    report["review_file_kind"] = "matching_copy"
     return report
 
 
@@ -1057,6 +1076,13 @@ def submit(state, args):
             if not (args.replace and (rechecking_script or rechecking_prompt)):
                 return old["stamp"]
         require(args.replace == old["stamp"], "替换旧结果须用 --replace 传当前 stamp。")
+        unchanged = old["files"] == files and old.get("audit_inputs", {}) == evidence and old.get("receipt") == receipt
+        first_hd = old.get("pilot_original") and candidate.get("platform_hd") and not old.get("platform_hd")
+        if getattr(args, "repair_approval", None) or not (unchanged or first_hd):
+            from repair_approval import record_repair
+            candidate["repair_approval"] = record_repair(state, args, item=key, action="replace", target=key)
+        elif unchanged and old.get("repair_approval"):
+            candidate["repair_approval"] = old["repair_approval"]
         state["history"].append({"item": key, "superseded": now(), "record": old})
     else:
         require(args.replace is None, "不存在指定的待替换结果。")
@@ -1192,8 +1218,79 @@ def generation_check(state, args):
             and segment in state["segments"] and (state["goal"] != "sample" or segment == trial),
             "此段不在本项目当前原片生成范围。")
     rows = inspect(state)
+    platform = json.loads(args.platform_readback.read_text(encoding="utf-8-sig"))
+    require(isinstance(platform, dict), "生成前任务回读须为 JSON 对象。")
+    card = platform.get("card")
+    ids = ("project_id", "series_id", "storyboard_id")
+    evidence_stamp = rows["shots:" + segment].get("stamp")
+    require(platform.get("schema") == "china-pilot/platform-generation/1"
+            and platform.get("pilot_project_id") == state["project_id"]
+            and platform.get("segment") == segment and platform.get("shots_stamp") == evidence_stamp
+            and isinstance(card, dict) and all(type(card.get(name)) is int and card[name] > 0 for name in ids)
+            and isinstance(platform.get("observed_at"), str) and platform["observed_at"].strip(),
+            "生成前读回须绑定实际项目、集、卡、同版分镜和观察时点。")
+    task_state = platform.get("task_state")
+    require(task_state in ("never_submitted", "failed", "completed"),
+            "已有任务正在运行或结果不明，保持只读对账。")
+    card_id = ":".join(str(card[name]) for name in ids)
+    task_id = str(platform.get("task_id") or "")
+    require(task_state == "never_submitted" or task_id, "既有平台任务须记录实际任务号。")
+    action = getattr(args, "repair_action", None)
+    plan = None
+    if action or task_state != "never_submitted" or "sample:" + segment in state["items"]:
+        from repair_approval import record_repair
+        target = getattr(args, "repair_target", None)
+        require(action and target and target in (card_id, task_id),
+                "待用户批准：返回当前用户已批准的同卡或任务号与指定重跑动作。")
+        require(task_state != "never_submitted" or "sample:" + segment not in state["items"],
+                "本地已有原片但本卡未提交，先查源任务及卡片对应，保留原记录。")
+        repair_item = "sample:" + segment if "sample:" + segment in state["items"] else "shots:" + segment
+        approved_repair = record_repair(state, args, item=repair_item, action=action, target=target)
+        from media_triage import approved_plan, paid_quote
+        quote = paid_quote(platform, approved_repair,
+                           None if action == "repair-hd" else state.get("generation_resolution", DEFAULT_SOURCE_RESOLUTION))
+        if action in ("regenerate", "retry"):
+            allowed = ("regenerate", "upstream", "rebuild_wordless") if action == "regenerate" else ("no_media",)
+            plan = approved_plan(args.media_plan, approved_repair, state["project_id"], segment, evidence_stamp, allowed)
+            require(action != "regenerate" or (task_state == "completed" and plan.get("source_task") == task_id),
+                    "重生须核本次已看听定案的原任务。")
+            require(action != "retry" or (task_state == plan.get("task_status") == "failed" and plan.get("source_task") == task_id),
+                    "失败重试须核原失败任务，不能代替已完成原片的重生审批。")
+            if plan["disposition"] == "upstream":
+                require(plan["layer"] == "platform" and plan.get("resolved") is True,
+                        "先核上游文字或平台修正，纯参数重跑须有已核修正。")
+    else:
+        approved_repair = quote = None
     for key in ("assets", "shots:" + segment):
         require(rows[key]["state"] == "approved", f"原片提交前须审过本版 {key}。")
+    from prompt_review import TRANSITION_REVIEW, current_prompt_skill
+    current = current_prompt_skill(SKILL)["fingerprint"]
+    shots = state["items"]["shots:" + segment]
+    if plan and plan["disposition"] == "rebuild_wordless":
+        from media_triage import wordless_rewrite_ready
+        wordless_rewrite_ready(plan, state, rows, segment, current)
+    require(shots.get("transition_review") == TRANSITION_REVIEW
+            and shots.get("prompt_skill", {}).get("fingerprint") == current,
+            "当前纸面审阅仍用旧版。只读保留历史证据，先复核本版切点与受影响范围。")
+    from prompt_guard import audit_episode, single
+    # A historic approval is not a waiver for today's stricter preflight.
+    # Include immediately adjacent approved cards when available; no invented
+    # bridge across missing drafts and no mutation of old approval records.
+    sequence = state["segments"]
+    left = right = sequence.index(segment)
+    while left > 0 and rows["shots:" + sequence[left - 1]]["state"] == "approved":
+        left -= 1
+    while right + 1 < len(sequence) and rows["shots:" + sequence[right + 1]]["state"] == "approved":
+        right += 1
+    names = sequence[left:right + 1]
+    records = [state["items"]["shots:" + name] for name in names]
+    parts = [single(row["files"][0]["path"]) for row in records]
+    scopes = {name: row["sound_audit"]["silence_scope"] for name, row in zip(names, records)
+              if row.get("sound_audit", {}).get("silence_scope")}
+    # Not the whole episode: still check consecutive raw pacing and allow a
+    # partial batch to retain its existing pending-episode semantics.
+    pacing = audit_episode(parts, complete=False, shot_dialogue=True, silence=scopes,
+                           adjacent_wordless=True)["dialogue_pacing"]
     if segment != trial:
         key = "sample:" + trial
         original_trial = inspect({**state, "goal": "sample"})[key]
@@ -1209,7 +1306,9 @@ def generation_check(state, args):
         batch = None
     return {"status": "ready", "project_id": state["project_id"], "segment": segment,
             "pilot_segment": trial, "shots_stamp": rows["shots:" + segment]["stamp"],
-            "batch_preflight": batch}
+            "batch_preflight": batch, "dialogue_pacing": pacing,
+            "platform_card": card_id, "prior_task": task_id or None,
+            **({"repair_approval": approved_repair, "current_quote": quote} if approved_repair else {})}
 
 
 def cli():
@@ -1217,9 +1316,16 @@ def cli():
     subs = parser.add_subparsers(dest="op", required=True)
     commands = {name: subs.add_parser(name) for name in
                 ("init", "bind-root", "status", "prompt-job", "brief", "submit", "review", "choose", "segments", "timing", "quality", "extend",
-                 "generation-check")}
+                 "generation-check", "repair-check")}
     for cmd in commands.values():
         cmd.add_argument("--project", type=Path, required=True, help="本书独立状态所在的工作目录")
+    for op in ("submit", "choose", "segments", "timing", "quality", "extend", "generation-check", "repair-check"):
+        commands[op].add_argument("--repair-approval", type=Path, help="用户明确批准的原消息及对应版本、目标和动作 JSON")
+    repair = commands["repair-check"]
+    for field in ("item", "action", "target"):
+        repair.add_argument("--" + field, required=True)
+    repair.add_argument("--media-plan", type=Path)
+    repair.add_argument("--segment", help="获准剪救的具体段号")
     for op in ("init", "bind-root"):
         commands[op].add_argument("--workspace-root", type=Path, help="随书复制的工作根，默认使用状态目录")
     commands["bind-root"].add_argument("--from", dest="legacy_from", required=True, help="第一版状态的原工作根绝对路径")
@@ -1229,7 +1335,11 @@ def cli():
     mode = generation.add_mutually_exclusive_group(required=True)
     mode.add_argument("--standalone", action="store_true", help="获准的单剧或单段生成，不属于批次")
     mode.add_argument("--batch-preflight", type=Path, help="本批当前剪映原生分轨和重开回执")
+    generation.add_argument("--platform-readback", required=True, type=Path, help="同版同卡实际任务回读凭据")
     generation.add_argument("--editor-exe", type=Path, help="本批当前实际使用的 JianyingPro.exe")
+    generation.add_argument("--repair-action", choices=("regenerate", "retry", "repair-hd"))
+    generation.add_argument("--repair-target", help="本次获准操作的卡号或任务号")
+    generation.add_argument("--media-plan", type=Path, help="获准的重生或失败重试处置回执")
     init = commands["init"]
     init.add_argument("--title", required=True)
     init.add_argument("--entry", choices=["novel", "script", "footage"], required=True)
@@ -1299,6 +1409,15 @@ def run(args):
         return prompt_job(read(root), args.segment)
     if args.op == "generation-check":
         return generation_check(read(root), args)
+    if args.op == "repair-check":
+        from repair_approval import record_repair
+        state = read(root)
+        receipt = record_repair(state, args, item=args.item, action=args.action, target=args.target)
+        if args.action == "edit-media":
+            from media_triage import approved_plan
+            require(args.segment in state["segments"], "剪救须指定获准的实际段号。")
+            approved_plan(args.media_plan, receipt, state["project_id"], args.segment, receipt["stamp"], ("edit",))
+        return {"authorized": True, "repair_approval": receipt}
     if args.op == "brief":
         from review_brief import build_brief
         return build_brief(read(root), args.item, args.role)
@@ -1324,15 +1443,22 @@ def run(args):
                 require(state["entry"] != "footage" and args.why.strip(), "拍法适用于原文／剧本，需实际选择依据。")
                 if state["route"] != args.route or state.get("route_reason") != args.why.strip():
                     source = state["items"]["source"]
-                    state["history"].append({"old_route": state["route"], "changed": now(),
-                                             "source_stamp": source["stamp"]})
+                    history = {"old_route": state["route"], "changed": now(), "source_stamp": source["stamp"]}
+                    if state["route"] or set(state["items"]) - {"source"}:
+                        from repair_approval import record_repair
+                        history["repair_approval"] = record_repair(
+                            state, args, item="source", action="choose", target=args.route)
+                    state["history"].append(history)
                     source["stamp"] = uuid.uuid4().hex
                 state["route"] = args.route
                 state["route_reason"] = args.why.strip()
                 answer = summary(state)
             elif args.op == "segments":
                 if args.merge:
+                    from repair_approval import record_repair
+                    approval = record_repair(state, args, item="project", action="merge", target="+".join(args.merge))
                     merge_segments(state, args.merge, args.pilot_segment)
+                    state["history"][-1]["repair_approval"] = approval
                 else:
                     require(not any(key.startswith(("shots:", "sample:")) or key in ("roughcut", "final")
                                     for key in state["items"]), "已有分段产物，须保留其段号和交接关系。")
@@ -1347,7 +1473,12 @@ def run(args):
                 require(state["entry"] != "footage", "已有实片直接采用源文件。")
                 value = resolution(args.source_resolution)
                 if value != state.get("generation_resolution", DEFAULT_SOURCE_RESOLUTION):
-                    state["history"].append({"changed": now(), "previous_generation_resolution": state.get("generation_resolution")})
+                    history = {"changed": now(), "previous_generation_resolution": state.get("generation_resolution")}
+                    if set(state["items"]) - {"source"}:
+                        from repair_approval import record_repair
+                        history["repair_approval"] = record_repair(
+                            state, args, item="project", action="quality", target=value)
+                    state["history"].append(history)
                     state["generation_resolution"] = value
                 answer = summary(state)
             elif args.op == "timing":
@@ -1356,6 +1487,12 @@ def run(args):
             else:
                 require(GOALS.index(args.goal) >= GOALS.index(state["goal"]),
                         "extend 只用于已获授权的终点扩展。")
+                if args.pilot_segment and args.pilot_segment != state["pilot_segment"] and any(
+                        key.startswith("sample:") for key in state["items"]):
+                    from repair_approval import record_repair
+                    approval = record_repair(state, args, item="project", action="change-trial",
+                                             target=args.pilot_segment)
+                    state["history"].append({"changed": now(), "repair_approval": approval})
                 if args.pilot_segment:
                     require(args.pilot_segment in state["segments"], "试跑段不在项目中。")
                     state["pilot_segment"] = args.pilot_segment
