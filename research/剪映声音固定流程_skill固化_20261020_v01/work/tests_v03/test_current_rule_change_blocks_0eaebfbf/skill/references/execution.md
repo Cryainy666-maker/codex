@@ -1,7 +1,7 @@
 # 固定执行接口
 
-本机技能实体：`D:/ai/chatgpt/短剧/02_技能/02_自建执行技能/jy-sound-workflow`。
-Python：`C:/Users/JT/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe`。
+本机技能实体：`C:/example/workspace/短剧/02_技能/02_自建执行技能/jy-sound-workflow`。
+Python：`C:/Users/your-name/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe`。
 唯一执行脚本：技能目录中的 `scripts/sound_workflow.py`。下文用 `python` 和 `sound_workflow.py` 简写，实际使用绝对路径。
 
 本地编译器及其真实SHA、已兼容规则集合登记在 `compatibility.json`。不要在每个任务里重新拼装编译器。换电脑时应重新核依赖与规则位置、在隔离环境复验并发布兼容版本，不能直接复制旧runtime中的本机路径假称可用。当前编译器的完整字段示例和runtime示例在兼容配置所指的程序目录 `examples/`、`runtime.example.json`；属于必要且已安装的依赖。

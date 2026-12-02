@@ -66,7 +66,7 @@ python scripts/extract_jumeng_prompts.py "input.docx" --list --json --voice-map 
 
 ```powershell
 $env:PYTHONUTF8='1'
-$jumengTempRoot = 'D:\ai\chatgpt\CodexData\temp'
+$jumengTempRoot = 'C:\example\workspace\CodexData\temp'
 $batchDir = Join-Path $jumengTempRoot ("jumeng-" + [guid]::NewGuid().ToString("N"))
 python scripts/extract_jumeng_prompts.py "input.docx" `
   --prepare-dir $batchDir `

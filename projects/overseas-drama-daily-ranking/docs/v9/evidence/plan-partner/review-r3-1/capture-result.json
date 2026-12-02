@@ -1,7 +1,7 @@
 {
   "captured_at": "2026-10-15T00:02:00.238Z",
-  "source": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v9_云端有界存储_20261015\\source-review-r3-1",
-  "dest": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v9_云端有界存储_20261015\\plan-partner\\review-r3-1\\source",
+  "source": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v9_云端有界存储_20261015\\source-review-r3-1",
+  "dest": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v9_云端有界存储_20261015\\plan-partner\\review-r3-1\\source",
   "manifest_sha256": "e6c9a47f5edc1a763a04717b739e202df739e8b16599a652fa3a4ea05a6d793d",
   "verified_files": 209,
   "scope": "verified copy of immutable freeze; no source execution/production DB/network/browser access"

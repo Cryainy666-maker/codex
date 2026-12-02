@@ -2,7 +2,7 @@
 
 唯一输入：work/frozen-candidate-v1.zip，SHA256=08dbcd7d40cca504e9b6ab8198620fd400300aeca538044ea4902491592e4219。未读取相邻历史ZIP，未读取真实旧技能。包解压后共39文件，其中35文件为技能、4文件为安装更新辅助。
 
-测试在 D:/ai/chatgpt/CodexData/temp/hit-drama-package-v12-20261022/partner-tests 隔离执行；安装器实际运行时为Windows自带Windows PowerShell（powershell.exe），显式给定隔离SkillsDir。测试路径含中文和空格。真实本机技能、配置、Don和生产源均未写入。
+测试在 C:/example/workspace/CodexData/temp/hit-drama-package-v12-20261022/partner-tests 隔离执行；安装器实际运行时为Windows自带Windows PowerShell（powershell.exe），显式给定隔离SkillsDir。测试路径含中文和空格。真实本机技能、配置、Don和生产源均未写入。
 
 实际8项通过，逐项证据见package-test-results.json，完整执行脚本为run-package-tests.ps1；隔离目录保留各次真实输出日志。
 

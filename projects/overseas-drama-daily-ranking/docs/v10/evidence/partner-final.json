@@ -4,8 +4,8 @@
   "reviewer": "/root/ranking_partner",
   "input": {
     "at": "2026-10-15T03:13:46.124Z",
-    "freeze": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v10_来源覆盖_20261015\\source-review-r4",
-    "copy": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v10_来源覆盖_20261015\\whole-partner-review\\r4\\isolated-source",
+    "freeze": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v10_来源覆盖_20261015\\source-review-r4",
+    "copy": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v10_来源覆盖_20261015\\whole-partner-review\\r4\\isolated-source",
     "manifest_sha256": "b4893dcadfe39463c721598fafd6455a037452ed3d05caab3fea41864b1d5ad8",
     "verified_files": 222,
     "changed": [

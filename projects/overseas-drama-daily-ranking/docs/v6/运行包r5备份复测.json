@@ -25,7 +25,7 @@
       "name": "successful backup CLI captures WAL and removes tmp main WAL SHM",
       "status": "pass",
       "detail": {
-        "file": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run5\\备份定向资料 空格\\成功备份.sqlite",
+        "file": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run5\\备份定向资料 空格\\成功备份.sqlite",
         "sha256": "51b6056b1b182689fbe73859ddd9eb43e5b783a2c6c0e1c1c938aebc85a678a6",
         "records": 743,
         "committed_WAL_preserved": true,
@@ -48,7 +48,7 @@
       "name": "preserved rollback database backup CLI is consistent and clean",
       "status": "pass",
       "detail": {
-        "file": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run5\\备份定向资料 空格\\回退库备份.sqlite",
+        "file": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run5\\备份定向资料 空格\\回退库备份.sqlite",
         "sha256": "9573271f5e3e3e98a297d84e965222874b4ff40efccecb382209e98e14d11d26",
         "previous_old_marker_preserved": true,
         "no_pending_main_WAL_SHM": true,

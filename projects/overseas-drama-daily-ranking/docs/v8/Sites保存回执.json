@@ -1,27 +1,27 @@
 {
   "at": "2026-10-14T22:34:56.468Z",
   "save_only": true,
-  "id": "appgprj_6acf0f9c68148191ba3b4880ce370176~appgver_f540871f9e0c819193bb37e4bfdf7703",
-  "project_id": "appgprj_6acf0f9c68148191ba3b4880ce370176",
+  "id": "<SITES_VERSION_ID>",
+  "project_id": "<SITES_PROJECT_ID>",
   "version_number": 8,
   "source": {
     "commit_sha": "3d0030e5e45808c5ec1f01c255b011e8226350b6"
   },
   "archive_storage": {
     "archive_format": "tar",
-    "sediment_file_id": "file_0000000096ec8207b67ddfc8dba62282",
+    "sediment_file_id": "<SITES_STORAGE_FILE_ID>",
     "content_hash": "sha256:82eba52c0c0b6146c0231205e245e28fc847dd7245e8207d06555447edb753c7",
     "size_bytes": 7680000,
     "file_count": 81
   },
   "screenshot_url": null,
   "deployment_id": null,
-  "live_url": "https://overseas-drama-daily-ranking.xinmeier451.chatgpt.site",
+  "live_url": "<SITES_LIVE_URL>",
   "access_mode": "custom",
   "audience_unchanged": true,
   "old_automation_enabled": [
     {
-      "id": "Automation_344a0357c5ac8191bd7524c531a03ed1",
+      "id": "<SITES_AUTOMATION_ID>",
       "enabled": false
     }
   ],

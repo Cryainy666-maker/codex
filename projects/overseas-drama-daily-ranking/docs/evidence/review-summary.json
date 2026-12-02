@@ -1,6 +1,6 @@
 {
   "reviewed_on": "2026-10-14",
-  "frozen_input": "D:/ai/chatgpt/开发/海外短剧每日榜单/work/v5_多平台_20261014/review-r3-input",
+  "frozen_input": "C:/example/workspace/开发/海外短剧每日榜单/work/v5_多平台_20261014/review-r3-input",
   "decision": "PASS_SCOPED_DELTA",
   "scope": ["r2 remaining queue ownership and resumption boundary", "withdrawn source snapshots excluded from recent success counts and growth baselines"],
   "remaining_p1_p2_in_reviewed_delta": [],

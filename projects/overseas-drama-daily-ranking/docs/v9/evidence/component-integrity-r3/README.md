@@ -103,9 +103,9 @@ chunk key rename 分别检查 OLD/NEW 的当前 live owner，并按平台去重�
 ## 作者自测
 
 ```powershell
-& 'C:/Users/JT/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe' ./verify-projection-integrity.mjs
-& 'C:/Users/JT/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe' ./verify-strict-projection.mjs
-& 'C:/Users/JT/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe' ./verify-r3-shape.mjs
+& 'C:/Users/your-name/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe' ./verify-projection-integrity.mjs
+& 'C:/Users/your-name/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe' ./verify-strict-projection.mjs
+& 'C:/Users/your-name/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe' ./verify-r3-shape.mjs
 ```
 
 主脚本使用内存库和本目录临时文件库、真实 codec 合成块与兼容 prepare/batch binding，写入 `self-test-results.json`。原27项加全 SQL pattern 断言共 **28/28**：无 header 正式修改、同/跨平台 rename、实际/忽略/替换插入、递归 ON/OFF、旧 owner 丢失、缓存不自增、坏 JSON、整数溢出、修复事务回滚、只读检查、落盘重开及3000条冷启动记录。15份生成 SQL 的1481处 pattern 均为字面量，最大24B；不允许动态/拼接 pattern。

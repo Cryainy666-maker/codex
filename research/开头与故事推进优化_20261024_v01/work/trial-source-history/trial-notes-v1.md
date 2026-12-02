@@ -7,8 +7,8 @@
 采用维护源 hit-drama-novel-adapter v1.1.26，已读SKILL及最高约束、分析方法、独立小剧场、主线宣传钩子、旁白页。安装版未使用。开工trial gate由主审提供已通过。
 已顺读只读对照49拍：EP01两场21拍、EP06末4拍、EP07全12拍、EP17全12拍。中西逐拍判断；只修3拍，不硬凑删改。
 必要核源为本项目script-v2的EP01/17/25及cast-v2；源SHA如下。英文基准DOCX本轮未重读，未作逐句回溯断言。复用主审提供的此前实际原片覆盖；本轮没有重看原视频，也没有新增观看或试听证据。完整稿自身status已标注原片连续视听待核，本轮不升级。
-只读对照目录：D:/ai/chatgpt/短剧/02_技能/06_技能研发记录/正片创作与独立小剧场融合_20261024_v01/work/beast-trial/work
-25集核源目录：D:/ai/chatgpt/短剧/10_短剧项目/兽王/00_相关制作记录/兽王_新技能改编_20261024_v01/work
+只读对照目录：C:/example/workspace/短剧/02_技能/06_技能研发记录/正片创作与独立小剧场融合_20261024_v01/work/beast-trial/work
+25集核源目录：C:/example/workspace/短剧/10_短剧项目/兽王/00_相关制作记录/兽王_新技能改编_20261024_v01/work
 - main-script.json（work）：a2382da5198fa71cb0a93719010bf5f6846f1d3ee671953c56b54694654d49f8
 - main-cast.json（work）：48223f6429a32c50aea3555437e2e3f8881a345500b56327c1fa1ca2444f8b93
 - skit-script.json（work）：192bed8967073f5f684893c467fee2a4ecd716874f64398dce4e9e750eeb662f

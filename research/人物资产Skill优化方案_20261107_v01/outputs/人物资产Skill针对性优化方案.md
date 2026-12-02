@@ -93,11 +93,11 @@
 
 | 文件 | 建议修改范围 |
 |---|---|
-| [原版人物共同设计](C:/Users/JT/.codex/skills/drama-asset-workflow/references/character-scene-design.md) | 人物部分补发型方法与贯通示例 |
-| [方案分支人物共同设计](C:/Users/JT/.codex/skills/drama-asset-workflow-cast-plan/references/character-scene-design.md) | 补同源方法，保留参考创作与暂不生图约定 |
-| [原版接收说明](C:/Users/JT/.codex/skills/drama-asset-workflow/references/script-intake.md) | 需求字段表后补人物状态承接例子 |
-| [方案分支接收说明](C:/Users/JT/.codex/skills/drama-asset-workflow-cast-plan/references/script-intake.md) | 同位置补例子，沿用现有字段与分支例外 |
-| [方案分支两栏模板](C:/Users/JT/.codex/skills/drama-asset-workflow-cast-plan/templates/cast-positioning.html) | 在现有两栏内同步设计理由示例，不增加栏目 |
+| [原版人物共同设计](C:/Users/your-name/.codex/skills/drama-asset-workflow/references/character-scene-design.md) | 人物部分补发型方法与贯通示例 |
+| [方案分支人物共同设计](C:/Users/your-name/.codex/skills/drama-asset-workflow-cast-plan/references/character-scene-design.md) | 补同源方法，保留参考创作与暂不生图约定 |
+| [原版接收说明](C:/Users/your-name/.codex/skills/drama-asset-workflow/references/script-intake.md) | 需求字段表后补人物状态承接例子 |
+| [方案分支接收说明](C:/Users/your-name/.codex/skills/drama-asset-workflow-cast-plan/references/script-intake.md) | 同位置补例子，沿用现有字段与分支例外 |
+| [方案分支两栏模板](C:/Users/your-name/.codex/skills/drama-asset-workflow-cast-plan/templates/cast-positioning.html) | 在现有两栏内同步设计理由示例，不增加栏目 |
 
 ## 如何验证没有改乱
 
@@ -120,10 +120,10 @@
 
 本轮逐文件摘要核对：原版75个文件、方案分支78个文件，各自维护源与安装副本一致；此结果只证明副本内容一致。
 
-- [原版人物共同设计](C:/Users/JT/.codex/skills/drama-asset-workflow/references/character-scene-design.md)
-- [方案分支人物共同设计](C:/Users/JT/.codex/skills/drama-asset-workflow-cast-plan/references/character-scene-design.md)
-- [方案分支人物设计事实与记录](C:/Users/JT/.codex/skills/drama-asset-workflow-cast-plan/references/project-records.md)
-- [状态及来源接收说明](C:/Users/JT/.codex/skills/drama-asset-workflow-cast-plan/references/script-intake.md)
-- [现有两栏方案模板](C:/Users/JT/.codex/skills/drama-asset-workflow-cast-plan/templates/cast-positioning.html)
+- [原版人物共同设计](C:/Users/your-name/.codex/skills/drama-asset-workflow/references/character-scene-design.md)
+- [方案分支人物共同设计](C:/Users/your-name/.codex/skills/drama-asset-workflow-cast-plan/references/character-scene-design.md)
+- [方案分支人物设计事实与记录](C:/Users/your-name/.codex/skills/drama-asset-workflow-cast-plan/references/project-records.md)
+- [状态及来源接收说明](C:/Users/your-name/.codex/skills/drama-asset-workflow-cast-plan/references/script-intake.md)
+- [现有两栏方案模板](C:/Users/your-name/.codex/skills/drama-asset-workflow-cast-plan/templates/cast-positioning.html)
 
 本方案中的发型细度判断，限于本轮读取和检索的这两套技能入口、直接相关references/templates；未据此断言其他技能或外部资料没有相关方法。

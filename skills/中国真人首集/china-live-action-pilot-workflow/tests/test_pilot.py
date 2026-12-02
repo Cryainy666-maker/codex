@@ -683,7 +683,12 @@ class PilotTest(unittest.TestCase):
         self.assertEqual(changed["source_url"], url)
         self.assertIn("第一章", changed["route_reason"])
         self.assertEqual(changed["items"]["source"]["file"], str(self.source))
-        self.assertEqual(changed["expected_tester"], "储奕阳")
+        with patch.dict(os.environ, {"CHINA_LIVE_ACTION_TESTER": "示例测试人"}):
+            configured = self.call("status")
+        self.assertEqual(configured["expected_tester"], "示例测试人")
+        with patch.dict(os.environ, {"CHINA_LIVE_ACTION_TESTER": ""}):
+            unconfigured = self.call("status")
+        self.assertIsNone(unconfigured["expected_tester"])
 
     def test_script_requires_per_scene_performance_and_thought_decision(self):
         self.init("novel", "text", self.source, "--route", "episode", "--why", "演出交钥匙")

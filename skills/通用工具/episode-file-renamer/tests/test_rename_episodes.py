@@ -11,7 +11,7 @@ SCRIPT = Path(__file__).parents[1] / 'scripts/rename_episodes.py'
 spec = importlib.util.spec_from_file_location('renamer', SCRIPT)
 renamer = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(renamer)
-SCRATCH = Path('D:/ai/chatgpt/CodexData/temp/episode-file-renamer-tests')
+SCRATCH = Path(tempfile.gettempdir())
 
 
 class RenameTests(unittest.TestCase):

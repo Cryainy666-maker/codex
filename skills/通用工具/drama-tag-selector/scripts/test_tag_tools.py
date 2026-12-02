@@ -9,7 +9,7 @@ from tag_tools import extract, read_json, review_digest, sha, validate
 
 class TagChecks(unittest.TestCase):
     def setUp(self):
-        temp_root=Path(r'D:/ai/chatgpt/CodexData/temp'); temp_root.mkdir(parents=True,exist_ok=True)
+        temp_root=Path(r'C:/example/workspace/CodexData/temp'); temp_root.mkdir(parents=True,exist_ok=True)
         self.temp=TemporaryDirectory(dir=temp_root,prefix='drama-tags-test-')
         self.addCleanup(self.temp.cleanup)
         self.p=Path(self.temp.name)/'script.docx'

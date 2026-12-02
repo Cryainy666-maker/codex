@@ -10,8 +10,8 @@
 
 检查结果：两套候选各45项相关回归、清单及技能格式检查通过；实际从ZIP新装和从1.1.8升级的9项相关命令全部通过，包含安装后的45/45项回归和3项统一接收测试。ZIP全部752文件与包源逐项一致；正式语料215文件零阻断、零警告、零提示。主代理与讨论搭档独立复核后判断一致，未决问题为0；12个旧发行/候选/验证/备份目录已实际归档并保留摘要映射。
 
-[原版正式入口](C:\Users\JT\.codex\skills\drama-asset-workflow\SKILL.md) · [人物方案正式入口](C:\Users\JT\.codex\skills\drama-asset-workflow-cast-plan\SKILL.md) · [新版分享ZIP](D:\ai\chatgpt\outputs\小说直出视频工作流_v1.1.9\小说直出视频工作流_v1.1.9.zip)
+[原版正式入口](C:\Users\your-name\.codex\skills\drama-asset-workflow\SKILL.md) · [人物方案正式入口](C:\Users\your-name\.codex\skills\drama-asset-workflow-cast-plan\SKILL.md) · [新版分享ZIP](C:\example\workspace\outputs\小说直出视频工作流_v1.1.9\小说直出视频工作流_v1.1.9.zip)
 
-[正式终态证据](D:\ai\chatgpt\短剧\02_技能\06_技能研发记录\人物资产Skill优化方案_20261107_v01\work\生成后自主修改_20261109\最终状态.json) · [独立终核](D:\ai\chatgpt\短剧\02_技能\06_技能研发记录\人物资产Skill优化方案_20261107_v01\work\生成后自主修改_20261109\搭档正式终核.json)
+[正式终态证据](C:\example\workspace\短剧\02_技能\06_技能研发记录\人物资产Skill优化方案_20261107_v01\work\生成后自主修改_20261109\最终状态.json) · [独立终核](C:\example\workspace\短剧\02_技能\06_技能研发记录\人物资产Skill优化方案_20261107_v01\work\生成后自主修改_20261109\搭档正式终核.json)
 
 本轮未实际生图或修图，图片效果随后续生产验证；文件同步不表示其他电脑或运行中的会话已即时重载。

@@ -119,9 +119,9 @@
   "files": {
     "test_script": "verify-evidence-fields.mjs",
     "receipt": "evidence-fields-results.json",
-    "sqlite_directory": "D:/ai/chatgpt/开发/海外短剧每日榜单/work/v11_真实AI来源_20261015/partner-source/code-review-r3/sqlite-d1fd6c44-f493-4f3d-bc03-ac2f1e2c17a5",
+    "sqlite_directory": "C:/example/workspace/开发/海外短剧每日榜单/work/v11_真实AI来源_20261015/partner-source/code-review-r3/sqlite-d1fd6c44-f493-4f3d-bc03-ac2f1e2c17a5",
     "fixture": {
-      "file": "D:/ai/chatgpt/开发/海外短剧每日榜单/work/v11_真实AI来源_20261015/partner-source/code-review-r1/fixture-for-store-r1.frozen.json",
+      "file": "C:/example/workspace/开发/海外短剧每日榜单/work/v11_真实AI来源_20261015/partner-source/code-review-r1/fixture-for-store-r1.frozen.json",
       "sha256": "38c8e8dab0eec369b3e17e71f16a78c032e276801444ceed297d5429763ec159",
       "bytes": 454502
     }

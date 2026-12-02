@@ -6,6 +6,6 @@
     "app/OwnedDashboard.tsx",
     "app/lib/owned-store.mjs"
   ],
-  "manifest_sha256": "8c489718be5de98e95a967b0cd3dc60d1f8fdf8502aae0666e4752eb4ea97048",
+  "manifest_sha256": "1b5a1b29e541b8e929bccf528fb4d93947f031f820abdee830ff31960cf6478b",
   "verified_at": "2026-10-14T22:28:08.2701087Z"
 }

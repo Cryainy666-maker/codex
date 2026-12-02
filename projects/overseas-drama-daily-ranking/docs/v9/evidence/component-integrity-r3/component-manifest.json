@@ -33,7 +33,7 @@
     {
       "path": "README.md",
       "bytes": 9366,
-      "sha256": "979e7f5a641d9705ca45ecba3e1158e56d99589255b2c59ae0706b070bf1ef48"
+      "sha256": "a1edec682e04c1848aff5544a14d53924d5a46ba3455ee29310a1db5ff558e67"
     },
     {
       "path": "projection-integrity.mjs",
@@ -48,7 +48,7 @@
     {
       "path": "r2-to-r3.diff",
       "bytes": 5715,
-      "sha256": "d545f374a40ec3415c0a03eced608c1423bbc21195d62b2c99a2bc7860cf8596"
+      "sha256": "088f376683580e2e80fc0c79314262f282a22057c754cd6bccf5ec4e019c4c2a"
     },
     {
       "path": "self-test-results.json",

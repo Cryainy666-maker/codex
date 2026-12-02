@@ -6,8 +6,8 @@
 
 本页“候选”均指prepare生成的编译候选；曲库研究形成的BGM候选包不是编译候选、prepared或candidate_review.json，不能直接作为提交依据。以下草稿身份、规则读取、选择方式与依赖要求均属于本接口的实际制作阶段。
 
-本机技能实体：`D:/ai/chatgpt/短剧/02_技能/02_自建执行技能/jy-sound-workflow`。
-Python：`C:/Users/JT/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe`。
+本机技能实体：`C:/example/workspace/短剧/02_技能/02_自建执行技能/jy-sound-workflow`。
+Python：`C:/Users/your-name/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe`。
 唯一执行脚本：技能目录中的 `scripts/sound_workflow.py`。下文用 `python` 和 `sound_workflow.py` 简写，实际使用已核绝对路径；相对测试入口以本技能目录为工作目录。`<任务目录>`等均是调用者须替换的占位，不是已存在的文件。
 
 本地编译器及其真实SHA、已兼容规则集合登记在 `compatibility.json`。不要在每个任务里重新拼装编译器。换电脑时应重新核依赖与规则位置、在隔离环境复验并发布兼容版本，不能直接复制旧runtime中的本机路径假称可用。当前编译器的完整字段示例和runtime示例在兼容配置所指的程序目录 `examples/`、`runtime.example.json`；属于必要且已安装的依赖。

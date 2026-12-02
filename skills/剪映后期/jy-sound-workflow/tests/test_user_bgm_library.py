@@ -19,9 +19,7 @@ workflow=importlib.util.module_from_spec(spec);spec.loader.exec_module(workflow)
 
 class UserBgmLibraryTests(unittest.TestCase):
     def setUp(self):
-        work=Path('D:/ai/chatgpt/CodexData/temp') if Path('D:/ai/chatgpt/CodexData').is_dir() else None
-        if work:work.mkdir(exist_ok=True)
-        self.temp=tempfile.TemporaryDirectory(prefix='user-bgm-test-',dir=work)
+        self.temp=tempfile.TemporaryDirectory(prefix='user-bgm-test-')
         self.addCleanup(self.temp.cleanup)
         self.home=Path(self.temp.name);self.root=self.home/'audio';self.root.mkdir()
         a=self.root/'01 分类/01 紧张/1 - One.wav';a.parent.mkdir(parents=True)

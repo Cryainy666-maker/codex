@@ -46,7 +46,7 @@ python -B -X utf8 $ctl init --project $剧本工作目录 --title $书名 --entr
 python -B -X utf8 $ctl init --project $剪辑工作目录 --title $书名 --entry footage --goal final --source $场一视频 --source $场二视频
 ```
 
-本地小说可直接传原文文件。只有线上阅读时，把书名、已读章节、原句和测试状态写进阅读记录，保留网址。截图只证明看见其显示的内容。飞书「测试人」应为储奕阳，「开头测试日期」为实际开测日。确认开测并获准登记后，回读同一行两项；`status.expected_tester` 只是预期人员。CLI 不连接飞书。
+本地小说可直接传原文文件。只有线上阅读时，把书名、已读章节、原句和测试状态写进阅读记录，保留网址。截图只证明看见其显示的内容。飞书「测试人」填写当前项目获准的人员，可把名字设为进程环境变量 `CHINA_LIVE_ACTION_TESTER`，「开头测试日期」为实际开测日。确认开测并获准登记后，回读同一行两项；`status.expected_tester` 只显示配置的预期人员，未配置时为 `null`。CLI 不连接飞书。
 
 `episode` 表示拍剧情第一集，`synopsis` 表示拍真人演绎简介。已确定拍法可在 `init` 同时传 `--route` 和 `--why`。否则在写小说改编稿前用 `choose` 记录决定。改拍法时保留书源并撤回受旧决定影响的审核。
 

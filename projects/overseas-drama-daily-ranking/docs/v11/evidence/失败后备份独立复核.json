@@ -2,7 +2,7 @@
   "review": "Independent v11 final-r2 range publication and strict backup increment",
   "decision_method": "Each substantive conclusion is recorded separately. Test totals are evidence coverage, never a 9-of-10 approval rule.",
   "input": {
-    "source_freeze": "D:/ai/chatgpt/开发/海外短剧每日榜单/work/v11_真实AI来源_20261015/source-final-r2",
+    "source_freeze": "C:/example/workspace/开发/海外短剧每日榜单/work/v11_真实AI来源_20261015/source-final-r2",
     "source_manifest_sha256": "ed1365aea9b428df69d6f406bbf4d8b2e8247677d49b4875c2f0c4101763ef09",
     "source_manifest_files": 227,
     "dependency_files_read_and_copied_exactly": 38,
@@ -10,9 +10,9 @@
     "data_backup_sha256": "c23f21a949c86bf45815f2965e5cbc334abbe99fb966bdc0093ed235cb1dc0ee",
     "backup_module_identical_to_final_r1": true,
     "diff_read": "Only owned-store capture gains three explanatory comment lines, rangeKey, and rangeKey in finalKeys. The same existing guarded publication path is retained.",
-    "driver": "D:/ai/chatgpt/开发/海外短剧每日榜单/work/v11_真实AI来源_20261015/integration-review/verify-range-final-r2.mjs",
+    "driver": "C:/example/workspace/开发/海外短剧每日榜单/work/v11_真实AI来源_20261015/integration-review/verify-range-final-r2.mjs",
     "driver_sha256": "ba7d4f1a7bbb4bbf57eef48cb9796618d6f68f74618640fbbcb5a9dd67c493d8",
-    "result_file": "D:/ai/chatgpt/开发/海外短剧每日榜单/work/v11_真实AI来源_20261015/integration-review/range-final-r2/independent-range-results.json",
+    "result_file": "C:/example/workspace/开发/海外短剧每日榜单/work/v11_真实AI来源_20261015/integration-review/range-final-r2/independent-range-results.json",
     "result_sha256": "c9985b57eb6276747a8f524ed5a70f2645b390856982b5423840e70a6cf54ff7"
   },
   "items": [

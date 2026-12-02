@@ -6,7 +6,7 @@
 
 首次包装试验退出/注入标记断言未成立，原报告与日志保留为失败，不回填或算通过。修复针对试验包装器，未改最终安装器。当前可以单独援引主写v4b的回滚证据；这不改变搭档自己的8项只覆盖移动旧目录前锁失败的实际范围，也不宣称所有故障或任何真实机器状态均能回滚。
 
-搭档还对当前真实安装C:/Users/JT/.codex/skills/hit-drama-novel-adapter作只读35文件哈希复核，与v4候选清单无差异，证据candidate-v4-real-installed-readonly-check.json。未读取旧备份内容，未直接打开Don文件。主写报告旧安装全目录外部精确备份、其他安装入口保持及Don六文件受保护哈希不变；这些由主写执行和记录，不混成搭档重新查看正式稿。
+搭档还对当前真实安装C:/Users/your-name/.codex/skills/hit-drama-novel-adapter作只读35文件哈希复核，与v4候选清单无差异，证据candidate-v4-real-installed-readonly-check.json。未读取旧备份内容，未直接打开Don文件。主写报告旧安装全目录外部精确备份、其他安装入口保持及Don六文件受保护哈希不变；这些由主写执行和记录，不混成搭档重新查看正式稿。
 
 candidate-v4-final-fingerprint.json显示源末次仍35文件无变化，ZIP仍149603字节及6740c5589133aefccffed394578f972fe3b03fbba5f92585a931a69d8214e92d。E/F/G/H初始样稿SHA保持b4fbcabc71d54ef499a83d131cf04b441f6a67b70939a4312b568a69d00c1ecf。
 

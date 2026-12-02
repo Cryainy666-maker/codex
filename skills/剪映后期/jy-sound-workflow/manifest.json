@@ -921,7 +921,7 @@
     "tests/test_storage_lock.py": "6dc07d821647c13f4f7a501e070c392504cac0fc6d58b01dfbde0b911947e615",
     "tests/test_trial_guard.py": "1765669ac483ed1551c1277e9b089d5f47aea8a0676e3d8d8a53ce098ef8b5a3",
     "tests/test_unified_entry.py": "ba1627816b54b1a53bb5ccdb6b32258300509a5049ac4a30f4188c2c3ade03ac",
-    "tests/test_user_bgm_library.py": "c804b82f08be082011bfc92fb335c320a089dcf9d63a621fede17c771c56f6bf",
+    "tests/test_user_bgm_library.py": "79675ec3108056fb720bf798928c01f3e29b7ecf1d36dccccf7dcc350c0f8216",
     "tests/test_version_adaptation.py": "ae918ad3de3e5404207e0a77126a202d1cb5a4fd76db752a764044d3128a70a0",
     "tools/codec_116_manifest.json": "47242973d7eba69f4395815aa31e9760a6c4a6223c01097fdb0d96ffd305e0fb",
     "tools/draft_copy_check.py": "b4af634ef0bdb7c706c753e327b4daa439b8d645bd482740eec7b9e728e7b752",

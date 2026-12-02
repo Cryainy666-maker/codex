@@ -8,7 +8,7 @@
 
 本人只读检查确认：
 
-- C:/Users/JT/.codex/skills/jy-sound-workflow实际为Junction，目标恰为D:/ai/chatgpt/短剧/02_技能/02_自建执行技能/jy-sound-workflow；从C入口实际重读SKILL.md。
+- C:/Users/your-name/.codex/skills/jy-sound-workflow实际为Junction，目标恰为C:/example/workspace/短剧/02_技能/02_自建执行技能/jy-sound-workflow；从C入口实际重读SKILL.md。
 - C/D两个入口manifest同为上述已审发布指纹；全部8个包内有效载荷文件逐个hash吻合manifest及精确candidate_skill候选。
 - 已从C入口亲自运行doctor及实际runtime依赖检查：exit0，FIXED_ENTRY_READY_NOT_MEDIA_REVIEWED，skill1.0.0、compiler1.2.0；R09/R05/R21/R44当前active来源与兼容指纹均吻合。
 - 当前R09、R44、catalog实际字节分别等于对应rule_candidates和rule_update_plan候选指纹；JY_SOUND_WORKFLOW只有一个active条目并进入sound两条路由。

@@ -3,7 +3,7 @@
   "date": "2026-10-15",
   "phase": "v7冻结实现工程复核收口；完整成品与发布验收另列",
   "frozen_input": {
-    "path": "D:/ai/chatgpt/开发/海外短剧每日榜单/work/v7_成品核心_20261015/review-freeze",
+    "path": "C:/example/workspace/开发/海外短剧每日榜单/work/v7_成品核心_20261015/review-freeze",
     "source_base": "bfe11ee3b1773e0d2b83ab0ab1c5f24eed777f97",
     "files": 195,
     "sha256_verified": 195,
@@ -74,13 +74,13 @@
   },
   "main_side_real_evidence_read_only": [
     {
-      "file": "D:/ai/chatgpt/开发/海外短剧每日榜单/outputs/v7_成品核心_20261015/NetShort真实重试回执.json",
+      "file": "C:/example/workspace/开发/海外短剧每日榜单/outputs/v7_成品核心_20261015/NetShort真实重试回执.json",
       "scope": "修正后通过UI更新官方目录，20候选和20缓存已核对第一集入口；全部source_read_at=2026-10-14T21:05:34.198Z早于observed_at=21:05:34.202Z；unknown counter/growth为null；非生产",
       "independent_live_operation": false,
       "playback_claimed": false
     },
     {
-      "file": "D:/ai/chatgpt/开发/海外短剧每日榜单/outputs/v7_成品核心_20261015/真实历史CSV验收.json",
+      "file": "C:/example/workspace/开发/海外短剧每日榜单/outputs/v7_成品核心_20261015/真实历史CSV验收.json",
       "scope": "主侧实际下载所选02:14:35历史1h榜CSV，20行24列，真实两时点间隔0.8732880555555556h，refs存在且整数差复算通过；不是当前新读数小时榜",
       "independent_download_operation": false,
       "playback_claimed": false

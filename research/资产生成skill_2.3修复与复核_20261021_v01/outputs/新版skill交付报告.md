@@ -2,10 +2,10 @@
 
 结论：在本轮限定的正反例、接口和旁路攻击范围内，原15项、N01–N07及独立复核新增问题全部闭合，无未解决测试阻断。新版独立交付，未覆盖原2.2.0。
 
-- [新版完整skill目录](D:/ai/chatgpt/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/drama-asset-workflow) / [2.3.0 ZIP](D:/ai/chatgpt/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/drama-asset-workflow_2.3.0.zip)
-- [当前运行合同](D:/ai/chatgpt/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/drama-asset-workflow/references/release-2.3.md)
-- [独立复核报告和N7/F15代码/测试/证据矩阵](D:/ai/chatgpt/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/独立复核报告.md)
-- [逐项回归CSV](D:/ai/chatgpt/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/15项与7类修复回归.csv)
+- [新版完整skill目录](C:/example/workspace/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/drama-asset-workflow) / [2.3.0 ZIP](C:/example/workspace/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/drama-asset-workflow_2.3.0.zip)
+- [当前运行合同](C:/example/workspace/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/drama-asset-workflow/references/release-2.3.md)
+- [独立复核报告和N7/F15代码/测试/证据矩阵](C:/example/workspace/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/独立复核报告.md)
+- [逐项回归CSV](C:/example/workspace/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/15项与7类修复回归.csv)
 
 ## 修复结果
 
@@ -23,9 +23,9 @@
 
 ## 实际验证
 
-- 最终交付目录实际运行157/157回归，四套齐全、0跳过：[原始stdout/stderr](D:/ai/chatgpt/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/final-regression.json)。
-- 独立智能体全新夹具145/145通过，不导入包Fixture；独立发现的7个根因复测闭合：[完整运行索引](D:/ai/chatgpt/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/work/independent_review_v01/work/final_v05/outputs/run_summary.json)。
-- 最终交付目录24步CLI正反流程通过，含独立/联合、plan、precall、deliver、export、record新增更新、status、初始化、状态输入覆盖和operation降级拒绝：[摘要](D:/ai/chatgpt/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/final-e2e.json)。逐命令argv/stdout/stderr在work/e2e_delivered。
+- 最终交付目录实际运行157/157回归，四套齐全、0跳过：[原始stdout/stderr](C:/example/workspace/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/final-regression.json)。
+- 独立智能体全新夹具145/145通过，不导入包Fixture；独立发现的7个根因复测闭合：[完整运行索引](C:/example/workspace/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/work/independent_review_v01/work/final_v05/outputs/run_summary.json)。
+- 最终交付目录24步CLI正反流程通过，含独立/联合、plan、precall、deliver、export、record新增更新、status、初始化、状态输入覆盖和operation降级拒绝：[摘要](C:/example/workspace/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/final-e2e.json)。逐命令argv/stdout/stderr在work/e2e_delivered。
 - 包文件门BUNDLE_FILES_PASS；交付60文件与独立复核候选逐字节一致，ZIP每成员与目录一致。
 - 仅修正测试资料中“本次generate + 仅import”的矛盾分类：正常已有素材明确reuse/import，新调用明确generate并重审；未删除原失败资料。
 
@@ -33,9 +33,9 @@
 
 原2.2.0的59文件、上轮1614份审计材料均重新逐文件比对，原位置和本轮downloads副本全部一致。当前候选v01–v05、独立v01/v02/v04首次失败和v05复测、主审隐藏输入失败、所有开发回归日志均保留。
 
-- [保护验证](D:/ai/chatgpt/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/原包与失败证据保护.json)
-- [变更清单](D:/ai/chatgpt/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/changed-files.json) / [当前2.2到2.3差异](D:/ai/chatgpt/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/2.2.0_to_2.3.0.diff)
-- [独立原始证据索引](D:/ai/chatgpt/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/work/independent_review_v01/work/final_v05/outputs/evidence_index.json)
+- [保护验证](C:/example/workspace/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/原包与失败证据保护.json)
+- [变更清单](C:/example/workspace/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/changed-files.json) / [当前2.2到2.3差异](C:/example/workspace/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/outputs/2.2.0_to_2.3.0.diff)
+- [独立原始证据索引](C:/example/workspace/短剧/02_技能/06_技能研发记录/资产生成skill_2.3修复与复核_20261021_v01/work/independent_review_v01/work/final_v05/outputs/evidence_index.json)
 
 ZIP SHA256：`be52162aa313eabef8c3a663564e881d957c1f3593ca6eae840d9ca748e91792`。manifest SHA256：`01a5257721bb9e43a569bc81bc20b2e4da21699538baa6cfc4a7393659d3fb0b`。
 

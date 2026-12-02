@@ -118,7 +118,7 @@ try{
  assert.equal(hash(frozenCode),'58bcf83484e9e61cee75dde81829e1f225ecf8df6b9ac323ab81a894eae5c418');
  manifest={status:'Author manifest pending at initial execution; supplied code SHA verified'};
  await suite('native',nativeFactory);
- const {Miniflare}=await import('file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/website/node_modules/miniflare/dist/src/index.js');
+ const {Miniflare}=await import('file:///C:/example/workspace/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/website/node_modules/miniflare/dist/src/index.js');
  mf=new Miniflare({rootPath:root,modules:true,script:'export default { async fetch(){ return new Response("independent local D1"); } };',compatibilityDate:'2026-05-15',d1Databases:{DB:'independent-integrity-r3'},d1Persist:path.join(root,'miniflare-r3-db'),cachePersist:false,kvPersist:false});
  await suite('d1',d1Factory);
 }finally{

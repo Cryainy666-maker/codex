@@ -2,7 +2,7 @@
   "tag": "v10-saved-git-source",
   "created_at": "2026-10-15T03:28:09.134Z",
   "source_commit": "e414fe5436b92d16c2ab65aab8d1f206bc2f086a",
-  "worktree_manifest_sha256": "b4893dcadfe39463c721598fafd6455a037452ed3d05caab3fea41864b1d5ad8",
+  "worktree_manifest_sha256": "3dc40ba83d5f71243a88c73e768085171f04aaf51c092201324feadd7e4f3c13",
   "normalization": "Only exact UTF-8 CRLF to LF Git text normalization is accepted; Windows launchers and binary files must match byte for byte.",
   "files": [
     {
@@ -32,9 +32,9 @@
     {
       "path": ".openai/hosting.json",
       "bytes": 91,
-      "sha256": "0e9bc16bf3c0346f12416f12ca7656e892790bba16dc3e7b8c2bc85d6a24902b",
+      "sha256": "563d5b82a329c4f328c56af49724ab0388d0083755e54bfbd89fadb12772f2d1",
       "worktree_bytes": 91,
-      "worktree_sha256": "0e9bc16bf3c0346f12416f12ca7656e892790bba16dc3e7b8c2bc85d6a24902b",
+      "worktree_sha256": "563d5b82a329c4f328c56af49724ab0388d0083755e54bfbd89fadb12772f2d1",
       "git_text_crlf_to_lf": false
     },
     {

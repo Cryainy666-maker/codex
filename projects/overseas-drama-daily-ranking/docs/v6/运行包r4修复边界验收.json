@@ -42,7 +42,7 @@
     {
       "name": "r4 actual backup CLI captures committed WAL with exclusive output",
       "status": "fail",
-      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ [\n+   '正式CLI备份 空格.sqlite.pending-a81eee9e-deb6-4a67-8430-923a13ec036c-shm',\n+   '正式CLI备份 空格.sqlite.pending-a81eee9e-deb6-4a67-8430-923a13ec036c-wal'\n+ ]\n- []\n\n    at file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v6_%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%8C%96_20261015/portable-check/verify-runtime-r4-delta.mjs:31:525\n    at async check (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v6_%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%8C%96_20261015/portable-check/verify-runtime-r4-delta.mjs:17:78)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v6_%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%8C%96_20261015/portable-check/verify-runtime-r4-delta.mjs:31:2"
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ [\n+   '正式CLI备份 空格.sqlite.pending-a81eee9e-deb6-4a67-8430-923a13ec036c-shm',\n+   '正式CLI备份 空格.sqlite.pending-a81eee9e-deb6-4a67-8430-923a13ec036c-wal'\n+ ]\n- []\n\n    at file:///C:/example/workspace/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v6_%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%8C%96_20261015/portable-check/verify-runtime-r4-delta.mjs:31:525\n    at async check (file:///C:/example/workspace/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v6_%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%8C%96_20261015/portable-check/verify-runtime-r4-delta.mjs:17:78)\n    at async file:///C:/example/workspace/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v6_%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%8C%96_20261015/portable-check/verify-runtime-r4-delta.mjs:31:2"
     },
     {
       "name": "existing foreign target is refused by actual restore CLI before modification",
@@ -60,7 +60,7 @@
       "status": "pass",
       "elapsed_ms": 109,
       "detail": {
-        "restored": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run4\\定向资料 空格\\空目标\\dramapulse.sqlite",
+        "restored": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run4\\定向资料 空格\\空目标\\dramapulse.sqlite",
         "previous_database": null,
         "records": 742,
         "scheduler_enabled": false,
@@ -74,7 +74,7 @@
       "status": "pass",
       "elapsed_ms": 349,
       "detail": {
-        "previous_database": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run4\\定向资料 空格\\空目标\\before-restore-2026-10-14T18-14-31-468Z-2821f748.sqlite",
+        "previous_database": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run4\\定向资料 空格\\空目标\\before-restore-2026-10-14T18-14-31-468Z-2821f748.sqlite",
         "rollback_via_actual_CLIs": true,
         "old_marker_restored": true
       }
@@ -95,7 +95,7 @@
     {
       "name": "copy-time concurrent foreign sentinel is refused without overwrite",
       "status": "fail",
-      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ [\n+   '并发目标.sqlite.pending-2329627a-59c4-4057-93bc-596d57d1555a-shm',\n+   '并发目标.sqlite.pending-2329627a-59c4-4057-93bc-596d57d1555a-wal',\n+   '旧库回退备份.sqlite.pending-4b4fdc62-1ec7-4b9f-9ef5-f1a1dd8eb853-shm',\n+   '旧库回退备份.sqlite.pending-4b4fdc62-1ec7-4b9f-9ef5-f1a1dd8eb853-wal',\n+   '正式CLI备份 空格.sqlite.pending-a81eee9e-deb6-4a67-8430-923a13ec036c-shm',\n+   '正式CLI备份 空格.sqlite.pending-a81eee9e-deb6-4a67-8430-923a13ec036c-wal'\n+ ]\n- []\n\n    at file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v6_%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%8C%96_20261015/portable-check/verify-runtime-r4-delta.mjs:39:824\n    at async check (file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v6_%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%8C%96_20261015/portable-check/verify-runtime-r4-delta.mjs:17:78)\n    at async file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v6_%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%8C%96_20261015/portable-check/verify-runtime-r4-delta.mjs:39:2"
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ [\n+   '并发目标.sqlite.pending-2329627a-59c4-4057-93bc-596d57d1555a-shm',\n+   '并发目标.sqlite.pending-2329627a-59c4-4057-93bc-596d57d1555a-wal',\n+   '旧库回退备份.sqlite.pending-4b4fdc62-1ec7-4b9f-9ef5-f1a1dd8eb853-shm',\n+   '旧库回退备份.sqlite.pending-4b4fdc62-1ec7-4b9f-9ef5-f1a1dd8eb853-wal',\n+   '正式CLI备份 空格.sqlite.pending-a81eee9e-deb6-4a67-8430-923a13ec036c-shm',\n+   '正式CLI备份 空格.sqlite.pending-a81eee9e-deb6-4a67-8430-923a13ec036c-wal'\n+ ]\n- []\n\n    at file:///C:/example/workspace/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v6_%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%8C%96_20261015/portable-check/verify-runtime-r4-delta.mjs:39:824\n    at async check (file:///C:/example/workspace/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v6_%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%8C%96_20261015/portable-check/verify-runtime-r4-delta.mjs:17:78)\n    at async file:///C:/example/workspace/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/work/v6_%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%8C%96_20261015/portable-check/verify-runtime-r4-delta.mjs:39:2"
     },
     {
       "name": "no official-site request or shared runtime change in directed test",

@@ -6,11 +6,6 @@ from pathlib import Path
 import pilot
 from scene_audit import key_actions_for
 
-MANDARIN_VOICE_INDEX = Path(
-    "D:/ai/chatgpt/短剧/03_项目与制作资料/AI视频生产工作流/07-音频字幕/共享音频素材库/人物音色/普通话/待试听/候选音色索引.csv"
-)
-
-
 def review_timing(state, item):
     record = state["items"][item]
     scope = record.get("time_scope") or {}
@@ -120,13 +115,15 @@ def build_brief(state, item, role):
                          "动作只剩含混俯身或只拍出结果时，按实片时间码退回该处。")
     voice_index = None
     if stage == "assets":
-        index_path = Path(os.environ.get("CHINA_LIVE_ACTION_VOICE_INDEX") or MANDARIN_VOICE_INDEX)
-        voice_index = {"path": str(index_path), "available": index_path.is_file()}
+        configured_index = os.environ.get("CHINA_LIVE_ACTION_VOICE_INDEX", "").strip()
+        index_path = Path(configured_index).expanduser() if configured_index else None
+        voice_index = {"path": str(index_path) if index_path else None,
+                       "available": index_path.is_file() if index_path else False}
         if voice_index["available"]:
             scope.append(f"共享普通话候选索引 {index_path}。")
         else:
-            scope.append(f"当前未找到普通话候选索引 {index_path}。已有确认音色照用，缺项按原流程补。"
-                         "有另一份同结构索引时可用 CHINA_LIVE_ACTION_VOICE_INDEX 指定。")
+            scope.append("当前未找到普通话候选索引。已有确认音色照用，缺项按原流程补。"
+                         "可用 CHINA_LIVE_ACTION_VOICE_INDEX 指定本机的同结构 CSV。")
         scope.append("按 production.md 的「普通话选声与试听」核同版台本的实际发声角色与本剧确认依据。"
                      "先集中给用户试听，确认该角色后才发正式剧聊或登记、绑定为采用。"
                      "同一角色的对白和心声沿用同一采用音色。按现有交接把纯音色参考和正式已录对白轨注明各自用途，"

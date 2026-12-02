@@ -101,7 +101,7 @@ stage为最早受影响阶段，target可重复且应定位到真实集段镜/�
 
 状态初始化即绑定本分支政策和执行入口；变动使状态STALE，需从analysis revise重新核受影响内容和整批验收。实际内容仅修受影响部分，不能机械重生全部素材。改编方案文件修改也使上游检查与下游验收失效。
 
-适用技能在当前CODEX_HOME/skills下读取drama-asset-workflow、ffmpeg-skill、jy-sound-workflow、hit-drama-novel-adapter。neutral-spanish-localization与bgm-emotion-library可从D:/ai/chatgpt/短剧/02_技能/02_自建执行技能读取；documents用宿主当前提供入口。doctor给真实依赖路径与哈希，不保证媒体工具/服务或试听可用。
+适用技能在当前CODEX_HOME/skills下读取drama-asset-workflow、ffmpeg-skill、jy-sound-workflow、hit-drama-novel-adapter。neutral-spanish-localization与bgm-emotion-library可从C:/example/workspace/短剧/02_技能/02_自建执行技能读取；documents用宿主当前提供入口。doctor给真实依赖路径与哈希，不保证媒体工具/服务或试听可用。
 
 BGM沿当前声音主入口读取来源、数量和模板，不在本分支复制一份易过期的曲库配额。九栏契约为本次已批准的1.6.7-a revision 10双路，相邻drama-remake-prompt-compat负责执行，不读取共享安装提示词包作为执行器。新项目不要求TXT，旧工程不迁移。
 

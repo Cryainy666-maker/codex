@@ -1,6 +1,6 @@
 {
-  "source": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\website",
-  "destination": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\review-r7",
+  "source": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\website",
+  "destination": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v8_新增整数渠道_20261015\\review-r7",
   "created_at": "2026-10-14T22:27:25.225Z",
   "files": [
     {
@@ -21,7 +21,7 @@
     {
       "path": ".openai/hosting.json",
       "bytes": 91,
-      "sha256": "0e9bc16bf3c0346f12416f12ca7656e892790bba16dc3e7b8c2bc85d6a24902b"
+      "sha256": "563d5b82a329c4f328c56af49724ab0388d0083755e54bfbd89fadb12772f2d1"
     },
     {
       "path": "AGENTS.md",

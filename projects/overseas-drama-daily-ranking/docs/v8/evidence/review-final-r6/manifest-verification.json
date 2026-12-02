@@ -10,6 +10,6 @@
     "app/lib/platform-adapters.mjs",
     "scripts/verify-durable.mjs"
   ],
-  "manifest_sha256": "afe9be234bd7c371c7a92743af65883816257d3b3f21da93b74b5dc731fe298b",
+  "manifest_sha256": "37d6340f9e0575cffadb2478723d64e5f34520fd6de52a68f719e51dd64360a4",
   "verified_at": "2026-10-14T22:24:51.8065348Z"
 }

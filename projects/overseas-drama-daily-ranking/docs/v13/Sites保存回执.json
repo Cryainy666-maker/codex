@@ -1,13 +1,13 @@
 {
-  "id": "appgprj_6acf0f9c68148191ba3b4880ce370176~appgver_6c216a7ac8508191aac9ee5c9a3754d8",
-  "project_id": "appgprj_6acf0f9c68148191ba3b4880ce370176",
+  "id": "<SITES_VERSION_ID>",
+  "project_id": "<SITES_PROJECT_ID>",
   "version_number": 14,
   "source": {
     "commit_sha": "b9fb71378fff795923c5839a9e3264c02aa7d2a9"
   },
   "archive_storage": {
     "archive_format": "tar",
-    "sediment_file_id": "file_00000000fcc481fabf7be65258ee2392",
+    "sediment_file_id": "<SITES_STORAGE_FILE_ID>",
     "content_hash": "sha256:9d116cbdbc5ebb65475a6d3b63678a6b7765aec6e7ff35ffe1fd82d95e8d1cb3",
     "size_bytes": 8017920,
     "file_count": 90

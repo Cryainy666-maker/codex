@@ -12,20 +12,20 @@ Python 3.9 及以上，仅标准库，离线，不读本机专用路径。所有
 
 ## 命令与退出码
 
-以下从技能目录调用脚本，`python` 指运行环境实际可用的 Python 3.9+。项目JSON参数使用技能目录外的实际独立项目路径；示例中的`D:/ai/chatgpt/projects`仅演示Windows绝对路径，可替换为本机项目地址，其他系统使用对应路径，不要求固定盘符。`--path`、`--out`、`--file`后的材料/记录路径仍相对项目JSON所在目录，与脚本运行目录无关：
+以下从技能目录调用脚本，`python` 指运行环境实际可用的 Python 3.9+。项目JSON参数使用技能目录外的实际独立项目路径；示例中的`C:/example/workspace/projects`仅演示Windows绝对路径，可替换为本机项目地址，其他系统使用对应路径，不要求固定盘符。`--path`、`--out`、`--file`后的材料/记录路径仍相对项目JSON所在目录，与脚本运行目录无关：
 
 ```text
-python scripts/adaptation_workflow.py init "D:/ai/chatgpt/projects/drama-a/project.json" --id drama-a --title "剧名"
-python scripts/adaptation_workflow.py register-source "D:/ai/chatgpt/projects/drama-a/project.json" --id src-novel --role novel --path inputs/novel.docx
-python scripts/adaptation_workflow.py register-source "D:/ai/chatgpt/projects/drama-a/project.json" --id src-script --role hit_script --path inputs/hit-script.md
-python scripts/adaptation_workflow.py register-source "D:/ai/chatgpt/projects/drama-a/project.json" --id src-video --role hit_video --path inputs/hit.mp4
-python scripts/adaptation_workflow.py check "D:/ai/chatgpt/projects/drama-a/project.json" --stage plan
-python scripts/adaptation_workflow.py status "D:/ai/chatgpt/projects/drama-a/project.json"
-python scripts/adaptation_workflow.py snapshot "D:/ai/chatgpt/projects/drama-a/project.json" --stage analysis --kind process_before --out reviews/analysis-before-freeze.json
-python scripts/adaptation_workflow.py record-review "D:/ai/chatgpt/projects/drama-a/project.json" --file reviews/analysis-before-review.json
-python scripts/adaptation_workflow.py check "D:/ai/chatgpt/projects/drama-a/project.json" --stage delivery
-python scripts/adaptation_workflow.py batch "D:/ai/chatgpt/projects/drama-a/project.json" "D:/ai/chatgpt/projects/drama-b/project.json" --stage design
-python scripts/adaptation_workflow.py report "D:/ai/chatgpt/projects/drama-a/project.json" --stage draft
+python scripts/adaptation_workflow.py init "C:/example/workspace/projects/drama-a/project.json" --id drama-a --title "剧名"
+python scripts/adaptation_workflow.py register-source "C:/example/workspace/projects/drama-a/project.json" --id src-novel --role novel --path inputs/novel.docx
+python scripts/adaptation_workflow.py register-source "C:/example/workspace/projects/drama-a/project.json" --id src-script --role hit_script --path inputs/hit-script.md
+python scripts/adaptation_workflow.py register-source "C:/example/workspace/projects/drama-a/project.json" --id src-video --role hit_video --path inputs/hit.mp4
+python scripts/adaptation_workflow.py check "C:/example/workspace/projects/drama-a/project.json" --stage plan
+python scripts/adaptation_workflow.py status "C:/example/workspace/projects/drama-a/project.json"
+python scripts/adaptation_workflow.py snapshot "C:/example/workspace/projects/drama-a/project.json" --stage analysis --kind process_before --out reviews/analysis-before-freeze.json
+python scripts/adaptation_workflow.py record-review "C:/example/workspace/projects/drama-a/project.json" --file reviews/analysis-before-review.json
+python scripts/adaptation_workflow.py check "C:/example/workspace/projects/drama-a/project.json" --stage delivery
+python scripts/adaptation_workflow.py batch "C:/example/workspace/projects/drama-a/project.json" "C:/example/workspace/projects/drama-b/project.json" --stage design
+python scripts/adaptation_workflow.py report "C:/example/workspace/projects/drama-a/project.json" --stage draft
 python scripts/adaptation_workflow.py describe
 ```
 

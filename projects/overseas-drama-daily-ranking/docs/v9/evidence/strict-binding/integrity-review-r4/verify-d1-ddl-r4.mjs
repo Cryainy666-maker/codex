@@ -6,7 +6,7 @@ import {createHash} from 'node:crypto';
 import {PROJECTION_TRIGGERS,ensureProjectionIntegrity,projectionIntegrityAvailable} from './frozen-component/projection-integrity.mjs';
 const root=path.dirname(fileURLToPath(import.meta.url));await fs.mkdir(path.join(root,'runtime-temp'),{recursive:true});process.env.TEMP=path.join(root,'runtime-temp');process.env.TMP=process.env.TEMP;
 const sha=createHash('sha256').update(await fs.readFile(path.join(root,'frozen-component/projection-integrity.mjs'))).digest('hex');assert.equal(sha,'6b8e665a753357e264197774513a302ad161b19159c373b8f257459a29eef4ca');
-const {Miniflare}=await import('file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/website/node_modules/miniflare/dist/src/index.js');
+const {Miniflare}=await import('file:///C:/example/workspace/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/website/node_modules/miniflare/dist/src/index.js');
 const mf=new Miniflare({rootPath:root,modules:true,script:'export default {fetch(){return new Response("local");}};',compatibilityDate:'2026-05-15',d1Databases:{DB:'independent-r4-ddl'},d1Persist:path.join(root,'miniflare-r4-ddl'),cachePersist:false,kvPersist:false}),triggers=[];let firstEnsure;
 try{
  const b=await mf.getD1Database('DB');await b.prepare('CREATE TABLE IF NOT EXISTS ranking_state(key TEXT PRIMARY KEY,value TEXT NOT NULL)').run();

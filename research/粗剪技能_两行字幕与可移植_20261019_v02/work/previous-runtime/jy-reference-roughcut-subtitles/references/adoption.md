@@ -11,7 +11,7 @@
 | video-use | 局部画面＋波形＋逐词标记检查、EDL思路 | Scribe云转写不是本流程默认前提；统一接点淡化、字幕默认和成片样式不直接套用 |
 | Qwen video-edit | 带时间码拆解原片、整体到局部观察、声音边界与反应剪法、对应效果窗复核 | 所有参考效果必须复刻、固定镜长/能量配额/设计槽和HyperFrames全链；缺perception MCP不能自称已用完整视听工具 |
 
-本机D盘来源库：`D:/ai/chatgpt/短剧/02_技能/01_运行技能`及`03_补充技能`。以上三个新增包于2026-10-19通过系统skill-installer下载，含实际脚本。video-use局部timeline工具与ffmpeg probe已用真实素材执行。Qwen局部timeline工具原版存在Windows临时文件句柄未关闭问题，已在`mkstemp`后关闭句柄，留原文件备份及修复复测；安装记录在本次技能整合任务，不把该状态推广到云端全套能力。
+本机D盘来源库：`C:/example/workspace/短剧/02_技能/01_运行技能`及`03_补充技能`。以上三个新增包于2026-10-19通过系统skill-installer下载，含实际脚本。video-use局部timeline工具与ffmpeg probe已用真实素材执行。Qwen局部timeline工具原版存在Windows临时文件句柄未关闭问题，已在`mkstemp`后关闭句柄，留原文件备份及修复复测；安装记录在本次技能整合任务，不把该状态推广到云端全套能力。
 
 优先用本地已有词锚/ASR，按语种核正确原句。若使用faster-whisper时PyAV解码API不兼容，可用FFmpeg得到16kHz单声道PCM WAV，再以`wave`读取为float32数组传入模型；不要为此擅自更新全局依赖或把识别文本当定稿。
 

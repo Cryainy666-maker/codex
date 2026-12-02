@@ -35,3 +35,18 @@
 - [剪映环境和入口说明](skills/剪映后期/jy-sound-workflow/README-集成说明.md)
 
 技能目录保存规则、源码、模板和参考资料。平台账户、运行环境及本机媒体按各技能说明自行配置。
+
+## 下载后填写自己的配置
+
+文档里的 `<占位符>` 由下载者填写。把真实凭据放在本机环境变量、CLI 官方登录配置或项目自己的密钥存储中。项目资料放在你有权访问的目录和表里。
+
+| 占位符或环境变量 | 填写内容 |
+| --- | --- |
+| `<FEISHU_BOOK_VIEW_URL>`、`<FEISHU_PPT_TOPIC_TABLE_URL>`、`<FEISHU_MATERIAL_REQUEST_URL>` | 自己有权访问的选书视图、PPT 首测选题表和前贴需求表，按实际用到的环节填写 |
+| `<FEISHU_LANGUAGE_REFERENCE_URL>` | 小语种推文参考文档使用的飞书链接。修改 Word 附件中的链接目标 |
+| `CHINA_LIVE_ACTION_TESTER` | 当前项目获准填写的测试人，可设为进程环境变量供状态命令读取 |
+| `<FEISHU_APP_ID>`、`<FEISHU_APP_SECRET>` | 仅在外部飞书 CLI 或应用要求时，在该工具的本机配置中填自己的应用凭据。首集工作流 CLI 不连接飞书 |
+| `<CHARACTER_LIBRARY_DIR>`、`CHINA_LIVE_ACTION_VOICE_INDEX` | 自己的人设素材目录和共享音色 CSV，后者可设为进程环境变量 |
+| `CHINA_LIVE_ACTION_DIRECTOR_ROOT`、`FFPROBE` | 导演检出目录和选用的 ffprobe 可执行文件，可按需设置 |
+
+其他工具按各自说明安装和登录。研究记录中的示例路径、链接和资源标识用于说明字段。项目本机的 `.env.local`、`*.local.json` 等配置由下载者自行保存。

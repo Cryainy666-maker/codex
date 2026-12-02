@@ -141,7 +141,7 @@
       }
     }
   ],
-  "runDir": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\website\\data\\durable-capacity-verification\\run-AdgVhM",
+  "runDir": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\website\\data\\durable-capacity-verification\\run-AdgVhM",
   "synthetic": true,
   "network_requests": 0,
   "actual_cloud_runtime_verified": false

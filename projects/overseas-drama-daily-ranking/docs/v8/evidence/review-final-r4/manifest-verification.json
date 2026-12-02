@@ -7,6 +7,6 @@
     "app/lib/owned-store.mjs",
     "scripts/verify-durable.mjs"
   ],
-  "manifest_sha256": "efe63a7b0a2298847d35746a71e6cbfff87d7eabb538605559a3e5111fa849eb",
+  "manifest_sha256": "d6ce1c8c1c9cc9373f022d346c920016e224eac0c1d0a341dff2e0b5b138f7e8",
   "verified_at": "2026-10-14T22:07:47.3370103Z"
 }

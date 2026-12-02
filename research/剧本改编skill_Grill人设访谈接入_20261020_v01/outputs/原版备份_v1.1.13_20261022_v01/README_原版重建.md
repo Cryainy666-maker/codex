@@ -4,7 +4,7 @@
 
 按本会话（2026-10-22）对技能包 `hit-drama-novel-adapter` 的全部编辑记录做**逆操作**，重建出的 **v1.1.13 文本状态**。
 
-**它不是原始发布字节。** 原版唯一副本在本会话中被 1.1.14、1.1.15 两次覆盖（`outputs\正式交付\hit-drama-novel-adapter` 与 `C:\Users\JT\.codex\skills\hit-drama-novel-adapter` 都已更新），`C:\Users\JT\.codex\skill-backups` 只有 1.1.11 与 1.1.12，没有 1.1.13 的 zip。
+**它不是原始发布字节。** 原版唯一副本在本会话中被 1.1.14、1.1.15 两次覆盖（`outputs\正式交付\hit-drama-novel-adapter` 与 `C:\Users\your-name\.codex\skills\hit-drama-novel-adapter` 都已更新），`C:\Users\your-name\.codex\skill-backups` 只有 1.1.11 与 1.1.12，没有 1.1.13 的 zip。
 
 ## 重建方法
 
@@ -57,7 +57,7 @@
 
 ## 如果拿到真正的 1.1.13 包
 
-例如从 `C:\Users\UT` 那台机器（截图里的安装目录是 `C:\Users\UT\.codex\skills\hit-drama-novel-adapter`），或有 v1.1.13 的 zip/更新包：
+例如从 `C:\Users\your-name` 那台机器（截图里的安装目录是 `C:\Users\your-name\.codex\skills\hit-drama-novel-adapter`），或有 v1.1.13 的 zip/更新包：
 
 1. 用它替换本目录的 `hit-drama-novel-adapter`；
 2. 对 `diff_vs_v1.1.15.txt` 做同样的对比（预期仍是同样 9 个 hunk）；
@@ -84,4 +84,4 @@
 
 **如果从 UT 机器拿到真包**：放进 `UT原包/` 后与本目录逐文件比对 SHA256——全等即把本目录视为"已核对原版"，在本文件末追加一行日期即可；有差异则以真包为准并在本文件记录差异。封存后本目录不再改动，差异只追加说明。
 
-**2026-10-22 全盘复查**：已扫描 `D:\ai\chatgpt\短剧` 与 `C:\Users\JT\.codex` 下所有 zip——只有 1.1.0、1.1.1、1.1.7、1.1.11、1.1.12、1.1.14—1.1.18，以及一个未版本号的 1.0.0 包；**本机不存在 1.1.13 原始 zip**。因此本重建件是本机唯一可用的 1.1.13 参照。
+**2026-10-22 全盘复查**：已扫描 `C:\example\workspace\短剧` 与 `C:\Users\your-name\.codex` 下所有 zip——只有 1.1.0、1.1.1、1.1.7、1.1.11、1.1.12、1.1.14—1.1.18，以及一个未版本号的 1.0.0 包；**本机不存在 1.1.13 原始 zip**。因此本重建件是本机唯一可用的 1.1.13 参照。

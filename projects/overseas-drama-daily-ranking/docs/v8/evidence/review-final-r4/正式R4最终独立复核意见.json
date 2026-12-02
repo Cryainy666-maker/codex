@@ -2,7 +2,7 @@
   "reviewer":"ranking_final_review",
   "date":"2026-10-15",
   "phase":"v8有界工程实施最终复核；真实全量成品与发布另列",
-  "input":{"path":"D:/ai/chatgpt/开发/海外短剧每日榜单/work/v8_新增整数渠道_20261015/review-r4","files":199,"sha_verified":199,"mismatches":[],"manifest_sha256":"efe63a7b0a2298847d35746a71e6cbfff87d7eabb538605559a3e5111fa849eb","changed_since_r3":["AGENTS.md","app/lib/owned-store.mjs","scripts/verify-durable.mjs"],"evidence":"manifest-verification.json"},
+  "input":{"path":"C:/example/workspace/开发/海外短剧每日榜单/work/v8_新增整数渠道_20261015/review-r4","files":199,"sha_verified":199,"mismatches":[],"manifest_sha256":"efe63a7b0a2298847d35746a71e6cbfff87d7eabb538605559a3e5111fa849eb","changed_since_r3":["AGENTS.md","app/lib/owned-store.mjs","scripts/verify-durable.mjs"],"evidence":"manifest-verification.json"},
   "conclusion":{"engineering_agree":9,"conditional":1,"disagree":0,"unknown":0,"agreement_rate":0.9,"engineering_round_can_close":true,"remaining_p1_p2_in_reviewed_scope":[],"whole_user_goal_complete":false,"publication_approved":false,"critical_gate_overridden":false,"text":"R1五个缺口及R3新增索引引用缺口均已独立关闭。1至9项工程同意，第10真实全量/任意手动时窗/持续本机或云端仍为关键条件，不计同意。本轮工程可保存归档和按既有授权打包/私有GitHub；不代表完成完整用户目标或批准发布。"},
   "independent_results":{
     "r4_actual_builtin":{"suite":"verify-durable","checks":20,"passed":20,"evidence":"affected-results.json"},

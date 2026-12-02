@@ -106,9 +106,9 @@ chunk key rename 分别检查 OLD/NEW 的当前 live owner，并按平台去重�
 ## 作者自测
 
 ```powershell
-& 'C:/Users/JT/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe' ./verify-projection-integrity.mjs
-& 'C:/Users/JT/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe' ./verify-strict-projection.mjs
-& 'C:/Users/JT/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe' ./verify-r4-shape.mjs
+& 'C:/Users/your-name/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe' ./verify-projection-integrity.mjs
+& 'C:/Users/your-name/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe' ./verify-strict-projection.mjs
+& 'C:/Users/your-name/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe' ./verify-r4-shape.mjs
 ```
 
 主脚本使用内存库和本目录临时文件库、真实 codec 合成块与兼容 prepare/batch binding，写入 `self-test-results.json`。继承28项加大值 kind 专项，共 **29/29**。专项通过未改 strict binding 写入3000个合成ID、132139B discovery归档（7块），核正式根/块变动增epoch；大值旧 catalog-pass-row 分13块，map/根/块变动保留header和epoch。基础场景继续覆盖无 header 正式修改、同/跨平台 rename、忽略/替换、递归 ON/OFF、坏JSON、溢出、回滚及只读检查。15份生成 SQL 的1599处 pattern 均为字面量，最大24B；不允许动态/拼接 pattern。

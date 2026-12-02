@@ -12,7 +12,7 @@
       "local_files": 1,
       "files": [
         {
-          "path": "D:\\ai\\chatgpt\\短剧\\03_项目与制作资料\\标签辅助技能研究_20261026_v01\\downloads\\story-analysis\\SKILL.md",
+          "path": "C:\\example\\workspace\\短剧\\03_项目与制作资料\\标签辅助技能研究_20261026_v01\\downloads\\story-analysis\\SKILL.md",
           "relative": "SKILL.md",
           "git_blob_sha": "be94ddafad83e3a5ddfa665068944ad4c0e772ec",
           "expected_blob_sha": "be94ddafad83e3a5ddfa665068944ad4c0e772ec",
@@ -35,7 +35,7 @@
       "local_files": 2,
       "files": [
         {
-          "path": "D:\\ai\\chatgpt\\短剧\\03_项目与制作资料\\标签辅助技能研究_20261026_v01\\downloads\\story-outliner\\SKILL.md",
+          "path": "C:\\example\\workspace\\短剧\\03_项目与制作资料\\标签辅助技能研究_20261026_v01\\downloads\\story-outliner\\SKILL.md",
           "relative": "SKILL.md",
           "git_blob_sha": "9c21c6f40cb5701eb841dae3d12a233f6966fe3a",
           "expected_blob_sha": "9c21c6f40cb5701eb841dae3d12a233f6966fe3a",
@@ -44,7 +44,7 @@
           "bytes": 1745
         },
         {
-          "path": "D:\\ai\\chatgpt\\短剧\\03_项目与制作资料\\标签辅助技能研究_20261026_v01\\downloads\\story-outliner\\references\\examples.md",
+          "path": "C:\\example\\workspace\\短剧\\03_项目与制作资料\\标签辅助技能研究_20261026_v01\\downloads\\story-outliner\\references\\examples.md",
           "relative": "references/examples.md",
           "git_blob_sha": "a2da27b4d717349f5fe2c33c461de6eaecf3532b",
           "expected_blob_sha": "a2da27b4d717349f5fe2c33c461de6eaecf3532b",
@@ -57,7 +57,7 @@
       "root_or_skill_license_paths": [
         {
           "source": "LICENSE",
-          "path": "D:\\ai\\chatgpt\\短剧\\03_项目与制作资料\\标签辅助技能研究_20261026_v01\\downloads\\source-licenses\\story-outliner\\LICENSE"
+          "path": "C:\\example\\workspace\\短剧\\03_项目与制作资料\\标签辅助技能研究_20261026_v01\\downloads\\source-licenses\\story-outliner\\LICENSE"
         }
       ]
     }

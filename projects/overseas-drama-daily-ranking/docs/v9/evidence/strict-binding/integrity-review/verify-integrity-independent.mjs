@@ -118,7 +118,7 @@ try{
  assert.equal(hash(await fs.readFile(path.join(root,'frozen-component/component-manifest.json'))),'34e5458958853fa5f8301ed2920941e4c0759827e0d70a4ec0097dd487d18770');
  for(const name of ['projection-integrity.mjs','README.md']){const bytes=await fs.readFile(path.join(root,'frozen-component',name)),expected=manifest.files.find(file=>file.path===name);assert.equal(hash(bytes),expected.sha256);assert.equal(bytes.length,expected.bytes);}
  await suite('native',nativeFactory);
- const {Miniflare}=await import('file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/website/node_modules/miniflare/dist/src/index.js');
+ const {Miniflare}=await import('file:///C:/example/workspace/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/website/node_modules/miniflare/dist/src/index.js');
  mf=new Miniflare({rootPath:root,modules:true,script:'export default { async fetch(){ return new Response("independent local D1"); } };',compatibilityDate:'2026-05-15',d1Databases:{DB:'independent-integrity-r2'},d1Persist:path.join(root,'miniflare-r2-db'),cachePersist:false,kvPersist:false});
  await suite('d1',d1Factory);
  // These observations describe this LOCAL workerd build, not provider promises.

@@ -8,7 +8,7 @@ const root=path.dirname(fileURLToPath(import.meta.url)),source=path.join(root,'.
 const manifestBytes=await fs.readFile(path.join(source,'SOURCE-MANIFEST.json'));assert.equal(hash(manifestBytes),'a3434d91bf9262b23bce9da54fee34be0b9c8b2c1a58bc7c57a8fe22a26d7da5');const manifest=JSON.parse(manifestBytes),modules=[];
 await fs.mkdir(path.join(root,'frozen-component'),{recursive:true});await fs.mkdir(path.join(root,'runtime-temp'),{recursive:true});process.env.TEMP=path.join(root,'runtime-temp');process.env.TMP=process.env.TEMP;
 for(const name of ['bounded-json.mjs','bounded-json-core.mjs']){const input='app/lib/'+name,bytes=await fs.readFile(path.join(source,input)),expected=manifest.files.find(file=>file.path===input);assert.equal(bytes.length,expected.bytes);assert.equal(hash(bytes),expected.sha256);await fs.writeFile(path.join(root,'frozen-component',name),bytes);modules.push({path:input,sha256:hash(bytes),bytes:bytes.length});}
-const {Miniflare}=await import('file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/website/node_modules/miniflare/dist/src/index.js');
+const {Miniflare}=await import('file:///C:/example/workspace/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/website/node_modules/miniflare/dist/src/index.js');
 const mf=new Miniflare({rootPath:root,modules:true,scriptPath:path.join(root,'worker-codec-check.mjs'),compatibilityDate:'2026-05-15',cachePersist:false,kvPersist:false});let response,failure;
 try{
  const ready=new URL(String(await mf.ready));assert.equal(ready.hostname,'127.0.0.1');ready.pathname='/codec-check';console.log(JSON.stringify({starting:'Actual local Worker codec3000',loopback:ready.origin,modules}));

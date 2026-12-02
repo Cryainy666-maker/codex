@@ -28,8 +28,7 @@ def png(file, color):
 
 class JianyingGateTest(unittest.TestCase):
     def setUp(self):
-        temp = Path("D:/ai/chatgpt/CodexData/temp")
-        self.temp = tempfile.TemporaryDirectory(dir=temp if temp.is_dir() else None)
+        self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
         self.draft = self.root / "isolated test"

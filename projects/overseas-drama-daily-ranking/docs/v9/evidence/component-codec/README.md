@@ -109,7 +109,7 @@ archive_observation_id archive_snapshot_id
 在本目录运行 Node 24：
 
 ```powershell
-& 'C:/Users/JT/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe' ./verify-codec.mjs
+& 'C:/Users/your-name/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe' ./verify-codec.mjs
 ```
 
 脚本只生成 `self-test-results.json`，使用合成业务字段与损坏协议输入；测试包括旧值、8/96KiB 阈值、长字符串/Unicode/超长键、32MiB、深度64/65、多层批量读取、追加复用、缺块、跨 namespace、selector 矛盾、字节/hash 改动和有界解压。自测结果须与主侧集成、D1/Worker 实跑、真实历史恢复、独立搭档验收分开报告。

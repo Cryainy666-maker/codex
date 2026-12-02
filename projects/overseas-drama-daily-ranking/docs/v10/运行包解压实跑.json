@@ -50,7 +50,7 @@
     }
   ],
   "startup_control_records": 1,
-  "data_dir": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v10_来源覆盖_20261015\\runtime-smoke-v10-bW6g2Y",
+  "data_dir": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v10_来源覆盖_20261015\\runtime-smoke-v10-bW6g2Y",
   "same_machine_isolation": true,
   "another_computer_verified": false,
   "real_source_network_tested": false,

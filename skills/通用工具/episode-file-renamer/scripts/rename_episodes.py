@@ -10,7 +10,7 @@ import stat
 import uuid
 
 VIDEO_EXTENSIONS = {'.mp4', '.mov', '.mkv', '.m4v', '.webm', '.avi', '.ts'}
-DEFAULT_LOG_DIR = Path('D:/ai/chatgpt/CodexData/logs/episode-file-renamer')
+DEFAULT_LOG_DIR = Path.home() / '.local' / 'state' / 'episode-file-renamer'
 
 
 def fingerprint(path):

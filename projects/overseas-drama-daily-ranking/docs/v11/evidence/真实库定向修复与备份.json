@@ -64,8 +64,8 @@
     }
   },
   "backup": {
-    "file": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v11_真实AI来源_20261015\\real-observation-backup-final.sqlite",
-    "manifest": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v11_真实AI来源_20261015\\real-observation-backup-final.sqlite.manifest.json",
+    "file": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v11_真实AI来源_20261015\\real-observation-backup-final.sqlite",
+    "manifest": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v11_真实AI来源_20261015\\real-observation-backup-final.sqlite.manifest.json",
     "format": "dramapulse-sqlite-backup-v1",
     "application_version": 11,
     "storage_version": 9,

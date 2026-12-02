@@ -1,20 +1,20 @@
 {
-  "id": "appgprj_6acf0f9c68148191ba3b4880ce370176~appgver_6ae4824abae8819180d8cd77034092e6",
-  "project_id": "appgprj_6acf0f9c68148191ba3b4880ce370176",
+  "id": "<SITES_VERSION_ID>",
+  "project_id": "<SITES_PROJECT_ID>",
   "version_number": 9,
   "source": {
     "commit_sha": "9327b87a80f5e3729d5a64106719598c0677792d"
   },
   "archive_storage": {
     "archive_format": "tar",
-    "sediment_file_id": "file_00000000372c82078c99643a73babdfd",
+    "sediment_file_id": "<SITES_STORAGE_FILE_ID>",
     "content_hash": "sha256:a417405f36bbe53339e455eb5bf3f0701592f4a292f3ce1991befbe1deba8f64",
     "size_bytes": 7720960,
     "file_count": 81
   },
   "screenshot_url": null,
   "deployment_id": null,
-  "local_archive": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\outputs\\v9_云端有界存储_20261015\\v9_待发布.tar",
+  "local_archive": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\outputs\\v9_云端有界存储_20261015\\v9_待发布.tar",
   "round_deployed": false,
   "access_changed": false
 }

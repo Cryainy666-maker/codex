@@ -1,24 +1,24 @@
 # 固定版本的老李导演入口
 
-本工作流的导演取自作者的 **V8.2.0-SLIM rev23**。实际来源是 `5b7befe9d5ecde9ee4e624adf4456d4fe89aca2f`，上游功能提交是 `826764bb5a2ce5f7759e3c46cd4ab7272e708a58`。本机独立检出位于 `D:/ai/chatgpt/CodexData/tools/manju-laoli-5b7befe9`。老李两处 LICENSE 均随检出保留。[固定提交](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/tree/5b7befe9d5ecde9ee4e624adf4456d4fe89aca2f) · [rev23 功能更新](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/commit/826764bb5a2ce5f7759e3c46cd4ab7272e708a58) · [MIT 许可](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/5b7befe9d5ecde9ee4e624adf4456d4fe89aca2f/LICENSE)
+本工作流的导演取自作者的 **V8.2.0-SLIM rev23**。实际来源是 `5b7befe9d5ecde9ee4e624adf4456d4fe89aca2f`，上游功能提交是 `826764bb5a2ce5f7759e3c46cd4ab7272e708a58`。老李两处 LICENSE 均随检出保留。[固定提交](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/tree/5b7befe9d5ecde9ee4e624adf4456d4fe89aca2f) · [rev23 功能更新](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/commit/826764bb5a2ce5f7759e3c46cd4ab7272e708a58) · [MIT 许可](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/5b7befe9d5ecde9ee4e624adf4456d4fe89aca2f/LICENSE)
 
 ## 查找与首次安装
 
-在专属技能根目录运行。默认使用本机目录，其他机器用 `--root` 指定本次目录，或为当前进程设置环境变量 `CHINA_LIVE_ACTION_DIRECTOR_ROOT`。
+在专属技能根目录运行。使用 `--root` 指定本次目录，或为当前进程设置环境变量 `CHINA_LIVE_ACTION_DIRECTOR_ROOT`。
 
 ```powershell
 python -B -X utf8 scripts/director.py doctor --self-test
-python -B -X utf8 scripts/director.py doctor --root 'D:/工具/老李导演专用' --self-test
+python -B -X utf8 scripts/director.py doctor --root '<DIRECTOR_DIR>' --self-test
 ```
 
 收到 `ready` 后，按返回的 `entries` 实读本专线固定导演和分镜模块。该检查验证固定版本全部 173 个文件的内容指纹，允许 Windows 换行不同；上游自检另核六个阶段脚本。导演负责分析站位、视线、表演、切点与揭示次序，专项补有具体困难的一拍；分析留在写稿侧。向当前正式真人十栏入口交采用的分析结果、同版剧本、原话、整集及分段估时。最终仅向每段真人十栏写回这些决定，详见[专业交接](production.md)。原项目按其原有固定版本续做。
 
-如需安装到另一台机器，显式在新的工具目录检出。把下例的 `D:/工具/老李导演专用` 替换为本机独立目录。
+在独立工具目录检出。把下例的 `<DIRECTOR_DIR> 替换为本机独立目录。
 
 ```powershell
-git clone --no-checkout https://github.com/lixiaoxiao9888-create/manju-laoli-skill.git 'D:/工具/老李导演专用'
-git -C 'D:/工具/老李导演专用' -c core.autocrlf=false checkout --detach 5b7befe9d5ecde9ee4e624adf4456d4fe89aca2f
-python -B -X utf8 scripts/director.py doctor --root 'D:/工具/老李导演专用' --self-test
+git clone --no-checkout https://github.com/lixiaoxiao9888-create/manju-laoli-skill.git '<DIRECTOR_DIR>'
+git -C '<DIRECTOR_DIR>' -c core.autocrlf=false checkout --detach 5b7befe9d5ecde9ee4e624adf4456d4fe89aca2f
+python -B -X utf8 scripts/director.py doctor --root '<DIRECTOR_DIR>' --self-test
 ```
 
 ## 首集怎样走

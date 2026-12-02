@@ -26,14 +26,14 @@
     },
     {
       "path": "../durable-capacity-r3.json",
-      "sha256": "a132b70e9870fe7f4158469b2a3eaff3c9da3c966e583ddc705eb61f6acab0b8"
+      "sha256": "54bb900444026aff481adc9c6bf8728e1572091dbb850407d08824b509da50f7"
     }
   ],
   "files": [
     {
       "path": "README.md",
       "bytes": 10188,
-      "sha256": "407a64f78103e2170962529b30b3ec71e890fc3e0deaf19099d305061bfc4a2d"
+      "sha256": "4ed0b589eef29e76d904b221dcb50dc387e4ddc5f5c90b5c16e5b617eb079d22"
     },
     {
       "path": "projection-integrity.mjs",
@@ -48,7 +48,7 @@
     {
       "path": "r3-to-r4.diff",
       "bytes": 2046,
-      "sha256": "2e32fa0f556f7a38b9dcaf9c6b643fea7732d4af6ef0b363546d7f4fcd861e6d"
+      "sha256": "1b1acdaf94f9eaa1dbab32888deb577022f42e62f816677d78389ff65ec9e4fd"
     },
     {
       "path": "self-test-results.json",

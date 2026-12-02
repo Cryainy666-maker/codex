@@ -6,8 +6,8 @@
 
 本页“候选”均指prepare生成的编译候选；曲库研究形成的BGM候选包不是编译候选、prepared或candidate_review.json，不能直接作为提交依据。以下草稿身份、规则读取、选择方式与依赖要求均属于本接口的实际制作阶段。
 
-本机技能实体：`D:/ai/chatgpt/短剧/02_技能/02_自建执行技能/jy-sound-workflow`。
-Python：`C:/Users/JT/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe`。
+本机技能实体：`C:/example/workspace/短剧/02_技能/02_自建执行技能/jy-sound-workflow`。
+Python：`C:/Users/your-name/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe`。
 唯一执行脚本：技能目录中的 `scripts/sound_workflow.py`。下文用 `python` 和 `sound_workflow.py` 简写，实际使用绝对路径。
 
 本地编译器及其真实SHA、已兼容规则集合登记在 `compatibility.json`。不要在每个任务里重新拼装编译器。换电脑时应重新核依赖与规则位置、在隔离环境复验并发布兼容版本，不能直接复制旧runtime中的本机路径假称可用。当前编译器的完整字段示例和runtime示例在兼容配置所指的程序目录 `examples/`、`runtime.example.json`；属于必要且已安装的依赖。
@@ -121,7 +121,7 @@ python sound_workflow.py recover --run D:/任务/work/batch01
 在用户限定只能检查本技能目录、不能读外部编译器或接触草稿时，使用以下入口（PowerShell）：
 
 ```powershell
-& 'C:/Users/JT/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe' -X utf8 -B 'D:/ai/chatgpt/短剧/02_技能/02_自建执行技能/jy-sound-workflow/tests/test_scoped_regressions.py'
+& 'C:/Users/your-name/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe' -X utf8 -B 'C:/example/workspace/短剧/02_技能/02_自建执行技能/jy-sound-workflow/tests/test_scoped_regressions.py'
 ```
 
 此入口仅加载本目录当前执行脚本；编译器、文件、事务、原生解码和登记均使用内存替身，未知文件读取直接失败，不调用`environment()`真实实现，不导入`jybatch`，不创建临时项目或草稿。`-B`禁写Python字节码缓存。它验证本入口的分支与绑定要求，不替代真实编译器/剪映集成验证，也不认证听感、原生保存或实际回退能力。
@@ -137,7 +137,7 @@ python sound_workflow.py recover --run D:/任务/work/batch01
 新增BGM候选包与制作阶段的指令约束检查使用：
 
 ```powershell
-& 'C:/Users/JT/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe' -I -B 'D:/ai/chatgpt/短剧/02_技能/02_自建执行技能/jy-sound-workflow/tests/test_bgm_flow_contract.py'
+& 'C:/Users/your-name/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe' -I -B 'C:/example/workspace/短剧/02_技能/02_自建执行技能/jy-sound-workflow/tests/test_bgm_flow_contract.py'
 ```
 
 该入口只读本包当前SKILL.md、execution.md及bgm-candidate-package.md；11项检查验证阶段限定、两类候选、未知时长适用性、非法时码、通用库优先与项目结果分离，含3项仅在内存恢复错误表述的拒绝检查。它是文档约束回归，不执行自然语言流程，也不是实际BGM时间轴数值校验器。与前述81项执行保护测试分别报告，不能以92项通过声称已经实测候选生成或音乐质量。先前范围与结果见[流程衔接修复验证](bgm-handoff-repair-20261021.md)，当前库优先更新见[通用库接入记录](library-first-update-20261021.md)。
@@ -145,7 +145,7 @@ python sound_workflow.py recover --run D:/任务/work/batch01
 画面交接的实际入口/数学映射测试另运行：
 
 ```powershell
-& 'C:/Users/JT/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe' -X utf8 -I -B 'D:/ai/chatgpt/短剧/02_技能/02_自建执行技能/jy-sound-workflow/tests/test_picture_handoff.py'
+& 'C:/Users/your-name/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe' -X utf8 -I -B 'C:/example/workspace/短剧/02_技能/02_自建执行技能/jy-sound-workflow/tests/test_picture_handoff.py'
 ```
 
 该入口含41项消费方测试及1项交接校验调用被绕过的内存故障注入（共42项），使用包内MemoryFiles替身；外部编译器、草稿和native回读均不访问。新context协议明确阻断缺交接记录的旧制作输入；研究候选包不走context，不受此制作前置条件影响。其中新增“COMMITTED重试prepare只跳过写前原生基线”用例，锁定不重算自身已提交镜像、STAGED仍拒绝的行为。

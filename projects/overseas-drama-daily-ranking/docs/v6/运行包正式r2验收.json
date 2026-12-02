@@ -1,5 +1,5 @@
 {
-  "package_path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\运行包 空格",
+  "package_path": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\运行包 空格",
   "freeze_source": "runtime-review2",
   "runtime_source": "Host Node.exe copied to an independent D path; no fresh installation",
   "node_version": "v24.19.0",
@@ -49,8 +49,8 @@
       "elapsed_ms": 302,
       "detail": {
         "version": "v24.19.0",
-        "exe": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\independent-node24\\node.exe",
-        "path": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\independent-node24;C:\\Windows\\System32;C:\\Windows",
+        "exe": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\independent-node24\\node.exe",
+        "path": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\independent-node24;C:\\Windows\\System32;C:\\Windows",
         "sqlite": "function",
         "backup": "function",
         "node_sha256": "3602f2bb1a10f2cbab4c36886218a33c1ab3db87290e73b033c46c77147d0237",
@@ -63,10 +63,10 @@
       "status": "pass",
       "elapsed_ms": 257,
       "detail": {
-        "cwd": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\运行包 空格",
+        "cwd": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\运行包 空格",
         "url": "http://127.0.0.1:5297",
         "diagnostic_only": false,
-        "logs": "DramaPulse 独立本机版：http://127.0.0.1:5297\n数据库：D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\测试资料 空格\\冷启动数据库\n官方直接采集，无需Codex或模型；自动采集默认关闭，可在界面开启。Ctrl+C 停止。\n"
+        "logs": "DramaPulse 独立本机版：http://127.0.0.1:5297\n数据库：C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\测试资料 空格\\冷启动数据库\n官方直接采集，无需Codex或模型；自动采集默认关闭，可在界面开启。Ctrl+C 停止。\n"
       }
     },
     {
@@ -416,7 +416,7 @@
       "status": "pass",
       "elapsed_ms": 165,
       "detail": {
-        "file": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\运行包 空格\\backups\\dramapulse-2026-10-14T18-02-23-238Z.sqlite",
+        "file": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\运行包 空格\\backups\\dramapulse-2026-10-14T18-02-23-238Z.sqlite",
         "sha256": "1fb4a2ede498f2d94cd42da8d68784948b205cdd0fcd5df6e1435eaf074e2bfd",
         "records": 739,
         "no_npm": true
@@ -427,8 +427,8 @@
       "status": "pass",
       "elapsed_ms": 58,
       "detail": {
-        "file": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\测试资料 空格\\备份 with space.sqlite",
-        "manifest": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\测试资料 空格\\备份 with space.sqlite.manifest.json",
+        "file": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\测试资料 空格\\备份 with space.sqlite",
+        "manifest": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\测试资料 空格\\备份 with space.sqlite.manifest.json",
         "format": "dramapulse-sqlite-backup-v1",
         "application_version": 6,
         "created_at": "2026-10-14T18:02:23.386Z",
@@ -479,8 +479,8 @@
       "status": "pass",
       "elapsed_ms": 113,
       "detail": {
-        "restored": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\测试资料 空格\\WAL恢复数据库\\dramapulse.sqlite",
-        "previous_database": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\测试资料 空格\\WAL恢复数据库\\before-restore-2026-10-14T18-02-23-566Z-5bb4f0c1.sqlite",
+        "restored": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\测试资料 空格\\WAL恢复数据库\\dramapulse.sqlite",
+        "previous_database": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\portable-check\\run2\\测试资料 空格\\WAL恢复数据库\\before-restore-2026-10-14T18-02-23-566Z-5bb4f0c1.sqlite",
         "records": 742,
         "scheduler_enabled": false,
         "old_active_jobs_revoked": true,

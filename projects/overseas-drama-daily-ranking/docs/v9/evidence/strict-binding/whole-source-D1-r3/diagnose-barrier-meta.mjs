@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 const root=path.dirname(fileURLToPath(import.meta.url)),source=path.join(root,'..','..','source-review-r3-1');process.env.TEMP=path.join(root,'runtime-temp');process.env.TMP=process.env.TEMP;
-const {ensureProjectionIntegrity}=await import(pathToFileURL(path.join(source,'app/lib/projection-integrity.mjs')).href),{Miniflare}=await import('file:///D:/ai/chatgpt/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/website/node_modules/miniflare/dist/src/index.js');
+const {ensureProjectionIntegrity}=await import(pathToFileURL(path.join(source,'app/lib/projection-integrity.mjs')).href),{Miniflare}=await import('file:///C:/example/workspace/%E5%BC%80%E5%8F%91/%E6%B5%B7%E5%A4%96%E7%9F%AD%E5%89%A7%E6%AF%8F%E6%97%A5%E6%A6%9C%E5%8D%95/website/node_modules/miniflare/dist/src/index.js');
 const mf=new Miniflare({rootPath:root,modules:true,script:'export default {fetch(){return new Response("local diagnostic");}};',compatibilityDate:'2026-05-15',d1Databases:{DB:'independent-whole-r3-3000',MIN:'independent-barrier-minimal'},d1Persist:path.join(root,'miniflare-whole-r3-db'),cachePersist:false,kvPersist:false});
 let report;
 try{

@@ -6,7 +6,7 @@
   "production_draft_write_in_this_update": false,
   "version": "1.1.1",
   "files_sha256": {
-    "SKILL.md": "b635083b67eb433ccc9d5067039b76ab6b3dde81366fbc59daea0c1a413e25f3",
+    "SKILL.md": "c18540dbe075a86a15f9e78ee9ae2632613995a55baa19a374041fa6fe0779eb",
     "agents/openai.yaml": "1263e1687e154766f2b5cc6cff1da673c022d9958fd7901e82390356b0645f13",
     "backups/before-confirmed-lipsync-entry-current.json": "f0a4e213f32feeedf71f424f0a74cb3108172df48aab2910f3019b275ed0a946",
     "backups/before-generated-lipsync-review-current.json": "9a621019248e263e373246ee1d87d0a5fc8b0434bb8fd0741741b0f3b874bbfd",

@@ -4,7 +4,7 @@
   "passed": 5,
   "network_requests": 0,
   "production_database_writes": 0,
-  "isolated_root": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\review-v6-r5\\isolation\\targeted-Repnt4",
+  "isolated_root": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v6_深度优化_20261015\\review-v6-r5\\isolation\\targeted-Repnt4",
   "results": [
     {
       "name": "existing foreign target is rejected before any rename and every original record remains",

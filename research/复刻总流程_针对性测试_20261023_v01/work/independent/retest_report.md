@@ -1,6 +1,6 @@
 # 最终维护源候选独立复测
 
-对象：`D:/ai/chatgpt/短剧/02_技能/02_自建执行技能/drama-remake-pipeline/scripts/pipeline.py`。SHA256：`35a733b760346da5dfdedc9f5a25be288f033284a7f1fdc6661f06e878a36fbc`。本轮不代表尚未同步的安装副本；未读作者测试结果，未改任何技能源码。
+对象：`C:/example/workspace/短剧/02_技能/02_自建执行技能/drama-remake-pipeline/scripts/pipeline.py`。SHA256：`35a733b760346da5dfdedc9f5a25be288f033284a7f1fdc6661f06e878a36fbc`。本轮不代表尚未同步的安装副本；未读作者测试结果，未改任何技能源码。
 
 独立脚本 `retest_candidate.py` / 原始结果 `retest_results.json`：21个有断言场景通过。其中长答拒绝作为保守解析现状的边界验证，不等于该长答在用户体验上已被修复。
 

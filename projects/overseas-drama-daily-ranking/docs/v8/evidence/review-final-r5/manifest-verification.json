@@ -15,6 +15,6 @@
     "scripts/verify-durable.mjs",
     "scripts/verify-goal-core.mjs"
   ],
-  "manifest_sha256": "289b3a370873d00fa3f30d242d549c07f060c8459c3cdeeb64a5b1789e03f3d7",
+  "manifest_sha256": "692934d6126752e9b05963fa423de286ec79bf192afb4af6a2873a5e30a29420",
   "verified_at": "2026-10-14T22:16:10.9598476Z"
 }

@@ -10,7 +10,7 @@ import sys
 
 
 LOCK = Path(__file__).resolve().parents[1] / "references" / "director-lock.json"
-LOCAL_ROOT = Path("D:/ai/chatgpt/CodexData/tools/manju-laoli-5b7befe9")
+LOCAL_ROOT = Path.home() / ".codex" / "tools" / "live-action-director"
 ROOT_ENV = "CHINA_LIVE_ACTION_DIRECTOR_ROOT"
 
 

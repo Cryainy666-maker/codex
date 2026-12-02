@@ -1,12 +1,12 @@
 {
-  "project_id": "appgprj_6acf0f9c68148191ba3b4880ce370176",
+  "project_id": "<SITES_PROJECT_ID>",
   "commit_sha": "c6959fcaef9bca582b7319341a9a94c52af5854c",
-  "saved_version_id": "appgprj_6acf0f9c68148191ba3b4880ce370176~appgver_28a89b29e5f08191954dfd5cb0306a9d",
+  "saved_version_id": "<SITES_VERSION_ID>",
   "version_number": 7,
-  "archive": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\outputs\\v7_成品核心_20261015\\v7_待发布.tar",
+  "archive": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\outputs\\v7_成品核心_20261015\\v7_待发布.tar",
   "archive_storage": {
     "archive_format": "tar",
-    "sediment_file_id": "file_00000000e18c8207987372b4b09ea327",
+    "sediment_file_id": "<SITES_STORAGE_FILE_ID>",
     "content_hash": "sha256:0103e55d44bc43f384fed2812693bda460488ccde15288592b1c20f8b875b01a",
     "size_bytes": 7649280,
     "file_count": 81

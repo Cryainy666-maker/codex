@@ -266,5 +266,5 @@
   },
   "actual_local_D1_limit_observations": [],
   "limits_boundary": "Local Miniflare is an actual local D1 binding/SQL dialect test. Acceptance of sizes/params above provider published limits means local simulator does not enforce that limit; strict wrapper is separate. No claim of cloud provider quota, billing, CPU, or sustained source collection.",
-  "script_sha256": "54cb2cd3fe768949980218e1b4c61c906540d0c4f4923e71c7b1bcf3079f9f2c"
+  "script_sha256": "fdb5a726e87e2fdb4e4d0b7c69b5e7e97d5bc487dd8799df0d7c4c765b151e46"
 }

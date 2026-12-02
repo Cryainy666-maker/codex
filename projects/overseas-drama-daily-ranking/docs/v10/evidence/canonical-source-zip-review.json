@@ -1345,7 +1345,7 @@
     }
   ],
   "initial_finding": {
-    "preserved_zip": "D:\\ai\\chatgpt\\开发\\海外短剧每日榜单\\work\\v10_来源覆盖_20261015\\source-zip-autocrlf-export-bug.zip",
+    "preserved_zip": "C:\\example\\workspace\\开发\\海外短剧每日榜单\\work\\v10_来源覆盖_20261015\\source-zip-autocrlf-export-bug.zip",
     "sha256": "a19397afe7773f12301cedaefb5dbbed79b2e583bd7a04f8c01dbd06d357e97b",
     "canonical_nonidentical_text_files": 199,
     "change": "LF-to-CRLF export conversion",

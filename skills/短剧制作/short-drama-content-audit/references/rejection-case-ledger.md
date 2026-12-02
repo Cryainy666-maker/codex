@@ -18,7 +18,7 @@
 - 作品：`De la vendida a la reina de la mafia`｜中文：从被卖女到黑帮女王｜级别：S
 - 平台：ShortTV｜轮次：第1轮｜原始意见：25条
 - 审核记录：[AuditRejectionRecord?shortPlayCode=885494&reviewRound=1](https://cc.shorttv.live/content/AuditRejectionRecord?shortPlayCode=885494&reviewRound=1)
-- 来源：用户粘贴文本 `C:/Users/JT/.codex/attachments/4c22d080-1f2c-48db-a9c7-4fbeaefd4c09/已粘贴的文本.txt`，SHA256 `E5CCCAE6B5151653A0860266CF815D9D079E8B01C7D8F2E94379FF8C4FC2EDCF`
+- 来源：用户粘贴文本 `C:/Users/your-name/.codex/attachments/4c22d080-1f2c-48db-a9c7-4fbeaefd4c09/已粘贴的文本.txt`，SHA256 `E5CCCAE6B5151653A0860266CF815D9D079E8B01C7D8F2E94379FF8C4FC2EDCF`
 
 1. **剧名**｜载体：标题｜平台类别：违法犯罪/价值导向｜证据：剧名涉及人口买卖｜机制：`vendida`与被买卖女性的包装可能被平台按人口买卖理解｜依据：手册5.0 P0419–P0450、P0481–P0500｜修订方向：保留从受压处境到女王的逆袭功能，改掉直接指向人口买卖的标题词｜状态：明确需修改。
 2. **简介**｜载体：简介文字｜平台类别：违法犯罪/色情与情色｜证据：提到了下药｜机制：下药在性剥削或迷奸语境下属于高危犯罪和性强迫信号｜依据：P0216–P0223、P0419–P0434｜修订方向：保留危机或反派阴谋信息，删除下药和迷奸指向的描述｜状态：明确需修改。

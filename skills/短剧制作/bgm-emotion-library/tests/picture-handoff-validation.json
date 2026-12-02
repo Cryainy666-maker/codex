@@ -322,51 +322,51 @@
     "actual_compiler_or_draft_used": false
   },
   "sources_sha256": {
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\SKILL.md": "5bc28bd4bca322746eb81c6a1712133adb04761e253c9fb40c616ddf3e71f37c",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\agents\\openai.yaml": "48d6961d68b36a1cf51f1456667cb4ebceec6ec8fc2db5c805c83a5d360fbb8b",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\references\\native-write.md": "cda219db669719982ca8344e2c8943144f9468cf7a18c47f419a3b974f8dc803",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\references\\picture-handoff-validation-20261021.md": "89511b8d2fd3ee0a2e12d0ca01a07371e9c379c61032d5e3f65ab13752d728be",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\references\\sound-handoff.md": "735079a90546012aef97f6c5aaa5c4db59af0283dd26fb1bf2589d482e259a6c",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\references\\usage.md": "75c6eb245192466eebff0c1658ec8279de0df5930e22014c21448e11789f46a3",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\captions.py": "b200747425e38ee894647832d783fe92e39f627cf32057cc94d2f47ed059b8c4",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\edl.py": "696f4651daaa0ef267724e7896b671852fadf6e2631d7a83fbe531c33bf48771",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\native_captions.py": "5fa2a13794367d2cf64885aa94486a905ba552cd69400f984bc99aad60f39805",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\picture_contract.py": "590523b12b3044d37a1fe82c21bedca4e9c1aebcc70e51c23c6e0feb8ae0e8e7",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\preflight.py": "b48e524823e10dcd77c6b2d355828c9da0a6cdd15a100ca22dd95799d6739649",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\sound_handoff.py": "2bdc8a43e175926678f2c2ab7cbf79963606d16ec22a797ce3995d31d62a2ac0",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\transaction.py": "575d265b7a47c4749583aaac8bad11d54d6465a697e0375e23e72f4f23b6895f",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\tests\\test_sound_handoff.py": "10074929d89c359443c3bdcebb4803dfe10bedaab1aacbe06e7b493d060c1708",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\SKILL.md": "1c02fc3750b34a021e568deff19d16321e45cd2e7064cf777f92c19b4336b039",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\agents\\openai.yaml": "df984e11ea3b7fe73965d47a0dfb7540be3d52baf496f34fbdbdd0d0f3596e00",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\bgm-candidate-package.md": "f16445e2c91bf92583ff0be3f7e32dcda93985b4dc4688c388a24342c5d829be",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\bgm-handoff-repair-20261021.md": "a1efb13e35c3432071a556312d5ca1c13fe9da36d4f559c8c917dc432aa1f57d",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\bgm-package-update-20261021.md": "f8e51a3c8a175e677619879dd450f75a1ea544d0183e68a9578dd38bc7494748",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\execution.md": "9a6291224695da39305024dc1db4a5a1e863c5d9e7434ff6988417afbe2e4137",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\identity-removal-repair-20261021.md": "7fff46f69b2d0114dc4c4b88679fe1392738a791e5333f923f77d363e42ade83",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\library-first-update-20261021.md": "466b106ea1106f72d07ea0bd711babac6e9bf3374ce03061a535f988dbfe25fc",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\ownership.md": "315f280c6ee322102493f84e36b9823c553f681f0278c1c5851e1d7634c520c3",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\picture-handoff-validation-20261021.md": "d2c0f4635675757eaa8e81ede28c3df35c3acdd044eb51c15c0583e36db17fac",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\picture-handoff.md": "c0adf9857a0d5453da4212938f6d5ef7d850173d4bd117c0732e77a146d15a0c",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\repair-validation-20261020.md": "92139c9251635cd56d5d71faede1641ae9d2c7696c34a729cbd8df835dc9373f",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\scripts\\picture_contract.py": "590523b12b3044d37a1fe82c21bedca4e9c1aebcc70e51c23c6e0feb8ae0e8e7",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\scripts\\sound_workflow.py": "bb406e415982542cb7c61831f586d78faf46c66b36fdf85b4b20e8db786deaf9",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\build_adapter_fixture.py": "a12c6252c3f60666855f491d92a4597a0ca199e2fd9b359d150793296237ba39",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\test_bgm_flow_contract.py": "7c26ef10c236049a89a7afe3f5c2c0fe76790944b23ab43fd69417d058d045ca",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\test_picture_handoff.py": "2f1367c004811932486c2f7a0a7b1ab00600acd4fd53df21a094c251f04599d8",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\test_scoped_regressions.py": "4d2b510c27d725a4a9020e88ddcc75d11d2531140c798b8b84c21398e105b981",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\test_workflow.py": "c83c02183b0faa7812c658b2d0f27ab3a8ef07265ea1d39279f0fdc987f97b85",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md": "d49796a37cefa3221d8d1210c3681227c2eab0bd097eb6cc4cf6d5618094a5db",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\agents\\openai.yaml": "c5e75ee8f7fb61372f5be6c717a352b529972ed84945ebe89af54c1c3f42b83a",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\catalog\\candidates.csv": "eefd918a20d3ee0668403780b41823f53badaa5389b99fc64cf13648305d83e0",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\catalog\\index.html": "be5ca3dba71662e5a68f66ddc29d842eee75405af12329a23fd712d49c880d7f",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\catalog\\library.json": "3993e6a414b6237822dcf90b9380f0235e073e6204197a6a4e28515255ef1cfb",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\references\\creation-validation-20261021.md": "a03bb0a20c43b282a56427f3a5a538a78c905346dadfe98ca498e422487afaa3",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\references\\identity-removal-repair-20261021.md": "2cdd5e0d28eee2cea3c9a932956c07a2a8b931ebc16f40a7d76e38cdeca398c5",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\references\\maintenance.md": "e056c967730b775005092d2edb23586a32e869c25226a4f9bcb11591ebadfcaa",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\references\\picture-handoff-validation-20261021.md": "d4e167529638f60707ac2e31321aca5a96fb01cd15a129a33191398b2f8ea6e2",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\references\\selection-lessons.md": "4e3b51682292717932e1593db23eac3073ea0d613523caacffdc20b7b97276f7",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\scripts\\library.py": "82c790697974a7ea46424fd2b5514e03a5a26868aa0a76e9e13c57510806ad8c",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\tests\\test_library.py": "7feb8d529c8f4cd841e678dfecca30a04c4da0c49f3fb330ede1ab2b993d063b"
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\SKILL.md": "5bc28bd4bca322746eb81c6a1712133adb04761e253c9fb40c616ddf3e71f37c",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\agents\\openai.yaml": "48d6961d68b36a1cf51f1456667cb4ebceec6ec8fc2db5c805c83a5d360fbb8b",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\references\\native-write.md": "cda219db669719982ca8344e2c8943144f9468cf7a18c47f419a3b974f8dc803",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\references\\picture-handoff-validation-20261021.md": "89511b8d2fd3ee0a2e12d0ca01a07371e9c379c61032d5e3f65ab13752d728be",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\references\\sound-handoff.md": "735079a90546012aef97f6c5aaa5c4db59af0283dd26fb1bf2589d482e259a6c",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\references\\usage.md": "75c6eb245192466eebff0c1658ec8279de0df5930e22014c21448e11789f46a3",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\captions.py": "b200747425e38ee894647832d783fe92e39f627cf32057cc94d2f47ed059b8c4",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\edl.py": "696f4651daaa0ef267724e7896b671852fadf6e2631d7a83fbe531c33bf48771",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\native_captions.py": "5fa2a13794367d2cf64885aa94486a905ba552cd69400f984bc99aad60f39805",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\picture_contract.py": "590523b12b3044d37a1fe82c21bedca4e9c1aebcc70e51c23c6e0feb8ae0e8e7",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\preflight.py": "b48e524823e10dcd77c6b2d355828c9da0a6cdd15a100ca22dd95799d6739649",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\sound_handoff.py": "2bdc8a43e175926678f2c2ab7cbf79963606d16ec22a797ce3995d31d62a2ac0",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\transaction.py": "575d265b7a47c4749583aaac8bad11d54d6465a697e0375e23e72f4f23b6895f",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\tests\\test_sound_handoff.py": "10074929d89c359443c3bdcebb4803dfe10bedaab1aacbe06e7b493d060c1708",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\SKILL.md": "1c02fc3750b34a021e568deff19d16321e45cd2e7064cf777f92c19b4336b039",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\agents\\openai.yaml": "df984e11ea3b7fe73965d47a0dfb7540be3d52baf496f34fbdbdd0d0f3596e00",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\bgm-candidate-package.md": "f16445e2c91bf92583ff0be3f7e32dcda93985b4dc4688c388a24342c5d829be",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\bgm-handoff-repair-20261021.md": "a1efb13e35c3432071a556312d5ca1c13fe9da36d4f559c8c917dc432aa1f57d",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\bgm-package-update-20261021.md": "f8e51a3c8a175e677619879dd450f75a1ea544d0183e68a9578dd38bc7494748",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\execution.md": "9a6291224695da39305024dc1db4a5a1e863c5d9e7434ff6988417afbe2e4137",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\identity-removal-repair-20261021.md": "7fff46f69b2d0114dc4c4b88679fe1392738a791e5333f923f77d363e42ade83",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\library-first-update-20261021.md": "466b106ea1106f72d07ea0bd711babac6e9bf3374ce03061a535f988dbfe25fc",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\ownership.md": "315f280c6ee322102493f84e36b9823c553f681f0278c1c5851e1d7634c520c3",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\picture-handoff-validation-20261021.md": "d2c0f4635675757eaa8e81ede28c3df35c3acdd044eb51c15c0583e36db17fac",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\picture-handoff.md": "c0adf9857a0d5453da4212938f6d5ef7d850173d4bd117c0732e77a146d15a0c",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\repair-validation-20261020.md": "92139c9251635cd56d5d71faede1641ae9d2c7696c34a729cbd8df835dc9373f",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\scripts\\picture_contract.py": "590523b12b3044d37a1fe82c21bedca4e9c1aebcc70e51c23c6e0feb8ae0e8e7",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\scripts\\sound_workflow.py": "bb406e415982542cb7c61831f586d78faf46c66b36fdf85b4b20e8db786deaf9",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\build_adapter_fixture.py": "a12c6252c3f60666855f491d92a4597a0ca199e2fd9b359d150793296237ba39",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\test_bgm_flow_contract.py": "7c26ef10c236049a89a7afe3f5c2c0fe76790944b23ab43fd69417d058d045ca",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\test_picture_handoff.py": "2f1367c004811932486c2f7a0a7b1ab00600acd4fd53df21a094c251f04599d8",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\test_scoped_regressions.py": "4d2b510c27d725a4a9020e88ddcc75d11d2531140c798b8b84c21398e105b981",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\test_workflow.py": "c83c02183b0faa7812c658b2d0f27ab3a8ef07265ea1d39279f0fdc987f97b85",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md": "d49796a37cefa3221d8d1210c3681227c2eab0bd097eb6cc4cf6d5618094a5db",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\agents\\openai.yaml": "c5e75ee8f7fb61372f5be6c717a352b529972ed84945ebe89af54c1c3f42b83a",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\catalog\\candidates.csv": "eefd918a20d3ee0668403780b41823f53badaa5389b99fc64cf13648305d83e0",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\catalog\\index.html": "be5ca3dba71662e5a68f66ddc29d842eee75405af12329a23fd712d49c880d7f",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\catalog\\library.json": "3993e6a414b6237822dcf90b9380f0235e073e6204197a6a4e28515255ef1cfb",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\references\\creation-validation-20261021.md": "a03bb0a20c43b282a56427f3a5a538a78c905346dadfe98ca498e422487afaa3",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\references\\identity-removal-repair-20261021.md": "2cdd5e0d28eee2cea3c9a932956c07a2a8b931ebc16f40a7d76e38cdeca398c5",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\references\\maintenance.md": "e056c967730b775005092d2edb23586a32e869c25226a4f9bcb11591ebadfcaa",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\references\\picture-handoff-validation-20261021.md": "d4e167529638f60707ac2e31321aca5a96fb01cd15a129a33191398b2f8ea6e2",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\references\\selection-lessons.md": "4e3b51682292717932e1593db23eac3073ea0d613523caacffdc20b7b97276f7",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\scripts\\library.py": "82c790697974a7ea46424fd2b5514e03a5a26868aa0a76e9e13c57510806ad8c",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\tests\\test_library.py": "7feb8d529c8f4cd841e678dfecca30a04c4da0c49f3fb330ede1ab2b993d063b"
   },
   "unchanged_previous_files": {
     "jy-reference-roughcut-subtitles": {
@@ -418,127 +418,127 @@
   },
   "contract_copies_sha256": "590523b12b3044d37a1fe82c21bedca4e9c1aebcc70e51c23c6e0feb8ae0e8e7",
   "syntax_checked": [
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\captions.py",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\edl.py",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\native_captions.py",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\picture_contract.py",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\preflight.py",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\sound_handoff.py",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\transaction.py",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\tests\\test_sound_handoff.py",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\scripts\\picture_contract.py",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\scripts\\sound_workflow.py",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\build_adapter_fixture.py",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\test_bgm_flow_contract.py",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\test_picture_handoff.py",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\test_scoped_regressions.py",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\test_workflow.py",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\scripts\\library.py",
-    "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\tests\\test_library.py"
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\captions.py",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\edl.py",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\native_captions.py",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\picture_contract.py",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\preflight.py",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\sound_handoff.py",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\scripts\\transaction.py",
+    "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\tests\\test_sound_handoff.py",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\scripts\\picture_contract.py",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\scripts\\sound_workflow.py",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\build_adapter_fixture.py",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\test_bgm_flow_contract.py",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\test_picture_handoff.py",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\test_scoped_regressions.py",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\tests\\test_workflow.py",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\scripts\\library.py",
+    "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\tests\\test_library.py"
   ],
   "local_links_checked": [
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\SKILL.md",
       "target": "references/usage.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\SKILL.md",
       "target": "references/two-line-profile.example.json"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\SKILL.md",
       "target": "references/native-write.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\SKILL.md",
       "target": "references/sound-handoff.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\references\\usage.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\01_运行技能\\jy-reference-roughcut-subtitles\\references\\usage.md",
       "target": "sound-handoff.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\SKILL.md",
       "target": "references/bgm-candidate-package.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\SKILL.md",
       "target": "../bgm-emotion-library/SKILL.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\SKILL.md",
       "target": "references/picture-handoff.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\SKILL.md",
       "target": "references/execution.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\SKILL.md",
       "target": "references/ownership.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\bgm-candidate-package.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\bgm-candidate-package.md",
       "target": "picture-handoff.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\execution.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\execution.md",
       "target": "bgm-candidate-package.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\execution.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\execution.md",
       "target": "picture-handoff.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\execution.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\execution.md",
       "target": "repair-validation-20261020.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\execution.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\execution.md",
       "target": "bgm-handoff-repair-20261021.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\execution.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\jy-sound-workflow\\references\\execution.md",
       "target": "library-first-update-20261021.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
       "target": "catalog/library.json"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
       "target": "catalog/index.html"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
       "target": "catalog/candidates.csv"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
       "target": "scripts/library.py"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
       "target": "references/maintenance.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
       "target": "references/selection-lessons.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
       "target": "references/import-provenance.json"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
       "target": "tests/identity-removal-validation.json"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
       "target": "references/identity-removal-repair-20261021.md"
     },
     {
-      "source": "D:\\ai\\chatgpt\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
+      "source": "C:\\example\\workspace\\短剧\\02_技能\\02_自建执行技能\\bgm-emotion-library\\SKILL.md",
       "target": "tests/validation.json"
     }
   ],

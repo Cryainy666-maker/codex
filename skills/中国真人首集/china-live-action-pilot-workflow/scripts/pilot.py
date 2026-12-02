@@ -93,10 +93,9 @@ def ffprobe_path():
     if probe:
         return probe
     home = Path(os.environ.get("CODEX_HOME") or Path.home() / ".codex")
-    for candidate in (Path("D:/ai/chatgpt/短剧/05_短剧自动化/ffmpeg/ffprobe.exe"),
-                      home / "skills/jy-sound-workflow/runtime/ffmpeg/bin/ffprobe.exe"):
-        if candidate.is_file():
-            return str(candidate)
+    bundled_probe = home / "skills/jy-sound-workflow/runtime/ffmpeg/bin/ffprobe.exe"
+    if bundled_probe.is_file():
+        return str(bundled_probe)
     raise ValueError("未找到 ffprobe。可将环境变量 FFPROBE 设为本机可执行文件的完整路径。")
 
 
@@ -656,7 +655,7 @@ def summary(state):
             "route": state["route"], "route_reason": state.get("route_reason"),
             "source_url": state["url"], "segments": state["segments"],
             "generation_resolution": None if state["entry"] == "footage" else state.get("generation_resolution", DEFAULT_SOURCE_RESOLUTION),
-            "expected_tester": "储奕阳", "director_commit": state["director_commit"],
+            "expected_tester": os.environ.get("CHINA_LIVE_ACTION_TESTER", "").strip() or None, "director_commit": state["director_commit"],
             "goal": state["goal"], "terminal": end,
             "goal_complete": result[end]["state"] == "approved", "timing": timing_report(state, result), "items": result}
 

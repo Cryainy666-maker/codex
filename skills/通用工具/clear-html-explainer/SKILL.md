@@ -22,7 +22,7 @@ description: 将复杂方案、分支流程、多因素对比和相互关联的�
 ## 制作与交付
 
 1. 从输入整理事实，标明不确定内容与必要来源；结论先行，图表只表现有依据的信息。选择一种方式，按需读下面对应的原版说明及其引用，不把两套互相冲突的制作要求叠加。
-2. 轻量图文：读 [原版说明](vendor/answer-me-with-html/UPSTREAM-GUIDE.md) 中草稿格式和组件；运行该目录 `scripts/am.mjs` 的 `render`，使用显式 `-o` 指定本次 HTML 成品路径和 `--no-open`；将 `AM_HOME` 指向 `D:\ai\chatgpt\CodexData\cache\clear-html-explainer`，避免默认写入用户主目录。按需保存可编辑 Markdown 源稿。该方式不要求写自定义 HTML。
+2. 轻量图文：读 [原版说明](vendor/answer-me-with-html/UPSTREAM-GUIDE.md) 中草稿格式和组件；运行该目录 `scripts/am.mjs` 的 `render`，使用显式 `-o` 指定本次 HTML 成品路径和 `--no-open`；将 `AM_HOME` 指向 `<EXPLAINER_CACHE_DIR>`，避免默认写入用户主目录。按需保存可编辑 Markdown 源稿。该方式不要求写自定义 HTML。
 3. 定制图解：读 [原版说明](vendor/visual-explainer/UPSTREAM-GUIDE.md)、`references/kit.md` 和 `references/style-guide.md`，按需读其他引用。编写 `.src.html`，使用该目录 `kit/render.mjs` 生成 HTML；保留源文件。按用户需要决定是否打开，不因上游默认自动打开浏览器。渲染器可能使用在线字体；离线可用性要按实际依赖判断。
 4. 根据本次任务检查生成结果：验证文件可打开、内容和来源准确、文字与图形可读；交互页面还应检查主要交互。Visual Explainer 的自动视觉检查需要 Playwright 和浏览器，缺失时说明，改用可用的页面查看方式；不得把未运行的检查说成通过。
 5. 按当前项目的 `work` 和 `outputs` 存放源稿与成品；用户指定位置优先。用可点击的本地文件链接交付，正文直接给出主要结论，补充需要知道的限制。用户要求修改现有页面时保留其内容、源文件和原有授权边界。
